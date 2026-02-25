@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cherise Brown — Career Search Command Center</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', 'Helvetica Neue', sans-serif; background: #FAFAF8; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  input, select, button, textarea { font-family: inherit; }
+  button { cursor: pointer; }
+  a { text-decoration: none; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #CCC; border-radius: 3px; }
+  .tab-scroll::-webkit-scrollbar { height: 0; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js"></script>
+
+<script type="text/babel">
+const { useState, useEffect } = React;
+
+// ─── DATA ───────────────────────────────────────────────────────────────────
+
+const PATHS = [
+  {
+    id: "community",
+    label: "Community Health Educator",
+    emoji: "🏥",
+    color: "#2D6A4F",
+    accent: "#95D5B2",
+    bg: "#F0FFF4",
+    summary: "Mix of in-person & remote. Teaching families. Advocating for underserved populations. High autonomy.",
+    why: [
+      "Matches your advocacy wiring — the formula story is this job every day",
+      "Uses your CPN + full pediatric arc (NICU → Onc → Coordination)",
+      "Naturally flexible schedules — community events, home visits, workshops",
+      "Not chained to a desk or micromanaged"
+    ],
+    whereTo: [
+      { type: "FQHCs", examples: "Community Health Centers Inc., True Health, Heart of FL Health Center", tip: "Search 'FQHC nurse educator Florida' — these orgs get federal funding for community health", url: "https://findahealthcenter.hrsa.gov/" },
+      { type: "County Health Depts", examples: "Orange, Seminole, Osceola county health departments", tip: "Look for maternal/child health programs — often grant-funded, part-time by design", url: "https://www.floridahealth.gov/about/employment/index.html" },
+      { type: "Nonprofits", examples: "March of Dimes, Ronald McDonald House, American Cancer Society (peds)", tip: "Check idealist.org — many nonprofit health roles never hit Indeed", url: "https://www.idealist.org/" },
+      { type: "School Districts", examples: "Orange County Public Schools, charter school networks", tip: "10-month positions with school-year schedules — built-in flexibility", url: "https://www.ocps.net/departments/human_resources" }
+    ],
+    pay: "$55K–$72K full-time · Part-time & contract roles common",
+    risk: "Lower pay than hospital roles. Some positions grant-funded (check stability).",
+    interviewQs: [
+      "How much autonomy does this role have in structuring the daily workflow?",
+      "What does a typical week look like — is it mostly in the field or office-based?",
+      "How is the program funded, and what's the funding timeline?"
+    ],
+    searchTerms: [
+      "pediatric community health educator Orlando",
+      "nurse health educator FQHC Florida",
+      "maternal child health outreach coordinator",
+      "community health nurse Orlando",
+      "school nurse health educator Orange County FL",
+      "patient education coordinator pediatric"
+    ],
+    coverIntro: "As a Certified Pediatric Nurse with 13+ years spanning NICU, hematology/oncology, and care coordination, I've built my career around one thing: making sure families don't fall through the cracks. Whether coordinating complex care across a 200+ patient panel or tracking down specialty formula for a family who couldn't afford it, I'm at my best when I'm bridging the gap between clinical expertise and real-world family needs.",
+    coverBridge: "community health education and outreach"
+  },
+  {
+    id: "remote",
+    label: "Remote Nurse Educator",
+    emoji: "💻",
+    color: "#1B4965",
+    accent: "#8ECAE6",
+    bg: "#F0F7FF",
+    summary: "Fully remote, flexible scheduling, teaching-focused. Leverages your CPN as a differentiator.",
+    why: [
+      "Maximum flexibility — work from anywhere, often set your own hours",
+      "Teaching & coaching without physical/emotional toll of bedside",
+      "Your CPN sets you apart — most applicants don't have a specialty cert",
+      "Growing market as telehealth and digital health expand"
+    ],
+    whereTo: [
+      { type: "Health Insurance Plans", examples: "Florida Blue, Molina, Sunshine Health (Centene), Humana", tip: "Search for 'pediatric care management' or 'member education' — pays $65K–$85K", url: "https://www.floridablue.com/careers" },
+      { type: "Telehealth Companies", examples: "Teladoc, Included Health, Summer Health, Brave Care", tip: "Look for 'clinical educator' or 'nurse health coach' roles", url: "https://www.teladochealth.com/careers/" },
+      { type: "Digital Health Startups", examples: "Kinsa, Maven Clinic, Hims & Hers", tip: "More flexible, less bureaucratic — check LinkedIn and Wellfound", url: "https://wellfound.com/role/r/nurse" },
+      { type: "Medical Content/Freelance", examples: "Healthwise, Krames, Wolters Kluwer Health", tip: "1099 RN reviewer/writer work — fully on your schedule", url: "https://www.healthwise.org/careers.aspx" }
+    ],
+    pay: "$65K–$85K full-time at health plans · Freelance varies widely",
+    risk: "Remote roles CAN drift toward desk-chaining if metric-heavy. Screen hard in interviews.",
+    interviewQs: [
+      "How is success measured — by volume metrics or by patient outcomes?",
+      "What does daily accountability look like? Are calls/tasks tracked minute-by-minute?",
+      "What's the turnover been like in this role over the past two years?"
+    ],
+    searchTerms: [
+      "remote pediatric nurse educator",
+      "remote nurse care manager pediatric",
+      "telehealth nurse educator part-time",
+      "remote RN health coach",
+      "clinical nurse educator remote Florida",
+      "pediatric care management remote"
+    ],
+    coverIntro: "As a Certified Pediatric Nurse with 13+ years of clinical and care coordination experience, I specialize in translating complex medical information into clear, actionable guidance for families. From managing 200+ patient panels to designing individualized education for families navigating chronic illness, I've consistently bridged the gap between clinical teams and the people they serve.",
+    coverBridge: "remote patient education and health coaching"
+  },
+  {
+    id: "coordination",
+    label: "Care Coordination (Better Fit)",
+    emoji: "🤝",
+    color: "#6B2737",
+    accent: "#E8A0B4",
+    bg: "#FFF5F7",
+    summary: "What you're already great at — but in a better environment with more autonomy.",
+    why: [
+      "You were GOOD at this at AdventHealth — you left the dysfunction, not the work",
+      "Advocacy, family teaching, discharge planning, resource navigation = your sweet spot",
+      "Smaller orgs and specialty practices tend to have better culture",
+      "PRN/per diem options give schedule control while you find the right permanent fit"
+    ],
+    whereTo: [
+      { type: "Pediatric Specialty Practices", examples: "Nemours Children's Health, Orlando Health Arnold Palmer network", tip: "Smaller, specialty-focused coordination = better culture + more autonomy", url: "https://www.nemours.org/careers.html" },
+      { type: "Pediatric Home Health", examples: "BrightSpring, Aveanna Health, Bayada", tip: "Bridge hospital-to-home transitions — many offer flex/part-time schedules", url: "https://www.aveanna.com/careers/" },
+      { type: "PRN/Per Diem", examples: "Hospital system PRN coordinator postings, staffing agencies", tip: "Good bridge strategy — schedule control while searching for ideal permanent role", url: "https://www.indeed.com/jobs?q=PRN+care+coordinator+pediatric&l=Orlando%2C+FL" },
+      { type: "Specialty Clinics", examples: "Pediatric cardiology, neurology, GI groups in Central FL", tip: "Outpatient coordination roles are more predictable and less chaotic than inpatient", url: "https://www.indeed.com/jobs?q=outpatient+nurse+coordinator+pediatric&l=Orlando%2C+FL" }
+    ],
+    pay: "$60K–$78K full-time · PRN typically $30–$42/hr",
+    risk: "Hospital systems can be bureaucratic regardless. Smaller orgs are safer bets for flexibility.",
+    interviewQs: [
+      "What's the turnover been like in this role over the past two years?",
+      "How much autonomy does the coordinator have in structuring their day?",
+      "What's the patient panel size, and is there admin support?"
+    ],
+    searchTerms: [
+      "pediatric care coordinator Orlando",
+      "nurse care coordinator Nemours",
+      "pediatric discharge planner part-time",
+      "care coordination PRN Orlando",
+      "outpatient nurse coordinator pediatric Florida",
+      "home health care coordinator pediatric"
+    ],
+    coverIntro: "As a Certified Pediatric Nurse with direct care coordination experience managing 200+ patient panels, I know what it takes to keep complex pediatric patients from falling through the cracks. My background spans NICU, hematology/oncology, and comprehensive care coordination — giving me the clinical depth and systems thinking to anticipate needs before they become emergencies.",
+    coverBridge: "pediatric care coordination"
+  }
+];
+
+const RESUME_TIPS = [
+  { title: "Lead with CPN", detail: "Your Certified Pediatric Nurse credential is rare among education/coordination applicants. Put it in your headline, summary, and cover letters. It's your biggest differentiator.", icon: "🏆" },
+  { title: "Reframe the Travelers role", detail: "Don't hide it — reframe it. You managed 70+ cases, built care plans, coordinated across parties. That's transferable. De-emphasize workers' comp, emphasize coordination + case management skills.", icon: "🔄" },
+  { title: "Surface the teaching", detail: "Every role you've held involved family education. Call it out: 'Designed and delivered individualized family education programs across NICU, oncology, and chronic disease populations.'", icon: "🎓" },
+  { title: "Quantify advocacy wins", detail: "The formula story is gold. Turn it into: 'Identified and resolved gaps in patient resource access, including emergency supply coordination for families facing financial barriers.'", icon: "📊" },
+  { title: "Add a Community & Education section", detail: "Any volunteer health education, church health fairs, school presentations, or mentoring — add it. Even informal experience signals your direction.", icon: "🤝" },
+  { title: "Tailor per path", detail: "Don't send the same resume everywhere. For community health: emphasize outreach + family education. For remote: emphasize coordination + virtual communication. For care coordination: emphasize panel management + advocacy.", icon: "🎯" }
+];
+
+const WEEKLY_ACTIONS = [
+  { week: 1, title: "Pick Your Lane", tasks: ["Choose Path 1 or 2 as primary focus (not both)", "Update LinkedIn headline: 'CPN | Pediatric Nurse Educator & Care Coordinator'", "Set up job alerts on Indeed, LinkedIn, and Idealist.org", "Identify 10 target organizations in your chosen path", "Send 2 networking messages using the templates in this dashboard"] },
+  { week: 2, title: "Apply + Outreach", tasks: ["Apply to 5 specific roles from your target list", "Reach out to 3 more people at target organizations on LinkedIn", "Tailor resume for your primary path using the Resume Tips tab", "Follow up on any Week 1 networking messages"] },
+  { week: 3, title: "Expand & Follow Up", tasks: ["Follow up on Week 2 applications (email or LinkedIn)", "Apply to 5 more roles", "If primary path is slow, start exploring secondary path", "Research local community health events or nursing meetups to attend", "Practice interview screening questions from the Red Flags tab"] },
+  { week: 4, title: "Assess & Pivot", tasks: ["Review what's getting responses vs. silence — adjust accordingly", "Refine resume based on any feedback received", "Consider PRN/per diem bridge roles if pipeline is thin", "If one path is dead, fully pivot to the next", "Celebrate progress — count applications sent, not just offers received"] }
+];
+
+const RED_FLAGS = [
+  {
+    category: "Autonomy & Structure",
+    color: "#2D6A4F",
+    items: [
+      { question: "How is the daily schedule structured?", green: "Flexible — you manage your own calendar, field visits, or caseload", yellow: "Semi-structured — core hours with some flexibility", red: "Rigid 8-5 desk schedule with limited movement" },
+      { question: "How is performance measured?", green: "Outcome-based — patient satisfaction, health improvements, program goals", yellow: "Mix of outcomes and activity metrics", red: "Minute-by-minute task tracking, billable hour quotas" },
+      { question: "What does oversight look like?", green: "Regular check-ins but trust to manage your work", yellow: "Weekly reporting with moderate oversight", red: "Constant monitoring, micromanagement, surveillance software" }
+    ]
+  },
+  {
+    category: "Culture & Stability",
+    color: "#1B4965",
+    items: [
+      { question: "What's turnover been like in this role?", green: "Stable — people stay 2+ years, role is established", yellow: "Some turnover but leadership is addressing it", red: "High turnover, can't give a straight answer, 'we're rebuilding'" },
+      { question: "How would you describe team morale?", green: "Genuinely positive — specific examples of collaboration", yellow: "Mixed — acknowledges challenges honestly", red: "Deflects, gives corporate non-answers, or oversells" },
+      { question: "What happened to the last person in this role?", green: "Promoted, relocated, or retired (positive departure)", yellow: "Left for a different opportunity", red: "Vague answers, multiple recent departures, 'it wasn't a good fit'" }
+    ]
+  },
+  {
+    category: "Schedule & Flexibility",
+    color: "#6B2737",
+    items: [
+      { question: "Is remote or hybrid work an option?", green: "Yes, with clear expectations and trust", yellow: "Sometimes, case by case", red: "No — even for roles that clearly could be remote" },
+      { question: "Are weekends/holidays expected?", green: "No — weekday only, as advertised", yellow: "Rare exceptions during busy periods", red: "Regular expectation, 'we're a team that goes above and beyond'" },
+      { question: "What does work-life balance actually look like here?", green: "Specific examples of flexibility, people leaving on time", yellow: "Says the right things but vague on specifics", red: "'We work hard and play hard' or 'this isn't a 9-5 job'" }
+    ]
+  }
+];
+
+const NETWORKING_TEMPLATES = [
+  { id: "cold_connect", title: "Cold Connection Request", subtitle: "For people at target organizations you don't know yet", template: `Hi [Name], I'm a Certified Pediatric Nurse (CPN) with 13+ years in pediatric care, including care coordination and family education. I'm exploring opportunities in [FIELD] and noticed your work at [COMPANY]. I'd love to connect and learn more about how your team approaches [SPECIFIC THING YOU NOTICED]. Thanks for considering!` },
+  { id: "warm_followup", title: "Follow-Up Message", subtitle: "Send 2-3 days after they accept your connection", template: `Hi [Name], thanks for connecting! I'm currently exploring [FIELD] roles after spending 13+ years in pediatric nursing — from NICU and hematology/oncology to care coordination at AdventHealth. I'm particularly drawn to [COMPANY] because [SPECIFIC REASON]. Would you be open to a brief 15-minute call to share any insight on what the team looks for? Either way, I appreciate the connection.` },
+  { id: "referral_ask", title: "Referral Ask", subtitle: "For people you've already built rapport with", template: `Hi [Name], I really appreciated our conversation about [TOPIC]. I noticed [COMPANY] has an opening for [ROLE] and it aligns well with my background in pediatric care coordination and family education. Would you be comfortable introducing me to the hiring manager, or pointing me to the right person to reach out to? Happy to send my resume along if helpful. Thanks so much!` },
+  { id: "informational", title: "Informational Interview", subtitle: "For learning about a new path or organization", template: `Hi [Name], I'm a pediatric nurse (CPN) transitioning from direct clinical care into [FIELD]. I've been researching [COMPANY/ORGANIZATION TYPE] and your background really stands out. Would you be open to a quick 15-20 minute chat about your experience in this space? I'd love to hear what you wish you'd known before making a similar move. No pressure either way — I appreciate your time.` }
+];
+
+// ─── HELPERS ────────────────────────────────────────────────────────────────
+
+const SK = "cherise-career-v3";
+function load() { try { return JSON.parse(localStorage.getItem(SK)) || {}; } catch { return {}; } }
+function save(s) { try { localStorage.setItem(SK, JSON.stringify(s)); } catch {} }
+
+function searchURL(term, eng) {
+  const q = encodeURIComponent(term);
+  if (eng === "indeed") return `https://www.indeed.com/jobs?q=${q}&l=Orlando%2C+FL`;
+  if (eng === "linkedin") return `https://www.linkedin.com/jobs/search/?keywords=${q}&location=Orlando%2C+Florida`;
+  return `https://www.google.com/search?q=${q}+jobs`;
+}
+
+// ─── APP ────────────────────────────────────────────────────────────────────
+
+function App() {
+  const saved = load();
+  const [activePath, setActivePath] = useState(saved.activePath || "community");
+  const [activeTab, setActiveTab] = useState("paths");
+  const [appliedJobs, setAppliedJobs] = useState(saved.appliedJobs || []);
+  const [newJob, setNewJob] = useState({ company: "", role: "", link: "", status: "applied", notes: "" });
+  const [showAddJob, setShowAddJob] = useState(false);
+  const [checkedTasks, setCheckedTasks] = useState(saved.checkedTasks || {});
+  const [copiedTerm, setCopiedTerm] = useState(null);
+  const [expandedOrg, setExpandedOrg] = useState(null);
+  const [coverPath, setCoverPath] = useState("community");
+  const [coverCompany, setCoverCompany] = useState("");
+  const [coverRole, setCoverRole] = useState("");
+  const [coverCopied, setCoverCopied] = useState(false);
+  const [activeNetTmpl, setActiveNetTmpl] = useState("cold_connect");
+  const [netCopied, setNetCopied] = useState(false);
+  const [rfScores, setRfScores] = useState({});
+  const [rfCompany, setRfCompany] = useState("");
+
+  useEffect(() => {
+    save({ activePath, appliedJobs, checkedTasks });
+  }, [activePath, appliedJobs, checkedTasks]);
+
+  const path = PATHS.find(p => p.id === activePath);
+  const toggleTask = (key) => setCheckedTasks(prev => ({ ...prev, [key]: !prev[key] }));
+  const addJob = () => {
+    if (!newJob.company || !newJob.role) return;
+    setAppliedJobs(prev => [{ ...newJob, id: Date.now(), date: new Date().toLocaleDateString(), path: activePath }, ...prev]);
+    setNewJob({ company: "", role: "", link: "", status: "applied", notes: "" });
+    setShowAddJob(false);
+  };
+  const updateJobStatus = (id, status) => setAppliedJobs(prev => prev.map(j => j.id === id ? { ...j, status } : j));
+  const removeJob = (id) => setAppliedJobs(prev => prev.filter(j => j.id !== id));
+  const copyText = (text, setter) => { navigator.clipboard?.writeText(text); setter(true); setTimeout(() => setter(false), 2000); };
+
+  const statusColors = {
+    applied: { bg: "#FEF3C7", text: "#92400E", label: "Applied" },
+    interviewing: { bg: "#DBEAFE", text: "#1E40AF", label: "Interviewing" },
+    offered: { bg: "#D1FAE5", text: "#065F46", label: "Offered" },
+    rejected: { bg: "#FEE2E2", text: "#991B1B", label: "Rejected" },
+    ghosted: { bg: "#F3F4F6", text: "#6B7280", label: "No Response" }
+  };
+
+  const totalApplied = appliedJobs.length;
+  const totalInterviewing = appliedJobs.filter(j => j.status === "interviewing").length;
+  const tasksCompleted = Object.values(checkedTasks).filter(Boolean).length;
+  const totalTasks = WEEKLY_ACTIONS.reduce((sum, w) => sum + w.tasks.length, 0);
+
+  // Cover letter
+  const cp = PATHS.find(x => x.id === coverPath);
+  const coverLetter = `Dear Hiring Team${coverCompany ? ` at ${coverCompany}` : ''},\n\n${cp.coverIntro}\n\nI'm writing to express my interest in the ${coverRole || '[Role Title]'} position${coverCompany ? ` at ${coverCompany}` : ''}. This opportunity aligns directly with my passion for ${cp.coverBridge} — work that lets me combine clinical expertise with the patient advocacy and family education that has defined my career.\n\nIn my most recent role as a Nurse Care Coordinator at AdventHealth, I managed comprehensive care for 200+ pediatric patients with complex needs, serving as the central point of contact between medical teams, families, and community agencies. I developed individualized education plans for families navigating chronic illness, facilitated care transitions, and proactively triaged concerns to reduce unnecessary ER visits. Before that, I spent four years in pediatric hematology/oncology at Arnold Palmer Hospital, where I delivered specialized care and precepted new nurses in high-acuity protocols.\n\nWhat sets me apart is the combination of deep clinical credibility (CPN-certified, with experience across NICU, oncology, and care coordination) and a genuine drive to advocate for families who might otherwise fall through the cracks. I'm at my best when I can use that expertise to educate, connect, and support — not just treat.\n\nI'd welcome the opportunity to discuss how my background aligns with your team's goals. Thank you for your time and consideration.\n\nWarm regards,\nCherise Brown, BSN, RN, CPN\n(407) 342-4290 | cnutter26@yahoo.com`;
+
+  // Red flags verdict
+  const rfTotal = Object.values(rfScores).reduce((s, v) => s + v, 0);
+  const rfPossible = RED_FLAGS.reduce((s, c) => s + c.items.length * 2, 0);
+  const rfAnswered = Object.keys(rfScores).length;
+  const rfQuestions = RED_FLAGS.reduce((s, c) => s + c.items.length, 0);
+
+  const TABS = [
+    { id: "paths", label: "Career Paths", icon: "🗺️" },
+    { id: "search", label: "Job Search", icon: "🔍" },
+    { id: "tracker", label: "Tracker", icon: "📋" },
+    { id: "cover", label: "Cover Letter", icon: "✉️" },
+    { id: "network", label: "Networking", icon: "🤝" },
+    { id: "redflags", label: "Red Flags", icon: "🛡️" },
+    { id: "resume", label: "Resume", icon: "📝" },
+    { id: "plan", label: "Action Plan", icon: "🎯" }
+  ];
+
+  const netTmpl = NETWORKING_TEMPLATES.find(t => t.id === activeNetTmpl);
+
+  return (
+    <div style={{ minHeight: "100vh", background: "#FAFAF8" }}>
+
+      {/* ─── HEADER ─── */}
+      <div style={{
+        background: "linear-gradient(135deg, #1B3A2D 0%, #2D5A3F 50%, #1B4965 100%)",
+        padding: "28px 24px 20px", color: "white", position: "relative", overflow: "hidden"
+      }}>
+        <div style={{ position: "absolute", top: 0, left: 0, right: 0, bottom: 0, background: "radial-gradient(circle at 80% 20%, rgba(149,213,178,0.15) 0%, transparent 50%), radial-gradient(circle at 20% 80%, rgba(142,202,230,0.1) 0%, transparent 50%)" }} />
+        <div style={{ position: "relative", maxWidth: 860, margin: "0 auto" }}>
+          <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: 2, textTransform: "uppercase", opacity: 0.6, marginBottom: 6 }}>Career Search Command Center</div>
+          <h1 style={{ fontFamily: "'Fraunces', Georgia, serif", fontSize: 28, fontWeight: 700, margin: 0, lineHeight: 1.2 }}>Cherise Brown, BSN RN CPN</h1>
+          <p style={{ margin: "6px 0 14px", opacity: 0.75, fontSize: 14, lineHeight: 1.5 }}>Pediatric advocate & educator · 13+ years · Seeking autonomy, flexibility & impact</p>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+            {[{ n: totalApplied, l: "Applied" }, { n: totalInterviewing, l: "Interviewing" }, { n: `${tasksCompleted}/${totalTasks}`, l: "Tasks Done" }].map((s, i) => (
+              <div key={i} style={{ background: "rgba(255,255,255,0.12)", borderRadius: 10, padding: "8px 16px", backdropFilter: "blur(8px)", border: "1px solid rgba(255,255,255,0.1)" }}>
+                <div style={{ fontSize: 20, fontWeight: 700, fontFamily: "'Fraunces', serif" }}>{s.n}</div>
+                <div style={{ fontSize: 11, opacity: 0.6, textTransform: "uppercase", letterSpacing: 1 }}>{s.l}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* ─── TABS ─── */}
+      <div style={{ maxWidth: 860, margin: "0 auto", padding: "0 24px" }}>
+        <div className="tab-scroll" style={{ display: "flex", background: "#fff", borderRadius: "0 0 12px 12px", boxShadow: "0 2px 12px rgba(0,0,0,0.06)", overflow: "auto", marginBottom: 20 }}>
+          {TABS.map(tab => (
+            <button key={tab.id} onClick={() => setActiveTab(tab.id)} style={{
+              flex: "0 0 auto", padding: "12px 10px", border: "none",
+              background: activeTab === tab.id ? path.bg : "transparent",
+              borderBottom: activeTab === tab.id ? `3px solid ${path.color}` : "3px solid transparent",
+              color: activeTab === tab.id ? path.color : "#999",
+              fontWeight: activeTab === tab.id ? 600 : 400, fontSize: 11, whiteSpace: "nowrap",
+              transition: "all 0.2s"
+            }}>
+              <span style={{ display: "block", fontSize: 16, marginBottom: 1 }}>{tab.icon}</span>{tab.label}
+            </button>
+          ))}
+        </div>
+
+        {/* ═══════════════ PATHS TAB ═══════════════ */}
+        {activeTab === "paths" && (
+          <div>
+            <div style={{ display: "flex", gap: 10, marginBottom: 16, flexWrap: "wrap" }}>
+              {PATHS.map(p => (
+                <button key={p.id} onClick={() => { setActivePath(p.id); setExpandedOrg(null); }} style={{
+                  flex: "1 1 0", minWidth: 140, padding: "12px", borderRadius: 12, border: "2px solid",
+                  borderColor: activePath === p.id ? p.color : "#E5E5E5", background: activePath === p.id ? p.bg : "#fff", textAlign: "left"
+                }}>
+                  <div style={{ fontSize: 22, marginBottom: 2 }}>{p.emoji}</div>
+                  <div style={{ fontSize: 13, fontWeight: 600, color: p.color }}>{p.label}</div>
+                </button>
+              ))}
+            </div>
+            <div style={{ background: "#fff", borderRadius: 16, overflow: "hidden", boxShadow: "0 2px 16px rgba(0,0,0,0.06)", border: `1px solid ${path.accent}40` }}>
+              <div style={{ padding: "20px 20px 14px", borderBottom: `1px solid ${path.accent}30` }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 6 }}>
+                  <span style={{ fontSize: 26 }}>{path.emoji}</span>
+                  <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: path.color }}>{path.label}</h2>
+                </div>
+                <p style={{ color: "#555", fontSize: 14, lineHeight: 1.6 }}>{path.summary}</p>
+                <div style={{ display: "inline-block", marginTop: 10, padding: "5px 12px", borderRadius: 20, background: path.bg, color: path.color, fontSize: 12, fontWeight: 600 }}>💰 {path.pay}</div>
+              </div>
+              <div style={{ padding: "16px 20px", borderBottom: `1px solid ${path.accent}20` }}>
+                <h3 style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: 1.5, color: path.color, marginBottom: 10, fontWeight: 600 }}>Why This Fits You</h3>
+                {path.why.map((w, i) => (
+                  <div key={i} style={{ display: "flex", gap: 8, marginBottom: 8, fontSize: 13, color: "#444", lineHeight: 1.5 }}>
+                    <span style={{ color: path.color, fontWeight: 700 }}>✓</span><span>{w}</span>
+                  </div>
+                ))}
+              </div>
+              <div style={{ padding: "16px 20px", borderBottom: `1px solid ${path.accent}20` }}>
+                <h3 style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: 1.5, color: path.color, marginBottom: 10, fontWeight: 600 }}>Where to Look</h3>
+                {path.whereTo.map((org, i) => {
+                  const key = `${path.id}-${i}`;
+                  const isOpen = expandedOrg === key;
+                  return (
+                    <div key={i} style={{ marginBottom: 6, borderRadius: 10, border: `1px solid ${isOpen ? path.accent : '#E8E8E8'}`, background: isOpen ? path.bg : "#FAFAFA", overflow: "hidden" }}>
+                      <button onClick={() => setExpandedOrg(isOpen ? null : key)} style={{ width: "100%", padding: "10px 12px", border: "none", background: "transparent", textAlign: "left", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                        <div><span style={{ fontWeight: 600, fontSize: 13, color: path.color }}>{org.type}</span><span style={{ color: "#888", fontSize: 12, marginLeft: 6 }}>{org.examples}</span></div>
+                        <span style={{ color: path.color, fontSize: 16, transform: isOpen ? "rotate(180deg)" : "none", transition: "0.2s" }}>▾</span>
+                      </button>
+                      {isOpen && (
+                        <div style={{ padding: "0 12px 12px" }}>
+                          <div style={{ padding: "8px 12px", borderRadius: 8, background: "rgba(255,255,255,0.7)", fontSize: 12, color: "#555", lineHeight: 1.5, marginBottom: 8 }}>💡 <strong>Tip:</strong> {org.tip}</div>
+                          {org.url && <a href={org.url} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", padding: "6px 14px", borderRadius: 8, background: path.color, color: "#fff", fontSize: 12, fontWeight: 600 }}>Visit Careers Page →</a>}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+              <div style={{ padding: "16px 20px", borderBottom: `1px solid ${path.accent}20` }}>
+                <h3 style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: 1.5, color: path.color, marginBottom: 10, fontWeight: 600 }}>🛡️ Ask in Interviews</h3>
+                {path.interviewQs.map((q, i) => (
+                  <div key={i} style={{ padding: "8px 12px", marginBottom: 6, borderRadius: 8, background: path.bg, fontSize: 13, color: "#444", borderLeft: `3px solid ${path.color}`, lineHeight: 1.5 }}>"{q}"</div>
+                ))}
+              </div>
+              <div style={{ padding: "16px 20px" }}>
+                <h3 style={{ fontSize: 12, textTransform: "uppercase", letterSpacing: 1.5, color: "#B45309", marginBottom: 6, fontWeight: 600 }}>⚠️ Watch Out For</h3>
+                <p style={{ fontSize: 13, color: "#92400E", lineHeight: 1.5, padding: "8px 12px", background: "#FFFBEB", borderRadius: 8 }}>{path.risk}</p>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ═══════════════ SEARCH TAB ═══════════════ */}
+        {activeTab === "search" && (
+          <div>
+            <div style={{ display: "flex", gap: 10, marginBottom: 16, flexWrap: "wrap" }}>
+              {PATHS.map(p => (
+                <button key={p.id} onClick={() => setActivePath(p.id)} style={{
+                  flex: "1 1 0", minWidth: 140, padding: "10px 12px", borderRadius: 10, border: "2px solid",
+                  borderColor: activePath === p.id ? p.color : "#E5E5E5", background: activePath === p.id ? p.bg : "#fff", textAlign: "left"
+                }}>
+                  <span style={{ fontSize: 20 }}>{p.emoji}</span>
+                  <div style={{ fontSize: 12, fontWeight: 600, color: p.color, marginTop: 2 }}>{p.label}</div>
+                </button>
+              ))}
+            </div>
+            <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+              <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>Live Job Search</h2>
+              <p style={{ fontSize: 13, color: "#888", marginBottom: 16 }}>Click any button to search that term directly on Indeed, LinkedIn, or Google Jobs</p>
+              {path.searchTerms.map((term, i) => (
+                <div key={i} style={{ marginBottom: 10, padding: "12px 14px", borderRadius: 10, border: "1px solid #E8E8E8", background: "#FAFAFA" }}>
+                  <div style={{ fontWeight: 600, fontSize: 14, color: "#333", marginBottom: 8 }}>🔍 {term}</div>
+                  <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                    {[{ label: "Indeed", eng: "indeed", c: "#2557A7" }, { label: "LinkedIn", eng: "linkedin", c: "#0A66C2" }, { label: "Google Jobs", eng: "google", c: "#34A853" }].map(e => (
+                      <a key={e.eng} href={searchURL(term, e.eng)} target="_blank" rel="noopener noreferrer" style={{ padding: "6px 14px", borderRadius: 8, border: `1px solid ${e.c}30`, background: "#fff", color: e.c, fontSize: 12, fontWeight: 600 }}>{e.label} →</a>
+                    ))}
+                    <button onClick={() => { navigator.clipboard?.writeText(term); setCopiedTerm(term); setTimeout(() => setCopiedTerm(null), 1500); }} style={{
+                      padding: "6px 14px", borderRadius: 8, border: "1px solid #DDD",
+                      background: copiedTerm === term ? path.color : "#fff", color: copiedTerm === term ? "#fff" : "#888", fontSize: 12, fontWeight: 500
+                    }}>{copiedTerm === term ? "✓ Copied" : "Copy"}</button>
+                  </div>
+                </div>
+              ))}
+              <div style={{ marginTop: 20, padding: 16, borderRadius: 12, background: path.bg, border: `1px solid ${path.accent}40` }}>
+                <h3 style={{ fontSize: 13, textTransform: "uppercase", letterSpacing: 1.5, color: path.color, marginBottom: 10, fontWeight: 600 }}>📌 Go Direct — Target Employer Career Pages</h3>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                  {path.whereTo.filter(o => o.url).map((org, i) => (
+                    <a key={i} href={org.url} target="_blank" rel="noopener noreferrer" style={{ padding: "8px 16px", borderRadius: 8, background: "#fff", color: path.color, fontSize: 13, fontWeight: 600, border: `1px solid ${path.accent}60` }}>{org.type} →</a>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ═══════════════ TRACKER TAB ═══════════════ */}
+        {activeTab === "tracker" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
+              <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333" }}>Application Tracker</h2>
+              <button onClick={() => setShowAddJob(!showAddJob)} style={{ padding: "8px 18px", borderRadius: 10, border: "none", background: path.color, color: "#fff", fontWeight: 600, fontSize: 13 }}>{showAddJob ? "Cancel" : "+ Add"}</button>
+            </div>
+            {showAddJob && (
+              <div style={{ padding: 16, borderRadius: 12, background: path.bg, border: `1px solid ${path.accent}40`, marginBottom: 16 }}>
+                <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 10 }}>
+                  <div><label style={{ fontSize: 11, fontWeight: 600, color: "#666", display: "block", marginBottom: 3 }}>Company *</label><input value={newJob.company} onChange={e => setNewJob(p => ({ ...p, company: e.target.value }))} placeholder="e.g., Nemours" style={{ width: "100%", padding: "8px 10px", borderRadius: 8, border: "1px solid #DDD", fontSize: 13 }} /></div>
+                  <div><label style={{ fontSize: 11, fontWeight: 600, color: "#666", display: "block", marginBottom: 3 }}>Role *</label><input value={newJob.role} onChange={e => setNewJob(p => ({ ...p, role: e.target.value }))} placeholder="e.g., Care Coordinator" style={{ width: "100%", padding: "8px 10px", borderRadius: 8, border: "1px solid #DDD", fontSize: 13 }} /></div>
+                </div>
+                <div style={{ marginBottom: 10 }}><label style={{ fontSize: 11, fontWeight: 600, color: "#666", display: "block", marginBottom: 3 }}>Link</label><input value={newJob.link} onChange={e => setNewJob(p => ({ ...p, link: e.target.value }))} placeholder="Paste URL" style={{ width: "100%", padding: "8px 10px", borderRadius: 8, border: "1px solid #DDD", fontSize: 13 }} /></div>
+                <div style={{ marginBottom: 10 }}><label style={{ fontSize: 11, fontWeight: 600, color: "#666", display: "block", marginBottom: 3 }}>Notes</label><input value={newJob.notes} onChange={e => setNewJob(p => ({ ...p, notes: e.target.value }))} placeholder="Any notes..." style={{ width: "100%", padding: "8px 10px", borderRadius: 8, border: "1px solid #DDD", fontSize: 13 }} /></div>
+                <button onClick={addJob} disabled={!newJob.company || !newJob.role} style={{ padding: "8px 20px", borderRadius: 10, border: "none", background: path.color, color: "#fff", fontWeight: 600, fontSize: 13, opacity: (!newJob.company || !newJob.role) ? 0.4 : 1 }}>Save</button>
+              </div>
+            )}
+            {appliedJobs.length === 0 ? (
+              <div style={{ textAlign: "center", padding: "36px 20px", color: "#BBB" }}>
+                <div style={{ fontSize: 36, marginBottom: 8 }}>📋</div>
+                <p style={{ fontSize: 14 }}>No applications yet. Start with the Job Search tab!</p>
+              </div>
+            ) : (
+              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                {appliedJobs.map(job => {
+                  const jp = PATHS.find(p => p.id === job.path);
+                  const st = statusColors[job.status];
+                  return (
+                    <div key={job.id} style={{ padding: "12px 14px", borderRadius: 10, border: "1px solid #E8E8E8", background: "#FAFAFA", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 }}>
+                      <div style={{ flex: 1, minWidth: 180 }}>
+                        <div style={{ fontWeight: 600, fontSize: 14, color: "#333" }}>{job.role}{job.link && <a href={job.link} target="_blank" rel="noopener" style={{ marginLeft: 6, fontSize: 11, color: path.color }}>🔗</a>}</div>
+                        <div style={{ fontSize: 12, color: "#888", marginTop: 2 }}>{job.company} · {job.date} {jp && <span>{jp.emoji}</span>}</div>
+                        {job.notes && <div style={{ fontSize: 11, color: "#AAA", marginTop: 2, fontStyle: "italic" }}>{job.notes}</div>}
+                      </div>
+                      <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
+                        <select value={job.status} onChange={e => updateJobStatus(job.id, e.target.value)} style={{ padding: "5px 8px", borderRadius: 8, border: "none", background: st.bg, color: st.text, fontSize: 11, fontWeight: 600 }}>
+                          {Object.entries(statusColors).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
+                        </select>
+                        <button onClick={() => removeJob(job.id)} style={{ padding: "5px 8px", borderRadius: 8, border: "1px solid #E0E0E0", background: "#fff", color: "#CCC", fontSize: 11 }}>✕</button>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* ═══════════════ COVER LETTER TAB ═══════════════ */}
+        {activeTab === "cover" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>Cover Letter Generator</h2>
+            <p style={{ fontSize: 13, color: "#888", marginBottom: 16 }}>Select a path, enter the company & role, get a tailored letter</p>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 10, marginBottom: 16 }}>
+              {PATHS.map(pt => (
+                <button key={pt.id} onClick={() => setCoverPath(pt.id)} style={{ padding: "10px 12px", borderRadius: 10, border: "2px solid", borderColor: coverPath === pt.id ? pt.color : "#E5E5E5", background: coverPath === pt.id ? pt.bg : "#fff", textAlign: "left" }}>
+                  <span style={{ fontSize: 18 }}>{pt.emoji}</span>
+                  <div style={{ fontSize: 12, fontWeight: 600, color: pt.color, marginTop: 2 }}>{pt.label}</div>
+                </button>
+              ))}
+            </div>
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 16 }}>
+              <div><label style={{ fontSize: 12, fontWeight: 600, color: "#666", display: "block", marginBottom: 4 }}>Company Name</label><input value={coverCompany} onChange={e => setCoverCompany(e.target.value)} placeholder="e.g., Nemours" style={{ width: "100%", padding: "10px 12px", borderRadius: 8, border: "1px solid #DDD", fontSize: 14 }} /></div>
+              <div><label style={{ fontSize: 12, fontWeight: 600, color: "#666", display: "block", marginBottom: 4 }}>Role Title</label><input value={coverRole} onChange={e => setCoverRole(e.target.value)} placeholder="e.g., Pediatric Care Coordinator" style={{ width: "100%", padding: "10px 12px", borderRadius: 8, border: "1px solid #DDD", fontSize: 14 }} /></div>
+            </div>
+            <div style={{ background: "#FAFAF8", borderRadius: 12, border: "1px solid #E8E8E8", padding: 20, fontSize: 14, lineHeight: 1.7, color: "#333", whiteSpace: "pre-wrap", maxHeight: 420, overflowY: "auto" }}>{coverLetter}</div>
+            <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
+              <button onClick={() => copyText(coverLetter, setCoverCopied)} style={{ padding: "10px 24px", borderRadius: 10, border: "none", background: coverCopied ? "#059669" : cp.color, color: "#fff", fontWeight: 600, fontSize: 14, transition: "background 0.2s" }}>{coverCopied ? "✓ Copied to Clipboard" : "Copy Full Letter"}</button>
+            </div>
+            <div style={{ marginTop: 12, padding: "10px 14px", borderRadius: 8, background: "#FFFBEB", border: "1px solid #FDE68A", fontSize: 13, color: "#92400E", lineHeight: 1.5 }}>💡 <strong>Always customize:</strong> Replace bracketed text, add a specific detail about why this company appeals to you, and mention something from their website. Generic letters get filtered out.</div>
+          </div>
+        )}
+
+        {/* ═══════════════ NETWORKING TAB ═══════════════ */}
+        {activeTab === "network" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>Networking Messages</h2>
+            <p style={{ fontSize: 13, color: "#888", marginBottom: 16 }}>Copy-paste LinkedIn templates. Customize the bracketed sections before sending.</p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 16 }}>
+              {NETWORKING_TEMPLATES.map(t => (
+                <button key={t.id} onClick={() => { setActiveNetTmpl(t.id); setNetCopied(false); }} style={{
+                  padding: "8px 16px", borderRadius: 10, border: "2px solid",
+                  borderColor: activeNetTmpl === t.id ? "#1B4965" : "#E5E5E5",
+                  background: activeNetTmpl === t.id ? "#F0F7FF" : "#fff",
+                  fontSize: 13, fontWeight: activeNetTmpl === t.id ? 600 : 400,
+                  color: activeNetTmpl === t.id ? "#1B4965" : "#666"
+                }}>{t.title}</button>
+              ))}
+            </div>
+            <div style={{ fontSize: 13, color: "#888", marginBottom: 12, fontStyle: "italic" }}>{netTmpl.subtitle}</div>
+            <div style={{ background: "#FAFAF8", borderRadius: 12, border: "1px solid #E8E8E8", padding: 20, fontSize: 14, lineHeight: 1.7, color: "#333", whiteSpace: "pre-wrap" }}>{netTmpl.template}</div>
+            <div style={{ display: "flex", gap: 10, marginTop: 12 }}>
+              <button onClick={() => copyText(netTmpl.template, setNetCopied)} style={{ padding: "10px 24px", borderRadius: 10, border: "none", background: netCopied ? "#059669" : "#1B4965", color: "#fff", fontWeight: 600, fontSize: 14 }}>{netCopied ? "✓ Copied!" : "Copy Message"}</button>
+            </div>
+            <div style={{ marginTop: 16, padding: "14px 16px", borderRadius: 10, background: "#F0F7FF", border: "1px solid rgba(142,202,230,0.25)" }}>
+              <div style={{ fontSize: 14, fontWeight: 700, color: "#1B4965", marginBottom: 8 }}>🎯 Networking Tips</div>
+              <div style={{ fontSize: 13, color: "#444", lineHeight: 1.6 }}>
+                <strong>Replace every bracket</strong> with something specific — "I noticed your community health outreach program at Heart of Florida Health Center" beats "[COMPANY]."<br /><br />
+                <strong>Personalize one line</strong> — mention a post they shared, a program they run, or something on their org's website.<br /><br />
+                <strong>Keep it short.</strong> LinkedIn messages over 300 characters get read at much lower rates.
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* ═══════════════ RED FLAGS TAB ═══════════════ */}
+        {activeTab === "redflags" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>Environment Red Flags Scorecard</h2>
+            <p style={{ fontSize: 13, color: "#888", marginBottom: 16 }}>Score an employer during or after interviews. Built around what burned you before.</p>
+            <div style={{ marginBottom: 16 }}>
+              <label style={{ fontSize: 12, fontWeight: 600, color: "#666", display: "block", marginBottom: 4 }}>Company / Role</label>
+              <input value={rfCompany} onChange={e => setRfCompany(e.target.value)} placeholder="e.g., Nemours — Pediatric Care Coordinator" style={{ width: "100%", padding: "10px 12px", borderRadius: 8, border: "1px solid #DDD", fontSize: 14, maxWidth: 400 }} />
+            </div>
+            {RED_FLAGS.map((cat, ci) => (
+              <div key={ci} style={{ marginBottom: 20 }}>
+                <h3 style={{ fontSize: 14, textTransform: "uppercase", letterSpacing: 1.5, color: cat.color, marginBottom: 12, fontWeight: 600 }}>{cat.category}</h3>
+                {cat.items.map((item, ii) => {
+                  const key = `${ci}-${ii}`;
+                  return (
+                    <div key={ii} style={{ marginBottom: 10, padding: "14px 16px", borderRadius: 12, border: "1px solid #E8E8E8", background: "#FAFAFA" }}>
+                      <div style={{ fontWeight: 600, fontSize: 14, color: "#333", marginBottom: 10 }}>"{item.question}"</div>
+                      {[{ label: item.green, value: 2, color: "#059669", bg: "#ECFDF5", e: "🟢" }, { label: item.yellow, value: 1, color: "#D97706", bg: "#FFFBEB", e: "🟡" }, { label: item.red, value: 0, color: "#DC2626", bg: "#FEF2F2", e: "🔴" }].map((opt, oi) => (
+                        <button key={oi} onClick={() => setRfScores(prev => ({ ...prev, [key]: opt.value }))} style={{
+                          display: "flex", alignItems: "flex-start", gap: 8, padding: "8px 12px", marginBottom: 6,
+                          borderRadius: 8, border: `2px solid ${rfScores[key] === opt.value ? opt.color : 'transparent'}`,
+                          background: rfScores[key] === opt.value ? opt.bg : "#fff",
+                          textAlign: "left", fontSize: 13, color: "#444", lineHeight: 1.4, width: "100%", transition: "all 0.15s"
+                        }}>
+                          <span style={{ flexShrink: 0 }}>{opt.e}</span><span>{opt.label}</span>
+                        </button>
+                      ))}
+                    </div>
+                  );
+                })}
+              </div>
+            ))}
+            {rfAnswered === rfQuestions && (() => {
+              const pct = rfTotal / rfPossible;
+              let verdict, vc;
+              if (pct >= 0.75) { verdict = "🟢 Strong fit — this environment matches what you need"; vc = "#059669"; }
+              else if (pct >= 0.45) { verdict = "🟡 Proceed with caution — ask follow-up questions on yellow/red areas"; vc = "#D97706"; }
+              else { verdict = "🔴 Warning — multiple red flags that match your past bad experiences"; vc = "#DC2626"; }
+              return (
+                <div style={{ padding: "16px 20px", borderRadius: 12, background: vc + "10", border: `2px solid ${vc}30`, marginBottom: 16 }}>
+                  <div style={{ fontSize: 16, fontWeight: 700, color: vc, marginBottom: 4 }}>{rfCompany ? `Verdict: ${rfCompany}` : "Verdict"}</div>
+                  <div style={{ fontSize: 14, color: "#444", lineHeight: 1.5 }}>{verdict}</div>
+                  <div style={{ fontSize: 13, color: "#888", marginTop: 8 }}>Score: {rfTotal}/{rfPossible}</div>
+                </div>
+              );
+            })()}
+            {rfAnswered > 0 && <button onClick={() => { setRfScores({}); setRfCompany(""); }} style={{ padding: "8px 16px", borderRadius: 8, border: "1px solid #DDD", background: "#fff", color: "#999", fontSize: 12 }}>Reset Scorecard</button>}
+            {rfAnswered === 0 && <div style={{ textAlign: "center", padding: 20, color: "#999", fontSize: 14 }}>☝️ Use during or right after an interview. Score each question based on what you heard.</div>}
+          </div>
+        )}
+
+        {/* ═══════════════ RESUME TAB ═══════════════ */}
+        {activeTab === "resume" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>Resume Power-Ups</h2>
+            <p style={{ fontSize: 13, color: "#888", marginBottom: 16 }}>Specific changes to make your resume match what these employers want</p>
+            {RESUME_TIPS.map((tip, i) => (
+              <div key={i} style={{ padding: "14px 16px", marginBottom: 10, borderRadius: 12, background: i % 2 === 0 ? "#F8FAF9" : "#F7F9FC", border: "1px solid #ECECEC" }}>
+                <div style={{ fontWeight: 700, fontSize: 14, color: "#333", marginBottom: 4 }}>{tip.icon} {tip.title}</div>
+                <div style={{ fontSize: 13, color: "#555", lineHeight: 1.6 }}>{tip.detail}</div>
+              </div>
+            ))}
+            <div style={{ marginTop: 16, padding: "14px 16px", borderRadius: 12, background: "linear-gradient(135deg, #1B3A2D, #1B4965)", color: "white" }}>
+              <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>💡 The Big Reframe</div>
+              <div style={{ fontSize: 13, lineHeight: 1.6, opacity: 0.9 }}>Your resume currently reads as a strong clinician moving away from bedside. It should read as a <strong>pediatric education and advocacy specialist</strong> who happens to have deep clinical credibility. Lead with what you're moving toward, not what you're leaving.</div>
+            </div>
+          </div>
+        )}
+
+        {/* ═══════════════ ACTION PLAN TAB ═══════════════ */}
+        {activeTab === "plan" && (
+          <div style={{ background: "#fff", borderRadius: 16, padding: 20, boxShadow: "0 2px 16px rgba(0,0,0,0.06)" }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: 20, fontWeight: 700, color: "#333", marginBottom: 4 }}>4-Week Action Plan</h2>
+            <p style={{ fontSize: 13, color: "#888", marginBottom: 6 }}>Check off tasks as you go. Progress saves automatically.</p>
+            <div style={{ height: 8, borderRadius: 4, background: "#EEE", marginBottom: 20, overflow: "hidden" }}>
+              <div style={{ height: "100%", borderRadius: 4, width: `${(tasksCompleted / totalTasks) * 100}%`, background: `linear-gradient(90deg, ${path.color}, ${path.accent})`, transition: "width 0.3s" }} />
+            </div>
+            {WEEKLY_ACTIONS.map((week, wi) => (
+              <div key={wi} style={{ marginBottom: 18 }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 10 }}>
+                  <div style={{ width: 28, height: 28, borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", background: path.color, color: "#fff", fontWeight: 700, fontSize: 13, fontFamily: "'Fraunces', serif" }}>{week.week}</div>
+                  <h3 style={{ fontSize: 15, fontWeight: 700, color: "#333" }}>{week.title}</h3>
+                </div>
+                {week.tasks.map((task, ti) => {
+                  const key = `w${wi}-t${ti}`;
+                  const done = checkedTasks[key];
+                  return (
+                    <button key={ti} onClick={() => toggleTask(key)} style={{
+                      display: "flex", alignItems: "flex-start", gap: 10, width: "100%",
+                      padding: "8px 12px", marginBottom: 4, borderRadius: 8,
+                      border: `1px solid ${done ? path.accent + '60' : '#E8E8E8'}`,
+                      background: done ? path.bg : "#FAFAFA", textAlign: "left"
+                    }}>
+                      <div style={{ width: 20, height: 20, borderRadius: 5, flexShrink: 0, border: `2px solid ${done ? path.color : '#CCC'}`, background: done ? path.color : "#fff", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontSize: 12, fontWeight: 700, marginTop: 1 }}>{done && "✓"}</div>
+                      <span style={{ fontSize: 13, color: done ? "#999" : "#444", lineHeight: 1.5, textDecoration: done ? "line-through" : "none" }}>{task}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            ))}
+            <button onClick={() => setCheckedTasks({})} style={{ padding: "6px 14px", borderRadius: 8, border: "1px solid #DDD", background: "#fff", color: "#999", fontSize: 11, marginTop: 4 }}>Reset all tasks</button>
+          </div>
+        )}
+
+        <div style={{ textAlign: "center", padding: "28px 0 36px", fontSize: 12, color: "#CCC" }}>Built with care for Cherise · Progress saves in your browser</div>
+      </div>
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
