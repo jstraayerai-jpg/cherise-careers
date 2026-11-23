@@ -61,6 +61,19 @@ All research lives in `src/data/` as JSON. The pages read only from these files.
 npm run validate-data   # checks references, dates, price ranges and that every budget reconciles
 ```
 
+## Photos
+
+All photos come from Wikimedia Commons under free licences (credited on every image and on the Research page). Ship photos are only used when Commons files them under that exact ship.
+
+Wikimedia heavily rate-limits the shared cloud machine this site was built on, so some photos are still **linked directly from Wikimedia** rather than saved in `public/photos/`. They load normally in a regular browser; if one ever fails, the page shows a neutral placeholder instead of a broken image. To save the rest locally from a normal internet connection:
+
+```bash
+python3 scripts/fetch-photos.py   # slow and polite: one request at a time, backs off when asked
+python3 scripts/sync-photos.py    # rebuilds src/data/photos.json and links photos to ships and places
+```
+
+To hide a photo you don’t like, add its id (e.g. `"ship-norwegian-sun-1"`) to `research/raw/photo-rejects.json` and re-run `sync-photos.py`.
+
 ## Testing
 
 ```bash
