@@ -1,0 +1,4102 @@
+{
+ "lines": [
+  {
+   "lineId": "crystal",
+   "minimumAge": {
+    "text": "Minimum age 6 months at embarkation; Crystal reserves the right to limit the number of infants aged 6 months to 2 years on a sailing. Booking terms: 'No infants under six (6) months shall be booked'. Under-18s must share a room with a parent/guardian aged 21+. Noah (17-18 months) is eligible.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+     "https://www.crystalcruises.com/legal/booking-terms-conditions"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Junior Activities Program (Fantasia children's playroom; Waves teen center)",
+     "ages": "Not stated on current official pages (an older Before You Sail guide said 3-17; not re-read). Noah at 17-18 months is not a program participant.",
+     "dropOff": false,
+     "cost": "unknown",
+     "hours": "unknown (published onboard in Reflections)",
+     "availability": "Select voyages only: a Junior Activities Director runs activities on select sailings when at least 12 children are booked; at other times children may use Fantasia and Waves only accompanied by an adult. Whether CSY-007-270520 or CSY-007-270527 has a JAD is not stated.",
+     "status": "confirmed",
+     "sources": [
+      "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+      "https://www.crystalcruises.com/family-friendly-sailings"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "In-suite babysitting, subject to availability, booked via Reception or Butler (24 hours' notice recommended). A babysitter can look after up to 3 children over one year old for up to 3 hours in your suite (not overnight); longer needs a second sitter. Duties exclude changing diapers and bathing. Charged hourly to the onboard account; waiver required; price on request from obgs@crystalcruises.com. Noah qualifies by age, but no diaper changes.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+     "https://www.crystalcruises.com/family-friendly-sailings"
+    ]
+   },
+   "infantFare": {
+    "text": "No infant fare is published. Each voyage's JSON has a per-category priceChild (third-guest fare), e.g. CSY-007-270520 Sapphire Ocean View Suite $3,500, Aquamarine Deluxe $3,400, Sapphire Suite $3,600, plus the $400 per-guest port charge. Crystal's own price estimator (site JavaScript) prices 2 adults + 1 child as 2 x priceDouble + 1 x priceChild + 3 x portCharge. Seasonal Savings applies only to the first and second full-fare guests; third/fourth guests do not qualify. Whether a 17-month-old in a crib pays the full priceChild is not stated: quote required. Third/fourth berths are capacity-controlled and not guaranteed beyond the time of booking.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+     "https://www.crystalcruises.com/offer/us-seasonal-savings",
+     "https://www.crystalcruises.com/legal/booking-terms-conditions"
+    ]
+   },
+   "cribs": {
+    "text": "Cribs or playpens available for infants 6-24 months at the time of sailing; note on the booking before the cruise or request onboard. Noah (17-18 months) qualifies. In 3-4 guest suites, housekeeping sets up the sofa bed at turndown; Sapphire categories are labelled 'ThreeAdultsOneInfant' in the voyage data.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+     "https://www.crystalcruises.com/faq/ddf16904-155c-4c98-a862-df59224fd934",
+     "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    ]
+   },
+   "pools": {
+    "text": "'Due to health regulations ... babies and toddlers are not allowed in our pools, even if wearing swim diapers.' Noah cannot use the pools.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66"
+    ]
+   },
+   "solo": {
+    "text": "Each category has a priceSingle. On CSY-007-270520 (promo prices): Single Ocean View $5,040 (waitlisted), Sapphire Ocean View Suite $7,630 (151% of the per-person double fare), Premium Ocean View $6,580 (181%, waitlisted), Aquamarine Deluxe $9,920 (170%); plus $400 port charge. 'So Low Solo' (25% supplement on select 2026-27 voyages; on Symphony only Premium Ocean View and Sapphire Ocean View Suite) needs booking by 2026-11-30, but the May 20 page prices do not show a 25% supplement, so whether this voyage qualifies is unknown (quote).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+     "https://www.crystalcruises.com/offer/us-low-solo-supplements"
+    ]
+   },
+   "included": [
+    "All restaurants complimentary except The Vintage Room; open-seating Waterside main dining room",
+    "Umi Uma (Nobu) and Osteria d'Ovidio (Alajmo): 1 complimentary reservation at each per guest on voyages up to 11 nights; Penthouse/Junior Penthouse unlimited",
+    "Beefbar complimentary (dinner reservation required)",
+    "Beverages incl. select fine wines, Champagne, premium spirits, all non-alcoholic drinks, specialty coffees; in-suite minibar (water, soft drinks, wine, beer)",
+    "Gratuities for housekeeping, bar and dining crew",
+    "Complimentary Wi-Fi (Standard Plan)",
+    "Afternoon tea (Palm Court); Scoops/Badiani gelato; no corkage fee",
+    "Complimentary self-serve laundry rooms with detergent",
+    "Aquamarine and above: pressing 5 pieces/day, afternoon canapes, coffee capsule machine, binoculars; Sapphire and above: dry cleaning 5 pieces and 1 laundry bag per 10 days",
+    "Fares 'include destination fees' per site footnote; the per-guest portCharge field ($400) is the amount the site adds on top of priceDouble (price array priceSum = fare + portCharge)"
+   ],
+   "extra": [
+    "The Vintage Room (charge)",
+    "Extra Umi Uma / Osteria d'Ovidio reservations: $75 per person",
+    "Beefbar premium cuts (Kobe, Wagyu)",
+    "Caviar",
+    "Premium Wi-Fi plan: $20/day or $100 for 7 days",
+    "Spa treatments (20% service charge added)",
+    "Shore excursions",
+    "Babysitting (hourly, price on request)",
+    "Pre/post hotels, transfers, flights",
+    "Travel insurance"
+   ],
+   "gratuities": {
+    "text": "Gratuities are included for housekeeping, bar and dining crew; extra tips are discretionary. Spa adds a 20% service charge.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/cad28191-aa88-4fd6-a515-bbd2e3e08f46",
+     "https://www.crystalcruises.com/faq/508e23f1-4694-411f-8936-073f89fe3219"
+    ]
+   },
+   "dressCode": "Day Casual until 18:00; Evening Resort after 18:00 (skirts/pants, blouses, shirts, chinos, jackets optional; no shorts, flip-flops or swimwear); Formal Evening exists but both CSY-007-270520 and CSY-007-270527 list Evening Resort for every night (no formal nights). Source: official FAQ and voyage JSON.",
+   "diningTogether": {
+    "text": "Main dining is open seating ('all-inclusive open-seating and specialty restaurants'), and Crystal copy says its restaurants 'can accommodate up to eight guests per table', so a table for 6 is feasible. Pre-booked specialty reservations are for up to two people each; book a group of 6 for Umi Uma or Osteria onboard with the Maitre d'. Policy on toddlers at evening specialty venues not stated.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.crystalcruises.com/faq/ddf16904-155c-4c98-a862-df59224fd934",
+     "https://www.crystalcruises.com/faq/82ed4866-1253-46ec-ad52-173de85a4370",
+     "https://www.crystalcruises.com/landing/crystal-all-inclusive-cruises"
+    ]
+   },
+   "notes": "Crystal Symphony carries 606 guests, crew-to-guest ratio nearly 1:1 (FAQ). Crystal Serenity is in Alaska for the whole window (not eligible). Payment/cancellation (voyages of 39 days or fewer): deposit set at booking and refundable until final payment less admin fee; final payment 120 days before departure; cancellation fee $125 per booking at 121+ days, 25% at 120-91, 50% at 90-76, 75% at 75-51, 100% at 50-0 days. Seasonal Savings (US): new bookings 2026-11-10 to 2026-12-02 on select voyages, savings up to 40% by voyage/category, first and second full-fare guests only, combinable with all active promotions, not with net fares; single supplements apply. On CSY-007-270520 the promo cut ocean-view rooms and Sapphire Ocean View Suites by 30%, verandas/Aquamarine/Sapphire veranda suites by 20%, penthouses by 15%. Crystal Explorer Fare: 10% off cruise-only fare if booked 9+ months ahead and paid in full within 14 days; may not combine with select promotions (combinability with Seasonal Savings unknown). Welcome Aboard Loyalty Offer: 2.5% for new-to-Crystal guests 18+ with another line's loyalty record. Availability field: in Crystal's site code availability === 0 switches the button to 'JOIN THE WAITLIST' / 'WAITLIST REQUEST' and hides the category from recommendations; any value above 0 shows 'REQUEST A QUOTE' / 'BOOK NOW'. The number is never shown to users; values are round (5, 10, 15, 20, 50, 55, 60, 75, 80, 115, 140), so they look like bucketed or capped inventory counts. Exact meaning unclear. Voyage-level isAvailable='True', isOnWaitList=false for both voyages. Policy on Butler service by category was not confirmed this session."
+  },
+  {
+   "lineId": "explora",
+   "minimumAge": {
+    "text": "Not confirmed: explorajourneys.com unreachable (proxy refused, retried once). CruiseMapper (2023 launch-program notes) says infants and toddlers aged 6-23 months sail free in family suites, which implies a 6-month minimum, but that is an inference.",
+    "status": "unknown",
+    "sources": [
+     "https://www.cruisemapper.com/ships/MSC-Explora-1-2014",
+     "https://www.cruisemapper.com/cruise-lines/MSC-Explora-Journeys-125"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Nautilus Club (kids and teens)",
+     "ages": "6-17 (so under-3s, including Noah, are not accepted)",
+     "dropOff": true,
+     "cost": "unknown (believed included; not confirmed)",
+     "hours": "unknown",
+     "availability": "'During school holiday sailings' (agency wording). Whether late-May/early-June 2027 sailings count is unknown.",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/",
+      "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/",
+      "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Not found in any reachable source.",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "CruiseMapper (describing the May 2023 'Journey Together' family program): in the 82 interconnecting family suites (Ocean Suite, Ocean Penthouse, Ocean Residence) one minor under 18 sails free; infants/toddlers 6-23 months sail free; children 2-17 sail at 50% off. Possibly outdated; must be confirmed by quote.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.cruisemapper.com/ships/MSC-Explora-1-2014",
+     "https://www.cruisemapper.com/cruise-lines/MSC-Explora-Journeys-125"
+    ]
+   },
+   "cribs": {
+    "text": "Not found in any reachable source.",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "Swim-diaper/toddler pool rule not found. Helios Pool is adults-only (agency deck plan); Nautilus Club has its own heated pool (CruiseMapper).",
+    "status": "unknown",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/",
+     "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+    ]
+   },
+   "solo": {
+    "text": "Agency: 'There's no single supplement waiver, so solo travellers pay for the full suite' (i.e. about 2x the per-person fare), though Explora 'does release low single supplement offers throughout the year'. No solo price seen for any target sailing.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/"
+    ]
+   },
+   "included": [
+    "Dining at most venues (agency says 8 of 9 restaurants; CruiseMapper says nine venues) plus 24-hour in-suite dining",
+    "Unlimited beverages incl. Champagne, fine wines, premium spirits, specialty coffees; in-suite minibar",
+    "High-speed Wi-Fi",
+    "All onboard gratuities",
+    "Thermal spa access and fitness facilities",
+    "Port-to-downtown shuttle and welcome gifts (CruiseMapper)"
+   ],
+   "extra": [
+    "Anthology fine-dining restaurant (supplement)",
+    "Shore excursions / Destination Experiences",
+    "Spa treatments",
+    "Boutique purchases",
+    "Flights"
+   ],
+   "gratuities": {
+    "text": "'All onboard gratuities' included (agency 'What's included' on each voyage page).",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    ]
+   },
+   "dressCode": "Relaxed elegance, no formal nights; smart casual in the evening (agency). Secondary.",
+   "diningTogether": {
+    "text": "No fixed seating; main restaurant Fil Rouge needs no booking (agency), so a table of 6 should be possible. Not confirmed with Explora.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/"
+    ]
+   },
+   "notes": "All Explora data is from cruiseline.co.uk (UK agency, GBP) and CruiseMapper (USD 'from' prices, ship facts). explorajourneys.com could not be reached. Agency-advertised offer: 'Pay in full and save up to 40%, or save up to 30% when you secure your suite with a reduced 5% deposit' (end date not shown). Ships are 922-guest, all-suite; Ocean Suites start at 377 sq ft (agency). Penthouse and Residence categories list a sofa bed on the agency pages; Ocean Terrace and Ocean Grand Terrace Suites do not, so whether a third guest/crib fits in an entry suite is unconfirmed. 82 interconnecting suites per ship (CruiseMapper). Fleet in the window: Explora I and II in the Med; Explora III in Alaska; Explora IV in Northern Europe."
+  },
+  {
+   "lineId": "rcyc",
+   "minimumAge": {
+    "text": "6 months at time of sailing; 1 year on voyages with 3+ consecutive sea days (none on the target voyages). From an earlier search-engine extract of the official FAQ; could not be re-read this session because the official site loads all content from api.ritzcarltonyachtcollection.com, which the proxy refuses.",
+    "status": "secondary",
+    "sources": [
+     "https://www.ritzcarltonyachtcollection.com/presailing/faq"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Ritz Kids",
+     "ages": "4-12 per an older official PDF (earlier notes; not re-read); so Noah is not eligible",
+     "dropOff": true,
+     "cost": "Complimentary per CruiseMapper; other sources mention hourly fees (unverified)",
+     "hours": "unknown",
+     "availability": "Enhanced programming in summer and holidays (CruiseMapper); Evrima deck plan shows Ritz-Kids on Deck 8 (agency)",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100",
+      "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Earlier notes: an official 2019 pre-contract PDF says the line does not provide care, babysitting or supervision of children. Not re-read this session.",
+    "status": "secondary",
+    "sources": [
+     "https://cdn.ritzcarltonyachtcollection.com/2019-12/Malta_Pre-Contract_Acknowledgement.pdf"
+    ]
+   },
+   "infantFare": {
+    "text": "Earlier notes (official general-information page via search extract): third guest at 50% of the 1st/2nd-berth fare, with conflicting age caps (under 14 vs under 15); no infant-specific fare found. Not re-read this session.",
+    "status": "quote-required",
+    "sources": []
+   },
+   "cribs": {
+    "text": "Earlier notes: limited number of cribs; request at booking (official FAQ via search extract). Not re-read.",
+    "status": "secondary",
+    "sources": []
+   },
+   "pools": {
+    "text": "Not found.",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "Earlier notes: single occupancy is 200% in all categories unless otherwise specified (official page via search extract). Not re-read.",
+    "status": "secondary",
+    "sources": []
+   },
+   "included": [
+    "Dining (most venues)",
+    "Beverages including alcoholic drinks (CruiseMapper; booking terms reportedly limit to a curated selection)",
+    "Gratuities",
+    "Wi-Fi",
+    "In-suite minibar, room service (agency suite lists)"
+   ],
+   "extra": [
+    "S.E.A. tasting-menu restaurant surcharge on Evrima (earlier notes)",
+    "Spa",
+    "Shore excursions (assumed)"
+   ],
+   "gratuities": {
+    "text": "Included (agency voyage cards 'Dining Beverages Gratuities Wi-Fi'; CruiseMapper).",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruises/?cruise_lines=33990&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true",
+     "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100"
+    ]
+   },
+   "dressCode": "Resort-style by day; 'Yacht Sophisticated' in the evening (smart casual, no formal nights; no shorts, flip-flops or caps at dinner). Agency, secondary.",
+   "diningTogether": {
+    "text": "Open-seating dining (agency); a table of 6 should be possible. Not confirmed with RCYC.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/"
+    ]
+   },
+   "notes": "Official RCYC pages are an Angular app with no server-rendered content; the data APIs (api.ritzcarltonyachtcollection.com) and static/cdn hosts are refused by the proxy, and the sitemap stops before May 2027. So no official RCYC fact was re-read this session; everything here is agency/CruiseMapper or earlier search-extract notes. CruiseMapper: 5% discount for back-to-back bookings."
+  }
+ ],
+ "sailings": [
+  {
+   "id": "crystal-symphony-2027-05-20",
+   "lineId": "crystal",
+   "ship": "Crystal Symphony",
+   "voyageCode": "CSY-007-270520",
+   "title": "Civitavecchia (Rome) to Valletta",
+   "departDate": "2027-05-20",
+   "returnDate": "2027-05-27",
+   "nights": 7,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Valletta, Malta",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-20",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "19:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-21",
+     "port": "Amalfi",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "dockAnchor=Anchor; dress code Evening Resort; ship at anchor = tender ashore"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-22",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 4,
+     "date": "2027-05-23",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "09:00",
+     "depart": "23:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 5,
+     "date": "2027-05-24",
+     "port": "Kotor",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 6,
+     "date": "2027-05-25",
+     "port": "Corfu",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 7,
+     "date": "2027-05-26",
+     "port": "Catania",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 8,
+     "date": "2027-05-27",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Crystal Symphony Deluxe Ocean View (gow2)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 5000,
+     "promoPerPersonDoubleUSD": 3500,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 9000,
+     "childOrThirdGuestUSD": 3000,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $6,300. Solo = 180% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 3500 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Premium Ocean View (gow1)",
+     "maxGuests": 3,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 5200,
+     "promoPerPersonDoubleUSD": 3640,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 9400,
+     "childOrThirdGuestUSD": 3200,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 3. Solo promo (priceSingleEBB10) $6,580. Solo = 181% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 3640 (same as EBB10). NB maxCapacity 3 but capacity label says TwoAdults (inconsistent in Crystal data).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Deluxe Veranda (gvr2)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft + 54 sq ft veranda",
+     "perPersonDoubleUSD": 6000,
+     "promoPerPersonDoubleUSD": 4800,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 10800,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $8,640. Solo = 180% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 4800 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Single Ocean View (gows)",
+     "maxGuests": 1,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 6300,
+     "promoPerPersonDoubleUSD": 5040,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 6300,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'OneAdult', maxCapacity 1. Solo promo (priceSingleEBB10) $5,040. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5040 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Premium Veranda (gvr1)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft + 54 sq ft veranda",
+     "perPersonDoubleUSD": 6300,
+     "promoPerPersonDoubleUSD": 5040,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 11300,
+     "childOrThirdGuestUSD": 3700,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $9,040. Solo = 179% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5040 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Aquamarine Suite (avr3)",
+     "maxGuests": 3,
+     "sizeSqFt": "323 sq ft + 86 sq ft veranda",
+     "perPersonDoubleUSD": 6400,
+     "promoPerPersonDoubleUSD": 5120,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 10900,
+     "childOrThirdGuestUSD": 3300,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdultsOneChild', maxCapacity 3. Solo promo (priceSingleEBB10) $8,720. Solo = 170% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5120 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Ocean View Suite (sow1)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft (no veranda)",
+     "perPersonDoubleUSD": 7200,
+     "promoPerPersonDoubleUSD": 5040,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 10900,
+     "childOrThirdGuestUSD": 3500,
+     "availabilityNote": "JSON availability=140: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $7,630. Solo = 151% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5040 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Aquamarine Deluxe Suite (avr2)",
+     "maxGuests": 3,
+     "sizeSqFt": "323 sq ft + 86 sq ft veranda",
+     "perPersonDoubleUSD": 7300,
+     "promoPerPersonDoubleUSD": 5840,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 12400,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=15: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'TwoAdultsOneChild', maxCapacity 3. Solo promo (priceSingleEBB10) $9,920. Solo = 170% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5840 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Suite (svr3)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 8700,
+     "promoPerPersonDoubleUSD": 6960,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 14800,
+     "childOrThirdGuestUSD": 3600,
+     "availabilityNote": "JSON availability=60: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $11,840. Solo = 170% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 6960 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Deluxe Suite (svr2)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 9000,
+     "promoPerPersonDoubleUSD": 7200,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 15300,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=50: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $12,240. Solo = 170% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 7200 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Premium Suite (svr1)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 9500,
+     "promoPerPersonDoubleUSD": 7600,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 16200,
+     "childOrThirdGuestUSD": 3600,
+     "availabilityNote": "JSON availability=10: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $12,960. Solo = 171% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 7600 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Junior Penthouse Deluxe Suite (pjfw)",
+     "maxGuests": 4,
+     "sizeSqFt": "645 sq ft + 161 sq ft veranda",
+     "perPersonDoubleUSD": 16900,
+     "promoPerPersonDoubleUSD": 14365,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 31300,
+     "childOrThirdGuestUSD": 4200,
+     "availabilityNote": "JSON availability=5: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $26,605. Solo = 185% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 14365 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Junior Penthouse Premium Suite (pjvs)",
+     "maxGuests": 4,
+     "sizeSqFt": "645 sq ft + 161 sq ft veranda",
+     "perPersonDoubleUSD": 18600,
+     "promoPerPersonDoubleUSD": 15810,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 34400,
+     "childOrThirdGuestUSD": 4300,
+     "availabilityNote": "JSON availability=5: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $29,240. Solo = 185% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 15810 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    },
+    {
+     "name": "Crystal Symphony Penthouse Suite (phvs)",
+     "maxGuests": 4,
+     "sizeSqFt": "909 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 21400,
+     "promoPerPersonDoubleUSD": 18190,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 39600,
+     "childOrThirdGuestUSD": 3900,
+     "availabilityNote": "JSON availability=10: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $33,660. Solo = 185% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 18190 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 400,
+    "status": "confirmed",
+    "note": "portCharge field, same for every category and applied per guest incl. the child in Crystal's price estimator. Site footnote says fares 'include destination fees'; the page's price array shows priceSum = fare + $400, so the $400 is the destination-fee component added on top of priceDouble."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Included for housekeeping, bar and dining crew."
+   },
+   "includedHighlights": [
+    "Gratuities",
+    "Wines, Champagne, premium spirits",
+    "Wi-Fi (standard)",
+    "Umi Uma + Osteria d'Ovidio 1 reservation each",
+    "Beefbar",
+    "Open-seating dining"
+   ],
+   "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+   "otherUrls": [],
+   "verdict": "strong",
+   "verdictReason": "Best fit found: departs Thu May 20 (ideal window), 7 nights, Amalfi town (tender, 08:00-18:00) + Dubrovnik (dock 09:00-23:00) + Kotor + Corfu + Catania (Sicily). Cheapest bookable 3-suite set-up, all in Sapphire Ocean View Suites (430 sq ft, no veranda, crib-capable), at Seasonal Savings prices incl. $400 port charges: family 2 x $5,040 + child $3,500 + 3 x $400 = $14,780; sister and partner 2 x $5,040 + $800 = $10,880; Mom solo $7,630 + $400 = $8,030; total about $33,690 (estimate; Noah's fare needs a quote). Veranda option: family in Aquamarine Deluxe Suite (veranda, 3-person) $16,280 + sister Aquamarine Deluxe $12,480 + Mom SOV $8,030 = about $36,790. Book by 2026-12-02 for the promo.",
+   "notes": "All ocean-view rooms (Deluxe/Premium/Single Ocean View) and both standard veranda categories plus Aquamarine Suite show availability 0, which the site shows as waitlist. Bookable: Sapphire Ocean View Suite (140), Sapphire Suite (60), Sapphire Deluxe (50), Aquamarine Deluxe (15), Sapphire Premium (10), Penthouse (10), Junior Penthouses (5). Changes vs earlier notes: prices are now lower (Seasonal Savings), and the cheapest categories are waitlisted; the earlier 'now from $4,300' Deluxe Ocean View price no longer applies. Pre-cruise hotel packages offered in the voyage data: Palazzo Montemartini Rome (Radisson Collection), Villa Agrippina Gran Melia (Rome); post-cruise: Hilton Malta. All are 1-2 person room options, with no prices in the data. Crystal-sold hotels are fully refundable until 90 days before departure. Amalfi shore excursions listed include Positano, Ravello (Villa Rufolo), Capri boat and Tramonti wine (18+)."
+  },
+  {
+   "id": "crystal-symphony-2027-05-27",
+   "lineId": "crystal",
+   "ship": "Crystal Symphony",
+   "voyageCode": "CSY-007-270527",
+   "title": "Valletta to Barcelona",
+   "departDate": "2027-05-27",
+   "returnDate": "2027-06-03",
+   "nights": 7,
+   "embark": "Valletta, Malta",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-27",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-28",
+     "port": "Tunis",
+     "country": "Tunisia",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-29",
+     "port": "Cagliari",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 4,
+     "date": "2027-05-30",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 5,
+     "date": "2027-05-31",
+     "port": "Alicante",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-01",
+     "port": "Valencia",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-02",
+     "port": "Palma de Mallorca",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-03",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "07:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "dockAnchor=Dock; dress code Evening Resort"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Crystal Symphony Deluxe Ocean View (gow2)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 4700,
+     "promoPerPersonDoubleUSD": 3760,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 8300,
+     "childOrThirdGuestUSD": 2800,
+     "availabilityNote": "JSON availability=55: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $6,640. Solo = 177% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 3760 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Premium Ocean View (gow1)",
+     "maxGuests": 3,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 4900,
+     "promoPerPersonDoubleUSD": 3920,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 8700,
+     "childOrThirdGuestUSD": 2900,
+     "availabilityNote": "JSON availability=75: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'TwoAdults', maxCapacity 3. Solo promo (priceSingleEBB10) $6,960. Solo = 178% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 3920 (same as EBB10). NB maxCapacity 3 but capacity label says TwoAdults (inconsistent in Crystal data).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Deluxe Veranda (gvr2)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft + 54 sq ft veranda",
+     "perPersonDoubleUSD": 5500,
+     "promoPerPersonDoubleUSD": 4950,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 9400,
+     "childOrThirdGuestUSD": 3200,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $8,460. Solo = 171% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 4950 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Premium Veranda (gvr1)",
+     "maxGuests": 2,
+     "sizeSqFt": "215 sq ft + 54 sq ft veranda",
+     "perPersonDoubleUSD": 5800,
+     "promoPerPersonDoubleUSD": 5220,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 9600,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'TwoAdults', maxCapacity 2. Solo promo (priceSingleEBB10) $8,640. Solo = 166% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5220 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Single Ocean View (gows)",
+     "maxGuests": 1,
+     "sizeSqFt": "215 sq ft (no veranda)",
+     "perPersonDoubleUSD": 6000,
+     "promoPerPersonDoubleUSD": 5400,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 6000,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "JSON availability=10: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'OneAdult', maxCapacity 1. Solo promo (priceSingleEBB10) $5,400. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5400 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Aquamarine Suite (avr3)",
+     "maxGuests": 3,
+     "sizeSqFt": "323 sq ft + 86 sq ft veranda",
+     "perPersonDoubleUSD": 6500,
+     "promoPerPersonDoubleUSD": 5525,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 10100,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=5: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'TwoAdultsOneChild', maxCapacity 3. Solo promo (priceSingleEBB10) $8,585. Solo = 155% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5525 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Ocean View Suite (sow1)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft (no veranda)",
+     "perPersonDoubleUSD": 6800,
+     "promoPerPersonDoubleUSD": 5440,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 10500,
+     "childOrThirdGuestUSD": 3100,
+     "availabilityNote": "JSON availability=115: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $8,400. Solo = 154% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 5440 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Aquamarine Deluxe Suite (avr2)",
+     "maxGuests": 3,
+     "sizeSqFt": "323 sq ft + 86 sq ft veranda",
+     "perPersonDoubleUSD": 7100,
+     "promoPerPersonDoubleUSD": 6035,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 11000,
+     "childOrThirdGuestUSD": 3500,
+     "availabilityNote": "JSON availability=80: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'TwoAdultsOneChild', maxCapacity 3. Solo promo (priceSingleEBB10) $9,350. Solo = 155% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 6035 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Suite (svr3)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 8900,
+     "promoPerPersonDoubleUSD": 8010,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 13200,
+     "childOrThirdGuestUSD": 3600,
+     "availabilityNote": "JSON availability=50: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $11,880. Solo = 148% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 8010 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Deluxe Suite (svr2)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 9200,
+     "promoPerPersonDoubleUSD": 8280,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 13600,
+     "childOrThirdGuestUSD": 3400,
+     "availabilityNote": "JSON availability=0: 0 = site shows 'JOIN THE WAITLIST' for this category (waitlisted). Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $12,240. Solo = 148% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 8280 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Sapphire Premium Suite (svr1)",
+     "maxGuests": 4,
+     "sizeSqFt": "430 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 9600,
+     "promoPerPersonDoubleUSD": 8640,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 14200,
+     "childOrThirdGuestUSD": 3600,
+     "availabilityNote": "JSON availability=20: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'ThreeAdultsOneInfant', maxCapacity 4. Solo promo (priceSingleEBB10) $12,780. Solo = 148% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 8640 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Junior Penthouse Deluxe Suite (pjfw)",
+     "maxGuests": 4,
+     "sizeSqFt": "645 sq ft + 161 sq ft veranda",
+     "perPersonDoubleUSD": 15300,
+     "promoPerPersonDoubleUSD": 13770,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 28000,
+     "childOrThirdGuestUSD": 3800,
+     "availabilityNote": "JSON availability=5: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $25,200. Solo = 183% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 13770 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Junior Penthouse Premium Suite (pjvs)",
+     "maxGuests": 4,
+     "sizeSqFt": "645 sq ft + 161 sq ft veranda",
+     "perPersonDoubleUSD": 16800,
+     "promoPerPersonDoubleUSD": 15120,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 30900,
+     "childOrThirdGuestUSD": 3900,
+     "availabilityNote": "JSON availability=10: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $27,810. Solo = 184% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 15120 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    },
+    {
+     "name": "Crystal Symphony Penthouse Suite (phvs)",
+     "maxGuests": 4,
+     "sizeSqFt": "909 sq ft + 107 sq ft veranda",
+     "perPersonDoubleUSD": 19500,
+     "promoPerPersonDoubleUSD": 17550,
+     "promoName": "Seasonal Savings (priceDoubleEBB10 field)",
+     "promoEnds": "2026-12-02",
+     "soloUSD": 36100,
+     "childOrThirdGuestUSD": 3700,
+     "availabilityNote": "JSON availability=5: >0 = bookable ('REQUEST A QUOTE'); number never displayed, meaning of the count unclear. Capacity label 'FourAdults', maxCapacity 4. Solo promo (priceSingleEBB10) $32,490. Solo = 185% of per-person double. Port charge $400 per guest is additional to these fares. priceDoubleEBB20 = 17550 (same as EBB10).",
+     "status": "confirmed",
+     "source": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 400,
+    "status": "confirmed",
+    "note": "portCharge field per guest; see May 20 note."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Included."
+   },
+   "includedHighlights": [
+    "Same Crystal inclusions"
+   ],
+   "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270527",
+   "otherUrls": [],
+   "verdict": "weak",
+   "verdictReason": "In window and cheaper (family SOV $15,180 + sister Deluxe Ocean View $8,320 + Mom Single Ocean View $5,800 = about $29,300 incl. port charges, estimate), but no Amalfi Coast, Croatia, Montenegro or Sicily: Tunis, Cagliari, Alicante, Valencia, Palma.",
+   "notes": "Seasonal Savings here is mostly 20% (ocean views), 10% (verandas, Sapphire veranda suites, penthouses), 15% (Aquamarine). Waitlisted (availability 0): Deluxe Veranda, Premium Veranda, Sapphire Deluxe Suite. Hotel options in the data: Hilton Malta (pre), Sofitel Barcelona Skipper (post; Junior Suite takes 1-3)."
+  },
+  {
+   "id": "explora-i-2027-05-17",
+   "lineId": "explora",
+   "ship": "Explora I",
+   "voyageCode": "EXPLORAEX20270517BCNCVV",
+   "title": "A Journey of Iconic Islands & Coastal Wonders (Barcelona to Civitavecchia)",
+   "departDate": "2027-05-17",
+   "returnDate": "2027-05-24",
+   "nights": 7,
+   "embark": "Barcelona, Spain",
+   "disembark": "Civitavecchia (Rome), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-17",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-18",
+     "port": "Ibiza",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-19",
+     "port": "Ibiza",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-05-20",
+     "port": "Tunis",
+     "country": "Tunisia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-05-21",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-05-22",
+     "port": "Taormina (Sicily)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-05-23",
+     "port": "Amalfi",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only); Amalfi has no large-ship pier, so a tender is likely (estimated)"
+    },
+    {
+     "day": 8,
+     "date": "2027-05-24",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4375,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 3629,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5619,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6549,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7259,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 8189,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 12539,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 14529,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 36369,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Lead verified: Explora I, Mon May 17 to Mon May 24, Barcelona to Civitavecchia, 7 nights, with Amalfi (day 7) and Taormina (Sicily) but no Croatia. Lead-in about $4,375 pp (CruiseMapper) / GBP 3,629-5,049 pp (agency). Departure is 2 days before the ideal window. Family suite set-up, infant fare, crib, port times and solo price all unconfirmed (official site unreachable).",
+   "notes": "Agency headline 'Fares from GBP 5,319 now GBP 5,049 pp'; per-suite list starts at GBP 3,629 (Ocean Terrace Suite). Ibiza is an overnight (days 2-3). Rough estimate (not a quote): 2 double suites at about $4,375 pp = $17,500, Mom solo at about 2x = $8,750, Noah possibly free (2023 policy), so about $26k before taxes. The family may need a Penthouse (sofa bed) for a 3rd berth, which would add several thousand dollars."
+  },
+  {
+   "id": "explora-ii-2027-05-24",
+   "lineId": "explora",
+   "ship": "Explora II",
+   "voyageCode": "EXPLORAEP20270524PIRFSA",
+   "title": "A Journey from Sunlit Cyclades to Adriatic Elegance (Piraeus to Fusina/Venice)",
+   "departDate": "2027-05-24",
+   "returnDate": "2027-05-31",
+   "nights": 7,
+   "embark": "Piraeus (Athens), Greece",
+   "disembark": "Fusina (Venice), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-24",
+     "port": "Piraeus (Athens)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-25",
+     "port": "Paros",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-26",
+     "port": "Rhodes",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-05-27",
+     "port": "Ermoupoli, Syros",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-05-28",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-05-29",
+     "port": "Hvar",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-05-30",
+     "port": "Split",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-05-31",
+     "port": "Fusina (Venice)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5210,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4329,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4969,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6269,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6489,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6679,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7789,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 9719,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 14929,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 17289,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 43239,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+   ],
+   "verdict": "possible",
+   "verdictReason": "In window; Croatia (Hvar, Split) but no Amalfi, Montenegro or Sicily. About $5,210 pp lead-in (CruiseMapper).",
+   "notes": "Agency headline GBP 4,799 now GBP 4,559 pp."
+  },
+  {
+   "id": "explora-ii-2027-05-31",
+   "lineId": "explora",
+   "ship": "Explora II",
+   "voyageCode": "EXPLORAEP20270531FSAPIR",
+   "title": "A Journey of Adriatic Coastal Beauty & Aegean Enchantment (Fusina/Venice to Piraeus)",
+   "departDate": "2027-05-31",
+   "returnDate": "2027-06-07",
+   "nights": 7,
+   "embark": "Fusina (Venice), Italy",
+   "disembark": "Piraeus (Athens), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-31",
+     "port": "Fusina (Venice)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-01",
+     "port": "Rovinj",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-02",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-03",
+     "port": "Kotor",
+     "country": "Montenegro",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-04",
+     "port": "Corfu",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-05",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-06",
+     "port": "Milos",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-07",
+     "port": "Piraeus (Athens)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5550,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4589,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5279,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6649,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6869,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7099,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 8279,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 9189,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 10329,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 45939,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Lead verified, with the port corrected: embarks at Fusina (Venice's cruise terminal; CruiseMapper calls it Venice), not Venice Marittima or Trieste. Mon May 31 to Mon June 7, 7 nights: Rovinj, Dubrovnik, Kotor (Montenegro), Corfu, Milos. Ideal dates, Croatia + Montenegro, but no Amalfi (priority #1) and no Sicily. About $5,550 pp lead-in (CruiseMapper).",
+   "notes": "Agency headline GBP 5,349 now GBP 5,079 pp. Rough estimate (not a quote): 4 x $5,550 + Mom about 2 x $5,550 = about $33,300 before taxes, plus Penthouse upgrade if the family needs a sofa bed."
+  },
+  {
+   "id": "explora-i-2027-06-07",
+   "lineId": "explora",
+   "ship": "Explora I",
+   "voyageCode": "EXPLORAEX20270607MCMBCN",
+   "title": "A Journey of Cultural Discovery & Enchanting Coastlines (Monte-Carlo to Barcelona)",
+   "departDate": "2027-06-07",
+   "returnDate": "2027-06-14",
+   "nights": 7,
+   "embark": "Monte-Carlo, Monaco",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-07",
+     "port": "Monte-Carlo",
+     "country": "Monaco",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-08",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-09",
+     "port": "Sorrento",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-10",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-11",
+     "port": "Ajaccio, Corsica",
+     "country": "France",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-12",
+     "port": "Mahon, Menorca",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-13",
+     "port": "Palma de Mallorca",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-14",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 6650,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 3319,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 3819,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4819,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4979,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5149,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6649,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7479,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 11469,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+   ],
+   "verdict": "possible",
+   "verdictReason": "In window; Sorrento (Amalfi-adjacent port) only, no Croatia or Sicily. Cheap per agency (GBP 3,319 OTS), but CruiseMapper shows $6,650 pp (inconsistent).",
+   "notes": "Agency headline GBP 3,929 now GBP 3,729 pp."
+  },
+  {
+   "id": "explora-i-2027-06-08",
+   "lineId": "explora",
+   "ship": "Explora I",
+   "voyageCode": "EXPLORAEX20270608CVVBCN",
+   "title": "A Journey of Sunset Shores & Mediterranean Icons (Civitavecchia to Barcelona)",
+   "departDate": "2027-06-08",
+   "returnDate": "2027-06-14",
+   "nights": 6,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-08",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-09",
+     "port": "Sorrento",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-10",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-11",
+     "port": "Ajaccio, Corsica",
+     "country": "France",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-12",
+     "port": "Mahon, Menorca",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-13",
+     "port": "Palma de Mallorca",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-14",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5320,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 3799,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4369,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5509,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5699,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5889,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6839,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7599,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 8549,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 13069,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+   ],
+   "verdict": "possible",
+   "verdictReason": "6-night segment of the June 7 voyage from Rome: Sorrento only for Amalfi; no Croatia or Sicily. About $5,320 pp (CruiseMapper).",
+   "notes": "Agency headline GBP 3,929 now GBP 3,729 pp."
+  },
+  {
+   "id": "explora-i-2027-06-14",
+   "lineId": "explora",
+   "ship": "Explora I",
+   "voyageCode": "EXPLORAEX20270614BCNCVV",
+   "title": "A Journey of Iconic Islands & Coastal Wonders (Barcelona to Civitavecchia)",
+   "departDate": "2027-06-14",
+   "returnDate": "2027-06-21",
+   "nights": 7,
+   "embark": "Barcelona, Spain",
+   "disembark": "Civitavecchia (Rome), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-14",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-15",
+     "port": "Ibiza",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-16",
+     "port": "Ibiza",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-17",
+     "port": "Tunis",
+     "country": "Tunisia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-18",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-19",
+     "port": "Giardini Naxos (Sicily)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-20",
+     "port": "Amalfi",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only); Amalfi has no large-ship pier, so a tender is likely (estimated)"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-21",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5600,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4629,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5839,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6009,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6229,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7219,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 8049,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 9039,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 13849,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 16099,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-1-2014"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Repeat of the May 17 route, departing on the last ideal day (June 14): Amalfi + Giardini Naxos/Taormina (Sicily), no Croatia. Ocean Terrace Suite shows 'Call for price' (possibly sold out). About $5,600 pp (CruiseMapper).",
+   "notes": "Agency headline GBP 4,419 now GBP 4,199 pp."
+  },
+  {
+   "id": "explora-ii-2027-06-14",
+   "lineId": "explora",
+   "ship": "Explora II",
+   "voyageCode": "EXPLORAEP20270614PIRFSA",
+   "title": "A Journey from Sunlit Cyclades to Adriatic Elegance (Piraeus to Fusina/Venice)",
+   "departDate": "2027-06-14",
+   "returnDate": "2027-06-21",
+   "nights": 7,
+   "embark": "Piraeus (Athens), Greece",
+   "disembark": "Fusina (Venice), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-14",
+     "port": "Piraeus (Athens)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-15",
+     "port": "Paros",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-16",
+     "port": "Rhodes",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-17",
+     "port": "Ermoupoli, Syros",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-18",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-19",
+     "port": "Hvar",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-20",
+     "port": "Split",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-21",
+     "port": "Fusina (Venice)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5240,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price in the ship's cruise table; basis (taxes, promo) not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+    },
+    {
+     "name": "Ocean Grand Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 4449,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5619,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Deluxe Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 5799,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Premier Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6009,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Grand Penthouse",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 6979,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Cove Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7759,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Retreat Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 8719,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Serenity Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 13349,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Cocoon Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 15489,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Owner's Residence",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 38759,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' price per person in GBP; basis unclear: lower than the page's headline 'Fares from' figure; agency lists a sofa bed in this category",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    },
+    {
+     "name": "Ocean Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "'Call for price' on agency page; no sofa bed listed by agency (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown by agency."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "'All onboard gratuities' included (agency)."
+   },
+   "includedHighlights": [
+    "Unlimited beverages",
+    "Wi-Fi",
+    "Gratuities",
+    "Thermal spa",
+    "Most dining (Anthology extra)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/",
+    "https://www.cruisemapper.com/ships/MSC-Explora-2-2015"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Croatia (Hvar, Split) only; no Amalfi, Montenegro or Sicily; departs on the last ideal day; Ocean Terrace Suite 'Call for price'.",
+   "notes": "Agency headline GBP 4,799 now GBP 4,559 pp."
+  },
+  {
+   "id": "rcyc-evrima-2027-06-12",
+   "lineId": "rcyc",
+   "ship": "Evrima",
+   "voyageCode": "11270612 (agency code RITZ11270612)",
+   "title": "Civitavecchia (Rome) to Venice",
+   "departDate": "2027-06-12",
+   "returnDate": "2027-06-17",
+   "nights": 5,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Venice, Italy (terminal not stated)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-12",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-13",
+     "port": "Amalfi",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only); earlier secondary notes: 08:00-19:00, tender vs dock unknown"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-14",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-15",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-16",
+     "port": "Trogir",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-17",
+     "port": "Venice",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 9100,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price; basis not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100"
+    },
+    {
+     "name": "The Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 7499,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list shows no sofa bed (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    },
+    {
+     "name": "The Signature Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 10999,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    },
+    {
+     "name": "The 2-Story Loft Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 11299,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    },
+    {
+     "name": "The Grand Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 14299,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    },
+    {
+     "name": "The View Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 22699,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    },
+    {
+     "name": "The Owners Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 34799,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown in reachable sources."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "Included (agency/CruiseMapper)."
+   },
+   "includedHighlights": [
+    "Dining",
+    "Beverages",
+    "Gratuities",
+    "Wi-Fi"
+   ],
+   "officialUrl": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/",
+    "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Itinerary and dates confirmed (secondary sources): Sat June 12 to Thu June 17, 5 nights, Amalfi town + Dubrovnik + Trogir. Fails budget: lead-in about $9,100 pp (CruiseMapper) / GBP 7,499 pp (agency; earlier notes said GBP 7,299, so the price has risen). Mom at 200% solo and the family needing a Signature Suite for a sofa bed put the party at about $60k+ (estimate). No childcare for under-4s.",
+   "notes": "Official page could not be read (Angular app; data API refused by the proxy), so the earlier '$9,900 from' official figure is unverified. Ports from agency: Civitavecchia, Amalfi, sea day, Dubrovnik, Trogir, Venice. Times not re-verified (earlier secondary notes: depart Rome 18:00, Amalfi 08:00-19:00, arrive Venice 07:00). No other RCYC voyage in the window calls at Amalfi (Ilma June 17 Piraeus to Civitavecchia departs after the window)."
+  },
+  {
+   "id": "rcyc-ilma-2027-05-22",
+   "lineId": "rcyc",
+   "ship": "Ilma",
+   "voyageCode": "12270522 (agency code RITZ12270522)",
+   "title": "Piraeus to Venice",
+   "departDate": "2027-05-22",
+   "returnDate": "2027-05-29",
+   "nights": 7,
+   "embark": "Piraeus (Athens), Greece",
+   "disembark": "Venice, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-22",
+     "port": "Piraeus (Athens)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-23",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-24",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Description mentions cruising 'a fjord-like bay framed by limestone peaks' (probably the Bay of Kotor; not confirmed). times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-05-25",
+     "port": "Corfu",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-05-26",
+     "port": "Dubrovnik (overnight)",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-05-27",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-05-28",
+     "port": "Trogir",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-05-29",
+     "port": "Venice",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 12300,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price; basis not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+    },
+    {
+     "name": "The Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 9899,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list shows no sofa bed (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The Signature Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 13299,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The Grand Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 19099,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The View Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 22799,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The Ilma Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 26499,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The Concierge Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 41699,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    },
+    {
+     "name": "The Owner's Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 49199,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown in reachable sources."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "Included (agency/CruiseMapper)."
+   },
+   "includedHighlights": [
+    "Dining",
+    "Beverages",
+    "Gratuities",
+    "Wi-Fi"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/",
+    "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Croatia (Dubrovnik overnight, Trogir) but no Amalfi; lead-in about $12,300 pp (CruiseMapper) / GBP 9,899; far over budget.",
+   "notes": "Day 3 is listed as a sea day; the description mentions cruising a fjord-like bay."
+  },
+  {
+   "id": "rcyc-ilma-2027-05-29",
+   "lineId": "rcyc",
+   "ship": "Ilma",
+   "voyageCode": "12270529 (agency code RITZ12270529)",
+   "title": "Venice to Piraeus",
+   "departDate": "2027-05-29",
+   "returnDate": "2027-06-05",
+   "nights": 7,
+   "embark": "Venice, Italy",
+   "disembark": "Piraeus (Athens), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-29",
+     "port": "Venice",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-30",
+     "port": "Piran",
+     "country": "Slovenia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-31",
+     "port": "Hvar",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-01",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-02",
+     "port": "Kotor",
+     "country": "Montenegro",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-03",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-04",
+     "port": "Nafplion",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-05",
+     "port": "Piraeus (Athens)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "times not available (CruiseMapper itinerary endpoint returned 403; agency page lists ports only)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Lead-in (category not stated)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 11700,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "CruiseMapper 'From' price; basis not stated",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+    },
+    {
+     "name": "The Terrace Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 9399,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list shows no sofa bed (3rd guest unconfirmed)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The Signature Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 12699,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The Grand Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 18099,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The View Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 21599,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person; agency amenity list includes a sofa bed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The Ilma Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 25199,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The Concierge Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 39599,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    },
+    {
+     "name": "The Owner's Suite",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "perPersonDoubleGBP": 49199,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Agency 'from' GBP per person",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown in reachable sources."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "Included (agency/CruiseMapper)."
+   },
+   "includedHighlights": [
+    "Dining",
+    "Beverages",
+    "Gratuities",
+    "Wi-Fi"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/",
+    "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Croatia + Montenegro, no Amalfi; lead-in about $11,700 pp (CruiseMapper) / GBP 9,399; far over budget.",
+   "notes": ""
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Crystal Symphony CSY-009-270511, Fusina (Venice) to Civitavecchia, 2027-05-11 to 05-20, 9 nights",
+   "reason": "Departs before May 15 and is longer than 7 nights (ports: Ravenna, Korcula, Bari, Valletta, Trapani, Naples).",
+   "source": "https://www.crystalcruises.com/cruises/none-csy-009-270511"
+  },
+  {
+   "what": "Crystal Symphony CSY-009-270603, Barcelona to Civitavecchia, 2027-06-03 to 06-12, 9 nights",
+   "reason": "9 nights (>7). Near-miss: Giardini Naxos (Sicily) and Salerno (Amalfi Coast gateway), plus Monte-Carlo overnight, Tunis, Valletta.",
+   "source": "https://www.crystalcruises.com/cruises/none-csy-009-270603"
+  },
+  {
+   "what": "Crystal Symphony CSY-009-270612, Civitavecchia to Barcelona, 2027-06-12 to 06-21, 9 nights",
+   "reason": "9 nights; Riviera/Balearics only (Livorno, La Spezia, Villefranche, Saint-Tropez, Port Vendres, Mahon, Palma).",
+   "source": "https://www.crystalcruises.com/cruises/none-csy-009-270612"
+  },
+  {
+   "what": "Crystal Serenity CSE-007-270520, CSE-011-270527, CSE-007-270607, CSE-007-270614",
+   "reason": "Alaska (Seward/Vancouver) for the whole window.",
+   "source": "https://www.crystalcruises.com/cruises/none-cse-007-270520"
+  },
+  {
+   "what": "Explora II 2027-05-17 Istanbul to Piraeus (7n) and 2027-06-07 Piraeus round trip (7n)",
+   "reason": "Greece/Turkey only; no priority ports.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=42143&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "Explora I 2027-05-24 8n/9n/14n/15n/21n from Civitavecchia; 2027-06-01 13n; 2027-06-02 12n; 2027-06-08 13n; 2027-06-14 14n",
+   "reason": "Over 7 nights.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=42143&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "Explora I 2027-06-02 'Monaco F1 Race Weekend Reimagined' 5n",
+   "reason": "Stays in Monte Carlo the whole time; from GBP 13,299 pp.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=42143&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "Explora III (Alaska from Vancouver) and Explora IV (Copenhagen/Southampton/Iceland/Norway) sailings in the window",
+   "reason": "Not in the Mediterranean.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=42143&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "RCYC Evrima 2027-05-17 (4n Monte-Carlo to Civitavecchia), 05-21 (7n Civitavecchia to Monte-Carlo), 05-28 (6n Monte-Carlo to Civitavecchia), 06-03 (5n Civitavecchia to Nice), 06-08 (4n Nice to Civitavecchia)",
+   "reason": "Riviera/Tuscany/Corsica only; no Amalfi or Croatia; $6,100-12,300 pp.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=33990&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "RCYC Ilma 2027-05-17 (5n), 06-05 (7n), 06-12 (5n) Piraeus round trips",
+   "reason": "Greek islands/Turkey only.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=33990&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  },
+  {
+   "what": "RCYC Ilma 2027-06-17 Piraeus to Civitavecchia (7n, Amalfi per earlier notes)",
+   "reason": "Departs after the June 14 window; about $12,300 pp (CruiseMapper).",
+   "source": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101"
+  },
+  {
+   "what": "RCYC Luminara sailings in the window",
+   "reason": "Alaska.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=33990&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true"
+  }
+ ],
+ "blockers": [
+  "explorajourneys.com: proxy refused the CONNECT tunnel (403) on the retry, as earlier. No official Explora page could be read; all Explora facts are agency (cruiseline.co.uk, GBP) or CruiseMapper (USD lead-ins, 2023 family-policy notes).",
+  "ritzcarltonyachtcollection.com is reachable but is an Angular app with no server-side content; its data APIs (api.ritzcarltonyachtcollection.com) and static/cdn hosts are refused by the proxy, and the sitemap has no May-June 2027 voyages. No official RCYC data could be re-read; RCYC policies come from earlier search-extract notes (secondary).",
+  "CruiseMapper's per-cruise itinerary endpoint (/ships/cruise.json) returns 403 to plain requests; not bypassed. So there are no Explora or RCYC port times or dock/tender data.",
+  "WebSearch: the shared budget was already exhausted on my first query (0 results). No further searches were possible (e.g. for Explora's official FAQ on minimum age, cribs, babysitting).",
+  "Crystal: whether a 17-month-old pays the full priceChild third-guest fare, whether CSY-007-270520 qualifies for So Low Solo, Explorer Fare combinability with Seasonal Savings, and whether a Junior Activities Director sails are all quote-required.",
+  "Explora agency per-suite 'from' prices are lower than each page's headline 'Fares from' price; the basis (pay-in-full 40% vs 5%-deposit 30% offer, taxes) cannot be determined from the static HTML."
+ ],
+ "sources": [
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+   "title": "Crystal Symphony CSY-007-270520 voyage page (__NEXT_DATA__ JSON: suites, itinerary, offers, onland hotels)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-csy-007-270527",
+   "title": "Crystal Symphony CSY-007-270527 voyage page (JSON)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-csy-009-270511",
+   "title": "Crystal Symphony CSY-009-270511 (JSON)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-csy-009-270603",
+   "title": "Crystal Symphony CSY-009-270603 (JSON)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-csy-009-270612",
+   "title": "Crystal Symphony CSY-009-270612 (JSON)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/cruises/none-cse-007-270520",
+   "title": "Crystal Serenity CSE-007-270520 (JSON) + chain CSE-011-270527, CSE-007-270607, CSE-007-270614",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+   "title": "Crystal FAQ: While On Board (dress code, pools, minimum age, cribs, babysitting, junior activities)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/82ed4866-1253-46ec-ad52-173de85a4370",
+   "title": "Crystal FAQ: Dining (included restaurants, specialty allowances, $75 extra)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/c84d7060-7a0c-411f-ac3e-fac67d02e3bb",
+   "title": "Crystal FAQ: Specialty restaurants",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/ddf16904-155c-4c98-a862-df59224fd934",
+   "title": "Crystal FAQ: Suites and guest rooms (inclusions by category, 3rd/4th guest bedding)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/c77681af-1eac-4d57-a38c-068cddd2fb5d",
+   "title": "Crystal FAQ: Internet plans",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/cad28191-aa88-4fd6-a515-bbd2e3e08f46",
+   "title": "Crystal FAQ (gratuities included for housekeeping, bar, dining crew)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/faq/508e23f1-4694-411f-8936-073f89fe3219",
+   "title": "Crystal FAQ: Spa and fitness (20% service charge)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/family-friendly-sailings",
+   "title": "Crystal Family-Friendly Sailings",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/legal/booking-terms-conditions",
+   "title": "Crystal Booking Terms & Conditions (payment, cancellation table, minors, 3rd/4th berths)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/offer/us-seasonal-savings",
+   "title": "Crystal Seasonal Savings offer (US) terms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/offer/us-low-solo-supplements",
+   "title": "Crystal So Low Solo offer (US) terms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/offer/us-crystal-explorer-fare",
+   "title": "Crystal Explorer Fare offer (US) terms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/landing/crystal-all-inclusive-cruises",
+   "title": "Crystal all-inclusive landing page (offers; 'up to eight guests per table')",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.crystalcruises.com/dining",
+   "title": "Crystal dining page",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruises/?cruise_lines=42143&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true",
+   "title": "The Cruise Line: Explora Journeys sailings departing 2027-05-16 to 2027-06-14 (34 results)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/",
+   "title": "The Cruise Line: Explora I 17 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/",
+   "title": "The Cruise Line: Explora II 31 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/240527-7-nights/",
+   "title": "The Cruise Line: Explora II 24 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-cultural-discovery-enchanting-coastlines/070627-7-nights/",
+   "title": "The Cruise Line: Explora I 7 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-sunset-shores-mediterranean-icons/080627-6-nights/",
+   "title": "The Cruise Line: Explora I 8 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/",
+   "title": "The Cruise Line: Explora I 14 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-from-sunlit-cyclades-to-adriatic-elegance/140627-7-nights/",
+   "title": "The Cruise Line: Explora II 14 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/",
+   "title": "The Cruise Line: Explora Journeys line page (FAQ: inclusions, solo, dress code, dining)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/",
+   "title": "The Cruise Line: Explora I ship page (Nautilus Club 6-17)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/",
+   "title": "The Cruise Line: Explora II ship page",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014",
+   "title": "CruiseMapper: MSC Explora 1 (schedule with USD from-prices; family program notes)",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015",
+   "title": "CruiseMapper: MSC Explora 2 schedule",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/MSC-Explora-Journeys-125",
+   "title": "CruiseMapper: Explora Journeys line page (2023 family fares)",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612",
+   "title": "RCYC official voyage page 11270612 (Angular shell only; content not readable)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruises/?cruise_lines=33990&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&new_search=true",
+   "title": "The Cruise Line: RCYC sailings departing 2027-05-16 to 2027-06-14 (15 results)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/",
+   "title": "The Cruise Line: Evrima 12 Jun 2027 Civitavecchia to Venice",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/piraeus-to-venice/220527-7-nights/",
+   "title": "The Cruise Line: Ilma 22 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/ilma/venice-to-piraeus/290527-7-nights/",
+   "title": "The Cruise Line: Ilma 29 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/",
+   "title": "The Cruise Line: RCYC line page (families, dress code, open seating)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100",
+   "title": "CruiseMapper: Ritz-Carlton Evrima schedule",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Ritz-Carlton-Ilma-2101",
+   "title": "CruiseMapper: Ritz-Carlton Ilma schedule",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  }
+ ]
+}
