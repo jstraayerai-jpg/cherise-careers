@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "amalfi",
+  "name": "Amalfi",
+  "country": "Italy",
+  "lat": 40.6338,
+  "lng": 14.6027,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "One of the 13 UNESCO Amalfi Coast municipalities (Province of Salerno) and the coast's ferry hub. Cruise ships cannot dock: they anchor in the bay and tender passengers to the town waterfront (tender landing reported at the Marina Coppola / main pier area right at the edge of town).",
+  "enjoy": [
+   "Piazza Duomo and the Cathedral of Sant'Andrea (striped facade, Cloister of Paradise)",
+   "Waterfront promenade and Marina Grande beach",
+   "Ferries to Positano (~25 min), Capri, Salerno, Maiori/Minori",
+   "Lemon granita, sfogliatella santarosa, limoncello"
+  ],
+  "toddler": "Best of the 'famous' towns for a stroller: the waterfront, ferry piers, bus terminal and Piazza Duomo are at or near sea level and within a ~5-minute flat walk. Via Lorenzo d'Amalfi (main street) rises gently and is stroller-OK; side alleys become stairs.",
+  "mom": "Sitting in Piazza Duomo with a granita, then a short ferry ride to see Positano from the water without climbing anything.",
+  "mobility": "Cathedral entrance is up 62 steps (no lift at the facade).",
+  "sources": []
+ },
+ {
+  "id": "positano",
+  "name": "Positano",
+  "country": "Italy",
+  "lat": 40.6274,
+  "lng": 14.4862,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "Westernmost Amalfi Coast town (Province of Salerno). No cruise dock: ships (mainly small luxury ships and yachts) anchor off Spiaggia Grande and tender to the main pier beside the beach.",
+  "enjoy": [
+   "Spiaggia Grande beachfront and the view up the vertical town",
+   "Church of Santa Maria Assunta (majolica dome)",
+   "Boat shuttle to Da Adolfo (Laurito beach) for lunch",
+   "Fornillo beach"
+  ],
+  "toddler": "Hardest town for a stroller. The official Positano tourism site says it is not the best choice with young children because of steep streets and long flights of stairs.",
+  "mom": "Arriving by boat: the classic postcard view of Positano without climbing.",
+  "mobility": "Very steep; the town is a staircase.",
+  "sources": []
+ },
+ {
+  "id": "ravello",
+  "name": "Ravello",
+  "country": "Italy",
+  "lat": 40.6491,
+  "lng": 14.6118,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Hilltop town ~350 m above Amalfi/Minori; no sea access. Reached from Amalfi by car/taxi (~15-25 min) or SITA bus (~25-30 min).",
+  "enjoy": [
+   "Villa Rufolo gardens and terrace (next to Piazza Duomo)",
+   "Villa Cimbrone and the Terrace of Infinity",
+   "Ravello Cathedral (Duomo)",
+   "Ceramics shops"
+  ],
+  "toddler": "Piazza Duomo and the lane to Villa Rufolo are fairly flat and stroller-OK. Villa Cimbrone is a 10-15 min walk along narrow lanes with steps - carry the toddler.",
+  "mom": "The Villa Rufolo terrace view over Minori/Maiori - one of the coast's great vistas, reachable with modest walking.",
+  "mobility": "Bus/taxi drop-off at the tunnel near Piazza Duomo (a few minutes' walk).",
+  "sources": []
+ },
+ {
+  "id": "maiori",
+  "name": "Maiori",
+  "country": "Italy",
+  "lat": 40.648,
+  "lng": 14.6416,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Amalfi Coast town with a small harbor used by ferries (Travelmar Salerno-Amalfi-Positano line) - no cruise calls. ~10-15 min by ferry to Amalfi, ~20-30 min to Salerno.",
+  "enjoy": [
+   "The coast's longest beach (~1 km, sand/fine gravel)",
+   "Flat seafront promenade (lungomare)",
+   "Corso Reginna pedestrian street",
+   "Collegiata di Santa Maria a Mare"
+  ],
+  "toddler": "The most stroller-friendly town on the coast: flat seafront promenade and flat main street; long beach with family lidos. Note the coastal footpath beyond town is not stroller-friendly.",
+  "mom": "Evening passeggiata along a flat seafront; easy boat hops to Amalfi and Positano.",
+  "mobility": "Almost totally flat town center; many hotels are directly on the promenade.",
+  "sources": []
+ },
+ {
+  "id": "minori",
+  "name": "Minori",
+  "country": "Italy",
+  "lat": 40.65,
+  "lng": 14.6268,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Small seaside town between Amalfi and Maiori with a ferry stop; no cruise calls.",
+  "enjoy": [
+   "Sal De Riso pastry shop (lemon ricotta cake)",
+   "Roman villa (Villa Romana)",
+   "Small flat seafront and beach",
+   "Local pasta (ndunderi)"
+  ],
+  "toddler": "Small flat seafront promenade and beach; quieter than Amalfi.",
+  "mom": "Pastry and a sea-view coffee in a non-touristy town.",
+  "mobility": "Flat near the sea.",
+  "sources": []
+ },
+ {
+  "id": "praiano",
+  "name": "Praiano",
+  "country": "Italy",
+  "lat": 40.612,
+  "lng": 14.5255,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Spread-out cliff village between Positano and Amalfi; small marinas (Marina di Praia) but limited ferry service and no cruise calls.",
+  "enjoy": [
+   "Sunset views toward Positano",
+   "Marina di Praia cove",
+   "Quiet luxury hotels (Casa Angelina)",
+   "Furore fjord nearby"
+  ],
+  "toddler": "Poor for strollers: built along the SS163 with steep stairs down to the sea; little flat walking; depends on taxis/hotel shuttles.",
+  "mom": "Calm, spectacular views from the hotel terrace.",
+  "mobility": "Very stair-heavy; walking along the SS163 has narrow or no sidewalks.",
+  "sources": []
+ },
+ {
+  "id": "salerno",
+  "name": "Salerno (Stazione Marittima, Molo Manfredi)",
+  "country": "Italy",
+  "lat": 40.6758,
+  "lng": 14.7546,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Not part of the UNESCO Amalfi Coast but its eastern gateway city. Ships dock at the Zaha Hadid-designed Stazione Marittima on Molo Manfredi (opened 25 April 2016); designed for two large cruise ships at once.",
+  "enjoy": [
+   "Lungomare Trieste (long flat seafront)",
+   "Salerno Cathedral",
+   "Ferry or private car to Amalfi (35-60 min)",
+   "Paestum Greek temples (~45 min drive)"
+  ],
+  "toddler": "Dock port = no tender; walk straight off with stroller. Seafront promenade is flat and long.",
+  "mom": "Most reliable way to get Amalfi time on a cruise: dock here, then a 35-50 min ferry or private driver to Amalfi.",
+  "mobility": "Flat terminal and seafront.",
+  "sources": []
+ },
+ {
+  "id": "sorrento",
+  "name": "Sorrento (Marina Piccola)",
+  "country": "Italy",
+  "lat": 40.6295,
+  "lng": 14.3755,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "On the Sorrento Peninsula facing the Bay of Naples (Province of Naples) - technically NOT on the Amalfi Coast, though it is the most common base for it. Tender port: ships anchor offshore and tender to Marina Piccola; no terminal facilities; tenders can be cancelled in rough seas.",
+  "enjoy": [
+   "Piazza Tasso and Corso Italia",
+   "Villa Comunale cliff-top gardens",
+   "Hydrofoil to Capri (~20-25 min)",
+   "Drive to Positano (35-60 min)"
+  ],
+  "toddler": "Flat, compact town center on a plateau (Corso Italia and Piazza Tasso are stroller-OK); widest choice of family hotels with pools. Cliff separates town from the sea; use the public lift or hotel lifts.",
+  "mom": "Easy, flat evening strolls and sunset over the Bay of Naples and Vesuvius.",
+  "mobility": "Center flat; sea access by lift or long stairs.",
+  "sources": []
+ },
+ {
+  "id": "naples",
+  "name": "Naples (Stazione Marittima, Molo Angioino)",
+  "country": "Italy",
+  "lat": 40.8382,
+  "lng": 14.2561,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Major dock port for all ship sizes, including the largest. The cruise terminal is next to Molo Beverello, where ferries/hydrofoils leave for Sorrento, Capri, Positano and Amalfi (seasonal).",
+  "enjoy": [
+   "Pompeii or Herculaneum",
+   "Neapolitan pizza",
+   "Castel Nuovo (beside the port)",
+   "Lungomare and Castel dell'Ovo"
+  ],
+  "toddler": "Dock port; flat walk to Beverello ferries. City streets busy, uneven; Pompeii has uneven basalt paving (stroller tough; Herculaneum smaller and easier).",
+  "mom": "Day trip to Positano/Amalfi by private van (1.5-2 h each way) or Sorrento + Positano coast drive.",
+  "mobility": "Terminal and port area flat.",
+  "sources": []
+ },
+ {
+  "id": "capri",
+  "name": "Capri (Marina Grande)",
+  "country": "Italy",
+  "lat": 40.556,
+  "lng": 14.237,
+  "kind": "island",
+  "portType": "tender",
+  "portNotes": "Island in the Bay of Naples (Province of Naples), not part of the Amalfi Coast. A few small ships tender to Marina Grande; most cruise visitors arrive by ferry/hydrofoil from Naples or Sorrento, or by boat tour from Amalfi/Positano.",
+  "enjoy": [
+   "Boat tour around the island (Faraglioni)",
+   "Funicular to the Piazzetta",
+   "Gardens of Augustus",
+   "Anacapri chairlift to Monte Solaro"
+  ],
+  "toddler": "Crowded in June; funicular is fine with a folded stroller; Blue Grotto boats are tiny and low (get-in requires lying back) - not recommended with Mom/toddler.",
+  "mom": "A private-boat lap of the island with a Faraglioni swim stop.",
+  "mobility": "Marina Grande flat; Capri town has slopes and steps; Gardens of Augustus mostly level paths.",
+  "sources": []
+ },
+ {
+  "id": "vietri-sul-mare",
+  "name": "Vietri sul Mare",
+  "country": "Italy",
+  "lat": 40.6726,
+  "lng": 14.729,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Easternmost Amalfi Coast town, next to Salerno; start of the SS163 restricted stretch (Vietri-Positano).",
+  "enjoy": [
+   "Ceramics shops and majolica dome",
+   "Short drive from Salerno port"
+  ],
+  "toddler": "Small, sloped center.",
+  "mom": "Ceramics shopping 10-15 min from Salerno.",
+  "mobility": "Moderate slopes.",
+  "sources": []
+ },
+ {
+  "id": "nerano-marina-del-cantone",
+  "name": "Nerano / Marina del Cantone",
+  "country": "Italy",
+  "lat": 40.583,
+  "lng": 14.354,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Bay on the Sorrento Peninsula's south side (Massa Lubrense); boat-lunch destination (Lo Scoglio da Tommaso has its own landing).",
+  "enjoy": [
+   "Lunch at Lo Scoglio (spaghetti alla Nerano)",
+   "Swim stop on a boat day"
+  ],
+  "toddler": "Boats tie up at restaurant platforms - minimal walking.",
+  "mom": "Celebration lunch arriving by boat.",
+  "mobility": "Platform boarding with crew help; little walking.",
+  "sources": []
+ },
+ {
+  "id": "civitavecchia",
+  "name": "Civitavecchia (port for Rome)",
+  "country": "Italy",
+  "lat": 42.0969,
+  "lng": 11.7825,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Rome's cruise port, dock for all sizes; free port shuttle buses run from the berths to the port gate (Largo della Pace) near the town; Civitavecchia train station is a short walk/shuttle from the gate. ~80 km to central Rome, ~70 km to Fiumicino airport. Common embarkation port for 7-night Western Med and Greek Isles/Adriatic itineraries.",
+  "enjoy": [
+   "Rome day trip (Vatican, Colosseum)",
+   "Civitavecchia seafront and Forte Michelangelo",
+   "Tarquinia Etruscan tombs (30 min)"
+  ],
+  "toddler": "Dock port; large terminals; on embarkation day use a private van with car seat from FCO or Rome.",
+  "mom": "Embark/disembark with minimal stress if you overnight near FCO or in Rome.",
+  "mobility": "Flat; shuttles from berths.",
+  "sources": []
+ },
+ {
+  "id": "gaeta",
+  "name": "Gaeta",
+  "country": "Italy",
+  "lat": 41.21,
+  "lng": 13.572,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Occasional small/mid-ship call between Rome and Naples; small ships dock, others may tender. Verify per itinerary.",
+  "enjoy": [
+   "Medieval old town (Sant'Erasmo)",
+   "Montagna Spaccata (split mountain) sanctuary",
+   "Beaches of Sperlonga nearby"
+  ],
+  "toddler": "Seafront flat; old town lanes stepped.",
+  "mom": "Quiet, authentic Italian seaside town.",
+  "mobility": "Montagna Spaccata involves steps.",
+  "sources": []
+ },
+ {
+  "id": "dubrovnik-gruz",
+  "name": "Dubrovnik (Port of Gruž)",
+  "country": "Croatia",
+  "lat": 42.6596,
+  "lng": 18.0862,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Most ships dock at Gruž port, ~3 km (10-20 min by bus/shuttle/taxi) west of the Old Town; some ships anchor off the Old Town and tender to the old harbor. The city caps cruise traffic (reported policy of about two ships per day and a passenger ceiling) so time slots are controlled.",
+  "enjoy": [
+   "Stradun (main street) and Old Town",
+   "Cable car to Mount Srđ for the panorama",
+   "City walls (2 km, many steps)",
+   "Lokrum island by small ferry"
+  ],
+  "toddler": "Stradun and the main squares are flat, car-free polished limestone (slippery when wet) and fine for a stroller; side streets climb as steep staircases. Walls are not stroller-friendly.",
+  "mom": "Flat Stradun stroll plus the cable car to Srđ for the classic view - no stair climbing required.",
+  "mobility": "Pile Gate entrance has a ramp/bridge with a few steps; City walls are about a thousand-plus steps in total - skip for Mom.",
+  "sources": []
+ },
+ {
+  "id": "dubrovnik-old-town",
+  "name": "Dubrovnik Old Town (Pile Gate)",
+  "country": "Croatia",
+  "lat": 42.6413,
+  "lng": 18.1069,
+  "kind": "city",
+  "portType": "tender",
+  "portNotes": "Anchorage-tender landing point for ships not using Gruž (old harbor by Ploce side). Shuttle buses from Gruž stop near Pile Gate.",
+  "enjoy": [
+   "Stradun",
+   "Rector's Palace",
+   "Old Port",
+   "Franciscan Monastery pharmacy"
+  ],
+  "toddler": "Flat main spine; stairs elsewhere.",
+  "mom": "Ice cream on the Stradun at golden hour.",
+  "mobility": "Flat Stradun; steep lanes off it.",
+  "sources": []
+ },
+ {
+  "id": "split",
+  "name": "Split",
+  "country": "Croatia",
+  "lat": 43.5027,
+  "lng": 16.4404,
+  "kind": "city",
+  "portType": "varies",
+  "portNotes": "Mid-size ships dock at the city harbor piers (Gat Sv. Duje / city port), 5-15 min walk from Diocletian's Palace; larger ships or busy days anchor and tender to the Riva waterfront.",
+  "enjoy": [
+   "Diocletian's Palace (UNESCO)",
+   "Riva promenade",
+   "Peristyle and cathedral bell tower (stairs)",
+   "Marjan park"
+  ],
+  "toddler": "Riva is flat and wide; palace interior is mostly level with some steps; palace substructures (cellars) have ramps.",
+  "mom": "Coffee on the Riva and walking through a living Roman palace.",
+  "mobility": "Mostly flat core; bell tower is a steep climb.",
+  "sources": []
+ },
+ {
+  "id": "hvar",
+  "name": "Hvar Town",
+  "country": "Croatia",
+  "lat": 43.172,
+  "lng": 16.442,
+  "kind": "island",
+  "portType": "tender",
+  "portNotes": "Tender port; ships anchor off Hvar Town and tender to the harbor beside the main square.",
+  "enjoy": [
+   "St. Stephen's Square (Pjaca), one of Dalmatia's largest",
+   "Harborfront",
+   "Spanish Fortress (uphill)",
+   "Pakleni islands by water taxi"
+  ],
+  "toddler": "Harbor and square flat; fortress path is steep.",
+  "mom": "Waterfront lunch and the square.",
+  "mobility": "Fortress climb steep and stepped.",
+  "sources": []
+ },
+ {
+  "id": "korcula",
+  "name": "Korčula Town",
+  "country": "Croatia",
+  "lat": 42.961,
+  "lng": 17.136,
+  "kind": "island",
+  "portType": "varies",
+  "portNotes": "Small ships dock at the town quay; larger ships anchor and tender.",
+  "enjoy": [
+   "Walled old town on a peninsula ('fishbone' street plan)",
+   "St. Mark's Cathedral",
+   "Moreska sword dance (summer evenings)",
+   "Local Grk/Posip wines"
+  ],
+  "toddler": "Compact but entered via stepped Land Gate; inner lanes slope off the spine with steps.",
+  "mom": "Sunset aperitivo on the town walls.",
+  "mobility": "Stepped lanes.",
+  "sources": []
+ },
+ {
+  "id": "zadar",
+  "name": "Zadar (Gaženica cruise port)",
+  "country": "Croatia",
+  "lat": 44.094,
+  "lng": 15.258,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Ships dock at Gaženica port ~3-4 km from the Old Town (shuttle/bus/taxi 10-15 min); small ships may berth at the old-town quay.",
+  "enjoy": [
+   "Sea Organ and Greeting to the Sun on the waterfront",
+   "Roman Forum and St. Donatus",
+   "Sunset (Hitchcock's 'most beautiful')",
+   "Plitvice or Krka excursions"
+  ],
+  "toddler": "Old Town on a flat peninsula - very stroller-friendly; marble paving.",
+  "mom": "Sitting on the Sea Organ steps at sunset.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "sibenik",
+  "name": "Šibenik",
+  "country": "Croatia",
+  "lat": 43.7336,
+  "lng": 15.889,
+  "kind": "town",
+  "portType": "varies",
+  "portNotes": "Smaller ships dock along the waterfront; larger ships may anchor/tender. Gateway to Krka National Park.",
+  "enjoy": [
+   "St. James Cathedral (UNESCO)",
+   "St. Nicholas Fortress",
+   "Krka waterfalls (boardwalks)"
+  ],
+  "toddler": "Waterfront flat; old town is a hillside of stairs.",
+  "mom": "Krka waterfall boardwalk (mostly gentle).",
+  "mobility": "Old town steep with stairs.",
+  "sources": []
+ },
+ {
+  "id": "kotor",
+  "name": "Kotor",
+  "country": "Montenegro",
+  "lat": 42.4248,
+  "lng": 18.769,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "One cruise berth at the town pier directly outside the Old Town walls (limited ship length; usually one ship docks) - additional or larger ships anchor and tender. The fjord-like Bay of Kotor sail-in is a highlight.",
+  "enjoy": [
+   "Sail-in through the Bay of Kotor (be on deck early)",
+   "Walled Old Town",
+   "Perast and Our Lady of the Rocks islet by boat",
+   "Fortress of San Giovanni (about 1,350 steps)"
+  ],
+  "toddler": "Old Town inside walls is compact and largely flat (polished stone); fortress climb unsuitable.",
+  "mom": "Perast + Our Lady of the Rocks boat trip; scenic and low-effort.",
+  "mobility": "Flat Old Town; fortress very steep.",
+  "sources": []
+ },
+ {
+  "id": "tivat",
+  "name": "Tivat (Porto Montenegro)",
+  "country": "Montenegro",
+  "lat": 42.434,
+  "lng": 18.692,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Superyacht marina; small cruise ships can berth, others tender/anchor. Tivat airport nearby.",
+  "enjoy": [
+   "Porto Montenegro promenade",
+   "Lustica peninsula",
+   "Kotor 20 min by car"
+  ],
+  "toddler": "Flat modern marina promenade.",
+  "mom": "Easy flat marina stroll.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "bar-montenegro",
+  "name": "Bar",
+  "country": "Montenegro",
+  "lat": 42.096,
+  "lng": 19.087,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Commercial port with cruise berths; Stari Bar ruins inland.",
+  "enjoy": [
+   "Stari Bar old town ruins",
+   "Sveti Stefan photo stop (~35 min)"
+  ],
+  "toddler": "Stari Bar uneven.",
+  "mom": "Drive to Sveti Stefan viewpoint.",
+  "mobility": "Ruins uneven.",
+  "sources": []
+ },
+ {
+  "id": "sarande",
+  "name": "Sarandë",
+  "country": "Albania",
+  "lat": 39.874,
+  "lng": 20.005,
+  "kind": "port",
+  "portType": "tender",
+  "portNotes": "Usually a tender port (small ships may dock). Gateway to Butrint UNESCO site (~30 min).",
+  "enjoy": [
+   "Butrint ancient city",
+   "Seafront promenade",
+   "Ksamil beaches"
+  ],
+  "toddler": "Promenade flat; Butrint paths uneven but shaded in parts.",
+  "mom": "Butrint by van.",
+  "mobility": "Uneven ruins.",
+  "sources": []
+ },
+ {
+  "id": "durres",
+  "name": "Durrës",
+  "country": "Albania",
+  "lat": 41.313,
+  "lng": 19.449,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port; Tirana ~45 min.",
+  "enjoy": [
+   "Roman amphitheatre",
+   "Tirana day trip"
+  ],
+  "toddler": "City walking OK.",
+  "mom": "Something different: Tirana.",
+  "mobility": "Amphitheatre uneven.",
+  "sources": []
+ },
+ {
+  "id": "rijeka",
+  "name": "Rijeka",
+  "country": "Croatia",
+  "lat": 45.326,
+  "lng": 14.44,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock in city center; occasional embarkation port.",
+  "enjoy": [
+   "Korzo promenade",
+   "Trsat castle",
+   "Opatija 20 min"
+  ],
+  "toddler": "Flat Korzo.",
+  "mom": "Opatija seaside promenade.",
+  "mobility": "Trsat stairs (or drive).",
+  "sources": []
+ },
+ {
+  "id": "opatija",
+  "name": "Opatija",
+  "country": "Croatia",
+  "lat": 45.3375,
+  "lng": 14.306,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "Occasional small-ship call by tender.",
+  "enjoy": [
+   "Lungomare seaside promenade (12 km)",
+   "Habsburg-era villas"
+  ],
+  "toddler": "Lungomare mostly flat.",
+  "mom": "Belle-epoque seafront stroll.",
+  "mobility": "Some stepped sections.",
+  "sources": []
+ },
+ {
+  "id": "rovinj",
+  "name": "Rovinj",
+  "country": "Croatia",
+  "lat": 45.0805,
+  "lng": 13.637,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "Tender port (ships anchor offshore).",
+  "enjoy": [
+   "Hilltop St. Euphemia church",
+   "Harbor",
+   "Istrian truffles"
+  ],
+  "toddler": "Harbor flat; old town cobbled and uphill.",
+  "mom": "Harbor dinner.",
+  "mobility": "Slippery cobbles uphill.",
+  "sources": []
+ },
+ {
+  "id": "koper",
+  "name": "Koper",
+  "country": "Slovenia",
+  "lat": 45.547,
+  "lng": 13.728,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock beside the old town; Ljubljana/Piran/Postojna excursions.",
+  "enjoy": [
+   "Tito Square",
+   "Piran (20 min)",
+   "Lipica horses"
+  ],
+  "toddler": "Compact, flat-ish.",
+  "mom": "Piran harbor.",
+  "mobility": "Mostly flat.",
+  "sources": []
+ },
+ {
+  "id": "venice-marittima",
+  "name": "Venice (Marittima / San Basilio)",
+  "country": "Italy",
+  "lat": 45.4372,
+  "lng": 12.316,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Since 1 August 2021 (Italian decree-law), ships over 25,000 GT (and/or over ~180 m length or ~35 m air draft) may not transit St. Mark's Basin and the Giudecca Canal.",
+  "enjoy": [
+   "St. Mark's Square and Basilica",
+   "Grand Canal by vaporetto or water taxi",
+   "Burano and Murano"
+  ],
+  "toddler": "Venice has ~400 bridges, most with steps - stroller is tiring; a carrier is better. Vaporetto line 1 is a gentle Grand Canal tour.",
+  "mom": "Private water taxi down the Grand Canal.",
+  "mobility": "Bridge steps everywhere; plan routes with few bridges.",
+  "sources": []
+ },
+ {
+  "id": "venice-fusina",
+  "name": "Fusina (Venice)",
+  "country": "Italy",
+  "lat": 45.4166,
+  "lng": 12.2547,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Mainland terminal on the lagoon edge used since 2021 by some small and mid-size cruise ships (and ferries); passengers reach central Venice by water shuttle (~25-40 min) or coach to Piazzale Roma.",
+  "enjoy": [
+   "Water shuttle into Venice"
+  ],
+  "toddler": "Terminal flat; water shuttle boarding needs folding stroller.",
+  "mom": "Arrive into Venice by water.",
+  "mobility": "Terminal flat.",
+  "sources": []
+ },
+ {
+  "id": "venice-marghera",
+  "name": "Marghera (Venice industrial port)",
+  "country": "Italy",
+  "lat": 45.45,
+  "lng": 12.255,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Industrial-port berths designated after 2021 as temporary cruise berths for some larger ships; coach/shuttle 15-25 min to Piazzale Roma.",
+  "enjoy": [
+   "Transfer to Venice"
+  ],
+  "toddler": "Coach transfer needed.",
+  "mom": "-",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "chioggia",
+  "name": "Chioggia",
+  "country": "Italy",
+  "lat": 45.219,
+  "lng": 12.279,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Small port at the south end of the lagoon used by some small cruise ships; ~1 h to Venice by boat or road.",
+  "enjoy": [
+   "'Little Venice' canals",
+   "Fish market"
+  ],
+  "toddler": "Flat main corso.",
+  "mom": "Quiet canal town.",
+  "mobility": "Flat; bridges with steps.",
+  "sources": []
+ },
+ {
+  "id": "trieste",
+  "name": "Trieste",
+  "country": "Italy",
+  "lat": 45.6507,
+  "lng": 13.766,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock at the Stazione Marittima (Molo Bersaglieri) right beside Piazza Unita; a main substitute homeport for Venice-area Adriatic cruises. ~2 h to Venice by car/train.",
+  "enjoy": [
+   "Piazza Unita d'Italia (Europe's largest sea-facing square)",
+   "Miramare Castle",
+   "Historic cafes",
+   "Venice day trip"
+  ],
+  "toddler": "Very walkable flat waterfront.",
+  "mom": "Coffee at Caffe degli Specchi on the sea-facing square.",
+  "mobility": "Flat seafront; city rises steeply inland.",
+  "sources": []
+ },
+ {
+  "id": "monfalcone",
+  "name": "Monfalcone",
+  "country": "Italy",
+  "lat": 45.788,
+  "lng": 13.553,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Shipbuilding town with a cruise berth used as a Venice-alternative embarkation port (notably by MSC); ~1h15-1h45 to Venice, ~35 min to Trieste airport.",
+  "enjoy": [
+   "Aquileia Roman site",
+   "Trieste or Venice transfers"
+  ],
+  "toddler": "Port transfer only.",
+  "mom": "-",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "ravenna",
+  "name": "Ravenna (Porto Corsini)",
+  "country": "Italy",
+  "lat": 44.4935,
+  "lng": 12.281,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Porto Corsini cruise terminal ~12 km from Ravenna center; new terminal works; used as a Venice-alternative homeport (~2-2h45 to Venice).",
+  "enjoy": [
+   "Byzantine mosaics (San Vitale, Galla Placidia) - UNESCO",
+   "Dante's tomb"
+  ],
+  "toddler": "Ravenna center flat and compact.",
+  "mom": "The mosaics - indoor, cool, flat.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "ancona",
+  "name": "Ancona",
+  "country": "Italy",
+  "lat": 43.623,
+  "lng": 13.505,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port (Adriatic); Conero Riviera, Loreto.",
+  "enjoy": [
+   "Conero coast",
+   "Loreto basilica"
+  ],
+  "toddler": "Port area flat; town hilly.",
+  "mom": "Loreto basilica.",
+  "mobility": "Hilly town.",
+  "sources": []
+ },
+ {
+  "id": "bari",
+  "name": "Bari",
+  "country": "Italy",
+  "lat": 41.137,
+  "lng": 16.86,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port next to Bari Vecchia; embarkation port for some Adriatic/Greek itineraries; Alberobello trulli ~1 h.",
+  "enjoy": [
+   "Bari Vecchia and Basilica of San Nicola",
+   "Orecchiette ladies of Arco Basso",
+   "Alberobello trulli",
+   "Polignano a Mare"
+  ],
+  "toddler": "Old town flat but crowded; seafront flat.",
+  "mom": "Alberobello trulli village.",
+  "mobility": "Flat core.",
+  "sources": []
+ },
+ {
+  "id": "brindisi",
+  "name": "Brindisi",
+  "country": "Italy",
+  "lat": 40.642,
+  "lng": 17.945,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port; gateway to Lecce and Salento.",
+  "enjoy": [
+   "Lecce baroque",
+   "Ostuni white town"
+  ],
+  "toddler": "Lecce center flat.",
+  "mom": "Lecce.",
+  "mobility": "Flat Lecce; Ostuni steep.",
+  "sources": []
+ },
+ {
+  "id": "giardini-naxos",
+  "name": "Giardini Naxos (for Taormina)",
+  "country": "Italy",
+  "lat": 37.8268,
+  "lng": 15.2735,
+  "kind": "port",
+  "portType": "tender",
+  "portNotes": "Ships anchor in the bay and tender (~10-15 min) to the Giardini Naxos pier; Taormina is then 15-25 min uphill by coach/taxi. Bigger ships instead dock at Messina (~50-70 min to Taormina).",
+  "enjoy": [
+   "Taormina Corso Umberto",
+   "Teatro Antico (Greek theater) with Etna view",
+   "Isola Bella beach (cable car from Taormina to Mazzaro)",
+   "Etna excursion"
+  ],
+  "toddler": "Tender + uphill transfer; Corso Umberto is flat pedestrian once in Taormina.",
+  "mom": "Teatro Antico view of Etna and the sea.",
+  "mobility": "Teatro Antico has uneven steps and gravel; Corso flat.",
+  "sources": []
+ },
+ {
+  "id": "taormina",
+  "name": "Taormina",
+  "country": "Italy",
+  "lat": 37.8516,
+  "lng": 15.2853,
+  "kind": "town",
+  "portType": "none",
+  "portNotes": "Hilltop town above Giardini Naxos; reached from Giardini Naxos tender pier (15-25 min) or Messina dock (50-70 min).",
+  "enjoy": [
+   "Corso Umberto",
+   "Teatro Antico",
+   "Granita and brioche",
+   "Public gardens"
+  ],
+  "toddler": "Flat corso; side lanes stepped.",
+  "mom": "Teatro Antico.",
+  "mobility": "Corso flat; theater uneven.",
+  "sources": []
+ },
+ {
+  "id": "messina",
+  "name": "Messina",
+  "country": "Italy",
+  "lat": 38.1937,
+  "lng": 15.5612,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port in city center (handles largest ships). Noon astronomical clock show at the Duomo, a short walk.",
+  "enjoy": [
+   "Duomo astronomical clock (noon)",
+   "Taormina by coach (~50-70 min)"
+  ],
+  "toddler": "Flat walk to Duomo.",
+  "mom": "Clock show; easy.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "palermo",
+  "name": "Palermo",
+  "country": "Italy",
+  "lat": 38.1256,
+  "lng": 13.3675,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock at the Stazione Marittima, walkable to the center.",
+  "enjoy": [
+   "Palatine Chapel",
+   "Monreale Cathedral (~30 min)",
+   "Street food markets",
+   "Cefalu (~1 h)"
+  ],
+  "toddler": "Busy streets, some uneven paving.",
+  "mom": "Monreale mosaics.",
+  "mobility": "Mostly flat center.",
+  "sources": []
+ },
+ {
+  "id": "catania",
+  "name": "Catania",
+  "country": "Italy",
+  "lat": 37.4985,
+  "lng": 15.0935,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock port near the baroque center; Etna and Taormina excursions (~1 h).",
+  "enjoy": [
+   "Piazza Duomo and fish market",
+   "Mount Etna (cable car + 4x4)",
+   "Taormina"
+  ],
+  "toddler": "Flat center.",
+  "mom": "Etna at 2,500 m by cable car (cold, windy).",
+  "mobility": "Flat center; Etna terrain loose.",
+  "sources": []
+ },
+ {
+  "id": "valletta",
+  "name": "Valletta (Grand Harbour)",
+  "country": "Malta",
+  "lat": 35.8925,
+  "lng": 14.5155,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Ships dock at Valletta Cruise Port (Valletta Waterfront) in the Grand Harbour - one of the most spectacular sail-ins. The Barrakka Lift (~58 m) connects the harbor level near the waterfront to the Upper Barrakka Gardens in the city; small fare (about EUR 1, verify).",
+  "enjoy": [
+   "Grand Harbour sail-in at dawn",
+   "Upper Barrakka Gardens and noon Saluting Battery gun",
+   "St. John's Co-Cathedral (Caravaggio)",
+   "Three Cities by dghajsa water taxi"
+  ],
+  "toddler": "Lift avoids the steep climb; Valletta's grid has steep sloped streets and some stepped streets; Upper Barrakka flat.",
+  "mom": "Lift up to Upper Barrakka for the harbor panorama and noon gun.",
+  "mobility": "Use the lift; city streets steep in places.",
+  "sources": []
+ },
+ {
+  "id": "corfu",
+  "name": "Corfu",
+  "country": "Greece",
+  "lat": 39.6278,
+  "lng": 19.91,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock at the new port terminal ~2-3 km from the Old Town (shuttle/taxi or 25-35 min walk).",
+  "enjoy": [
+   "Old Town (UNESCO) and Liston arcade",
+   "Old Fortress",
+   "Paleokastritsa",
+   "Achilleion palace"
+  ],
+  "toddler": "Old Town alleys mostly flat but narrow; Spianada square open.",
+  "mom": "Coffee on the Liston.",
+  "mobility": "Old Fortress climb.",
+  "sources": []
+ },
+ {
+  "id": "argostoli",
+  "name": "Argostoli (Kefalonia)",
+  "country": "Greece",
+  "lat": 38.178,
+  "lng": 20.49,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Usually dock at Argostoli pier; occasionally tender.",
+  "enjoy": [
+   "Myrtos beach viewpoint",
+   "Melissani cave lake",
+   "Loggerhead turtles in harbor"
+  ],
+  "toddler": "Flat seafront.",
+  "mom": "Melissani boat ride.",
+  "mobility": "Melissani has steps down.",
+  "sources": []
+ },
+ {
+  "id": "katakolo",
+  "name": "Katakolo (for Olympia)",
+  "country": "Greece",
+  "lat": 37.6449,
+  "lng": 21.3215,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock; Ancient Olympia ~35-45 min.",
+  "enjoy": [
+   "Ancient Olympia"
+  ],
+  "toddler": "Gravel paths, hot.",
+  "mom": "Olympia stadium.",
+  "mobility": "Uneven site.",
+  "sources": []
+ },
+ {
+  "id": "zakynthos",
+  "name": "Zakynthos Town",
+  "country": "Greece",
+  "lat": 37.779,
+  "lng": 20.901,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock (or occasionally tender).",
+  "enjoy": [
+   "Navagio (Shipwreck) Beach by boat",
+   "Blue Caves"
+  ],
+  "toddler": "Boat trips choppy.",
+  "mom": "Shipwreck Beach viewpoint.",
+  "mobility": "Viewpoint platform.",
+  "sources": []
+ },
+ {
+  "id": "nafplio",
+  "name": "Nafplio",
+  "country": "Greece",
+  "lat": 37.568,
+  "lng": 22.801,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "Tender port.",
+  "enjoy": [
+   "Old town",
+   "Palamidi fortress (999 steps or drive)",
+   "Mycenae, Epidaurus"
+  ],
+  "toddler": "Old town flat.",
+  "mom": "Old town strolls.",
+  "mobility": "Drive to Palamidi.",
+  "sources": []
+ },
+ {
+  "id": "piraeus",
+  "name": "Piraeus (Athens)",
+  "country": "Greece",
+  "lat": 37.938,
+  "lng": 23.63,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Major dock/homeport for Athens; ~45-70 min by car to Athens airport (ATH), 25-40 min to the Acropolis.",
+  "enjoy": [
+   "Acropolis and Acropolis Museum",
+   "Plaka"
+  ],
+  "toddler": "Acropolis slippery marble, very hot in June; elevator for limited-mobility visitors exists (verify).",
+  "mom": "Acropolis Museum (air-conditioned, accessible).",
+  "mobility": "Acropolis steep; museum flat.",
+  "sources": []
+ },
+ {
+  "id": "santorini",
+  "name": "Santorini (Fira old port)",
+  "country": "Greece",
+  "lat": 36.4194,
+  "lng": 25.4297,
+  "kind": "island",
+  "portType": "tender",
+  "portNotes": "Tender to Fira's old port (Skala); cable car (queues) or 580-odd steps up to Fira. Daily cruise-passenger caps and a per-passenger fee introduced in recent years.",
+  "enjoy": [
+   "Oia village",
+   "Caldera views",
+   "Wineries"
+  ],
+  "toddler": "Cable car queues long; Oia crowded; stepped paths.",
+  "mom": "Caldera view from Fira.",
+  "mobility": "Use cable car; avoid the stair path (donkeys).",
+  "sources": []
+ },
+ {
+  "id": "mykonos",
+  "name": "Mykonos (Tourlos new port)",
+  "country": "Greece",
+  "lat": 37.459,
+  "lng": 25.3265,
+  "kind": "island",
+  "portType": "varies",
+  "portNotes": "Ships dock at Tourlos new port (~2-3 km north of town; sea bus/shuttle) or anchor and tender to the old port.",
+  "enjoy": [
+   "Little Venice",
+   "Windmills",
+   "Delos"
+  ],
+  "toddler": "Town lanes flat but narrow, crowded; windy.",
+  "mom": "Little Venice sunset.",
+  "mobility": "Mostly flat lanes.",
+  "sources": []
+ },
+ {
+  "id": "rhodes",
+  "name": "Rhodes",
+  "country": "Greece",
+  "lat": 36.45,
+  "lng": 28.228,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock beside the medieval Old Town walls.",
+  "enjoy": [
+   "Medieval Old Town (UNESCO)",
+   "Palace of the Grand Master",
+   "Lindos acropolis (~1 h)"
+  ],
+  "toddler": "Cobbled (pebble-mosaic) streets bumpy for strollers.",
+  "mom": "Street of the Knights.",
+  "mobility": "Cobbles; Lindos steep.",
+  "sources": []
+ },
+ {
+  "id": "kusadasi",
+  "name": "Kuşadası (for Ephesus)",
+  "country": "Turkey",
+  "lat": 37.861,
+  "lng": 27.256,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock; Ephesus ~20-30 min. Non-Schengen: passports required ashore.",
+  "enjoy": [
+   "Ephesus (Library of Celsus)",
+   "Terrace Houses",
+   "House of the Virgin Mary"
+  ],
+  "toddler": "Ephesus marble road, hot, little shade - early tour recommended.",
+  "mom": "Ephesus downhill route (start at upper gate).",
+  "mobility": "Long uneven walk.",
+  "sources": []
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona (Moll Adossat terminals)",
+  "country": "Spain",
+  "lat": 41.368,
+  "lng": 2.18,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Major homeport; most ships at the Adossat terminals, ~15-25 min to BCN airport by car; Portbus shuttle to Columbus monument.",
+  "enjoy": [
+   "Sagrada Familia",
+   "Gothic Quarter",
+   "Park Guell"
+  ],
+  "toddler": "Very stroller-friendly city; metro has lifts at many stations.",
+  "mom": "Sagrada Familia (timed tickets; lifts to towers).",
+  "mobility": "Flat central areas.",
+  "sources": []
+ },
+ {
+  "id": "marseille",
+  "name": "Marseille",
+  "country": "France",
+  "lat": 43.346,
+  "lng": 5.342,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock at the cruise terminal (MPCT) north of the Vieux Port; shuttle to center; Provence excursions.",
+  "enjoy": [
+   "Vieux Port",
+   "Notre-Dame de la Garde",
+   "Aix-en-Provence",
+   "Cassis"
+  ],
+  "toddler": "Vieux Port flat.",
+  "mom": "Notre-Dame de la Garde view (tourist train up).",
+  "mobility": "Hilly in parts.",
+  "sources": []
+ },
+ {
+  "id": "genoa",
+  "name": "Genoa",
+  "country": "Italy",
+  "lat": 44.4127,
+  "lng": 8.9215,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock at Ponte dei Mille / Stazione Marittima; homeport (MSC/Costa); Portofino and Cinque Terre excursions.",
+  "enjoy": [
+   "Old-town caruggi (alleys)",
+   "Aquarium",
+   "Portofino day trip"
+  ],
+  "toddler": "Aquarium great for toddlers.",
+  "mom": "Boccadasse fishing village.",
+  "mobility": "Hilly; old town narrow lanes.",
+  "sources": []
+ },
+ {
+  "id": "livorno",
+  "name": "Livorno (for Florence/Pisa)",
+  "country": "Italy",
+  "lat": 43.556,
+  "lng": 10.299,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock (industrial port, shuttle to gate); Florence ~1h30, Pisa ~30 min, Lucca ~45 min.",
+  "enjoy": [
+   "Florence",
+   "Pisa",
+   "Lucca walls (flat bike/stroller path)"
+  ],
+  "toddler": "Lucca walls perfect for strollers.",
+  "mom": "Lucca - easy, flat, beautiful.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "la-spezia",
+  "name": "La Spezia",
+  "country": "Italy",
+  "lat": 44.103,
+  "lng": 9.824,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock (Largo Fiorillo); Cinque Terre trains/boats; Portovenere.",
+  "enjoy": [
+   "Portovenere by boat",
+   "Cinque Terre (crowded, stairs)"
+  ],
+  "toddler": "Cinque Terre villages steep and crowded.",
+  "mom": "Portovenere waterfront (flat).",
+  "mobility": "Cinque Terre very stair-heavy.",
+  "sources": []
+ },
+ {
+  "id": "portofino",
+  "name": "Portofino",
+  "country": "Italy",
+  "lat": 44.3035,
+  "lng": 9.2095,
+  "kind": "town",
+  "portType": "tender",
+  "portNotes": "Tender port (small/mid ships).",
+  "enjoy": [
+   "Piazzetta harbor",
+   "Castello Brown",
+   "Santa Margherita Ligure"
+  ],
+  "toddler": "Harbor flat, tiny.",
+  "mom": "Harbor aperitivo.",
+  "mobility": "Castello Brown uphill.",
+  "sources": []
+ },
+ {
+  "id": "monaco",
+  "name": "Monaco (Port Hercule)",
+  "country": "Monaco",
+  "lat": 43.735,
+  "lng": 7.423,
+  "kind": "port",
+  "portType": "varies",
+  "portNotes": "Small/mid ships dock at Port Hercule; larger ships tender.",
+  "enjoy": [
+   "Monaco-Ville palace",
+   "Casino square",
+   "Eze village"
+  ],
+  "toddler": "Public lifts and escalators help.",
+  "mom": "Prince's Palace and Casino.",
+  "mobility": "Use public lifts.",
+  "sources": []
+ },
+ {
+  "id": "ajaccio",
+  "name": "Ajaccio",
+  "country": "France",
+  "lat": 41.9205,
+  "lng": 8.742,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock in town center (Corsica).",
+  "enjoy": [
+   "Napoleon's birthplace",
+   "Iles Sanguinaires"
+  ],
+  "toddler": "Flat center.",
+  "mom": "Seafront.",
+  "mobility": "Flat.",
+  "sources": []
+ },
+ {
+  "id": "bonifacio",
+  "name": "Bonifacio",
+  "country": "France",
+  "lat": 41.388,
+  "lng": 9.161,
+  "kind": "town",
+  "portType": "varies",
+  "portNotes": "Small ships sail into the fjord-like harbor and dock; larger ships anchor and tender.",
+  "enjoy": [
+   "Cliff-top citadel",
+   "Boat trip under the cliffs"
+  ],
+  "toddler": "Citadel uphill.",
+  "mom": "Sail-in and boat under the cliffs.",
+  "mobility": "Steep to citadel (little train).",
+  "sources": []
+ },
+ {
+  "id": "palma",
+  "name": "Palma de Mallorca",
+  "country": "Spain",
+  "lat": 39.556,
+  "lng": 2.626,
+  "kind": "port",
+  "portType": "dock",
+  "portNotes": "Dock (Poniente/Dique del Oeste terminals); shuttle to cathedral area; daily ship limits.",
+  "enjoy": [
+   "La Seu cathedral",
+   "Old town",
+   "Valldemossa"
+  ],
+  "toddler": "Seafront promenade flat.",
+  "mom": "Cathedral and seafront.",
+  "mobility": "Mostly flat.",
+  "sources": []
+ },
+ {
+  "id": "naples-airport",
+  "name": "Naples Airport (NAP)",
+  "country": "Italy",
+  "lat": 40.886,
+  "lng": 14.2908,
+  "kind": "airport",
+  "portType": "none",
+  "portNotes": "Naples Capodichino, the closest major airport to the Amalfi Coast (about 1½–2 hours by private van).",
+  "enjoy": [],
+  "toddler": "Book a licensed private van and request a toddler car seat in writing.",
+  "mom": "",
+  "mobility": "",
+  "sources": []
+ },
+ {
+  "id": "rome-airport",
+  "name": "Rome Fiumicino (FCO)",
+  "country": "Italy",
+  "lat": 41.8003,
+  "lng": 12.2389,
+  "kind": "airport",
+  "portType": "none",
+  "portNotes": "Rome’s main airport; about 1 hour by road to Civitavecchia cruise port.",
+  "enjoy": [],
+  "toddler": "Plenty of US nonstops; family lanes at security.",
+  "mom": "",
+  "mobility": "",
+  "sources": []
+ }
+]

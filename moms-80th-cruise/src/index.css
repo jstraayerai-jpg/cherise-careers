@@ -1,0 +1,162 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/opsz.css";
+@import "@fontsource-variable/source-sans-3/index.css";
+@import "leaflet/dist/leaflet.css";
+
+/* ------------------------------------------------------------------
+   Design tokens — Mediterranean summer, understated luxury.
+   Contrast: ink/muted on cream both exceed WCAG AA (muted ≈ 7:1).
+   ------------------------------------------------------------------ */
+@theme {
+  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --color-cream: #fbf7f0;
+  --color-shell: #f5efe4;
+  --color-sand: #ece2d0;
+  --color-line: #ddd2bf;
+  --color-ink: #1c2430;
+  --color-muted: #4a5260;
+  --color-navy: #1b2f4b;
+  --color-navy-deep: #12213a;
+  --color-blue: #24507a;
+  --color-sky: #dbe7f1;
+  --color-sea: #3f7f72;
+  --color-sea-soft: #dcebe6;
+  --color-terracotta: #a9532f;
+  --color-terracotta-soft: #f4e1d6;
+  --color-gold: #9a7634;
+  --color-gold-bright: #e9c77b;
+  --color-gold-soft: #f3e8cf;
+  --color-good: #2f6b4f;
+  --color-warn: #8a5a00;
+  --color-bad: #9b2c2c;
+
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(28 36 48 / 0.06), 0 8px 24px -12px rgb(28 36 48 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(28 36 48 / 0.08), 0 18px 40px -18px rgb(28 36 48 / 0.35);
+}
+
+@layer base {
+  html {
+    /* Generous base size for older eyes; scales with the user's browser setting. */
+    font-size: 112.5%; /* 18px */
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  html[data-textsize="large"] { font-size: 125%; }
+  html[data-textsize="xl"] { font-size: 137.5%; }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    color: var(--color-navy);
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  a { color: var(--color-blue); text-underline-offset: 3px; }
+  a:hover { color: var(--color-navy); }
+  :focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  button, [role="button"], select, input { font: inherit; }
+  img { max-width: 100%; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  .container-page { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1rem; }
+  @media (min-width: 640px) { .container-page { padding-inline: 1.5rem; } }
+  @media (min-width: 1024px) { .container-page { padding-inline: 2rem; } }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-terracotta);
+  }
+  .card {
+    background: #fff;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 3rem; padding: 0.7rem 1.35rem; border-radius: 999px;
+    font-weight: 650; font-size: 1rem; line-height: 1.2;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    text-decoration: none; cursor: pointer;
+  }
+  .btn-primary { background: var(--color-navy); color: #fff; }
+  .btn-primary:hover { background: var(--color-navy-deep); color: #fff; }
+  .btn-gold { background: var(--color-gold-bright); color: var(--color-navy-deep); }
+  .btn-gold:hover { background: #f0d390; color: var(--color-navy-deep); }
+  .btn-outline { background: transparent; color: var(--color-navy); border: 2px solid var(--color-navy); }
+  .btn-outline:hover { background: var(--color-navy); color: #fff; }
+  .btn-ghost-light { background: rgb(255 255 255 / .12); color: #fff; border: 2px solid rgb(255 255 255 / .7); }
+  .btn-ghost-light:hover { background: #fff; color: var(--color-navy); }
+  .btn-quiet { background: var(--color-shell); color: var(--color-navy); border: 1px solid var(--color-line); }
+  .btn-quiet:hover { background: var(--color-sand); }
+  .btn-sm { min-height: 2.6rem; padding: 0.45rem 1rem; font-size: 0.92rem; }
+
+  .chip {
+    display: inline-flex; align-items: center; gap: .35rem;
+    border-radius: 999px; padding: .2rem .7rem; font-size: .82rem; font-weight: 650; line-height: 1.4;
+    border: 1px solid transparent;
+  }
+  .status-confirmed { background: var(--color-sea-soft); color: #1f5446; border-color: #b9d8cf; }
+  .status-secondary { background: var(--color-sky); color: #1d3f63; border-color: #bdd1e3; }
+  .status-estimated { background: var(--color-gold-soft); color: #6b4f12; border-color: #e3cf9f; }
+  .status-unknown { background: #eeeae4; color: #4a4a4a; border-color: #d8d2c8; }
+  .status-quote { background: var(--color-terracotta-soft); color: #7a3517; border-color: #e8c3ae; }
+
+  .prose-calm p + p { margin-top: .85rem; }
+  .prose-calm ul { list-style: disc; padding-left: 1.25rem; }
+  .prose-calm li + li { margin-top: .35rem; }
+
+  .tabular { font-variant-numeric: tabular-nums; }
+
+  .hairline { border-color: var(--color-line); }
+}
+
+/* Leaflet tweaks to match the palette */
+.leaflet-container { font-family: var(--font-sans); background: #cfe1ea; border-radius: var(--radius-card); }
+.leaflet-container a { color: var(--color-blue); }
+.leaflet-popup-content-wrapper { border-radius: 14px; }
+.leaflet-tooltip.port-label {
+  background: rgb(255 255 255 / .92); border: 1px solid var(--color-line); color: var(--color-navy);
+  font-weight: 650; font-size: 13px; padding: 2px 8px; border-radius: 999px; box-shadow: none;
+}
+.leaflet-tooltip.port-label::before { display: none; }
+.leaflet-control-attribution { font-size: 11px; }
+
+/* Print: the family summary page is designed to print cleanly. */
+@media print {
+  @page { margin: 14mm; }
+  html { font-size: 11pt; }
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .print-break { break-before: page; }
+  .card { box-shadow: none; }
+  a { color: inherit; text-decoration: none; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #555; word-break: break-all; }
+}

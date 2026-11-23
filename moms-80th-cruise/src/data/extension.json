@@ -1,0 +1,96 @@
+{
+  "overview": "Two unhurried days on the coast — a boat along the cliffs, a long lunch, a terrace dinner — matter more to Mom than any ship. Most cruise calls here are short tender stops that can be cancelled in swell, so a two-night hotel stay is the reliable way to guarantee them.",
+  "geography": [
+    { "id": "amalfi", "name": "Amalfi (town)", "what": "The heart of the Amalfi Coast: cathedral piazza, waterfront, ferry hub. Mostly flat near the water.", "reach": "Ships anchor offshore and use tender boats. 35–50 min by ferry from Salerno; 1½–2 h by van from Naples airport." },
+    { "id": "positano", "name": "Positano", "what": "The postcard: pastel houses stacked up a cliff. Beautiful from the water, but almost entirely stairs.", "reach": "Small ships anchor and tender. 25–40 min by ferry from Amalfi; best seen from a boat." },
+    { "id": "ravello", "name": "Ravello", "what": "Hilltop town above Amalfi with the Villa Rufolo and Villa Cimbrone gardens and the coast’s great views.", "reach": "No port. 15–25 min by taxi up from Amalfi." },
+    { "id": "maiori", "name": "Maiori & Minori", "what": "Quieter coast towns east of Amalfi with the flattest seafronts and a long sandy beach (Maiori).", "reach": "No cruise calls. 10–20 min by ferry or taxi from Amalfi; 20–30 min by ferry from Salerno." },
+    { "id": "salerno", "name": "Salerno", "what": "A real city at the eastern end of the coast — not on the Amalfi Coast itself, but its easiest gateway.", "reach": "Ships dock at a modern terminal and you walk off. Ferry to Amalfi 35–50 min (seasonal), private car 40–75 min." },
+    { "id": "sorrento", "name": "Sorrento", "what": "Clifftop resort town on the Sorrento Peninsula — next door to the Amalfi Coast, but not on it.", "reach": "Ships anchor and tender to Marina Piccola (lift up to town). Positano is 35–60 min by car or ferry." },
+    { "id": "naples", "name": "Naples", "what": "Big, lively city on the Bay of Naples with Pompeii and Vesuvius nearby. Not the Amalfi Coast.", "reach": "Ships dock in the city. Positano or Amalfi is 1¼–2 h by private van, or 1¼–2¼ h by ferry." },
+    { "id": "capri", "name": "Capri", "what": "Glamorous island off the tip of the peninsula; the Faraglioni rocks and Blue Grotto.", "reach": "A few ships tender here; otherwise 1–1½ h by ferry from Amalfi." }
+  ],
+  "bases": [
+    {
+      "id": "amalfi", "name": "Amalfi town — our recommendation", "placeId": "amalfi",
+      "summary": "Flat piazza, waterfront and ferry piers within five minutes’ walk. Boats go everywhere, so we barely need the road.",
+      "pros": ["Flat around the water and piazza", "Ferries to Positano, Salerno, Maiori", "Restaurants on the doorstep", "Taxi up to Ravello in 15–25 min"],
+      "cons": ["Busy midday with day-trippers", "Side lanes become stairs", "Cathedral is up 62 steps"],
+      "toddlerFit": "Best of the famous towns for a stroller near the water; choose a hotel with lift or road-level access.",
+      "momFit": "Granita in Piazza Duomo, a short ferry to see Positano without climbing, dinner a few steps away.",
+      "hotels": [
+        { "name": "Hotel Marina Riviera (4★ superior)", "url": "https://www.marinariviera.it/", "setup": "On the seafront road, lifts; three rooms or a family room + two doubles", "nightlyUSD": { "low": 450, "expected": 650, "high": 900 }, "status": "secondary", "note": "OTA snapshot ~$662/night for early June 2026" },
+        { "name": "Hotel Santa Caterina (5★ splurge)", "url": "https://www.hotelsantacaterina.it/", "setup": "Clifftop with lift to its sea pool; home of Michelin-starred Glicine", "nightlyUSD": { "low": 900, "expected": 1400, "high": 2000 }, "status": "estimated", "note": "June 2026 snapshot from €440 for a standard room; sea-view rooms far higher" },
+        { "name": "Hotel Aurora (4★)", "url": "https://www.aurora-hotel.it/", "setup": "By the marina, quieter end of the waterfront", "nightlyUSD": { "low": 300, "expected": 420, "high": 600 }, "status": "estimated", "note": "Website address not verified in this research" }
+      ]
+    },
+    {
+      "id": "maiori", "name": "Maiori — flattest & best value", "placeId": "maiori",
+      "summary": "A long, level seafront and sandy beach — the easiest town on the coast for Mom’s walking and Noah’s stroller, at lower prices.",
+      "pros": ["Flattest promenade on the coast", "Sandy beach for Noah", "Lower hotel prices", "10–15 min ferry to Amalfi"],
+      "cons": ["Less iconic than Amalfi", "Fewer top restaurants", "Ferry or taxi needed for sightseeing"],
+      "toddlerFit": "Excellent — flat, sandy, uncrowded.",
+      "momFit": "Easy evening passeggiata; Torre Normanna for a dramatic dinner by the sea.",
+      "hotels": [
+        { "name": "Hotel Botanico San Lazzaro (5★)", "url": "https://www.hbsl.com/", "setup": "Above town with gardens and lifts", "nightlyUSD": { "low": 300, "expected": 550, "high": 960 }, "status": "secondary", "note": "Undated OTA snapshot" },
+        { "name": "Reginna Palace Hotel (4★)", "url": "https://www.reginnapalacehotel.it/", "setup": "On the seafront", "nightlyUSD": { "low": 250, "expected": 350, "high": 480 }, "status": "estimated", "note": "Website address not verified in this research" }
+      ]
+    },
+    {
+      "id": "sorrento", "name": "Sorrento — easiest logistics", "placeId": "sorrento",
+      "summary": "Not on the Amalfi Coast, but flat, big and well connected to Naples. Good if the cruise starts or ends in Naples.",
+      "pros": ["Flat town centre", "Lots of hotels with lifts", "Closest to Naples (1 h)"],
+      "cons": ["Not the Amalfi Coast — Positano 35–60 min away", "Feels more like a resort town"],
+      "toddlerFit": "Good — flat centre, lifts down to the marinas.",
+      "momFit": "Sunset over the Bay of Naples; a boat day reaches Positano and Amalfi.",
+      "hotels": [
+        { "name": "Grand Hotel Excelsior Vittoria (5★)", "url": "https://www.exvitt.it/", "setup": "Historic clifftop hotel, lift to the harbour", "nightlyUSD": { "low": 700, "expected": 1000, "high": 1600 }, "status": "estimated", "note": "Website address not verified in this research" },
+        { "name": "Hilton Sorrento Palace (4★)", "url": "https://www.hilton.com/en/hotels/nsphihi-hilton-sorrento-palace/", "setup": "Large resort with pools and family rooms", "nightlyUSD": { "low": 250, "expected": 340, "high": 480 }, "status": "estimated", "note": "" }
+      ]
+    }
+  ],
+  "transfers": [
+    { "from": "Naples airport", "to": "Amalfi or Positano", "mode": "Private 8-seat van", "minutes": "75–120 min", "cost": "≈ $220–320 per van", "note": "Operators quote fixed fares (€168–192 to Positano). Ask for a Sprinter if we have lots of luggage. Request a toddler seat in writing.", "status": "secondary" },
+    { "from": "Salerno cruise port", "to": "Amalfi", "mode": "Ferry (Travelmar, seasonal)", "minutes": "35–50 min", "cost": "≈ $12–15 per person", "note": "The 2027 timetable isn’t published yet; boats can be cancelled in rough seas.", "status": "secondary" },
+    { "from": "Salerno cruise port", "to": "Amalfi", "mode": "Private van", "minutes": "40–75 min", "cost": "≈ $150–240 per van", "note": "Licensed drivers are exempt from the summer number-plate restrictions on the coast road.", "status": "estimated" },
+    { "from": "Amalfi", "to": "Positano", "mode": "Ferry", "minutes": "25–40 min", "cost": "≈ $12–18 per person", "note": "Prettiest way to arrive; folded stroller on board.", "status": "secondary" },
+    { "from": "Amalfi", "to": "Ravello", "mode": "Taxi", "minutes": "15–25 min", "cost": "≈ $40–60 per car", "note": "Bus is cheaper but crowded.", "status": "estimated" },
+    { "from": "Amalfi or Maiori", "to": "Naples cruise port", "mode": "Private van", "minutes": "75–110 min", "cost": "≈ $220–320 per van", "note": "Allow extra time on summer weekends.", "status": "estimated" },
+    { "from": "Amalfi Coast", "to": "Civitavecchia (Rome) port", "mode": "Private van", "minutes": "4–5 hours", "cost": "≈ $800–1,150 per van", "note": "Long day with a toddler; train via Rome + taxi is an alternative.", "status": "estimated" },
+    { "from": "Civitavecchia port", "to": "Rome Fiumicino airport", "mode": "Private van", "minutes": "45–70 min", "cost": "≈ $160–250 per van", "note": "", "status": "estimated" },
+    { "from": "Rome Termini", "to": "Salerno", "mode": "High-speed train", "minutes": "90–120 min", "cost": "≈ $35–80 per adult", "note": "Under-4s usually travel free without a seat.", "status": "estimated" },
+    { "from": "Ravenna cruise port", "to": "Venice", "mode": "Private van", "minutes": "2–2¾ hours", "cost": "≈ $350–500 per van", "note": "“Venice” cruises often really leave from Ravenna, Trieste or Monfalcone.", "status": "estimated" }
+  ],
+  "airports": [
+    { "code": "NAP", "name": "Naples (Capodichino)", "note": "Closest major airport to the coast. Delta lists Atlanta–Naples from 27 May 2027 and JFK–Naples in summer schedules; other US nonstops not yet confirmed for 2027." },
+    { "code": "FCO", "name": "Rome Fiumicino", "note": "Most US nonstops. About 1 hour to Civitavecchia cruise port; 3½–4½ hours to the Amalfi Coast." },
+    { "code": "QSR", "name": "Salerno Costa d’Amalfi", "note": "Small airport near Salerno with European flights only — useful via a European connection." }
+  ],
+  "celebration": [
+    { "title": "Morning on a private boat", "detail": "A traditional wooden gozzo from Amalfi past Positano and the grottoes, back by early afternoon for Noah’s nap. Ask for a sun canopy and a toddler life jacket (10–13 kg).", "cost": "≈ $500–800 half day · $830–1,250 full day, per boat" },
+    { "title": "Long lunch by the water", "detail": "Lo Scoglio at Nerano (the boat ties up at the restaurant) or Da Adolfo’s barefoot beach club near Positano, reached by its own shuttle boat.", "cost": "≈ €50–130 per person" },
+    { "title": "Quiet afternoon", "detail": "Nap for Noah, pool or piazza for the adults. Order a birthday cake from Pasticceria Pansa in Amalfi or Sal De Riso in Minori.", "cost": "" },
+    { "title": "Terrace dinner at 7 pm", "detail": "An early sunset seating suits Mom and Noah better than a 9 pm Italian dinner. Book the table for six with a high chair.", "cost": "≈ $700–2,000 for six" }
+  ],
+  "restaurants": [
+    { "name": "Glicine (Hotel Santa Caterina)", "town": "Amalfi", "why": "One Michelin star on a sea-view terrace with lifts and car drop-off — the most elegant milestone dinner.", "price": "€€€€ · tasting menus ≈ €150–250 pp", "url": "https://www.hotelsantacaterina.it/", "note": "Book the earliest seating and request a high chair." },
+    { "name": "Lo Scoglio da Tommaso", "town": "Marina del Cantone (Nerano)", "why": "Legendary family-run seaside restaurant — the perfect lunch stop on a boat day.", "price": "€€€ · ≈ €80–130 pp", "url": "https://www.hotelloscoglio.com/", "note": "Relaxed, multigenerational crowd." },
+    { "name": "Da Adolfo", "town": "Laurito beach, Positano", "why": "Joyful barefoot beach lunch reached by its own little boat — no stairs once aboard.", "price": "€€ · ≈ €50–80 pp", "url": "https://www.daadolfo.com/", "note": "Lunch only; reportedly no high chairs — bring a booster." }
+  ],
+  "climate": [
+    { "place": "Amalfi Coast", "month": "late May", "highF": 73, "highC": 23, "seaC": 19 },
+    { "place": "Amalfi Coast", "month": "mid-June", "highF": 81, "highC": 27, "seaC": 23 },
+    { "place": "Dubrovnik", "month": "late May", "highF": 75, "highC": 24, "seaC": 19 },
+    { "place": "Rome", "month": "late May", "highF": 77, "highC": 25 }
+  ],
+  "toddlerTips": [
+    "Tender boats: strollers must usually be folded and Noah carried — bring a soft carrier.",
+    "Sightsee 8:30–12, nap 1–3:30, passeggiata and early dinner 5–7. Take the first tender to shore.",
+    "Request a toddler car seat in writing for every private transfer — it isn’t automatic.",
+    "With six people, a stroller and luggage, book a Sprinter-size van or a second car for bags.",
+    "Hotels and ships lend cribs on request — no need to carry our own.",
+    "Pharmacies (green cross) stock diapers, formula and children’s medicine; one stays open at night.",
+    "Noah needs his own passport. Check whether the EU’s ETIAS travel authorisation is in force by 2027."
+  ],
+  "sources": []
+}

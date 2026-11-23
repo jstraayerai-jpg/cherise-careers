@@ -1,0 +1,731 @@
+{
+  "cluster": "value",
+  "retrieved": "2026-11-23",
+  "methodNote": "IMPORTANT: In this session WebFetch could not reach royalcaribbean.com, icruise.com or gangwaze.com (DNS/allowlist block), so no page was opened directly. All 'secondary-source' data below comes from WebSearch result snippets/summaries of the cited URLs (accessed 2026-11-23), which can be imperfect. The shared WebSearch budget (200 calls/turn) was exhausted before line-policy research (NCL, Disney, RCI Adventure Ocean) could be done; any policy text marked 'unknown' with 'UNVERIFIED background' is the researcher's prior knowledge, NOT checked this session, and must be verified on the official URL named before use.",
+  "lines": [
+    {
+      "line": "Norwegian Cruise Line",
+      "ships": [
+        {
+          "name": "Norwegian Sun",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Mid-size, older Sun-class ship. UNVERIFIED background: ~78,300 GT, ~1,900 lower-berth guests, built 2001; NO The Haven complex and NO solo Studio cabins on this ship (verify on ncl.com ship page). Summer 2027: alternating 7-night Ravenna (marketed as 'Venice') <-> Civitavecchia (Rome) sailings, every Sunday (secondary-source: cruisesheet.com route pages, cruisetimetables.com, icruise.com)."
+        },
+        {
+          "name": "Norwegian Epic",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Large ship. UNVERIFIED background: ~155,900 GT, ~4,100 guests, built 2010; HAS The Haven suite complex and solo Studio cabins (verify). NCL 2027 deployment: Epic sails 'classic Western Mediterranean' (official NCL newsroom, via search snippet). Aggregators show 7-night Barcelona <-> Civitavecchia sailings in May/June 2027, Rome->Barcelona direction calling Salerno."
+        },
+        {
+          "name": "Norwegian Viva",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Prima-class, HAS The Haven (UNVERIFIED background). 2027: Mediterranean/Greek Isles from four homeports incl. Istanbul and Ravenna (official NCL newsroom via search). Only sailing found in window is 10 nights (June 13, Ravenna->Istanbul) -> exceeds 7-night limit."
+        },
+        {
+          "name": "Norwegian Prima",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "HAS The Haven (UNVERIFIED background). 2027: mostly Southampton/Reykjavik Iceland-Norway open-jaw voyages plus late-season Baltic; maiden calls to Dubrovnik/Split/Kotor mentioned but no in-window Med sailing found (secondary-source: cruiseindustrynews.com, cruisemapper.com news)."
+        },
+        {
+          "name": "Norwegian Gem",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "7-night Ravenna <-> Athens (Piraeus) Greek Isles & Croatia sailings May 2027 (secondary-source: jetsetterguide.com, cruiseweb.com). No Amalfi-area call found -> rejected for Amalfi priority."
+        }
+      ],
+      "minimumAge": {
+        "value": "UNVERIFIED background: 6 months on most sailings; 12 months for transoceanic/some longer itineraries (NCL policy). Noah (~17.5 months in late May 2027) would meet either threshold.",
+        "status": "unknown",
+        "sources": []
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {
+            "name": "Guppies",
+            "ages": "UNVERIFIED background: 6 months - 3 years",
+            "dropOff": false,
+            "cost": "UNVERIFIED background: free",
+            "hours": "UNVERIFIED background: scheduled open-play sessions only",
+            "availability": "UNVERIFIED background: fleetwide but parent/guardian MUST stay with child (not drop-off care).",
+            "status": "unknown",
+            "sources": []
+          },
+          {
+            "name": "Splash Academy",
+            "ages": "UNVERIFIED background: 3 - 12 years (Turtles 3-5)",
+            "dropOff": true,
+            "cost": "UNVERIFIED background: free daytime; fee for late-night group activities",
+            "hours": "unknown",
+            "availability": "UNVERIFIED background: children must be toilet-trained (no diapers/pull-ups) -> Noah (17.5 months) NOT eligible.",
+            "status": "unknown",
+            "sources": []
+          }
+        ],
+        "babysitting": "UNVERIFIED background: NCL offers no in-cabin babysitting and no drop-off nursery for under-3s. Verify at ncl.com family/kids pages.",
+        "nursery": "None (UNVERIFIED background) - the key childcare gap vs Royal Caribbean (Oasis/Quantum/Icon class) and Disney.",
+        "notes": "Search budget exhausted before NCL kids pages could be checked; treat all NCL childcare facts as needing verification at https://www.ncl.com (Splash Academy / Guppies pages)."
+      },
+      "infantChildFare": {
+        "policy": "Unknown. Third/fourth-guest and infant fares are not shown in any aggregator snippet; NCL typically prices 3rd/4th guests separately (often lower than 1st/2nd) and infants are generally NOT taxes-only (UNVERIFIED). Requires a live quote with Noah's DOB.",
+        "status": "quote-required",
+        "sources": []
+      },
+      "cribs": {
+        "policy": "UNVERIFIED background: Pack 'n Play cribs available on request, free, limited quantity - request at booking. Space in standard Sun cabins is tight; a balcony or mini-suite/suite is advisable for a crib.",
+        "status": "unknown",
+        "sources": []
+      },
+      "poolAndSwimDiapers": {
+        "policy": "UNVERIFIED background: swim diapers/diapers not permitted in pools or hot tubs (public-health rule). Some newer NCL ships have kids' aqua/splash areas; Norwegian Sun has no dedicated baby splash zone known. Verify.",
+        "status": "unknown",
+        "sources": []
+      },
+      "soloPolicy": {
+        "policy": "UNVERIFIED background: Studio cabins (solo, interior, with Studio Lounge) exist on Epic, Breakaway, Getaway, Escape, Joy, Bliss, Encore, Prima, Viva, Aqua - NOT on Norwegian Sun. On Sun, Mom would book a regular cabin and pay a single supplement (often up to ~200% of the per-person double fare). No Studio fares were found for any in-window sailing.",
+        "status": "unknown",
+        "sources": []
+      },
+      "inclusions": {
+        "included": [
+          "UNVERIFIED background: 'More at Sea' package bundled on many fares (open-bar beverage package, specialty dining credits, limited Wi-Fi, shore-excursion credit, guest-ticket perks) - terms and whether the service charge on the bar package is included vary by promotion; check at booking."
+        ],
+        "extra": [
+          "Daily service charge (gratuities)",
+          "Specialty restaurants beyond package credits",
+          "Shore excursions beyond credit",
+          "Guppies free; no nursery available"
+        ],
+        "gratuities": "UNVERIFIED background: ~USD 20 per person per day standard staterooms, ~USD 25 for suites/The Haven (2025 levels; may be higher for 2027). Children/infants are usually charged too - verify.",
+        "status": "unknown",
+        "sources": []
+      },
+      "atmosphere": "UNVERIFIED background: 'Freestyle' casual cruising, no fixed dining times; Norwegian Sun is an older, smaller and quieter ship with fewer attractions (closer to the family's 'relaxed' preference than Epic, but dated). Epic is a big, busy resort-style ship; The Haven gives a private keycard enclave (lounge, restaurant, sundeck) that matches the family's food/lounge/service priorities.",
+      "dressCode": "UNVERIFIED background: resort casual every night; no mandatory formal nights.",
+      "dining": "UNVERIFIED background: main dining rooms included, multiple paid specialty restaurants; Haven guests get a private Haven restaurant (on Haven ships only).",
+      "diningTogether": "UNVERIFIED background: yes - Freestyle dining lets a party of 6 dine together; reserve tables (esp. specialty) in advance.",
+      "reputation": [
+        {
+          "claim": "NCL spring/summer 2027: 500+ voyages on 20 ships; 8 ships in Europe; Viva Med/Greek Isles from 4 homeports incl. Istanbul & Ravenna; Epic & Dawn Western Med/Iberia; Prima Northern Europe.",
+          "source": "https://www.ncl.com/newsroom/norwegian-cruise-line-unveils-over-500-voyages-worldwide-during-peak-2027-travel-season/ (official, via search snippet); https://cruiseindustrynews.com/cruise-news/2025/07/norwegian-cruise-line-spring-and-summer-2027-deployment-out/"
+        }
+      ]
+    },
+    {
+      "line": "Royal Caribbean International",
+      "ships": [
+        {
+          "name": "Explorer of the Seas",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Voyager class. UNVERIFIED background: ~137,300 GT, ~3,290 guests (double occ.), built 2000, amplified 2015. One secondary guide states Royal Babies & Tots Nursery is on every RCI ship EXCEPT Jewel, Adventure and Explorer of the Seas (secondary-source, attribution in search summary unclear) -> assume NO nursery on Explorer until RCI confirms. 2027: Barcelona/Ravenna/Civitavecchia 7-night sailings."
+        },
+        {
+          "name": "Odyssey of the Seas",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Quantum Ultra class. UNVERIFIED background: ~169,400 GT, ~4,200 guests (double), built 2021. Listed by Cruise Mummy among ships with the nursery (secondary). 2027: 7-night Greek Isles round-trip from Rome (Civitavecchia) incl. Naples, Santorini, Mykonos, Kusadasi - no Croatia, Naples only (not Amalfi)."
+        },
+        {
+          "name": "Legend of the Seas",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": null,
+          "notes": "Icon class (new 2026; UNVERIFIED ~250,000 GT, ~5,600 guests double). Listed by Cruise Mummy as having the nursery (secondary). 2027: 7-night Western Med round-trips from Barcelona and Rome incl. Naples (not Amalfi) - no Croatia. Very large, attraction-heavy ship (water park etc.) - poor fit for the family's 'not slides/shows' preference."
+        }
+      ],
+      "minimumAge": {
+        "value": "6 months for most sailings; 12 months for transatlantic (and some other) sailings.",
+        "status": "secondary-source",
+        "sources": [
+          "https://www.cruisebite.com/blog/what-is-royal-babies-tots-nursery",
+          "https://www.cruisecritic.com/articles/royal-babies-and-tots-on-royal-caribbean-cruises"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {
+            "name": "Royal Babies & Tots Nursery",
+            "ages": "6 - 36 months",
+            "dropOff": true,
+            "cost": "USD 9 per child per hour until 6pm; USD 12 per child per hour after 6pm (raised from USD 6/8). Official cruises-for-kids page snippet: 'USD 9-12 hourly fee', select ships only.",
+            "hours": "Reported ~9am - midnight with reservation; some sailings evening-only on port days; reservation limit reported as 6 hours at a time, pre-booked on embarkation day onboard (not before).",
+            "availability": "SELECT SHIPS ONLY. Reported on Oasis/Quantum/Icon class incl. Odyssey and Legend of the Seas (secondary); reported NOT on Explorer of the Seas (secondary, needs RCI confirmation).",
+            "status": "secondary-source",
+            "sources": [
+              "https://www.royalcaribbean.com/usa/en/experience/cruises-for-kids-and-teens",
+              "https://www.royalcaribbeanblog.com/category/category/adventure-ocean",
+              "https://www.cruisedirect.com/faq/travelling-with-children/babysitting-services/royal-caribbean",
+              "https://www.cruisecritic.com/articles/royal-babies-and-tots-on-royal-caribbean-cruises",
+              "https://www.cruisemummy.co.uk/the-best-royal-caribbean-ships-for-kids/"
+            ]
+          },
+          {
+            "name": "Royal Tots / Royal Babies play groups (parent-accompanied)",
+            "ages": "UNVERIFIED background: 6-36 months",
+            "dropOff": false,
+            "cost": "UNVERIFIED background: free",
+            "hours": "scheduled sessions",
+            "availability": "UNVERIFIED background: on ships without nursery, parent-accompanied play sessions may still be offered.",
+            "status": "unknown",
+            "sources": []
+          },
+          {
+            "name": "Adventure Ocean (Aquanauts 3-5)",
+            "ages": "UNVERIFIED background: 3-5 (Aquanauts), 6-8, 9-11",
+            "dropOff": true,
+            "cost": "UNVERIFIED background: free daytime; late-night fee",
+            "hours": "unknown",
+            "availability": "UNVERIFIED background: Aquanauts must be toilet-trained -> Noah NOT eligible at 17.5 months.",
+            "status": "unknown",
+            "sources": []
+          }
+        ],
+        "babysitting": "Royal Caribbean Blog reports a family using RCI 'babysitting' (nursery) multiple times; in-cabin babysitting not confirmed this session. Verify current offer.",
+        "nursery": "Royal Babies & Tots Nursery, 6-36 months, USD 9/hr day, USD 12/hr evening (secondary). NOT confirmed on Explorer of the Seas (likely absent).",
+        "notes": "Rates conflict across sources (older USD 6/8 vs newer USD 9/12). Confirm in RCI app/Cruise Planner for the specific ship and sailing."
+      },
+      "infantChildFare": {
+        "policy": "Unknown - 3rd/4th guest and infant pricing not displayed in any snippet. UNVERIFIED background: RCI charges infants a (reduced) cruise fare plus taxes/fees, not taxes-only; 3rd/4th guest fares typically lower than 1st/2nd. Requires live quote with child DOB.",
+        "status": "quote-required",
+        "sources": []
+      },
+      "cribs": {
+        "policy": "UNVERIFIED background: Pack 'n Play cribs available on request (free, limited), request at booking via special services.",
+        "status": "unknown",
+        "sources": []
+      },
+      "poolAndSwimDiapers": {
+        "policy": "UNVERIFIED background: swim diapers not allowed in regular pools/whirlpools; designated baby splash areas ('Splashaway Bay' baby zones on some ships, 'Baby Bay' on Icon class) allow children in swim diapers. Explorer of the Seas baby-splash availability unknown.",
+        "status": "unknown",
+        "sources": []
+      },
+      "soloPolicy": {
+        "policy": "Unknown. UNVERIFIED background: Studio (solo) cabins exist on Quantum-class and some refurbished ships, none known on Explorer; otherwise single supplement (commonly up to ~200%). No solo fares found.",
+        "status": "unknown",
+        "sources": []
+      },
+      "inclusions": {
+        "included": [
+          "UNVERIFIED background: main dining, buffet, some casual venues, entertainment"
+        ],
+        "extra": [
+          "Gratuities",
+          "Drinks packages (Deluxe Beverage), Wi-Fi (VOOM), specialty dining (bundles)",
+          "Nursery hourly fee",
+          "Shore excursions"
+        ],
+        "gratuities": "UNVERIFIED background: ~USD 18.50 pp/day standard, ~USD 21 pp/day suites (2024-25 levels; verify for 2027).",
+        "status": "unknown",
+        "sources": []
+      },
+      "atmosphere": "UNVERIFIED background: mainstream, activity-focused family line. Explorer is an older mid-large ship (ice rink, FlowRider); Odyssey and especially Legend are big, attraction-heavy ships. Less aligned with the family's food/lounge/relaxed preference, but strongest mainstream toddler childcare on nursery ships.",
+      "dressCode": "UNVERIFIED background: smart casual most nights; typically 2 optional 'dress your best' nights on 7-night sailings.",
+      "dining": "UNVERIFIED background: main dining room (My Time or set time) + paid specialty (Chops, Giovanni's, etc.).",
+      "diningTogether": "UNVERIFIED background: yes - request a table for 6 (set seating) or reserve via My Time Dining.",
+      "reputation": [
+        {
+          "claim": "RCI summer 2027 Europe: 6 ships per Oct-2025 announcement, later described as 7 ships in Southern Europe; Legend of the Seas (Icon class) Western Med from Barcelona & Rome; Odyssey, Explorer, Rhapsody, Brilliance on Eastern Med; Royal Beach Club Santorini.",
+          "source": "https://cruiseindustrynews.com/cruise-news/2025/10/royal-caribbean-announces-six-ships-for-europe-in-2027/ ; https://cruiseindustrynews.com/cruise-news/2026/08/royal-caribbean-highlights-2027-european-season/"
+        }
+      ]
+    },
+    {
+      "line": "Disney Cruise Line",
+      "ships": [],
+      "minimumAge": {
+        "value": "UNVERIFIED background: 6 months on most sailings; 12 months on transatlantic/some itineraries.",
+        "status": "unknown",
+        "sources": []
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {
+            "name": "It's a Small World Nursery",
+            "ages": "UNVERIFIED background: 6 months - 3 years",
+            "dropOff": true,
+            "cost": "UNVERIFIED background: roughly USD 9-10 per hour for first child, slightly less for each additional child (recent levels) - verify.",
+            "hours": "UNVERIFIED background: daytime and evening sessions, reservable pre-cruise via online check-in/Planning Center, limited hours",
+            "availability": "Fleetwide (UNVERIFIED) - but NO Disney Mediterranean sailing in May 16 - June 14, 2027 could be verified this session.",
+            "status": "unknown",
+            "sources": []
+          }
+        ],
+        "babysitting": "UNVERIFIED background: no in-cabin babysitting; nursery is the drop-off option for under-3s.",
+        "nursery": "It's a Small World Nursery (gold-standard toddler drop-off) - details unverified this session.",
+        "notes": "Disney 2027 Europe/Mediterranean deployment NOT researched: search budget exhausted and disneycruise.disney.go.com not fetched. Must verify whether any Disney ship sails the Med in late May/June 2027 before any comparison."
+      },
+      "infantChildFare": {
+        "policy": "Unknown (UNVERIFIED background: Disney charges a reduced infant/child fare, not taxes-only).",
+        "status": "unknown",
+        "sources": []
+      },
+      "cribs": {
+        "policy": "UNVERIFIED background: Pack 'n Play cribs and Diaper Genie on request.",
+        "status": "unknown",
+        "sources": []
+      },
+      "poolAndSwimDiapers": {
+        "policy": "UNVERIFIED background: swim diapers allowed only in designated baby splash zones (e.g., Nemo's Reef / Mickey's splash areas), not regular pools.",
+        "status": "unknown",
+        "sources": []
+      },
+      "soloPolicy": {
+        "policy": "Unknown (no solo cabins known; single supplement).",
+        "status": "unknown",
+        "sources": []
+      },
+      "inclusions": {
+        "included": [],
+        "extra": [],
+        "gratuities": "unknown",
+        "status": "unknown",
+        "sources": []
+      },
+      "atmosphere": "UNVERIFIED background: family/children-centric with rotational dining and character entertainment; adult-only areas exist; typically highest per-person pricing of the three lines.",
+      "dressCode": "unknown",
+      "dining": "UNVERIFIED background: rotational dining (same servers rotate with party across themed restaurants); adult-only specialty dining (Palo, Remy on some ships).",
+      "diningTogether": "UNVERIFIED background: yes - assigned table for the party in rotational dining; link reservations.",
+      "reputation": []
+    }
+  ],
+  "sailings": [
+    {
+      "id": "ncl-sun-2027-05-23",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Sun",
+      "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV (NCL itinerary code from ncl.com URL; mapping to this date inferred from matching port list)",
+      "title": "7-Day Mediterranean: Italy, Greece & Croatia (Venice/Ravenna to Rome)",
+      "departDate": "2027-05-23",
+      "returnDate": "2027-05-30",
+      "nights": 7,
+      "embarkPort": "Porto Corsini, Ravenna, Italy (marketed by NCL as 'Venice (Ravenna)'; NOT Venice - UNVERIFIED estimate ~145-150 km / ~2-2.5 h by road from Venice; ~85-90 km / ~1-1.25 h from Bologna Airport BLQ)",
+      "disembarkPort": "Civitavecchia (Rome), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-23", "port": "Porto Corsini, Ravenna", "country": "Italy", "arrive": "", "depart": "16:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Depart 4:00pm per iCruise/cruisesheet PDF."},
+        {"day": 2, "date": "2027-05-24", "port": "Split", "country": "Croatia", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Times per iCruise/CruiseCheap via search."},
+        {"day": 3, "date": "2027-05-25", "port": "Dubrovnik", "country": "Croatia", "arrive": "07:00", "depart": "23:59", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Long late-evening call (Old Town at dusk)."},
+        {"day": 4, "date": "2027-05-26", "port": "Kotor", "country": "Montenegro", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "estimated", "notes": "Port confirmed by iCruise; times taken from the identical June 6 sailing (cruisetimetables) - not shown for May 23."},
+        {"day": 5, "date": "2027-05-27", "port": "Corfu", "country": "Greece", "arrive": "08:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "estimated", "notes": "Times from identical June 6 sailing."},
+        {"day": 6, "date": "2027-05-28", "port": "Messina, Sicily", "country": "Italy", "arrive": "08:30", "depart": "18:30", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Gateway to Taormina."},
+        {"day": 7, "date": "2027-05-29", "port": "Salerno", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Amalfi Coast gateway port; Amalfi town/Positano reached by ferry or road from Salerno (not a direct Amalfi/Positano call)."},
+        {"day": 8, "date": "2027-05-30", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "07:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "Salerno (full day 07:00-18:00). Salerno is an Amalfi Coast gateway city, not Amalfi town or Positano; ferry/road transfer needed.",
+      "croatiaMontenegro": ["Split, Croatia", "Dubrovnik, Croatia (until 23:59)", "Kotor, Montenegro"],
+      "pricing": [
+        {"category": "Inside", "occupancy": "double", "amount": 1239, "currency": "USD", "basis": "per person, double occupancy, lead-in 'from' fare", "includesTaxes": true, "status": "secondary-source", "source": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html", "accessed": "2026-11-23", "notes": "Same $1,239 on cruisesheet.com ($177/day), affordabletours.com 'Starting From'. CONFLICT: another iCruise table labels $1,239 as balcony. Taoticket: from $1,251 taxes incl."},
+        {"category": "Oceanview", "occupancy": "double", "amount": 1469, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html", "accessed": "2026-11-23", "notes": ""},
+        {"category": "Balcony", "occupancy": "double", "amount": 2259, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html", "accessed": "2026-11-23", "notes": ""},
+        {"category": "Suite (lowest suite category)", "occupancy": "double", "amount": 3019, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html", "accessed": "2026-11-23", "notes": "No Haven on Norwegian Sun."},
+        {"category": "Any (Mom alone)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "single occupancy", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "No Studio cabins on Sun (UNVERIFIED). Rough estimate if ~200% supplement: balcony ~USD 4,500, suite ~USD 6,000 (estimated)."},
+        {"category": "Any (Noah as 3rd guest)", "occupancy": "third-guest", "amount": null, "currency": "USD", "basis": "3rd guest in cabin", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Not displayed anywhere."},
+        {"category": "Infant", "occupancy": "infant", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": "iCruise states fares 'include taxes & fees'; breakdown not shown"},
+      "suitableCabinsForParty": "Family of 3 + crib: balcony with sofa bed or (better) a suite/mini-suite for crib floor space; confirm 3-berth occupancy and crib fit with NCL. Mom: any category solo (single supplement). Sister couple: balcony. No Haven, no Studios on this ship (UNVERIFIED).",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+      "otherUrls": [
+        "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html",
+        "https://cruisesheet.com/norwegian-sun-7-night-ravenna-to-rome-may-23-2027.pdf",
+        "https://cruisesheet.com/route/norwegian-sun-7-night-ravenna-to-rome",
+        "https://www.affordabletours.com/cruises/s/170657270523",
+        "https://www.taoticket.com/en_US/co/norwegian-cruise-line/na/norwegian-sun/may"
+      ],
+      "verdict": "strong",
+      "verdictReason": "Lead VERIFIED (secondary): in ideal window; Split + Dubrovnik (late) + Kotor + Messina + Salerno; ends in Rome (easy flights). Estimated party total with balconies (Mom solo ~4.5k, family 2x2,259 + toddler fare TBD, sister couple 2x2,259 + gratuities ~USD 840) ~USD 15-17k, far under budget. Weaknesses: old ship, no Haven, no drop-off care for a 17-month-old (Guppies is parent-supervised - unverified), Ravenna embark (~2-2.5 h from Venice).",
+      "conflictsNoted": "Some resellers show Zadar instead of/in addition to Split; iCruise labels $1,239 as both inside and balcony in different tables. Official NCL page not fetched."
+    },
+    {
+      "id": "ncl-sun-2027-06-06",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Sun",
+      "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV (itinerary code inferred from port list)",
+      "title": "7-Day Mediterranean: Italy, Greece & Croatia (Venice/Ravenna to Rome)",
+      "departDate": "2027-06-06",
+      "returnDate": "2027-06-13",
+      "nights": 7,
+      "embarkPort": "Porto Corsini, Ravenna, Italy (NCL 'Venice (Ravenna)'; not Venice)",
+      "disembarkPort": "Civitavecchia (Rome), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-06", "port": "Porto Corsini, Ravenna", "country": "Italy", "arrive": "", "depart": "16:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "cruisetimetables d1600"},
+        {"day": 2, "date": "2027-06-07", "port": "Split", "country": "Croatia", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 3, "date": "2027-06-08", "port": "Dubrovnik", "country": "Croatia", "arrive": "07:00", "depart": "23:59", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-09", "port": "Kotor", "country": "Montenegro", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-10", "port": "Corfu", "country": "Greece", "arrive": "08:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 6, "date": "2027-06-11", "port": "Messina, Sicily", "country": "Italy", "arrive": "08:30", "depart": "18:30", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 7, "date": "2027-06-12", "port": "Salerno", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Times per cruisesheet day-by-day page."},
+        {"day": 8, "date": "2027-06-13", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "07:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "Salerno (07:00-18:00) - gateway, not Amalfi town/Positano.",
+      "croatiaMontenegro": ["Split, Croatia", "Dubrovnik, Croatia (until 23:59)", "Kotor, Montenegro"],
+      "pricing": [
+        {"category": "Inside", "occupancy": "double", "amount": 1349, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://www.icruise.com/ships/norwegian-cruise-line-norwegian-sun-cruise-itineraries-june-2027.html", "accessed": "2026-11-23", "notes": "Taoticket discounted from $1,287 taxes incl."},
+        {"category": "Oceanview", "occupancy": "double", "amount": 1329, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://cruisesheet.com/route/norwegian-sun-7-night-ravenna-to-rome", "accessed": "2026-11-23", "notes": "Cruisesheet 'outside' fare; lower than iCruise inside - snapshot timing differs. includesTaxes assumed per cruisesheet convention (unverified)."},
+        {"category": "Balcony", "occupancy": "double", "amount": 1969, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-6-2027.html", "accessed": "2026-11-23", "notes": "CruiseCheap shows $2,019; Planet Cruise shows EUR 2,174 pp."},
+        {"category": "Suite (lowest)", "occupancy": "double", "amount": 2654, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-6-2027.html", "accessed": "2026-11-23", "notes": "CruiseCheap shows $2,799."},
+        {"category": "Any (Mom alone)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "No Studios on Sun (UNVERIFIED)."},
+        {"category": "Any (Noah)", "occupancy": "third-guest", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": "iCruise: 'Includes taxes & fees' (amount not shown)"},
+      "suitableCabinsForParty": "As May 23: suite/mini-suite preferred for crib; balconies otherwise. Confirm 3rd-berth + crib.",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+      "otherUrls": [
+        "https://www.cruisetimetables.com/cruisesonnorwegiansun-06jun2027.html",
+        "https://cruisesheet.com/norwegian-sun-7-night-ravenna-to-rome-june-06-2027",
+        "https://www.cruisecheap.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-6-2027.html",
+        "https://www.planetcruise.com/ie/norwegian-cruise-line-cruises/norwegian-sun/06-june-2027/417596",
+        "https://www.taoticket.com/en_US/co/norwegian-cruise-line/na/norwegian-sun/june"
+      ],
+      "verdict": "strong",
+      "verdictReason": "Lead VERIFIED (secondary): mid-window, same strong port set as May 23 (Split, Dubrovnik late, Kotor, Salerno), ends Rome. Balcony ~USD 1,969-2,019 pp. Same ship weaknesses (no Haven/nursery).",
+      "conflictsNoted": "Balcony price differs ~USD 50-650 across sites; June 20 sailing swaps Dubrovnik for Zadar - don't confuse."
+    },
+    {
+      "id": "ncl-sun-2027-05-30",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Sun",
+      "voyageCode": "SUN7CIVSALCTACFUKOTSPUKOPRAV (itinerary code from ncl.com URL; mapping inferred)",
+      "title": "7-Day Mediterranean: Italy, Greece & Croatia (Rome to Venice/Ravenna)",
+      "departDate": "2027-05-30",
+      "returnDate": "2027-06-06",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy",
+      "disembarkPort": "Porto Corsini, Ravenna, Italy (not Venice)",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-30", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "17:00", "tenderOrDock": "dock", "status": "estimated", "notes": "Departure time taken from June 13 sailing (17:00)."},
+        {"day": 2, "date": "2027-05-31", "port": "Salerno", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Amalfi gateway on day 2 (jet-lag risk)."},
+        {"day": 3, "date": "2027-06-01", "port": "Catania, Sicily", "country": "Italy", "arrive": "07:00", "depart": "16:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-02", "port": "Corfu", "country": "Greece", "arrive": "10:00", "depart": "19:30", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-03", "port": "Kotor", "country": "Montenegro", "arrive": "08:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "One listing shows 17:00 departure."},
+        {"day": 6, "date": "2027-06-04", "port": "Split", "country": "Croatia", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CONFLICT: cruisesheet route page and Taoticket show Zadar instead."},
+        {"day": 7, "date": "2027-06-05", "port": "Koper", "country": "Slovenia", "arrive": "08:00", "depart": "19:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-06-06", "port": "Porto Corsini, Ravenna", "country": "Italy", "arrive": "06:00", "depart": "", "tenderOrDock": "dock", "status": "estimated", "notes": "Arrival time from June 13 sailing pattern."}
+      ],
+      "amalfiCoast": "Salerno (07:00-18:00) on day 2.",
+      "croatiaMontenegro": ["Kotor, Montenegro", "Split, Croatia (or Zadar - conflicting)"],
+      "pricing": [
+        {"category": "Inside", "occupancy": "double", "amount": 1289, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://cruisesheet.com/route/norwegian-sun-7-night-rome-to-ravenna", "accessed": "2026-11-23", "notes": "Other sites USD 1,239-1,309. Tax inclusion assumed (unverified)."},
+        {"category": "Balcony/Suite/solo/3rd guest", "occupancy": "double", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Not found."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "As other Sun sailings.",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+      "otherUrls": [
+        "https://cruisesheet.com/norwegian-sun-7-night-rome-to-ravenna-may-30-2027",
+        "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-30-2027.html",
+        "https://www.taoticket.com/en_US/co/norwegian-cruise-line/na/norwegian-sun/may"
+      ],
+      "verdict": "possible",
+      "verdictReason": "In window; Salerno + Kotor + one Croatia port, but Croatia port conflicting (Split vs Zadar), no Dubrovnik, Salerno on day 2, ends in Ravenna (fly home from Venice/Bologna).",
+      "conflictsNoted": "Split vs Zadar on day 6."
+    },
+    {
+      "id": "ncl-sun-2027-06-13",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Sun",
+      "voyageCode": "SUN7CIVSALCTACFUKOTSPUKOPRAV (inferred)",
+      "title": "7-Day Mediterranean: Italy, Greece & Croatia (Rome to Venice/Ravenna)",
+      "departDate": "2027-06-13",
+      "returnDate": "2027-06-20",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy",
+      "disembarkPort": "Porto Corsini, Ravenna, Italy (not Venice)",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-13", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "17:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "cruisetimetables d1700"},
+        {"day": 2, "date": "2027-06-14", "port": "Salerno", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 3, "date": "2027-06-15", "port": "Catania, Sicily", "country": "Italy", "arrive": "07:00", "depart": "16:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-16", "port": "Corfu", "country": "Greece", "arrive": "10:00", "depart": "19:30", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-17", "port": "Kotor", "country": "Montenegro", "arrive": "08:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 6, "date": "2027-06-18", "port": "Split", "country": "Croatia", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 7, "date": "2027-06-19", "port": "Koper", "country": "Slovenia", "arrive": "08:00", "depart": "19:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-06-20", "port": "Porto Corsini, Ravenna", "country": "Italy", "arrive": "06:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "Salerno (07:00-18:00) on day 2.",
+      "croatiaMontenegro": ["Kotor, Montenegro", "Split, Croatia"],
+      "pricing": [
+        {"category": "Inside", "occupancy": "double", "amount": 1379, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-13-2027.html", "accessed": "2026-11-23", "notes": "Taoticket from $1,409 taxes incl."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "As other Sun sailings.",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+      "otherUrls": [
+        "https://www.cruisetimetables.com/cruisesonnorwegiansun-13jun2027.html",
+        "https://cruisesheet.com/norwegian-sun-7-night-rome-to-ravenna-june-13-2027"
+      ],
+      "verdict": "possible",
+      "verdictReason": "Departs June 13 (inside ideal window); Salerno + Kotor + Split; no Dubrovnik; ends Ravenna June 20.",
+      "conflictsNoted": "None beyond general aggregator variance."
+    },
+    {
+      "id": "ncl-sun-2027-05-16",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Sun",
+      "voyageCode": "SUN7CIVSALCTACFUKOTSPUKOPRAV (inferred)",
+      "title": "7-Day Mediterranean: Italy, Greece & Croatia (Rome to Ravenna)",
+      "departDate": "2027-05-16",
+      "returnDate": "2027-05-23",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy",
+      "disembarkPort": "Porto Corsini, Ravenna, Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-16", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Seascanner: Salerno, Catania, Corfu, Kotor, Split, Koper; day-level times not retrieved."}
+      ],
+      "amalfiCoast": "Salerno (day 2, per seascanner).",
+      "croatiaMontenegro": ["Kotor, Montenegro", "Split, Croatia"],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "As other Sun sailings.",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+      "otherUrls": [
+        "https://www.seascanner.com/cruise-k283342-mediterranean-norwegian-sun-civitavecchia-rome-ravenna",
+        "https://cruisesheet.com/norwegian-sun-7-night-rome-to-ravenna-may-16-2027"
+      ],
+      "verdict": "weak",
+      "verdictReason": "TIGHT/likely infeasible: a May 16 embarkation in Rome requires an overnight flight on May 15, conflicting with 'travel must start after May 15'.",
+      "conflictsNoted": ""
+    },
+    {
+      "id": "rci-explorer-2027-05-17",
+      "line": "Royal Caribbean International",
+      "ship": "Explorer of the Seas",
+      "voyageCode": "EX07BLQ (package id EX07BLQ-2437069969 per lead URL; other Ravenna sailings use EX07M860)",
+      "title": "7 Night Italy & Croatia Cruise (from Ravenna 'Venice')",
+      "departDate": "2027-05-17",
+      "returnDate": "2027-05-24",
+      "nights": 7,
+      "embarkPort": "Ravenna (Porto Corsini), Italy - RCI labels 'Ravenna (Venice)'; NOT Venice. UNVERIFIED estimate ~145-150 km / ~2-2.5 h by road from Venice; ~85-90 km / ~1-1.25 h from Bologna Airport (BLQ - note RCI's code uses BLQ).",
+      "disembarkPort": "Civitavecchia (Rome), Italy (arrive ~05:00)",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-17", "port": "Ravenna", "country": "Italy", "arrive": "", "depart": "17:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "cruisetimetables/gangwaze"},
+        {"day": 2, "date": "2027-05-18", "port": "Split", "country": "Croatia", "arrive": "08:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CONFLICT: RCI incentives deployment PDF lists Dubrovnik/Bar/Corfu/Messina/Salerno (no Split)."},
+        {"day": 3, "date": "2027-05-19", "port": "Bar", "country": "Montenegro", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Bar, not Kotor."},
+        {"day": 4, "date": "2027-05-20", "port": "Dubrovnik", "country": "Croatia", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-05-21", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "PDF version may have Corfu instead."},
+        {"day": 6, "date": "2027-05-22", "port": "Messina, Sicily", "country": "Italy", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 7, "date": "2027-05-23", "port": "Salerno ('Amalfi Coast (Salerno)')", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "RCI markets as 'Amalfi Coast (Salerno)'."},
+        {"day": 8, "date": "2027-05-24", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "05:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "Salerno (07:00-18:00) - gateway port, not Amalfi town/Positano.",
+      "croatiaMontenegro": ["Split, Croatia", "Bar, Montenegro", "Dubrovnik, Croatia"],
+      "pricing": [
+        {"category": "Interior", "occupancy": "double", "amount": 881, "currency": "USD", "basis": "per person, double occupancy, 'from'", "includesTaxes": true, "status": "secondary-source", "source": "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-italy-and-croatia-cruise-from-ravenna-italy", "accessed": "2026-11-23", "notes": "Gangwaze 'most recent' $880; others: $971, $1,084, $1,195 (cruisetimetables), $1,370 rising (cruisesheet). UK: from GBP 698 (taoticket.co.uk) / GBP 809 cruise-only (UK agent)."},
+        {"category": "Oceanview", "occupancy": "double", "amount": 1095, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "aggregator (search summary; likely cruiseweb/cruisecheap - attribution unclear)", "accessed": "2026-11-23", "notes": "Others: $1,361, $1,462."},
+        {"category": "Balcony", "occupancy": "double", "amount": 1328, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "aggregator (search summary; attribution unclear) - see https://www.cruisecheap.com/itineraries/7-night-italy-and-croatia-cruise_explorer-of-the-seas_5-17-2027.html", "accessed": "2026-11-23", "notes": "Others: $1,734, $1,782."},
+        {"category": "Suite (Junior Suite lead-in)", "occupancy": "double", "amount": 2503, "currency": "USD", "basis": "per person, double occupancy, lead-in", "includesTaxes": true, "status": "secondary-source", "source": "aggregator (search summary; attribution unclear)", "accessed": "2026-11-23", "notes": "Others: $2,547 ('Deluxe'), $2,559."},
+        {"category": "Any (Mom alone)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "No studio cabins known on Explorer."},
+        {"category": "Any (Noah)", "occupancy": "third-guest", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": "Official page not reachable"},
+      "suitableCabinsForParty": "Family: balcony with sofa bed or Junior Suite for crib space (confirm 3-guest occupancy & crib). Mom: any cabin solo. Sister couple: balcony.",
+      "availability": "Not displayed; cruisesheet marks price as 'rising'.",
+      "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+      "otherUrls": [
+        "https://www.cruisetimetables.com/cruisesonexploreroftheseas-17may2027.html",
+        "https://cruisesheet.com/route/royal-caribbean-explorer-of-the-seas-7-night-ravenna-to-rome",
+        "https://www.cruisecheap.com/itineraries/7-night-italy-and-croatia-cruise_explorer-of-the-seas_5-17-2027.html",
+        "https://gangwaze.com/cruise-lines/royal-caribbean/explorer-of-the-seas/2027-05-17/7-nights",
+        "https://www.royalcaribbeanincentives.com/content/uploads/Europe-Deployment-2027.pdf",
+        "https://www.rolcruise.co.uk/cruise-detail/2281935-italy-croatia-2027-05-17"
+      ],
+      "verdict": "possible",
+      "verdictReason": "Lead VERIFIED as a real sailing (secondary): Split, Bar, Dubrovnik, Messina, Salerno, ends Rome; cheapest balconies found (~USD 1,330-1,780 pp). But May 17 is TIGHT (fly out May 16 overnight, land May 17, transfer ~1-2.5 h to Ravenna, sail 17:00 - no buffer), Dubrovnik only until 17:00, older ship, and the Royal Babies & Tots nursery is reportedly NOT on Explorer.",
+      "conflictsNoted": "Port list conflict: cruisetimetables/cruisecheap (Split, Bar, Dubrovnik, sea, Messina, Salerno) vs RCI incentives PDF (Dubrovnik, Bar, Corfu, Messina, Salerno). One search summary says the EX07BLQ-2437069969 official page shows an Oct 11, 2027 itinerary (Dubrovnik, Kotor, Corfu, Messina, Salerno) - the lead URL's package may not match the May 17 ports. Prices range USD 880-1,370 inside. Official page blocked."
+    },
+    {
+      "id": "ncl-epic-2027-05-23",
+      "line": "Norwegian Cruise Line",
+      "ship": "Norwegian Epic",
+      "voyageCode": "unknown",
+      "title": "7 Night Western Mediterranean: Italy & France (Rome to Barcelona)",
+      "departDate": "2027-05-23",
+      "returnDate": "2027-05-30",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy (depart 17:00)",
+      "disembarkPort": "Barcelona, Spain (arrive 07:00)",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-23", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "17:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""},
+        {"day": 2, "date": "2027-05-24", "port": "Salerno", "country": "Italy", "arrive": "09:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CONFLICT: Clean Cruising shows 07:00-18:00."},
+        {"day": 3, "date": "2027-05-25", "port": "Catania, Sicily", "country": "Italy", "arrive": "08:00", "depart": "19:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-05-26", "port": "unknown (likely sea day)", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "unknown", "notes": ""},
+        {"day": 5, "date": "2027-05-27", "port": "Livorno (Florence/Pisa) - per Clean Cruising", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Cruisesheet mentions Cannes instead/also - conflict."},
+        {"day": 6, "date": "2027-05-28", "port": "unknown (Cannes or Nice per some sellers)", "country": "France", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "unknown", "notes": "Cannes is normally a tender port."},
+        {"day": 7, "date": "2027-05-29", "port": "Marseille (Provence)", "country": "France", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-05-30", "port": "Barcelona", "country": "Spain", "arrive": "07:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""}
+      ],
+      "amalfiCoast": "Salerno (day 2) - gateway only.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Inside", "occupancy": "double", "amount": 1169, "currency": "USD", "basis": "per person, double occupancy, 'most recent price'", "includesTaxes": false, "status": "secondary-source", "source": "https://gangwaze.com/cruise-lines/norwegian-cruise-line/norwegian-epic/2027-05-23/7-nights", "accessed": "2026-11-23", "notes": "Tax inclusion unknown."},
+        {"category": "The Haven suites", "occupancy": "double", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Haven fares not found."},
+        {"category": "Studio (Mom)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Epic has Studios (UNVERIFIED)."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "The Haven suites (some sleep 3-4; confirm crib) for family; Studio for Mom; balcony/Haven for sister couple. All quote-required.",
+      "availability": "Not displayed.",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://cruisesheet.com/norwegian-epic-7-night-rome-to-barcelona-may-23-2027",
+        "https://www.cleancruising.com.au/cruise/NCLEPI007_20270523",
+        "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-epic_5-23-2027.html"
+      ],
+      "verdict": "possible",
+      "verdictReason": "Only in-window Haven-ship option found with an Amalfi-gateway call (Salerno) and Studios for Mom; but NO Croatia, big busy ship, ports conflicting, no nursery. Likely also June 6 Rome->Barcelona (not verified).",
+      "conflictsNoted": "Port list and Salerno times differ (cruisesheet vs Clean Cruising); 'Florence & Marseille' vs 'Cannes/Nice' naming."
+    },
+    {
+      "id": "rci-odyssey-2027-06-06",
+      "line": "Royal Caribbean International",
+      "ship": "Odyssey of the Seas",
+      "voyageCode": "OY07ROM (package seen on royalcaribbean.com URL OY07ROM-3274971603; date mapping unverified)",
+      "title": "7 Night Greek Isles (Rome round-trip)",
+      "departDate": "2027-06-06",
+      "returnDate": "2027-06-13",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy",
+      "disembarkPort": "Civitavecchia (Rome), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-06", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "RAA land+cruise package listing."},
+        {"day": 3, "date": "2027-06-08", "port": "Santorini", "country": "Greece", "arrive": "", "depart": "", "tenderOrDock": "tender", "status": "secondary-source", "notes": "Santorini is a tender port (general knowledge); RCI Royal Beach Club Santorini 2027."},
+        {"day": 7, "date": "2027-06-12", "port": "Naples", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Naples - NOT an Amalfi Coast visit (Positano/Amalfi ~1.5-2 h by road; estimated)."}
+      ],
+      "amalfiCoast": "None - Naples only (not Amalfi).",
+      "croatiaMontenegro": [],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "Quantum-class family/balcony cabins; nursery onboard (secondary).",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-on-odyssey-OY07ROM-3274971603",
+      "otherUrls": [
+        "https://cruise.raa.com.au/?p=3044",
+        "https://www.icruise.com/itineraries/7-night-greek-isles-cruise_odyssey-of-the-seas_5-23-2027.html",
+        "https://gangwaze.com/cruise-lines/royal-caribbean/odyssey-of-the-seas/2027-05-30/7-nights"
+      ],
+      "verdict": "weak",
+      "verdictReason": "Best RCI toddler childcare (nursery reported onboard) and Rome round-trip, but misses both top priorities (no Amalfi-gateway port; no Croatia). Similar sailings May 23, May 30, June 13 (Greek Isles incl. Naples, Santorini, Mykonos, Kusadasi) - not individually verified.",
+      "conflictsNoted": "May 23 sailing snippet showed Santorini May 25 then Naples May 26 (odd order) - unverified."
+    },
+    {
+      "id": "rci-legend-2027-06-13",
+      "line": "Royal Caribbean International",
+      "ship": "Legend of the Seas",
+      "voyageCode": "LE07BCN (package seen on royalcaribbean.com URLs; date mapping unverified)",
+      "title": "7 Night Western Mediterranean (Barcelona round-trip)",
+      "departDate": "2027-06-13",
+      "returnDate": "2027-06-20",
+      "nights": 7,
+      "embarkPort": "Barcelona, Spain",
+      "disembarkPort": "Barcelona, Spain",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-13", "port": "Barcelona", "country": "Spain", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""},
+        {"day": 2, "date": "2027-06-14", "port": "Palma de Mallorca", "country": "Spain", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 3, "date": "2027-06-15", "port": "Marseille", "country": "France", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-16", "port": "La Spezia", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-17", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Also the embark port for Rome round-trips (e.g., June 3, June 17)."},
+        {"day": 6, "date": "2027-06-18", "port": "Naples", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Naples - NOT Amalfi."},
+        {"day": 7, "date": "2027-06-19", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-06-20", "port": "Barcelona", "country": "Spain", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""}
+      ],
+      "amalfiCoast": "None - Naples only.",
+      "croatiaMontenegro": [],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "Icon-class family cabins/suites; nursery and 'Baby Bay' reported (unverified).",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-bcn-roundtrip-1-LE07BCN-1230259968",
+      "otherUrls": [
+        "https://gangwaze.com/cruise-lines/royal-caribbean/legend-of-the-seas/2027-06-13/7-nights",
+        "https://gangwaze.com/cruise-lines/royal-caribbean/legend-of-the-seas/2027-06-03/7-nights",
+        "https://cruisesheet.com/royal-caribbean-legend-of-the-seas-7-night-barcelona-roundtrip-june-6-2027",
+        "https://cruisesheet.com/royal-caribbean-legend-of-the-seas-7-night-barcelona-roundtrip-may-23-2027"
+      ],
+      "verdict": "weak",
+      "verdictReason": "Childcare benchmark ship (nursery) but huge attraction-heavy ship, no Croatia, Naples not Amalfi. Other in-window dates: Barcelona RT May 23, June 6; Rome RT June 3 (unverified details).",
+      "conflictsNoted": "Official RCI pages found showed Barcelona sailings from Aug 15, 2027 - May/June dates only from aggregators."
+    }
+  ],
+  "rejected": [
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Viva", "dates": "2027-06-13 to 2027-06-23 (10 nights, Ravenna -> Istanbul; Dubrovnik, Kotor, Piraeus, Santorini, Rhodes, Kusadasi, Thessaloniki)", "reason": "Exceeds 7-night limit; no Amalfi-gateway port. No 7-night Viva sailing found in window."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Gem", "dates": "2027-05-16 and ~2027-05-30 (7 nights, Ravenna -> Athens/Piraeus)", "reason": "Croatia/Kotor yes, but no Salerno/Sorrento/Amalfi call (Greek Isles route)."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Prima", "dates": "summer 2027", "reason": "Deployed Northern Europe (Southampton/Reykjavik) - no in-window Med sailing found."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Dawn", "dates": "May-Oct 2027", "reason": "Barcelona <-> Lisbon open-jaw Iberia sailings - no Amalfi/Croatia."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Breakaway", "dates": "2027", "reason": "Not in Europe (Canada/New England Aug-Oct 2027)."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Getaway", "dates": "2027", "reason": "No 2027 Mediterranean deployment found (not verified)."},
+    {"line": "Norwegian Cruise Line", "ship": "Norwegian Sun", "dates": "2027-06-20 (Ravenna->Rome)", "reason": "After June 14 ideal window; also swaps Dubrovnik for Zadar."},
+    {"line": "Royal Caribbean International", "ship": "Explorer of the Seas", "dates": "2027-05-24 (Civitavecchia -> Barcelona)", "reason": "Ports not verified; no Croatia (Western Med direction)."},
+    {"line": "Royal Caribbean International", "ship": "Explorer of the Seas", "dates": "2027-06-07 to 2027-06-14 ('Best of Greece')", "reason": "Listed by cruisetimetables; ports/homeport not retrieved - verify; likely no Amalfi."},
+    {"line": "Royal Caribbean International", "ship": "Explorer of the Seas", "dates": "2027-06-21 (Barcelona->Ravenna) and 2027-06-28 (Ravenna->Rome)", "reason": "Outside ideal window (after June 14)."},
+    {"line": "Disney Cruise Line", "ship": "any", "dates": "May 16 - June 14, 2027", "reason": "No Disney Mediterranean sailing could be verified this session (research blocked); not confirmed to exist."}
+  ],
+  "blockers": [
+    "WebFetch blocked (getaddrinfo ENOTFOUND / outside session network allowlist) for https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 , https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html and https://gangwaze.com/cruise-lines/norwegian-cruise-line/norwegian-sun/2027-05-30/7-nights . Per tool guidance, no further hosts were tried (ncl.com, disneycruise.disney.go.com, cruisesheet.com not fetched). These hosts must be allowed in the session network settings to verify official data.",
+    "WebSearch per-turn budget (200 calls, shared by all agents) exhausted mid-research. NOT researched: NCL line policies (minimum age, Guppies, Splash Academy, cribs, swim diapers, service charge, More at Sea), Disney 2027 Med deployment and It's a Small World Nursery details, RCI Adventure Ocean toilet-training rule, whether Explorer has a nursery, Haven/Studio/suite fares, 3rd-guest and infant fares. All such fields are marked 'unknown' / 'quote-required'.",
+    "No official fare page was opened: every price is an aggregator lead-in 'from' fare seen via search snippets (secondary-source), not a family quote.",
+    "Ravenna (Porto Corsini) transfer distances to Venice/Bologna are estimates only (not sourced this session)."
+  ],
+  "sourcesConsulted": [
+    {"url": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17", "title": "RCI Explorer 7-night Italy & Croatia (BLOCKED - not fetched)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_5-23-2027.html", "title": "iCruise Norwegian Sun 5/23/2027 (fetch blocked; seen via search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/norwegian-cruise-line-norwegian-sun-cruise-itineraries-may-2027.html", "title": "iCruise Norwegian Sun May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/norwegian-cruise-line-norwegian-sun-cruise-itineraries-june-2027.html", "title": "iCruise Norwegian Sun June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-6-2027.html", "title": "iCruise Norwegian Sun 6/6/2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-13-2027.html", "title": "iCruise Norwegian Sun 6/13/2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonnorwegiansun-06jun2027.html", "title": "Cruise Timetables Norwegian Sun 06 Jun 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonnorwegiansun-13jun2027.html", "title": "Cruise Timetables Norwegian Sun 13 Jun 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonnorwegiansun-20jun2027.html", "title": "Cruise Timetables Norwegian Sun 20 Jun 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/route/norwegian-sun-7-night-ravenna-to-rome", "title": "Cruisesheet Norwegian Sun Ravenna to Rome route (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/route/norwegian-sun-7-night-rome-to-ravenna", "title": "Cruisesheet Norwegian Sun Rome to Ravenna route (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/norwegian-sun-7-night-rome-to-ravenna-may-30-2027", "title": "Cruisesheet Norwegian Sun May 30 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/norwegian-sun-7-night-ravenna-to-rome-june-06-2027", "title": "Cruisesheet Norwegian Sun June 6 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecheap.com/itineraries/7-night-mediterranean-cruise_norwegian-sun_6-6-2027.html", "title": "CruiseCheap Norwegian Sun 6/6/2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_US/co/norwegian-cruise-line/na/norwegian-sun/may", "title": "Taoticket Norwegian Sun May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_US/co/norwegian-cruise-line/na/norwegian-sun/june", "title": "Taoticket Norwegian Sun June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.seascanner.com/cruise-k283342-mediterranean-norwegian-sun-civitavecchia-rome-ravenna", "title": "Seascanner Norwegian Sun 16/05/2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.ncl.com/cruises/cruisello-SUN7RAVSPUDBVKOTCFUMSNSALCIV", "title": "NCL Mediterranean: Italy, Greece & Croatia (official URL seen in search results; not fetched)", "accessed": "2026-11-23"},
+    {"url": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV", "title": "NCL Mediterranean: Italy, Greece & Croatia (official URL seen in search results; not fetched)", "accessed": "2026-11-23"},
+    {"url": "https://www.ncl.com/newsroom/norwegian-cruise-line-unveils-over-500-voyages-worldwide-during-peak-2027-travel-season/", "title": "NCL newsroom: 500+ voyages peak 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseindustrynews.com/cruise-news/2025/07/norwegian-cruise-line-spring-and-summer-2027-deployment-out/", "title": "Cruise Industry News: NCL spring/summer 2027 deployment (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/news/15065-norwegian-unveils-spring-summer-2027-voyages", "title": "CruiseMapper: NCL 2027 voyages (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/norwegian-epic-7-night-rome-to-barcelona-may-23-2027", "title": "Cruisesheet Norwegian Epic May 23 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/NCLEPI007_20270523", "title": "Clean Cruising Norwegian Epic 23 May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/norwegian-cruise-line/norwegian-epic/2027-05-23/7-nights", "title": "Gangwaze Norwegian Epic May 23 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/norwegian-cruise-line/norwegian-viva/2027-06-13/10-nights", "title": "Gangwaze Norwegian Viva June 13 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://jetsetterguide.com/cruise-itinerary/NCLGEM-20270516-07-RAV-PIR", "title": "Jetsetter Norwegian Gem May 16 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonexploreroftheseas-17may2027.html", "title": "Cruise Timetables Explorer of the Seas 17 May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonexploreroftheseas-jun2027.html", "title": "Cruise Timetables Explorer June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecheap.com/itineraries/7-night-italy-and-croatia-cruise_explorer-of-the-seas_5-17-2027.html", "title": "CruiseCheap Explorer 5/17/2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-explorer-of-the-seas/7-night-italy-and-croatia-cruise-from-ravenna-italy", "title": "CruiseWeb Explorer 7-night Italy & Croatia (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/route/royal-caribbean-explorer-of-the-seas-7-night-ravenna-to-rome", "title": "Cruisesheet Explorer Ravenna to Rome route (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.royalcaribbeanincentives.com/content/uploads/Europe-Deployment-2027.pdf", "title": "RCI Europe Deployment 2027 PDF (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisekings.co.uk/fly-cruises/from-ravenna/", "title": "Cruisekings cruises from Ravenna (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseindustrynews.com/cruise-news/2025/10/royal-caribbean-announces-six-ships-for-europe-in-2027/", "title": "Cruise Industry News: RCI six ships Europe 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseindustrynews.com/cruise-news/2026/08/royal-caribbean-highlights-2027-european-season/", "title": "Cruise Industry News: RCI 2027 European season (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-on-odyssey-OY07ROM-3274971603", "title": "RCI Odyssey 7-night Greek Isles (official URL seen in search; not fetched)", "accessed": "2026-11-23"},
+    {"url": "https://cruise.raa.com.au/?p=3044", "title": "RAA Aegean Isles Escape (Odyssey June 2027) (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/royal-caribbean/legend-of-the-seas/2027-06-13/7-nights", "title": "Gangwaze Legend of the Seas June 13 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.royalcaribbean.com/usa/en/experience/cruises-for-kids-and-teens", "title": "RCI cruises for kids and teens (official; search snippet: nursery USD 9-12/hr, select ships)", "accessed": "2026-11-23"},
+    {"url": "https://www.royalcaribbeanblog.com/category/category/adventure-ocean", "title": "Royal Caribbean Blog: nursery price change USD 9/12 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.com/articles/royal-babies-and-tots-on-royal-caribbean-cruises", "title": "Cruise Critic: Royal Babies and Tots (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisedirect.com/faq/travelling-with-children/babysitting-services/royal-caribbean", "title": "CruiseDirect: RCI babysitting (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisebite.com/blog/what-is-royal-babies-tots-nursery", "title": "Cruise Bite: Royal Babies & Tots (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemummy.co.uk/the-best-royal-caribbean-ships-for-kids/", "title": "Cruise Mummy: best RCI ships for kids (search snippet)", "accessed": "2026-11-23"}
+  ]
+}

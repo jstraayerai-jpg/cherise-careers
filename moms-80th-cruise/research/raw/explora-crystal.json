@@ -1,0 +1,424 @@
+{
+  "cluster": "explora-crystal",
+  "retrieved": "2026-11-23",
+  "researchMethodNote": "IMPORTANT: Direct page fetches (WebFetch) failed for crystalcruises.com, cruisesheet.com and cruiseline.co.uk (host not resolvable in this session's network policy), so no page could be opened directly. All Crystal facts below come from search-engine extracts of the named pages (WebSearch), which are summaries of the indexed page content, not first-hand page reads. Facts marked 'confirmed-official' were attributed by the search index to crystalcruises.com pages and should still be re-checked on the live page. The shared WebSearch budget for this turn (200 calls across all agents) was exhausted before ANY Explora Journeys research could be done, so every Explora field is 'unknown' or flagged background knowledge. Facts marked 'estimated (background knowledge)' were NOT verified in this session.",
+  "lines": [
+    {
+      "line": "Crystal",
+      "ships": [
+        {
+          "name": "Crystal Symphony",
+          "guests": 606,
+          "grossTonnage": 51044,
+          "yearBuilt": 1995,
+          "notes": "Guests/GT/year are estimated (background knowledge: post-2023 refit capacity ~606 guests); not verified this session. In the Mediterranean May-June 2027 (Rome, Valletta, Barcelona sailings). Suite categories seen on 2027 pages/aggregators: Deluxe Ocean View, Premium Ocean View, Deluxe Veranda, Premium Veranda, Aquamarine Veranda Suite, Sapphire Ocean View Suite, Sapphire Veranda Suite, Junior Crystal Penthouse Suite, Crystal Penthouse Suite. Crystal Symphony has no inside cabins (background knowledge)."
+        },
+        {
+          "name": "Crystal Serenity",
+          "guests": 740,
+          "grossTonnage": 68870,
+          "yearBuilt": 2003,
+          "notes": "Guests/GT/year are estimated (background knowledge); not verified. In May-June 2027 Serenity finishes the 2027 World Cruise (ends Seward ~May 20) and then sails Alaska from Seward/Vancouver - NOT in the Mediterranean in the window (secondary sources: icruise.com, justcrystalcruises.com; official page none-cse-007-270520 = Seward to Vancouver)."
+        }
+      ],
+      "minimumAge": {
+        "value": "6 months at time of embarkation; Crystal reserves the right to limit the number of infants aged 6 months to 2 years on a sailing. Guests under 18 must travel with an adult 21+.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66 (While On Board FAQ; seen via search extract, accessed 2026-11-23)",
+          "https://deluxecruises.com/crystal/crystal_information/Crystal_terms_and_conditions_summary.htm (older terms summary: may restrict number of guests under 3; secondary, accessed 2026-11-23)"
+        ]
+      },
+      "childcare": {
+        "programs": [
+          {
+            "name": "Junior Activities Program (Fantasia for children; Waves for teens), hosted by a Junior Activities Director (JAD)",
+            "ages": "3-17 overall; groups reported as 3-7 and 8-12 in Fantasia, teens in Waves. Noah (~17.5 months) is too young.",
+            "dropOff": false,
+            "cost": "unknown (believed included; not confirmed)",
+            "hours": "unknown - not published in sources seen",
+            "availability": "Select voyages only: holiday sailings and select/most summer voyages (older guide: June-August), and only when a minimum of 12 children is booked. On other sailings children may use Fantasia/Waves only accompanied by an adult. Whether CSY-007-270520 (May 20) has a JAD is NOT confirmed (and late May is before the June-August window cited).",
+            "status": "confirmed-official",
+            "sources": [
+              "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66 (select voyages; min 12 children) accessed 2026-11-23",
+              "https://www.crystalcruises.com/family-friendly-sailings (holiday and most summer voyages; age groups) accessed 2026-11-23",
+              "https://www.crystalcruises.com/api/download?id=file-9d9e88dd0b0be73e590a4a36298dd815e1deb514-pdf (Before You Sail Guide, undated: ages 3-17, June-August) accessed 2026-11-23"
+            ]
+          }
+        ],
+        "babysitting": "In-suite babysitting for children over 1 year old (Noah qualifies), for a fee charged to onboard account; a sitter can care for up to 3 children for up to 3 hours, not overnight; diaper changing and bathing EXCLUDED (significant for a 17-month-old); book ~24 hours ahead via Reception or Butler; 'based on demand'. Undated Before You Sail guide lists $30/hour for one child, $40 for two, $50 for three (may be outdated). Status: confirmed-official (FAQ + guide via search extract). Sources: https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66 ; https://www.crystalcruises.com/api/download?id=file-828b9cf66823462f1d7c7e919b4b70b6b5c08432-pdf (accessed 2026-11-23)",
+        "nursery": "None found. Crystal has no formal program for under-3s (secondary sources); babysitting is the only childcare option for a toddler. Status: secondary-source.",
+        "notes": "New ship Crystal Grace (2028) will add drop-off programming (Fantasia ages 3-12, teen center 13-17) - not relevant to 2027. Babies/young children may generally join parents on shore excursions except tours with alcohol tastings or adventurous activities (Crystal FAQ via search extract)."
+      },
+      "infantChildFare": {
+        "policy": "No current official third-guest/infant fare published in sources seen. Current official booking terms: 3- and 4-person occupancy categories exist but cannot be guaranteed beyond time of booking (capacity controlled). Cruise contract: promotional offers apply to the first two guests in a room/suite only. Older Crystal terms (third-party summary): a third guest aged 11 and under pays 50% of the minimum fare; a third guest 12+ pays the minimum fare; infants 6-24 months using a crib may travel as a third berth in a double or triple stateroom; a child occupying a double as the second guest pays full fare. Some agencies report occasional 'kids sail free as third guest' promotions - not standard. => Toddler likely pays a reduced third-guest fare (historically 50% of minimum fare), NOT port taxes only - QUOTE REQUIRED.",
+        "status": "quote-required",
+        "sources": [
+          "https://www.crystalcruises.com/legal/booking-terms-conditions (accessed 2026-11-23; search index flagged page as old)",
+          "https://www.crystalcruises.com/legal/contract (accessed 2026-11-23)",
+          "https://deluxecruises.com/crystal/crystal_information/Crystal_terms_and_conditions_summary.htm (secondary, older terms; accessed 2026-11-23)",
+          "https://cruiseline.com/advice/how-to-book/pick-a-line/6-lines-where-babies-cruise-for-almost-free (secondary; accessed 2026-11-23)"
+        ]
+      },
+      "cribs": {
+        "policy": "Cribs available for infants aged 6-24 months at the time of sailing (Noah ~17.5 months in late May 2027 qualifies). No separate Pack 'n Play policy found; request at booking.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66 (accessed 2026-11-23, via search extract)"
+        ]
+      },
+      "poolAndSwimDiapers": {
+        "policy": "Children wearing diapers (including swim diapers) and children who are not toilet-trained are restricted from using pools and hot tubs (health regulations). Noah will NOT be able to use the pool.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66 (accessed 2026-11-23, via search extract)"
+        ]
+      },
+      "soloPolicy": {
+        "policy": "Standard solo supplement NOT published in sources seen (quote-required; industry-typical for Crystal historically up to 100% supplement = ~200% of the per-person double fare - ESTIMATE only). Promotion 'So Low Solo': reduced 25% solo supplement on SELECT voyages and SELECT suite categories (Sapphire Suites, Sapphire Deluxe/Premium Suites, Aquamarine Suites, Aquamarine Deluxe Suites / Sapphire & Aquamarine Veranda suites); applies to cruise fare only, not Destination Fees; agency flyer dated Oct 2026 says new bookings Oct 1 - Nov 30, 2026 (i.e., expires 7 days after research date). The flyer's Crystal Symphony 2027 examples were Apr 12, Apr 26, Jun 12 and Oct 1, 2027 - the May 20, 2027 sailing was NOT seen on it, so eligibility of CSY-007-270520 is unconfirmed. Official booking terms: some room categories are designated single-occupancy (max one adult).",
+        "status": "quote-required",
+        "sources": [
+          "https://www.crystalcruises.com/offer/us-low-solo-supplements (official offer page; accessed 2026-11-23; booking window shown in extracts was out of date)",
+          "https://promos.tpi.events/wp-content/uploads/2026/10/CRYSTAL_-SoLowSolo-Savings-Extended-Promo-Flyer.pdf (agency flyer, Oct 2026; accessed 2026-11-23)",
+          "https://www.houseoftravel.co.nz/deals/cruises/crystal-cruises-so-low-solo (agency; extended through Nov 30; accessed 2026-11-23)",
+          "https://www.crystalcruises.com/legal/booking-terms-conditions (single-occupancy categories; accessed 2026-11-23)"
+        ]
+      },
+      "inclusions": {
+        "included": [
+          "Gratuities (estimated - background knowledge, not verified this session)",
+          "Fine wines, premium spirits, Champagne and non-alcoholic beverages (estimated - background knowledge)",
+          "Specialty dining (Umi Uma by Nobu Matsuhisa, Osteria d'Ovidio) by reservation (estimated - background knowledge)",
+          "Wi-Fi (estimated - background knowledge)",
+          "Butler service (Crystal babysitting FAQ references booking via 'your Butler'; scope by category not verified)",
+          "May 20, 2027 sailing page advertised 'savings of up to $500 per room or suite plus a $500 As You Wish credit' (confirmed-official via search extract)"
+        ],
+        "extra": [
+          "Shore excursions (estimated - background knowledge)",
+          "Spa treatments (estimated)",
+          "Babysitting (confirmed-official: fee per hour)",
+          "'Destination Fees' are referenced as a separate item in solo-offer terms; whether taxes/port/destination fees are included in displayed fares is UNKNOWN"
+        ],
+        "gratuities": "Believed included in fare (estimated - background knowledge; verify on official 'What's Included' page).",
+        "status": "estimated",
+        "sources": [
+          "https://www.crystalcruises.com/cruises/none-csy-007-270520 (offer text via search extract; accessed 2026-11-23)",
+          "https://www.crystalcruises.com/offer/us-low-solo-supplements (Destination Fees mention; accessed 2026-11-23)"
+        ]
+      },
+      "atmosphere": "Small-ship classic luxury, quiet and adult-oriented outside of school-holiday sailings; no water slides or production-show emphasis typical of mass-market lines (estimated - background knowledge; not verified this session).",
+      "dressCode": "Unknown - not verified this session (background recollection: elegant-casual evenings with optional dressier 'Black & White' style nights; verify on Crystal FAQ).",
+      "dining": "Venues (estimated - background knowledge, not verified): Waterside (main dining), Marketplace (casual buffet), Umi Uma (Nobu Matsuhisa), Osteria d'Ovidio (Italian), Trident Grill/pool grill, Palm Court. Reputation reviews were not retrieved this session.",
+      "diningTogether": "Likely yes - main dining believed to be open seating so a table for 6 can be requested (estimated - background knowledge; confirm high-chair availability and table-for-six reservations with Crystal).",
+      "reputation": [
+        {
+          "claim": "No review claims retrieved this session (WebFetch blocked; search budget exhausted). Cruise Critic ship page exists for follow-up.",
+          "source": "https://www.cruisecritic.com/cruise/crystal/crystal-symphony"
+        }
+      ]
+    },
+    {
+      "line": "Explora Journeys",
+      "ships": [
+        {
+          "name": "Explora I",
+          "guests": 922,
+          "grossTonnage": 63900,
+          "yearBuilt": 2023,
+          "notes": "ESTIMATED from background knowledge (all-suite, ~461 ocean-front suites with terraces); NOT verified this session. 2027 deployment not checked."
+        },
+        {
+          "name": "Explora II",
+          "guests": 922,
+          "grossTonnage": 63900,
+          "yearBuilt": 2024,
+          "notes": "ESTIMATED from background knowledge (sister to Explora I); NOT verified this session. 2027 deployment not checked."
+        },
+        {
+          "name": "Explora III",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": 2026,
+          "notes": "Background knowledge only: scheduled to enter service in 2026; size/capacity and 2027 deployment NOT verified."
+        },
+        {
+          "name": "Explora IV",
+          "guests": null,
+          "grossTonnage": null,
+          "yearBuilt": 2027,
+          "notes": "Background knowledge only: scheduled for delivery around 2027; whether it is in service by May-June 2027 is UNKNOWN."
+        }
+      ],
+      "minimumAge": {
+        "value": "unknown - not researched (search budget exhausted before Explora research began)",
+        "status": "unknown",
+        "sources": []
+      },
+      "childcare": {
+        "programs": [
+          {
+            "name": "unknown (recollection only, unverified: Explora markets a kids/teens club called 'Nautilus Club')",
+            "ages": "unknown",
+            "dropOff": null,
+            "cost": "unknown",
+            "hours": "unknown",
+            "availability": "unknown",
+            "status": "unknown",
+            "sources": []
+          }
+        ],
+        "babysitting": "unknown - not researched",
+        "nursery": "unknown - not researched",
+        "notes": "All Explora child policies must be verified on explorajourneys.com FAQ / terms before any recommendation."
+      },
+      "infantChildFare": {
+        "policy": "unknown - not researched",
+        "status": "unknown",
+        "sources": []
+      },
+      "cribs": {
+        "policy": "unknown - not researched",
+        "status": "unknown",
+        "sources": []
+      },
+      "poolAndSwimDiapers": {
+        "policy": "unknown - not researched",
+        "status": "unknown",
+        "sources": []
+      },
+      "soloPolicy": {
+        "policy": "unknown - not researched",
+        "status": "unknown",
+        "sources": []
+      },
+      "inclusions": {
+        "included": [
+          "Background knowledge only (unverified): most beverages, Wi-Fi, gratuities, most dining venues"
+        ],
+        "extra": [
+          "Background knowledge only (unverified): Anthology fine-dining restaurant and Chef's Kitchen experiences carry a supplement; excursions and spa extra"
+        ],
+        "gratuities": "Believed included (background knowledge; unverified)",
+        "status": "estimated",
+        "sources": []
+      },
+      "atmosphere": "unknown - not researched (background: relaxed, resort-style 'ocean state of mind' positioning; unverified)",
+      "dressCode": "unknown - not researched",
+      "dining": "unknown - not researched",
+      "diningTogether": "unknown - not researched",
+      "reputation": []
+    }
+  ],
+  "sailings": [
+    {
+      "id": "crystal-symphony-2027-05-20",
+      "line": "Crystal",
+      "ship": "Crystal Symphony",
+      "voyageCode": "CSY-007-270520 (URL slug none-csy-007-270520); also sold as first segment of CSY-C23-270520 (23-night Rome roundtrip)",
+      "title": "Civitavecchia (Rome) to Valletta (agency title: 'Adriatic & Mediterranean Gems from Rome')",
+      "departDate": "2027-05-20",
+      "returnDate": "2027-05-27",
+      "nights": 7,
+      "embarkPort": "Civitavecchia (Rome), Italy",
+      "disembarkPort": "Valletta, Malta",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-20", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "", "depart": "7:00 PM", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Depart time per official page (search extract), also gangwaze. Dock status = estimated (Civitavecchia is a cruise pier port). Rome ~1 hour by train/road."},
+        {"day": 2, "date": "2027-05-21", "port": "Amalfi", "country": "Italy", "arrive": "8:00 AM", "depart": "6:00 PM", "tenderOrDock": "tender", "status": "confirmed-official", "notes": "Port named 'Amalfi, Italy' = Amalfi town (not Positano, Sorrento, Salerno or Naples). One search extract of the official page described it as an anchor/'anchor stop'; another extract said tender vs dock not stated. Tender = estimated (ships of this size normally anchor off Amalfi and tender to the town pier). Confirm with Crystal; tender with toddler/stroller is the main practical issue."},
+        {"day": 3, "date": "2027-05-22", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Day at sea."},
+        {"day": 4, "date": "2027-05-23", "port": "Dubrovnik", "country": "Croatia", "arrive": "9:00 AM", "depart": "11:00 PM", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Long 14-hour call (late departure allows evening in Old Town). Dock vs tender not confirmed (Dubrovnik ships usually dock at Gruz port, ~3 km from Old Town - estimated)."},
+        {"day": 5, "date": "2027-05-24", "port": "Kotor", "country": "Montenegro", "arrive": "7:00 AM", "depart": "5:00 PM", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Times corroborated by secondary sources (7 AM-5 PM). Dock vs tender unknown."},
+        {"day": 6, "date": "2027-05-25", "port": "Corfu", "country": "Greece", "arrive": "7:00 AM", "depart": "4:00 PM", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Times corroborated by secondary sources (7 AM-4 PM). Corfu normally a dock port (estimated)."},
+        {"day": 7, "date": "2027-05-26", "port": "Catania (Sicily)", "country": "Italy", "arrive": "9:00 AM", "depart": "6:00 PM", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Included on official page per search extract; corroborated by cruisetimetables.com, icruise.com, travelagewest.com. Some agency port lists omit it (they list subsets)."},
+        {"day": 8, "date": "2027-05-27", "port": "Valletta", "country": "Malta", "arrive": "unknown (morning)", "depart": "disembark", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Voyage ends in Valletta (next voyage departs Valletta 6:00 PM May 27). Dock status estimated (Valletta Cruise Port, Grand Harbour)."}
+      ],
+      "amalfiCoast": "Amalfi town itself (port listed as 'Amalfi, Italy'), Day 2, Fri May 21, 2027, 8:00 AM-6:00 PM (confirmed-official via search extract). Almost certainly a TENDER (anchor) call - estimated/needs confirmation. No Positano, Sorrento, Salerno or Naples call on this voyage (Positano reachable from Amalfi by ferry/car on own arrangements).",
+      "croatiaMontenegro": [
+        "Dubrovnik, Croatia - May 23, 9:00 AM-11:00 PM (confirmed-official)",
+        "Kotor, Montenegro - May 24, 7:00 AM-5:00 PM (confirmed-official)"
+      ],
+      "pricing": [
+        {"category": "Deluxe Ocean View (up to ~215 sq ft, decks 7-8)", "occupancy": "double", "amount": 4300, "currency": "USD", "basis": "per guest, double occupancy, lead-in 'now from' (was $4,800)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "accessed": "2026-11-23", "notes": "Lead-in fare only, not a family quote. Seen via search-index extract; direct fetch blocked. Whether taxes/destination fees are included is UNKNOWN (includesTaxes=false means 'not confirmed'). Lowest headline fare on page."},
+        {"category": "Premium Ocean View (decks 5, 7, 8)", "occupancy": "double", "amount": 4500, "currency": "USD", "basis": "per guest, double occupancy, lead-in 'now from' (was $5,000)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "accessed": "2026-11-23", "notes": "Lead-in; via search extract."},
+        {"category": "Deluxe Veranda", "occupancy": "double", "amount": 5500, "currency": "USD", "basis": "per guest, double occupancy, lead-in 'now from'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "accessed": "2026-11-23", "notes": "Appeared in one search extract of the official page; a second extract of the same page said veranda categories were not shown. Re-verify."},
+        {"category": "Premium Veranda", "occupancy": "double", "amount": 5800, "currency": "USD", "basis": "per guest, double occupancy, lead-in 'now from' (was $6,300)", "includesTaxes": false, "status": "secondary-source", "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "accessed": "2026-11-23", "notes": "Same caveat as Deluxe Veranda."},
+        {"category": "Sapphire Suite (exact sub-category not stated; listed as top category shown)", "occupancy": "double", "amount": 7600, "currency": "USD", "basis": "per guest, double occupancy, lead-in 'now from'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "accessed": "2026-11-23", "notes": "Same caveat. Junior Crystal Penthouse / Crystal Penthouse fares were not shown for this voyage in any extract (may be sold out or not displayed)."},
+        {"category": "Aquamarine Veranda Suite", "occupancy": "double", "amount": 4005, "currency": "GBP", "basis": "per person, double occupancy, agency price (was 4,200 GBP)", "includesTaxes": false, "status": "secondary-source", "source": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/20-may-2027/396174", "accessed": "2026-11-23", "notes": "UK agency GBP price; not comparable to Crystal USD fares. Taxes inclusion unknown."},
+        {"category": "Sapphire Veranda Suite", "occupancy": "double", "amount": 4955, "currency": "GBP", "basis": "per person, double occupancy, agency price (was 5,200 GBP)", "includesTaxes": false, "status": "secondary-source", "source": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/20-may-2027/396174", "accessed": "2026-11-23", "notes": "UK agency GBP price."},
+        {"category": "Sapphire Ocean View Suite", "occupancy": "double", "amount": 3720, "currency": "GBP", "basis": "per person, double occupancy, agency price", "includesTaxes": false, "status": "secondary-source", "source": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/20-may-2027/396174", "accessed": "2026-11-23", "notes": "UK agency GBP price; same agency showed 'Double Guest Room With Ocean View' at 2,960 GBP pp."},
+        {"category": "Oceanview / Balcony / Suite (agency buckets)", "occupancy": "double", "amount": 4800, "currency": "USD", "basis": "per person, agency 'Oceanview' bucket; Balcony $5,700; Suite $6,600", "includesTaxes": true, "status": "secondary-source", "source": "https://www.affordabletours.com/cruises/search/itsd/cruises/168463270520/", "accessed": "2026-11-23", "notes": "Agency states taxes and fees included; conflicts with official lead-in ($4,300 now / $4,800 was). Other agency lead-ins: Cruise Critic outside $4,700 pp; cruisetimetables ~$4,600-4,700; Fusion Cruises GBP Oceanview 3,500 / Balcony 4,400 / Suite 4,600 pp; Stewart Travel from 3,180 GBP cruise-only; cruise.com.cy from 3,440 EUR pp."},
+        {"category": "Solo (any category)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "not published", "includesTaxes": false, "status": "quote-required", "source": "https://www.crystalcruises.com/offer/us-low-solo-supplements", "accessed": "2026-11-23", "notes": "If a standard 100% supplement applied (estimate), Mom in Deluxe Ocean View would be ~$8,600 (2 x $4,300) - above her ~$5k preference. 25% 'So Low Solo' supplement applies only to select voyages and Sapphire/Aquamarine categories, booking window reportedly ends Nov 30, 2026; this voyage's eligibility unconfirmed."},
+        {"category": "Third guest - toddler (~17.5 months) in parents' room with crib", "occupancy": "third-guest", "amount": null, "currency": "USD", "basis": "not published", "includesTaxes": false, "status": "quote-required", "source": "https://deluxecruises.com/crystal/crystal_information/Crystal_terms_and_conditions_summary.htm", "accessed": "2026-11-23", "notes": "Older terms: child 11 and under as third guest = 50% of minimum fare -> ESTIMATE ~$2,150 (50% of $4,300) - estimated only. Promotions apply to first two guests only (official contract). Infants 6-24 mo using crib may be a third berth in a double or triple room (older terms)."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": "Not shown in any extract of https://www.crystalcruises.com/cruises/none-csy-007-270520; affordabletours.com claims its fares include taxes/fees. Crystal solo-offer terms mention separate 'Destination Fees'."},
+      "suitableSuitesForParty": "(a) Family of 2 adults + toddler + crib: Crystal provides cribs for 6-24 months; older terms let a crib infant be a 3rd berth even in a double room, but Deluxe Ocean View/Veranda rooms (~200-270 sq ft) will be tight with a crib - Aquamarine Veranda Suite (~323 sq ft + 86 sq ft veranda, max 3 per cruisedeckplans/nauticalflock) or Sapphire Veranda/Ocean View Suite (~430 sq ft, max 3) are the practical choices (sizes/occupancy secondary-source; 3rd-berth availability capacity-controlled - quote required). (b) Mom solo: Deluxe Ocean View ($4,300 lead-in double fare) cheapest; solo price quote-required. (c) Sister + partner: Deluxe Ocean View $4,300 pp or Deluxe Veranda $5,500 pp (lead-in). ESTIMATED party total (lead-in fares, excluding taxes/fees, toddler at 50%, Mom at assumed 200%): all-Deluxe-Ocean-View ~ $27,950; couples in Deluxe Veranda + Mom Ocean View ~ $32,750. A family suite (Aquamarine/Sapphire) would add more; USD fare not seen. Within $40k ceiling on these estimates but Mom likely above $5k unless a solo deal applies.",
+      "availability": "not checked - booking engine/live page could not be opened (crystalcruises.com fetch blocked). Affordable Tours showed interior 'unavailable' (ship has no interiors). No availability claimed.",
+      "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+      "otherUrls": [
+        "https://www.crystalcruises.com/cruises/none-csy-c23-270520",
+        "https://www.cruisetimetables.com/crystalcruises-may2027.html",
+        "https://www.cruisetimetables.com/cruisesoncrystalsymphony-20may2027.html",
+        "https://www.icruise.com/ships/crystal-cruises-crystal-symphony-cruise-itineraries-may-2027.html",
+        "https://m.icruise.com/itineraries/7-night-civitavecchia-(rome)-to-valletta-cruise_crystal-symphony_5-20-2027.html",
+        "https://gangwaze.com/cruise-lines/crystal-cruises/crystal-symphony/2027-05-20/7-nights",
+        "https://cruisesheet.com/crystal-symphony-7-night-rome-to-valletta-may-20-2027",
+        "https://www.cruiseline.co.uk/cruise-lines/crystal-cruises/crystal-symphony/civitavecchia-rome-to-valletta/200527-7-nights/",
+        "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/20-may-2027/396174",
+        "https://www.affordabletours.com/cruises/search/itsd/cruises/168463270520/",
+        "https://fusioncruises.co.uk/ocean/crystal/symphony/20-May-2027-7-nights",
+        "https://www.travelagewest.com/Cruise/Crystal/Crystal-Symphony/Cruise-p61103091"
+      ],
+      "verdict": "strong",
+      "verdictReason": "Departs May 20 (inside ideal window), 7 nights, Amalfi town (priority #1) + Dubrovnik with a 9 AM-11 PM call + Kotor (Montenegro) + Corfu + Catania (Sicily). Small luxury all-inclusive ship that fits 'food, rooms, service, relaxed'. Lead-in fares put the party in the ~$28k-33k range (estimate). Caveats: Amalfi is likely a tender; no childcare for under-3s other than babysitting (no diaper changes); toddler cannot use pools; solo pricing for Mom unknown and likely >$5k; one-way Rome->Malta adds flight complexity.",
+      "conflictsNoted": "RESOLVED: Secondary sources disagree because they list subsets of ports. Official page (via search extract) shows 7 ports / 5 countries: Civitavecchia, Amalfi, Dubrovnik, Kotor, Corfu, Catania, Valletta - i.e., BOTH Kotor/Corfu AND Catania are included (Catania on May 26, Valletta arrival May 27). Gangwaze reportedly gave Valletta May 26 with return May 27 (inconsistent; disregard). Fares conflict widely between official ($4,300 lead-in) and agencies ($4,600-4,800 USD; GBP/EUR prices). Veranda/suite official fares seen in only one of two extracts."
+    },
+    {
+      "id": "crystal-symphony-2027-05-27",
+      "line": "Crystal",
+      "ship": "Crystal Symphony",
+      "voyageCode": "CSY-007-270527 (URL slug none-csy-007-270527)",
+      "title": "Valletta to Barcelona (agency title: 'Mediterranean Gems from Valletta to Barcelona')",
+      "departDate": "2027-05-27",
+      "returnDate": "2027-06-03",
+      "nights": 7,
+      "embarkPort": "Valletta, Malta",
+      "disembarkPort": "Barcelona, Spain",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-27", "port": "Valletta", "country": "Malta", "arrive": "", "depart": "6:00 PM", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Depart time per official page extract. Dock = estimated."},
+        {"day": 0, "date": "", "port": "La Goulette (Tunis)", "country": "Tunisia", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Official page lists Tunis; some sources mention an overnight - unconfirmed. Exact date not confirmed."},
+        {"day": 0, "date": "", "port": "Cagliari (Sardinia)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Listed by iCruise/Deluxe Cruises; one extract said official page did not list it, another said it did - conflict."},
+        {"day": 0, "date": "", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "One sea day around May 30-31."},
+        {"day": 0, "date": "", "port": "Alicante", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Named in official description."},
+        {"day": 0, "date": "", "port": "Valencia", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Named in official description."},
+        {"day": 0, "date": "", "port": "Palma de Mallorca", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Named in official description."},
+        {"day": 8, "date": "2027-06-03", "port": "Barcelona", "country": "Spain", "arrive": "early morning (time unconfirmed)", "depart": "disembark", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Dock = estimated."}
+      ],
+      "amalfiCoast": "None - no Amalfi Coast call.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "lead-in (category not identified)", "occupancy": "double", "amount": 4613, "currency": "USD", "basis": "per person, agency 'from' price", "includesTaxes": false, "status": "secondary-source", "source": "https://www.cruise.us/f-12189094-crystal-cruises-crystal-symphony-mediterranean", "accessed": "2026-11-23", "notes": "Agency lead-in seen in search result title only; official fares not retrieved."}
+      ],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableSuitesForParty": "Same ship/categories as the May 20 sailing (see above).",
+      "availability": "not checked",
+      "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270527",
+      "otherUrls": [
+        "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/27-may-2027/396175",
+        "https://www.iglucruise.com/crystal-symphony/27th-may-2027_c396175",
+        "https://deluxecruises.com/crystal/crystal_symphony/cruises-2027/may-27-june-3.htm",
+        "https://www.crystalcruises.com/cruises/ak-x-crystal-cruises-the-insiders-mediterranean"
+      ],
+      "verdict": "weak",
+      "verdictReason": "In window and 7 nights, but no Amalfi Coast, no Croatia/Montenegro; Tunisia/Sardinia/Spain only. Fails the family's top two priorities.",
+      "conflictsNoted": "Cagliari inclusion conflicts between sources; Tunis overnight unconfirmed; daily dates not confirmed. Crystal also shows an Abercrombie & Kent-branded 'Insider's Mediterranean' package on this Valletta->Barcelona voyage (URL ak-x-crystal-cruises-the-insiders-mediterranean); one extract gave its dates as May 25 - Jun 3, 2027 (likely incl. pre-cruise land days) - unverified."
+    },
+    {
+      "id": "explora-i-2027-05-17-UNVERIFIED-LEAD",
+      "line": "Explora Journeys",
+      "ship": "Explora I",
+      "voyageCode": "unknown",
+      "title": "UNVERIFIED LEAD (from caller): Barcelona to Rome via Amalfi",
+      "departDate": "2027-05-17",
+      "returnDate": "2027-05-24",
+      "nights": 7,
+      "embarkPort": "Barcelona (unverified)",
+      "disembarkPort": "Rome / Civitavecchia (unverified)",
+      "itinerary": [],
+      "amalfiCoast": "unknown - lead says 'via Amalfi'; not verified which Amalfi Coast port (Amalfi town vs Positano/Salerno/Sorrento/Naples).",
+      "croatiaMontenegro": [],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableSuitesForParty": "unknown - not researched",
+      "availability": "not checked",
+      "officialUrl": "",
+      "otherUrls": [],
+      "verdict": "possible",
+      "verdictReason": "NOT VERIFIED - could not research (search budget exhausted; web fetch blocked). If real: May 17 departure is 'tight' vs May 15 earliest travel; no Croatia on a Barcelona->Rome routing. Must be checked on explorajourneys.com before use.",
+      "conflictsNoted": "No sources consulted."
+    },
+    {
+      "id": "explora-ii-2027-05-31-UNVERIFIED-LEAD",
+      "line": "Explora Journeys",
+      "ship": "Explora II",
+      "voyageCode": "unknown",
+      "title": "UNVERIFIED LEAD (from caller): 'Venice' to Athens with Croatia",
+      "departDate": "2027-05-31",
+      "returnDate": "2027-06-07",
+      "nights": 7,
+      "embarkPort": "unknown - 'Venice' per lead; actual port (Venice/Fusina/Marghera vs Trieste/Ravenna/Monfalcone) NOT verified",
+      "disembarkPort": "Athens / Piraeus (unverified)",
+      "itinerary": [],
+      "amalfiCoast": "unknown - a Venice->Athens routing typically would not include the Amalfi Coast (not verified).",
+      "croatiaMontenegro": [],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableSuitesForParty": "unknown - not researched",
+      "availability": "not checked",
+      "officialUrl": "",
+      "otherUrls": [],
+      "verdict": "possible",
+      "verdictReason": "NOT VERIFIED - could not research. If real: dates are ideal and Croatia fits, but Amalfi (priority #1) is probably absent. Must be checked on explorajourneys.com.",
+      "conflictsNoted": "No sources consulted. Embark-port question (Venice vs Trieste/Ravenna/Monfalcone) remains open."
+    }
+  ],
+  "rejected": [
+    {"line": "Crystal", "ship": "Crystal Symphony", "dates": "2027-05-11 to 2027-05-20 (CSY-009-270511)", "reason": "Fusina (Venice) to Civitavecchia; departs before May 15 and is 9 nights."},
+    {"line": "Crystal", "ship": "Crystal Symphony", "dates": "2027-05-20 to 2027-06-12 (CSY-C23-270520)", "reason": "23-night Rome roundtrip combination (includes CSY-007-270520 as first segment); exceeds 7 nights."},
+    {"line": "Crystal", "ship": "Crystal Symphony", "dates": "2027-06-03 to 2027-06-12 (CSY-009-270603)", "reason": "Barcelona to Civitavecchia, 9 nights (>7). Ports per Planetcruise include Monte Carlo, La Goulette (Tunis), Valletta - secondary."},
+    {"line": "Crystal", "ship": "Crystal Symphony", "dates": "2027-06-12 to 2027-06-21 (CSY-009-270612)", "reason": "Civitavecchia to Barcelona, 9 nights (>7)."},
+    {"line": "Crystal", "ship": "Crystal Symphony", "dates": "2027-06-21 (CSY-007-270621)", "reason": "Barcelona to Lisbon; departs after June 14 window."},
+    {"line": "Crystal", "ship": "Crystal Serenity", "dates": "2027-05-08 to 2027-05-20", "reason": "Final World Cruise segment Yokohama to Seward (Japan/Alaska); not Mediterranean."},
+    {"line": "Crystal", "ship": "Crystal Serenity", "dates": "2027-05-20 to 2027-05-27 (CSE-007-270520)", "reason": "Seward (Anchorage) to Vancouver - Alaska."},
+    {"line": "Crystal", "ship": "Crystal Serenity", "dates": "2027-05-27 to 2027-06-07 (CSE-011-270527)", "reason": "Vancouver roundtrip, 11 nights - Alaska."},
+    {"line": "Crystal", "ship": "Crystal Serenity", "dates": "2027-06-14 (Seward to Vancouver, 7 nights) and other June 2027 dates", "reason": "Alaska; not Mediterranean (Gangwaze also lists June 7/21 dates that conflict with Crystal's schedule)."}
+  ],
+  "blockers": [
+    "WebFetch could not resolve www.crystalcruises.com, cruisesheet.com or www.cruiseline.co.uk (outside this session's allowed network domains). Per tool guidance no further sites were attempted by direct fetch; these hosts (and explorajourneys.com, gangwaze.com, icruise.com, cruisemapper.com, cruisecritic.com, cruisetimetables.com) would need to be allowed in the session network settings for first-hand verification. Blocked URL example: https://www.crystalcruises.com/cruises/none-csy-007-270520",
+    "The shared WebSearch budget for this turn (200 calls across all agents) was exhausted mid-research. As a result NO Explora Journeys research was performed (ships, 2027 sailings, policies, prices all unknown) and Crystal inclusions/taxes/dress code/dining reviews could not be verified. A follow-up run is needed for Explora.",
+    "Crystal booking engine / live availability not accessed - no availability claimed.",
+    "Crystal Cruise & Stay packages: not specifically searched (budget exhausted); only an Abercrombie & Kent 'Insider's Mediterranean' package on the Valletta->Barcelona voyage was seen in search results.",
+    "Crystal third-guest (toddler) fare, solo fare/supplement for CSY-007-270520, taxes/destination fees, and Junior Activities Director presence on the May 20 sailing all require a quote from Crystal or an agent. 'So Low Solo' 25% offer reportedly ends Nov 30, 2026 (7 days after research date)."
+  ],
+  "sourcesConsulted": [
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-007-270520", "title": "Crystal Symphony - Civitavecchia (Rome) to Valletta (via search extract; direct fetch blocked)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-007-270527", "title": "Crystal Symphony - Valletta to Barcelona (via search extract)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-c23-270520", "title": "Crystal Symphony - Civitavecchia (Rome) to Civitavecchia (Rome), 23 nights", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-009-270511", "title": "Crystal Symphony - Fusina (Venice) to Civitavecchia (Rome)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-009-270603", "title": "Crystal Symphony - Barcelona to Civitavecchia (Rome)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-009-270612", "title": "Crystal Symphony - Civitavecchia (Rome) to Barcelona", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-csy-007-270621", "title": "Crystal Symphony - Barcelona to Lisbon", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/ak-x-crystal-cruises-the-insiders-mediterranean", "title": "Crystal Symphony - Valletta to Barcelona (A&K Insider's Mediterranean)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-cse-007-270520", "title": "Crystal Serenity - Seward (Anchorage) to Vancouver", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/cruises/none-cse-011-270527", "title": "Crystal Serenity - Vancouver to Vancouver", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66", "title": "Crystal While On Board FAQ", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/family-friendly-sailings", "title": "Crystal Luxury Family-Friendly Cruises with Kids' Activities & Childcare", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/api/download?id=file-828b9cf66823462f1d7c7e919b4b70b6b5c08432-pdf", "title": "Crystal Before You Sail Guide (PDF)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/api/download?id=file-9d9e88dd0b0be73e590a4a36298dd815e1deb514-pdf", "title": "Crystal Before You Sail Guide (PDF, alternate)", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/legal/booking-terms-conditions", "title": "Crystal Booking Terms & Conditions", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/legal/contract", "title": "Crystal Cruise Contract", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/offer/us-low-solo-supplements", "title": "Crystal Offer Details - Low Solo Supplements", "accessed": "2026-11-23"},
+    {"url": "https://www.crystalcruises.com/press/crystal-unveils-new-family-and-outdoor-spaces-aboard-crystal-grace", "title": "Crystal press: family spaces aboard Crystal Grace", "accessed": "2026-11-23"},
+    {"url": "https://promos.tpi.events/wp-content/uploads/2026/10/CRYSTAL_-SoLowSolo-Savings-Extended-Promo-Flyer.pdf", "title": "Crystal So Low Solo extended promo flyer (agency, Oct 2026)", "accessed": "2026-11-23"},
+    {"url": "https://www.houseoftravel.co.nz/deals/cruises/crystal-cruises-so-low-solo", "title": "House of Travel - Crystal So Low Solo", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/crystalcruises-may2027.html", "title": "Crystal Cruises May 2027 timetables", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesoncrystalsymphony-20may2027.html", "title": "Cruises on Crystal Symphony 20 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/crystal-cruises-crystal-symphony-cruise-itineraries-may-2027.html", "title": "iCruise Crystal Symphony May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/crystal-cruises-crystal-serenity-cruise-itineraries-may-2027.html", "title": "iCruise Crystal Serenity May 2027", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/crystal-cruises/crystal-symphony/2027-05-20/7-nights", "title": "Gangwaze Crystal Symphony 7 Night Rome to Valletta", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/crystal-symphony-7-night-rome-to-valletta-may-20-2027", "title": "Cruisesheet Crystal Symphony May 20 2027 (fetch blocked)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruiseline.co.uk/cruise-lines/crystal-cruises/crystal-symphony/civitavecchia-rome-to-valletta/200527-7-nights/", "title": "Cruiseline.co.uk Civitavecchia to Valletta 20 May 2027 (fetch blocked)", "accessed": "2026-11-23"},
+    {"url": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/20-may-2027/396174", "title": "Planet Cruise - Adriatic & Mediterranean Gems from Rome, 20 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/27-may-2027/396175", "title": "Planet Cruise - Mediterranean Gems from Valletta to Barcelona, 27 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.planetcruise.com/en/crystal-cruises/crystal-symphony/03-june-2027/396176", "title": "Planet Cruise - Mediterranean from Barcelona, 3 June 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.affordabletours.com/cruises/search/itsd/cruises/168463270520/", "title": "Affordable Tours - Crystal Symphony 7 Night Civitavecchia to Valletta", "accessed": "2026-11-23"},
+    {"url": "https://fusioncruises.co.uk/ocean/crystal/symphony/20-May-2027-7-nights", "title": "Fusion Cruises - Civitavecchia to Valletta", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.com/find-a-cruise/ship-crystal-symphony/port-malta-valletta", "title": "Cruise Critic - Crystal Symphony cruises to Valletta", "accessed": "2026-11-23"},
+    {"url": "https://www.travelagewest.com/Cruise/Crystal/Crystal-Symphony/Cruise-p61103091", "title": "TravelAge West - 7 Night Mediterranean on Crystal Symphony", "accessed": "2026-11-23"},
+    {"url": "https://deluxecruises.com/crystal/crystal_symphony/cruises-2027/may-27-june-3.htm", "title": "Deluxe Cruises - Crystal Symphony May 27-June 3, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisedeckplans.com/ships/cabins.php?ship=Crystal-Symphony", "title": "Cruise Deck Plans - Crystal Symphony staterooms", "accessed": "2026-11-23"},
+    {"url": "https://www.nauticalflock.com/ships/crystal-symphony/cabins", "title": "Nautical Flock - Crystal Symphony cabins", "accessed": "2026-11-23"},
+    {"url": "https://deluxecruises.com/crystal/crystal_symphony/suites-deck-plans.htm", "title": "Deluxe Cruises - Crystal Symphony suites", "accessed": "2026-11-23"},
+    {"url": "https://deluxecruises.com/crystal/crystal_information/Crystal_terms_and_conditions_summary.htm", "title": "Deluxe Cruises - Crystal terms and conditions summary (older)", "accessed": "2026-11-23"},
+    {"url": "https://justcrystalcruises.com/ships/crystal-serenity/2027/index.htm", "title": "Just Crystal Cruises - Crystal Serenity 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruise.us/f-12189094-crystal-cruises-crystal-symphony-mediterranean", "title": "Cruise.us - Crystal Symphony Mediterranean from Valletta 2027-05-27", "accessed": "2026-11-23"}
+  ]
+}

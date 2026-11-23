@@ -1,0 +1,487 @@
+{
+  "cluster": "msc",
+  "retrieved": "2026-11-23",
+  "methodNote": "IMPORTANT: In this session WebFetch was DNS-blocked for www.letstalkmsc.com, www.msccruisesusa.com and cruisesheet.com, so no page was opened directly. Every finding below comes from WebSearch result summaries (search-engine snippets of the cited URLs). The shared web-search budget (200/turn) ran out before line-level policy research (minimum age, childcare, cribs, swim diapers, solo supplement, kids fares, gratuities, Yacht Club inclusions/occupancy, dress code, reviews) could be done. Those policy fields are therefore 'unknown' or 'quote-required'. Where the analyst's pre-2026 background knowledge is mentioned it is labelled 'UNVERIFIED BACKGROUND' and must not be relied on until checked on msccruisesusa.com.",
+  "lines": [
+    {
+      "line": "MSC Cruises (MSC Yacht Club ship-within-a-ship)",
+      "ships": [
+        {"name": "MSC Seaview", "guests": null, "grossTonnage": 153516, "yearBuilt": 2018, "notes": "Seaside class; has MSC Yacht Club (listed in Taoticket's MSC Yacht Club Naples catalogue; CruiseSheet PDF mentions YC perks). GT/year are analyst background figures, not verified this session. 2027 spring-summer: 7-night Western Med rotation Genoa-Naples-Palermo-Valletta-sea-Barcelona-Marseille (official SV20270423MLAMLA and SV20270817GOAGOA pages, seen via search snippets)."},
+        {"name": "MSC World Asia", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "World class (third World-class ship). Yacht Club presence assumed from class (World class ships have Yacht Club) but NOT verified this session. 2027 spring: 7-night Naples round trips on Mondays: Naples-Messina/Taormina-Valletta-sea-Barcelona-Marseille-Genoa(Portofino) (iCruise, CruiseSheet, Affordable Tours)."},
+        {"name": "MSC Virtuosa", "guests": null, "grossTonnage": 181541, "yearBuilt": 2021, "notes": "Meraviglia-Plus class; Yacht Club (listed in Taoticket's MSC Yacht Club Naples catalogue). GT/year are analyst background, unverified. June 2027: Barcelona-sea-La Goulette(Tunis)-Palermo-Naples-Livorno-Marseille (official VI20270601BCNBCN snippet)."},
+        {"name": "MSC Divina", "guests": null, "grossTonnage": 139072, "yearBuilt": 2012, "notes": "Fantasia class; Yacht Club. Official press release (Mar 11 2026): new Yacht Club restaurant design to be completed on MSC Divina in April 2027. 2027: 7-night Naples round trips (Thursdays) to Greek islands/Turkey: Naples-Civitavecchia-sea-Mykonos-Marmaris-Santorini-sea-Naples."},
+        {"name": "MSC World Europa", "guests": null, "grossTonnage": 215863, "yearBuilt": 2022, "notes": "World class; Yacht Club (class feature, unverified this session). Summer 2027: Western Med Barcelona-Marseille-Genoa-La Spezia-Civitavecchia-sea-Palma (official EU20270529BCNBCN, EU20270623CVVCVV, EU20270626BCNBCN snippets). No Naples, no Adriatic found."},
+        {"name": "MSC Fantasia", "guests": null, "grossTonnage": 137936, "yearBuilt": 2008, "notes": "Fantasia class; Yacht Club; new YC restaurant due complete Dec 2026 (official press release). May 2027 7-night Western Med departures listed from Cagliari, Cannes, Livorno, Civitavecchia, Barcelona (Gangwaze/Taoticket/iCruise, conflicting). Ports not established; no Naples or Croatia evidence found."},
+        {"name": "MSC Splendida", "guests": null, "grossTonnage": 137936, "yearBuilt": 2009, "notes": "Fantasia class; Yacht Club; first ship with the upgraded YC restaurant (official press release). Summer 2027: 9-night (too long) Trieste round trips via Split, Piraeus, Kusadasi, Istanbul, Corfu, Bari."},
+        {"name": "MSC Preziosa", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Fantasia class; listed in Northern Europe for May/June 2027 (iCruise, Travel Weekly Asia) - not in the Med window."}
+      ],
+      "minimumAge": {
+        "value": "UNKNOWN - not verified this session. UNVERIFIED BACKGROUND: MSC has historically required infants to be at least 6 months old on embarkation (12 months on some longer/transoceanic voyages). Noah will be ~17.5 months, so he should clear either threshold, but confirm.",
+        "status": "unknown",
+        "sources": []
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {
+            "name": "MSC Baby Club / Mini Club / Doremi kids areas / Baby Care (names vary by ship)",
+            "ages": "unknown (UNVERIFIED BACKGROUND: under-3 programmes have historically required a parent to stay; drop-off clubs historically started at 3 years)",
+            "dropOff": false,
+            "cost": "unknown",
+            "hours": "unknown",
+            "availability": "unknown",
+            "status": "unknown",
+            "sources": []
+          }
+        ],
+        "babysitting": "unknown - not researched (search budget exhausted). Must verify whether any paid supervised care exists for a 17-month-old on Seaview / World Asia / Virtuosa.",
+        "nursery": "unknown",
+        "notes": "dropOff set false as the conservative assumption for a 17-month-old; NOT verified. Check the official MSC kids/family page and the specific ship page before relying on any childcare."
+      },
+      "infantChildFare": {
+        "policy": "UNKNOWN - not verified. UNVERIFIED BACKGROUND: MSC often runs 'Kids Sail Free' style offers where a 3rd/4th guest under a set age sharing with two adults pays only taxes/port charges; whether this applies in Yacht Club suites, and to a 2027 Med sailing booked in USD, must be quoted. Treat Noah's fare as quote-required.",
+        "status": "quote-required",
+        "sources": []
+      },
+      "cribs": {"policy": "unknown - not researched this session (verify crib/cot availability and whether a crib fits alongside a sofa bed in a Yacht Club Deluxe Suite).", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown - not researched this session. Do not assume swim diapers are allowed in any pool; verify per ship (and whether the Yacht Club private pool admits toddlers).", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown - not researched. Mom's solo Yacht Club fare should be quoted as single occupancy; do not assume a supplement percentage.", "status": "quote-required", "sources": []},
+      "inclusions": {
+        "included": [
+          "24-hour butler (secondary: CruiseSheet MSC Seaview PDF via search snippet)",
+          "Premium drinks package included (secondary: CruiseSheet PDF via search snippet)",
+          "Internet package included (secondary: CruiseSheet PDF via search snippet)",
+          "Exclusive MSC Yacht Club restaurant (official: MSC press release on Fantasia-class YC restaurant upgrade)",
+          "UNVERIFIED BACKGROUND (not checked this session): private Top Sail Lounge, private pool/sun deck, concierge, priority embarkation"
+        ],
+        "extra": [
+          "unknown - specialty restaurants, spa treatments, shore excursions, daily service charge assumed extra but not verified"
+        ],
+        "gratuities": "unknown - MSC daily service charge amounts for Yacht Club adults/children on a 2027 Med cruise booked in USD were not verified this session. Note: UK agency Bluebay Travel's MSC Splendida fares state cruise-only fares include gratuities (UK-market packaging; does not establish US-market policy).",
+        "status": "secondary-source",
+        "sources": [
+          "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-may-26-2027.pdf",
+          "https://www.mscpressarea.com/press-releases/msc-cruises-to-upgrade-msc-yacht-club-restaurant-across-fantasia-class-ships/",
+          "https://cruise.bluebaytravel.co.uk/?p=248378"
+        ]
+      },
+      "atmosphere": "Yacht Club is a private, keycard-access ship-within-a-ship on otherwise large, lively, family-oriented ships (Seaview, Virtuosa, World class carry 5,000-6,700+ guests by class). For this family it is the way to get the quieter, more service-led feel Mom is used to (Oceania/Viking) on an MSC ship, but the wider ship is busy, entertainment-led and kid-heavy. Not verified against reviews this session.",
+      "dressCode": "unknown - not researched this session.",
+      "dining": "Yacht Club guests have an exclusive Yacht Club restaurant (official press release, Mar 11 2026: new contemporary design rolled out on Fantasia class - Splendida done, Fantasia Dec 2026, Divina Apr 2027, Preziosa Feb 2028). Menus/quality not verified this session.",
+      "diningTogether": "unknown / quote-required. Yacht Club restaurant is described as exclusive to YC guests; whether a non-YC family member can be hosted there (or whether YC guests can join non-YC relatives in the main dining room) was not verified. Simplest path: book all three cabins in Yacht Club so all 6 share YC restaurant and lounge.",
+      "reputation": [
+        {"claim": "MSC upgraded/is upgrading the Yacht Club restaurant on Fantasia-class ships with a darker, more private design (partitions for privacy).", "source": "https://www.mscpressarea.com/press-releases/msc-cruises-to-upgrade-msc-yacht-club-restaurant-across-fantasia-class-ships/ (official, via search snippet; corroborated by cruiseindustrynews.com 2026/03)"},
+        {"claim": "MSC Armonia (Adriatic ship) has a classic ambiance and lacks the Yacht Club found on newer ships.", "source": "search-result snippet (agency listing) seen 2026-11-23; exact page not identified"}
+      ]
+    }
+  ],
+  "sailings": [
+    {
+      "id": "msc-seaview-2027-05-26-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC Seaview",
+      "voyageCode": "unknown (MSC US cruise-id convention would be SV20270526NAPNAP - NOT found in search index; unverified)",
+      "title": "7 Night Western Mediterranean (Naples Roundtrip) - Yacht Club available",
+      "departDate": "2027-05-26",
+      "returnDate": "2027-06-02",
+      "nights": 7,
+      "embarkPort": "Naples, Italy (Stazione Marittima)",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Genoa (Tue 2027-05-25 voyage)", "Palermo (Thu 2027-05-27)", "Valletta, Malta (Fri 2027-05-28)", "Barcelona (Sun 2027-05-30)", "Marseille (Mon 2027-05-31 / 2027-05-24)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-26", "port": "Naples", "country": "Italy", "arrive": "", "depart": "21:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Gangwaze and CruiseSheet: departs 9:00 PM; Gangwaze: docks at Naples Port. Late sail-away allows an Amalfi-coast pre-stay with same-day transfer to the ship."},
+        {"day": 2, "date": "2027-05-27", "port": "Palermo", "country": "Italy (Sicily)", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Port order from Cruisewatch/CruiseSheet listings and official Seaview rotation (SV20270817GOAGOA shows Genoa-Naples-Palermo-Valletta-sea-Barcelona-Marseille). Normally a berth port (estimated)."},
+        {"day": 3, "date": "2027-05-28", "port": "Valletta", "country": "Malta", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Normally a berth port (estimated)."},
+        {"day": 4, "date": "2027-05-29", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Gangwaze: one sea day."},
+        {"day": 5, "date": "2027-05-30", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CruiseSheet lists Seaview Barcelona round trips on Sundays (May 16/23/30)."},
+        {"day": 6, "date": "2027-05-31", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CruiseSheet/Gangwaze list Marseille round trip May 31."},
+        {"day": 7, "date": "2027-06-01", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Gangwaze lists Genoa/Portofino on day 7 (times did not load)."},
+        {"day": 8, "date": "2027-06-02", "port": "Naples", "country": "Italy", "arrive": "unknown", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "Naples embarkation/disembarkation ONLY - not an Amalfi visit. No Salerno/Sorrento/Positano/Amalfi call. Amalfi coast is reachable pre- or post-cruise: Naples port to Sorrento ~1 h, Positano ~1.5 h, Amalfi town ~2 h by road; seasonal fast ferries from Naples Molo Beverello (next to the cruise terminal) to Sorrento/Positano/Amalfi (transfer times are analyst estimates). Best use: 2-3 night Amalfi/Sorrento land stay before the 9 PM sail-away.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Lead-in (category not stated; likely interior, non-Yacht Club)", "occupancy": "double", "amount": 1148, "currency": "USD (as displayed with $ on CruiseMapper; assumed USD)", "basis": "per person, 'from' fare", "includesTaxes": false, "status": "secondary-source", "source": "https://www.cruisemapper.com/ships/MSC-Seaview-1343", "accessed": "2026-11-23", "notes": "Lead-in fare, not a family quote. includesTaxes not stated (set false conservatively)."},
+        {"category": "Yacht Club Suite (exact YC category not stated)", "occupancy": "double", "amount": 3918, "currency": "unknown - displayed as '$' on an Australian agency site (cleancruising.com.au); likely AUD", "basis": "per person", "includesTaxes": false, "status": "secondary-source", "source": "https://www.cleancruising.com.au/ (MSC Seaview, departs Naples Wed 26 May 2027, 7 nights - seen via search snippet)", "accessed": "2026-11-23", "notes": "CONFLICT: the same search snippet showed $3,698 on another listing. If AUD, roughly USD 2.4-2.6k pp (estimate). Must be re-quoted in USD."},
+        {"category": "Yacht Club Suite (exact YC category not stated)", "occupancy": "double", "amount": 3698, "currency": "unknown - likely AUD (cleancruising.com.au)", "basis": "per person", "includesTaxes": false, "status": "secondary-source", "source": "https://www.cleancruising.com.au/ (search snippet)", "accessed": "2026-11-23", "notes": "Second listed YC price for same sailing; see conflict above."},
+        {"category": "Yacht Club - solo (Mom)", "occupancy": "solo", "amount": null, "currency": "USD", "basis": "single occupancy", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Single supplement rules not verified."},
+        {"category": "Yacht Club - 3rd guest toddler (Noah, ~17.5 months)", "occupancy": "infant", "amount": null, "currency": "USD", "basis": "3rd guest in cabin", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Kids/infant fare in Yacht Club not verified."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required. Need: (1) a Yacht Club suite certified for 3 with room for a crib for user+partner+Noah (ask for YC Deluxe Suite with crib, or a larger YC suite category if Deluxe max occupancy is 2); (2) YC Deluxe Suite for sister+partner; (3) YC suite (or YC Interior if offered on Seaview) at single occupancy for Mom. Max occupancy per YC category NOT verified this session.",
+      "availability": "not displayed in sources consulted",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night",
+        "https://gangwaze.com/cruise-lines/msc-cruises/msc-seaview/2027-05-26/7-nights",
+        "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-may-26-2027.pdf",
+        "https://www.cruisemapper.com/ships/MSC-Seaview-1343",
+        "https://www.taoticket.co.uk/port-cruise/c/msc-yacht-club/naples/may",
+        "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=SV20270817GOAGOA",
+        "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=SV20270423MLAMLA&noofAdults=1"
+      ],
+      "verdict": "possible",
+      "verdictReason": "The letstalkmsc lead is CORROBORATED on dates/length/port (May 26-Jun 2 2027, 7 nights, Naples round trip) by Gangwaze, CruiseSheet, CruiseMapper and Cleancruising, and the port rotation matches two official MSC US Seaview pages, but no official page for this exact date was reachable. Dates sit squarely in the ideal window; Naples embark lets the family do Amalfi as a pre-stay; Sicily (Palermo) is a bonus. No Croatia/Montenegro. Lead-in YC prices (~$3.7-3.9k pp, currency unclear) suggest 3 YC cabins could fit within the $25-35k target, but this is an estimate pending a real quote.",
+      "conflictsNoted": "Taoticket's search snippet gave a different Seaview Naples route (Naples-Livorno-Marseille-Barcelona-Tunis-Palermo) - that is the MSC Virtuosa pattern and conflicts with Gangwaze/CruiseSheet/official Seaview rotation (Palermo-Valletta-sea-Barcelona-Marseille-Genoa). Gangwaze page also contains templated text (e.g. an Alaska description). YC price currency uncertain (likely AUD). letstalkmsc page itself could not be opened (DNS blocked)."
+    },
+    {
+      "id": "msc-seaview-2027-05-19-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC Seaview",
+      "voyageCode": "unknown",
+      "title": "7 Night Western Mediterranean (Naples Roundtrip)",
+      "departDate": "2027-05-19",
+      "returnDate": "2027-05-26",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Genoa (Tue 2027-05-18)", "Palermo (Thu 2027-05-20)", "Valletta (Fri 2027-05-21)", "Barcelona (Sun 2027-05-23)", "Marseille (Mon 2027-05-24)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-19", "port": "Naples", "country": "Italy", "arrive": "", "depart": "unknown (21:00 on the May 26 sailing)", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""},
+        {"day": 2, "date": "2027-05-20", "port": "Palermo", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": "Day order inferred from the weekly Seaview rotation; Cruisewatch lists Palermo, La Valletta, Barcelona, Marseille for a May 19 2027 Seaview sailing."},
+        {"day": 3, "date": "2027-05-21", "port": "Valletta", "country": "Malta", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 4, "date": "2027-05-22", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 5, "date": "2027-05-23", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 6, "date": "2027-05-24", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 7, "date": "2027-05-25", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 8, "date": "2027-05-26", "port": "Naples", "country": "Italy", "arrive": "unknown", "depart": "", "tenderOrDock": "dock", "status": "estimated", "notes": ""}
+      ],
+      "amalfiCoast": "Naples embark/disembark only (not an Amalfi visit); same pre-stay strategy as the May 26 sailing.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "No price captured for this date."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Same as May 26 sailing - quote-required.",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": ["https://cruisewatch.com/cruise/7-night-mediterranean/876348", "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-may-19-2027.pdf"],
+      "verdict": "possible",
+      "verdictReason": "Same product as May 26 one week earlier (inside ideal window from May 18). No Croatia; Amalfi only via pre-stay.",
+      "conflictsNoted": "Day-by-day dates inferred from rotation; times not captured."
+    },
+    {
+      "id": "msc-seaview-2027-06-02-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC Seaview",
+      "voyageCode": "unknown",
+      "title": "7 Night Western Mediterranean (Naples Roundtrip)",
+      "departDate": "2027-06-02",
+      "returnDate": "2027-06-09",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Genoa (Tue 2027-06-01)", "Palermo (Thu 2027-06-03)", "Valletta (Fri 2027-06-04)", "Barcelona (Sun 2027-06-06)", "Marseille (Mon 2027-06-07)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-06-02", "port": "Naples", "country": "Italy", "arrive": "", "depart": "unknown", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Existence from CruiseSheet listing title only ('msc seaview 7 night naples roundtrip june 2 2027')."},
+        {"day": 2, "date": "2027-06-03", "port": "Palermo", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": "Inferred from weekly rotation."},
+        {"day": 3, "date": "2027-06-04", "port": "Valletta", "country": "Malta", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 4, "date": "2027-06-05", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 5, "date": "2027-06-06", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 6, "date": "2027-06-07", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 7, "date": "2027-06-08", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 8, "date": "2027-06-09", "port": "Naples", "country": "Italy", "arrive": "unknown", "depart": "", "tenderOrDock": "dock", "status": "estimated", "notes": ""}
+      ],
+      "amalfiCoast": "Naples embark/disembark only (not an Amalfi visit); pre-stay strategy.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required.",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": ["https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-june-2-2027.pdf"],
+      "verdict": "possible",
+      "verdictReason": "Same Seaview Naples loop, inside ideal window. Weakest-evidenced of the three Seaview dates (listing title only).",
+      "conflictsNoted": "Itinerary inferred, not seen."
+    },
+    {
+      "id": "msc-world-asia-2027-05-24-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC World Asia",
+      "voyageCode": "unknown",
+      "title": "7 Night Mediterranean (Naples Roundtrip)",
+      "departDate": "2027-05-24",
+      "returnDate": "2027-05-31",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Messina (Tue)", "Valletta (Wed)", "Barcelona (Fri)", "Marseille (Sat)", "Genoa (Sun)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-24", "port": "Naples", "country": "Italy", "arrive": "", "depart": "20:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "iCruise: departs 8 PM."},
+        {"day": 2, "date": "2027-05-25", "port": "Messina (Taormina)", "country": "Italy (Sicily)", "arrive": "09:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "iCruise says Messina; CruiseSheet says 'Taormina, Sicily 9:00am-5:00pm' - likely the same call (MSC labels ports e.g. 'Naples (Pompeii)', 'Genoa (Portofino)'), but not verified. Taormina is ~45-60 min from Messina by road (estimate)."},
+        {"day": 3, "date": "2027-05-26", "port": "Valletta", "country": "Malta", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-05-27", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-05-28", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 6, "date": "2027-05-29", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 7, "date": "2027-05-30", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "iCruise: Genoa; other CruiseSheet May sailings say Portofino - MSC's official naming is 'Genoa (Portofino)', so probably the same call."},
+        {"day": 8, "date": "2027-05-31", "port": "Naples", "country": "Italy", "arrive": "13:00 (as shown by iCruise; unusual - verify)", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""}
+      ],
+      "amalfiCoast": "Naples embark/disembark only - not an Amalfi visit. Pre-stay on the Amalfi coast/Sorrento then board in Naples (8 PM sail-away). Transfer Naples port to Positano ~1.5 h / Amalfi ~2 h (estimate).",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "No price captured."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required. World-class ships have historically offered larger Yacht Club categories (UNVERIFIED BACKGROUND), which may suit 2 adults + crib; verify occupancy.",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_msc-world-asia_5-24-2027.html",
+        "https://cruisesheet.com/msc-world-asia-7-night-naples-roundtrip-may-24-2027",
+        "https://www.cruisecheap.com/itineraries/7-night-mediterranean-cruise_msc-world-asia_5-24-2027.html"
+      ],
+      "verdict": "possible",
+      "verdictReason": "Newest-generation ship; Naples embark (Amalfi via pre-stay); Sicily (Messina/Taormina) suits 'Sicily nice'. No Croatia. Yacht Club on World Asia assumed from class, not verified. Largest, busiest ship type - Yacht Club becomes essential for the relaxed feel.",
+      "conflictsNoted": "Messina vs Taormina naming; Genoa vs Portofino naming; 1 PM return time looks odd. Yacht Club presence and pricing unverified."
+    },
+    {
+      "id": "msc-world-asia-2027-05-17-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC World Asia",
+      "voyageCode": "unknown",
+      "title": "7 Night Mediterranean (Naples Roundtrip)",
+      "departDate": "2027-05-17",
+      "returnDate": "2027-05-24",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Messina", "Valletta", "Barcelona", "Marseille", "Genoa"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-17", "port": "Naples", "country": "Italy", "arrive": "", "depart": "unknown", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Sailing listed by iCruise and CruiseSheet (port list not shown in snippet)."},
+        {"day": 2, "date": "2027-05-18", "port": "Messina (Taormina)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": "Inferred from identical May 3/10/24 pattern."},
+        {"day": 3, "date": "2027-05-19", "port": "Valletta", "country": "Malta", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 4, "date": "2027-05-20", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 5, "date": "2027-05-21", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 6, "date": "2027-05-22", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 7, "date": "2027-05-23", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 8, "date": "2027-05-24", "port": "Naples", "country": "Italy", "arrive": "unknown", "depart": "", "tenderOrDock": "dock", "status": "estimated", "notes": ""}
+      ],
+      "amalfiCoast": "Naples embark only; pre-stay would need to start ~May 14-15 to fit 2-3 nights - TIGHT against the after-May-15 constraint.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required.",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": ["https://m.icruise.com/itineraries/7-night-mediterranean-cruise_msc-world-asia_5-17-2027.html", "https://cruisesheet.com/msc-world-asia-7-night-naples-roundtrip-may-17-2027.pdf"],
+      "verdict": "weak",
+      "verdictReason": "May 17 departure is flagged TIGHT; leaves no room for an Amalfi pre-stay after May 15. Otherwise same as the May 24 sailing.",
+      "conflictsNoted": "Itinerary inferred."
+    },
+    {
+      "id": "msc-virtuosa-2027-06-01-BCN",
+      "line": "MSC Cruises",
+      "ship": "MSC Virtuosa",
+      "voyageCode": "VI20270601BCNBCN",
+      "title": "7 Nights, Mediterranean",
+      "departDate": "2027-06-01",
+      "returnDate": "2027-06-08",
+      "nights": 7,
+      "embarkPort": "Barcelona, Spain",
+      "disembarkPort": "Barcelona, Spain",
+      "alternateEmbarkPorts": ["Naples (Sat; Taoticket shows a Virtuosa Naples departure on 2027-05-15 with the same route, implying Saturday Naples round trips - May 22/29, Jun 5/12 NOT individually verified)", "Livorno", "Marseille", "Palermo"],
+      "itinerary": [
+        {"day": 1, "date": "2027-06-01", "port": "Barcelona", "country": "Spain", "arrive": "", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Seen via search-index snippet of the official MSC US page ('Day 1 Barcelona Tue 06/01/2027'); page itself could not be fetched."},
+        {"day": 2, "date": "2027-06-02", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 3, "date": "2027-06-03", "port": "La Goulette (Tunis)", "country": "Tunisia", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 4, "date": "2027-06-04", "port": "Palermo", "country": "Italy (Sicily)", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 5, "date": "2027-06-05", "port": "Naples (Pompeii)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "'Day 5 Naples (Pompeii), Italy Sat 06/05/2027'. A port call - not an Amalfi visit; a full-day private transfer to Positano/Amalfi is possible but long (~1.5-2 h each way, estimate)."},
+        {"day": 6, "date": "2027-06-06", "port": "Livorno", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 7, "date": "2027-06-07", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 8, "date": "2027-06-08", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""}
+      ],
+      "amalfiCoast": "Naples (Pompeii) port call on day 5 (or Naples embark on the Saturday segment) - not an Amalfi visit. If boarded in Naples, Amalfi pre-stay works as for Seaview.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Lead-in (category not stated; not Yacht Club)", "occupancy": "double", "amount": 895, "currency": "USD", "basis": "per person, 'from' fare", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=VI20270601BCNBCN&noofAdults=1", "accessed": "2026-11-23", "notes": "Seen via search-index summary of the official page; not a YC fare; tax inclusion not shown (set false conservatively)."},
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required (Meraviglia-Plus Yacht Club categories/occupancy not verified).",
+      "availability": "not displayed",
+      "officialUrl": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=VI20270601BCNBCN&noofAdults=1",
+      "otherUrls": ["https://www.taoticket.com/en_US/port-cruise/c/msc-yacht-club/naples/may"],
+      "verdict": "weak",
+      "verdictReason": "Official itinerary but Barcelona embark, Tunisia call and only a Naples day call; no Croatia. A Naples-embark Saturday segment would be better (Amalfi pre-stay) but those dates were not individually verified.",
+      "conflictsNoted": "Taoticket snippet attributed this same route to MSC Seaview (May 5) and to MSC Meraviglia (May 22) as well - likely aggregator errors."
+    },
+    {
+      "id": "msc-divina-2027-05-20-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC Divina",
+      "voyageCode": "unknown",
+      "title": "7 Nights Eastern Mediterranean from Naples (Pompeii)",
+      "departDate": "2027-05-20",
+      "returnDate": "2027-05-27",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Civitavecchia (Rome) (Fri 2027-05-21)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-20", "port": "Naples", "country": "Italy", "arrive": "", "depart": "unknown", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Port order from iCruise and Taoticket YC listing (Naples, Civitavecchia, navigation, Mykonos, Marmaris, Santorini, navigation, Naples); day dates computed from that order."},
+        {"day": 2, "date": "2027-05-21", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 3, "date": "2027-05-22", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-05-23", "port": "Mykonos", "country": "Greece", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-05-24", "port": "Marmaris", "country": "Turkey", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 6, "date": "2027-05-25", "port": "Santorini", "country": "Greece", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "tender", "status": "estimated", "notes": "Santorini is a tender port for large ships (analyst knowledge, not verified for this sailing)."},
+        {"day": 7, "date": "2027-05-26", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-05-27", "port": "Naples", "country": "Italy", "arrive": "unknown", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": ""}
+      ],
+      "amalfiCoast": "Naples embark only (pre-stay option). No Amalfi/Salerno/Sorrento call.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Interior (lead-in, non-YC)", "occupancy": "double", "amount": 1248, "currency": "USD", "basis": "per person, 'starting at'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.icruise.com/ships/msc-cruises-msc-divina-cruise-itineraries-may-2027.html", "accessed": "2026-11-23", "notes": "Lead-in, not YC."},
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": "Taoticket showed a Divina YC Naples sailing on 2027-04-29 'from $1,604' (out of window; currency not confirmed)."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required (Fantasia-class YC Deluxe Suites; occupancy unverified).",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://www.cruisekings.co.uk/cruise-details/msc-cruises/msc-divina/7-nights-eastern-mediterranean-from-naples-pompeii/depart-20-may-2027-for-7-nights/2242612/",
+        "https://www.taoticket.com/en_AU/co/msc-yacht-club/na/msc-divina/may"
+      ],
+      "verdict": "weak",
+      "verdictReason": "No Croatia/Montenegro; two sea days; Greek islands/Turkey rather than the family's priorities. Plus: YC restaurant newly refurbished April 2027 (official press release) and Naples embark allows Amalfi pre-stay.",
+      "conflictsNoted": "May 27 Divina sailing listed with a different port order (Santorini, Marmaris, Mykonos); one tracker gave an inconsistent return date for May 6. Day dates computed, not seen."
+    },
+    {
+      "id": "msc-divina-2027-05-27-NAP",
+      "line": "MSC Cruises",
+      "ship": "MSC Divina",
+      "voyageCode": "unknown",
+      "title": "7 Nights Eastern Mediterranean from Naples (Pompeii)",
+      "departDate": "2027-05-27",
+      "returnDate": "2027-06-03",
+      "nights": 7,
+      "embarkPort": "Naples, Italy",
+      "disembarkPort": "Naples, Italy",
+      "alternateEmbarkPorts": ["Civitavecchia (Rome) - unverified for this date"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-27", "port": "Naples", "country": "Italy", "arrive": "", "depart": "unknown", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Listed by Cruise Kings (UK) and CruiseSheet; port order reported as including Santorini, Marmaris and Mykonos in a different order from May 20 - day-by-day not captured."}
+      ],
+      "amalfiCoast": "Naples embark only.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required.",
+      "availability": "not displayed",
+      "officialUrl": "",
+      "otherUrls": ["https://www.cruisekings.co.uk/cruise-details/msc-cruises/msc-divina/7-nights-eastern-mediterranean-from-naples-pompeii/depart-27-may-2027-for-7-nights/2242617/", "https://cruisesheet.com/msc-divina-7-night-naples-roundtrip-may-27-2027.pdf"],
+      "verdict": "weak",
+      "verdictReason": "Greek islands/Turkey; no Croatia; itinerary incomplete.",
+      "conflictsNoted": "Port order differs from May 20 sailing per search snippet."
+    },
+    {
+      "id": "msc-world-europa-2027-05-29-BCN",
+      "line": "MSC Cruises",
+      "ship": "MSC World Europa",
+      "voyageCode": "EU20270529BCNBCN",
+      "title": "7 Nights, Mediterranean",
+      "departDate": "2027-05-29",
+      "returnDate": "2027-06-05",
+      "nights": 7,
+      "embarkPort": "Barcelona, Spain",
+      "disembarkPort": "Barcelona, Spain",
+      "alternateEmbarkPorts": ["Civitavecchia (Rome) (Wed; e.g. EU20270623CVVCVV)", "Genoa (Mon)", "Marseille", "La Spezia", "Palma de Mallorca (e.g. EU20270430PMIPMI)"],
+      "itinerary": [
+        {"day": 1, "date": "2027-05-29", "port": "Barcelona", "country": "Spain", "arrive": "", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Official MSC US page (search snippet): departs Barcelona May 29; 'Day 3 is Genoa (Portofino) on Monday 05/31/2027'."},
+        {"day": 2, "date": "2027-05-30", "port": "Marseille", "country": "France", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": "Inferred from official June 26 pattern (Barcelona-Marseille-Genoa-La Spezia-Civitavecchia-sea-Palma)."},
+        {"day": 3, "date": "2027-05-31", "port": "Genoa (Portofino)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 4, "date": "2027-06-01", "port": "La Spezia (Cinque Terre)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 5, "date": "2027-06-02", "port": "Civitavecchia (Rome)", "country": "Italy", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 6, "date": "2027-06-03", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 7, "date": "2027-06-04", "port": "Palma de Mallorca", "country": "Spain", "arrive": "unknown", "depart": "unknown", "tenderOrDock": "unknown", "status": "estimated", "notes": ""},
+        {"day": 8, "date": "2027-06-05", "port": "Barcelona", "country": "Spain", "arrive": "unknown", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": ""}
+      ],
+      "amalfiCoast": "None. Closest call is Civitavecchia (Rome), ~3.5-4 h by road to the Amalfi coast (estimate) - not practical as a day trip.",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Yacht Club (any)", "occupancy": "double", "amount": null, "currency": "USD", "basis": "per person", "includesTaxes": false, "status": "quote-required", "source": "", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "quote-required", "source": ""},
+      "suitableCabinsForParty": "Quote-required.",
+      "availability": "not displayed",
+      "officialUrl": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270529BCNBCN",
+      "otherUrls": ["https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270623CVVCVV", "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270626BCNBCN&noofAdults=1", "https://www.cruisetimetables.com/cruisesonmscworldeuropa-jun2027.html"],
+      "verdict": "weak",
+      "verdictReason": "Representative of World Europa's summer-2027 western loop: no Naples, no Amalfi, no Croatia. Same pattern applies to Civitavecchia departures (e.g. May 26, Jun 2, Jun 9 inferred) and Barcelona departures (Jun 5, Jun 12 inferred).",
+      "conflictsNoted": "Gangwaze shows a World Europa Genoa departure on 2027-06-26 via Civitavecchia, Palermo, Ibiza and a Palma departure on 2027-06-11, conflicting with the official Barcelona June 26 snippet."
+    }
+  ],
+  "rejected": [
+    {"line": "MSC Cruises", "ship": "MSC Splendida (Yacht Club)", "dates": "2027-05-19, 2027-05-28, 2027-06-06 (also 06-15) - Trieste round trip", "reason": "9 nights (exceeds 7-night limit). Only Yacht Club ship found calling Croatia in the window: Trieste-Split (day 2, ~09:00-18:00)-Piraeus-Kusadasi-Istanbul-Corfu-Bari-Trieste (cruisetimetables 10 May 2027 pattern; Bluebay from GBP 1,149 inside / GBP 1,738 suite pp incl. gratuities, UK market). Bari is an alternate embark. Worth a flag only if the 7-night rule is relaxed."},
+    {"line": "MSC Cruises", "ship": "MSC Armonia", "dates": "Split round trips 2027-05-29, 06-05, 06-12, 06-19, 06-26; Venice (Marghera)/Brindisi segments", "reason": "Calls Dubrovnik and Kotor (e.g. June 5 sailing: Dubrovnik Jun 8, Kotor Jun 10) but NO Yacht Club (older Lirica-class ship; agency snippet says it lacks YC). Taoticket's MSC Yacht Club Croatia page: 'No cruises available at the moment'."},
+    {"line": "MSC Cruises", "ship": "MSC Lirica", "dates": "Venice (Marghera) round trips 2027-05-22, 05-29, 06-12, 06-19", "reason": "Adriatic itineraries with Kotor/Split/Dubrovnik and Greek islands, but no Yacht Club (Lirica class)."},
+    {"line": "MSC Cruises", "ship": "MSC Orchestra", "dates": "2027-06-26 Bari round trip (OR20270626BRIBRI)", "reason": "No Yacht Club; date outside window."},
+    {"line": "MSC Cruises", "ship": "MSC Musica", "dates": "2027-05-02 Civitavecchia round trip (MU20270502CVVCVV)", "reason": "No Yacht Club; outside window."},
+    {"line": "MSC Cruises", "ship": "MSC Fantasia (Yacht Club)", "dates": "May 2027 7-night departures from Cagliari (May 16/23/30), Cannes (May 19), Civitavecchia/Livorno (May 24/25), Barcelona (May 27)", "reason": "Western Med (Sardinia/France/Spain/Tuscany); no Naples or Croatia found; sources conflict on embark ports; insufficient data."},
+    {"line": "MSC Cruises", "ship": "MSC Preziosa (Yacht Club)", "dates": "May-June 2027", "reason": "Listed in Northern Europe/Scandinavia, not the Med."},
+    {"line": "MSC Cruises", "ship": "MSC Virtuosa", "dates": "2027-05-15 Naples", "reason": "Departs May 15 - travel must start after May 15."},
+    {"line": "MSC Cruises", "ship": "MSC Seaview", "dates": "2027-05-14 Valletta round trip (center.cruises YC listing)", "reason": "Before window."},
+    {"line": "MSC Cruises", "ship": "MSC Meraviglia", "dates": "2027-05-22 Naples (Taoticket snippet)", "reason": "Unverified single-source mention with an itinerary identical to Virtuosa's; likely aggregator error. Not included as a sailing."},
+    {"line": "MSC Cruises", "ship": "MSC Magnifica (World Cruise 2027)", "dates": "2027-01-05 to 2027-05-06", "reason": "Outside window; no Yacht Club."},
+    {"line": "Explora Journeys (MSC Group luxury brand, not MSC Cruises)", "ship": "Explora II", "dates": "Kotor calls 2027-06-03 / 06-24 (cruisemapper/cruisetimetables)", "reason": "Out of MSC Cruises/Yacht Club scope; flag to the luxury-line cluster as a possible Oceania/Viking-style Adriatic option."}
+  ],
+  "blockers": [
+    "WebFetch DNS-blocked (host not in session network allowlist): https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night - the lead page itself could not be opened; allow www.letstalkmsc.com to verify its YC prices.",
+    "WebFetch DNS-blocked: https://www.msccruisesusa.com/ (all official itinerary, fare, Yacht Club, kids, gratuity and policy pages). Official data used here came only from search-engine snippets.",
+    "WebFetch DNS-blocked: https://cruisesheet.com/ (itinerary PDFs with port times).",
+    "Shared WebSearch budget (200 per turn) exhausted mid-research. NOT researched: minimum sailing age; MSC Baby Club/Mini Club/Baby Care ages, costs, hours, drop-off rules; babysitting; cribs; swim diapers/baby pools; strollers; single supplement; kids-sail-free/infant fares in Yacht Club; port charges; daily service charge amounts (YC adult/child); official Yacht Club inclusions and category max occupancy; YC access rules for non-YC relatives; dress code; Cruise Critic YC dining reviews; 2027 Med deployments of MSC Grandiosa, Euribia, Seashore, Seascape, Seaside, Bellissima; any MSC Salerno/Sorrento calls.",
+    "No official page found in search index for the exact Seaview 2027-05-26 Naples sailing (expected cruise-id SV20270526NAPNAP)."
+  ],
+  "sourcesConsulted": [
+    {"url": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night", "title": "letstalkmsc - Seaview YC May 26 2027 (BLOCKED, not read)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ships/MSC-Seaview-1343", "title": "CruiseMapper - MSC Seaview (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/msc-cruises/msc-seaview/2027-05-26/7-nights", "title": "Gangwaze - MSC Seaview May 26 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-may-26-2027.pdf", "title": "CruiseSheet - Seaview Naples May 26 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-may-19-2027.pdf", "title": "CruiseSheet - Seaview Naples May 19 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/msc-seaview-7-night-naples-roundtrip-june-2-2027.pdf", "title": "CruiseSheet - Seaview Naples June 2 2027 (search result title)", "accessed": "2026-11-23"},
+    {"url": "https://cruisewatch.com/cruise/7-night-mediterranean/876348", "title": "Cruisewatch - Seaview May 19 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/MSCSEV007_20270901", "title": "Cleancruising (AU) - MSC Seaview listings (search snippet incl. May 26 YC prices)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.co.uk/port-cruise/c/msc-yacht-club/naples/may", "title": "Taoticket - MSC Yacht Club from Naples May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_US/port-cruise/c/msc-yacht-club/naples/may", "title": "Taoticket US - MSC Yacht Club Naples May (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://center.cruises/en/cruise-30972756-msc-yacht-club-mla-mla-7-uxl6/?cruiseType%5B%5D=51", "title": "center.cruises - MSC Yacht Club Seaview 14-21 May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=SV20270817GOAGOA", "title": "MSC US official - Seaview Genoa Aug 17 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=SV20270423MLAMLA&noofAdults=1", "title": "MSC US official - Seaview Valletta Apr 23 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=VI20270601BCNBCN&noofAdults=1", "title": "MSC US official - Virtuosa Barcelona Jun 1 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270529BCNBCN", "title": "MSC US official - World Europa Barcelona May 29 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270623CVVCVV", "title": "MSC US official - World Europa Civitavecchia Jun 23 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=EU20270626BCNBCN&noofAdults=1", "title": "MSC US official - World Europa Barcelona Jun 26 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=OR20270626BRIBRI", "title": "MSC US official - Orchestra Bari Jun 26 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=MU20270502CVVCVV", "title": "MSC US official - Musica Civitavecchia May 2 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/itinerary-details/7-nights-mediterranean?cruiseid=ER20270329GOAGOA", "title": "MSC US official - Euribia Genoa Mar 29 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.msccruisesusa.com/cruise/destinations/msc-world-cruise-2027", "title": "MSC US official - World Cruise 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/itineraries/7-night-mediterranean-cruise_msc-world-asia_5-24-2027.html", "title": "iCruise - World Asia May 24 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/7-night-mediterranean-cruise_msc-world-asia_5-17-2027.html", "title": "iCruise - World Asia May 17 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://cruisesheet.com/msc-world-asia-7-night-naples-roundtrip-may-24-2027", "title": "CruiseSheet - World Asia May 24 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.affordabletours.com/cruises/s/162930270503", "title": "Affordable Tours - World Asia May 3 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/msc-cruises-msc-divina-cruise-itineraries-may-2027.html", "title": "iCruise - MSC Divina May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_AU/co/msc-yacht-club/na/msc-divina/may", "title": "Taoticket - MSC Yacht Club Divina May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisekings.co.uk/cruise-details/msc-cruises/msc-divina/7-nights-eastern-mediterranean-from-naples-pompeii/depart-20-may-2027-for-7-nights/2242612/", "title": "Cruise Kings - Divina May 20 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisekings.co.uk/cruise-details/msc-cruises/msc-divina/7-nights-eastern-mediterranean-from-naples-pompeii/depart-27-may-2027-for-7-nights/2242617/", "title": "Cruise Kings - Divina May 27 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.mscpressarea.com/press-releases/msc-cruises-to-upgrade-msc-yacht-club-restaurant-across-fantasia-class-ships/", "title": "MSC Press Area (official) - YC restaurant upgrade Fantasia class, 11 Mar 2026 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseindustrynews.com/cruise-news/2026/03/msc-updating-yacht-club-restaurants-across-fantasia-class-ships/", "title": "Cruise Industry News - YC restaurant updates (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonmscsplendida-10may2027.html", "title": "Cruise Timetables - Splendida 10 May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruise.bluebaytravel.co.uk/?p=248378", "title": "Bluebay Travel - Splendida 9-night Trieste (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://cruiseweb.com/cruise-lines/msc-cruises/ship-msc-splendida/9-nights-eastmed-from-trieste-italy", "title": "The Cruise Web - Splendida 9 nights Eastmed (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_US/co/msc-yacht-club/nation/croatia", "title": "Taoticket - MSC Yacht Club Croatia ('No cruises available') (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.taoticket.com/en_US/co/msc-cruises/nation/croatia/june", "title": "Taoticket - MSC Croatia June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/msc-cruises/msc-armonia/2027-06-05/7-nights", "title": "Gangwaze - Armonia Split Jun 5 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/msc-cruises/msc-lirica/2027-05-22/7-nights", "title": "Gangwaze - Lirica Venice Marghera May 22 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ports/kotor-port-682?month=2027-06", "title": "CruiseMapper - Kotor June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/kotormontenegroschedule-jun2027.html", "title": "Cruise Timetables - Kotor June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ports/dubrovnik-port-137?month=2027-05", "title": "CruiseMapper - Dubrovnik May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ports/split-port-74?month=2027-06", "title": "CruiseMapper - Split June 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/msc-cruises/msc-fantasia/2027-05-19/7-nights", "title": "Gangwaze - Fantasia May 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/msc-cruises-msc-preziosa-cruise-itineraries-april-2027.html", "title": "iCruise - Preziosa 2027 (search snippet)", "accessed": "2026-11-23"},
+    {"url": "https://www.icruise.com/ships/msc-cruises-msc-world-europa-cruise-itineraries-june-2027.html", "title": "iCruise - World Europa June 2027 (search result)", "accessed": "2026-11-23"},
+    {"url": "https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2027-06-26/7-nights", "title": "Gangwaze - World Europa Jun 26 2027 (search snippet)", "accessed": "2026-11-23"}
+  ]
+}

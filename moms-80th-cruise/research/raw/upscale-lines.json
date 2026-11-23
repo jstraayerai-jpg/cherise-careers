@@ -1,0 +1,408 @@
+{
+  "cluster": "upscale-lines",
+  "retrieved": "2026-11-23",
+  "methodNote": "All evidence gathered via WebSearch result excerpts (search-engine summaries quoting the indexed pages). WebFetch could not reach official cruise-line domains in this session (DNS/allowlist block), so no official page was opened directly; 'confirmed-official' below means the claim was quoted from an official-domain page in a search excerpt, not read in full. The shared web-search budget (200 calls/turn) was exhausted before Silversea and Seabourn sailing research could be done. Numbers not seen in a source are null.",
+  "lines": [
+    {
+      "line": "Oceania Cruises",
+      "ships": [],
+      "minimumAge": {
+        "value": "18+ for ALL NEW reservations made on or after January 7, 2026 (line is now adults-only). Reservations made before Jan 7, 2026 that include under-18s are honored. Previous rule (older ticket contracts): infants at least 6 months at sailing; at least 12 months for voyages with 3+ consecutive sea days.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.oceaniacruises.com/oceania-cruises-announces-transition-to-adults-only-experience (accessed 2026-11-23, via search excerpt)",
+          "https://www.nclhltd.com/investors/news-events/press-releases/detail/755/oceania-cruises-announces-transition-to-adults-only (accessed 2026-11-23, via search excerpt)",
+          "https://www.oceaniacruises.com/Documents/Legal/10812/US-TicketContract.pdf (older 6-month/12-month infant rule; accessed 2026-11-23, via search excerpt)",
+          "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment (secondary)",
+          "https://www.seatrade-cruise.com/marketing/oceania-cruises-transitions-to-adults-only-experience (secondary)"
+        ]
+      },
+      "toddlerEligible": false,
+      "childcare": {
+        "programs": [],
+        "babysitting": "Not applicable (adults-only for new bookings). Older terms: Oceania does not provide care, entertainment or supervision of children.",
+        "nursery": "None",
+        "notes": "KEY FINDING: The family's belief is now correct, but for a new reason. Until Jan 7, 2026 Oceania accepted infants from 6 months (12 months on 3+ consecutive sea-day voyages). Since Jan 7, 2026 every new booking must be 18+. A booking made today (Nov 2026) for May/June 2027 cannot include Noah. July and October 2026 Oceania press releases still describe the ships as adults-only, so no reversal was found. The search was not exhaustive."
+      },
+      "infantChildFare": {"policy": "Not applicable: adults-only for new reservations.", "status": "confirmed-official", "sources": ["https://www.oceaniacruises.com/oceania-cruises-announces-transition-to-adults-only-experience"]},
+      "cribs": {"policy": "Not applicable", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "Not applicable", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not researched (line ineligible for this party)", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "", "status": "unknown", "sources": []},
+      "atmosphere": "Mom has sailed it and loved it. A Cruise Hive projection says some 2026 and early 2027 sailings may still carry a few children whose bookings predate Jan 7, 2026.",
+      "dressCode": "",
+      "dining": "",
+      "diningTogether": "",
+      "reputation": [
+        {"claim": "Oceania said the change answers feedback from loyal repeat guests, travel partners and new-to-brand guests.", "source": "https://www.nclhltd.com/investors/news-events/press-releases/detail/755/oceania-cruises-announces-transition-to-adults-only"},
+        {"claim": "Sister line Regent Seven Seas still accepts guests under 18.", "source": "https://www.cruisecritic.com/news/oceania-adults-only-cruise-line"}
+      ]
+    },
+    {
+      "line": "Viking (Ocean)",
+      "ships": [],
+      "minimumAge": {
+        "value": "18+. 'All guests must be 18 years old on or before the day they are scheduled to embark on their cruise; we do not maintain facilities or services on board for younger individuals.' Applies to cruise tours booked after Aug 1, 2018, whatever the departure year.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.vikingcruises.com/oceans/frequently-asked-questions.html (accessed 2026-11-23, via search excerpt)",
+          "https://docs.vikingcruises.com/pdf/3-240101_PassengerTicketContract_Non-US.pdf (accessed 2026-11-23, via search excerpt)",
+          "https://docs.vikingcruises.com/pdf/3-220317_PassengerTicketContract-US.pdf (accessed 2026-11-23, via search excerpt)"
+        ]
+      },
+      "toddlerEligible": false,
+      "childcare": {"programs": [], "babysitting": "None (no facilities or services for under-18s)", "nursery": "None", "notes": "The family's belief is correct. One affordabletours.com page implies minors may sail with a guardian; that conflicts with Viking's own FAQ and contracts and looks outdated."},
+      "infantChildFare": {"policy": "Not applicable", "status": "confirmed-official", "sources": ["https://www.vikingcruises.com/oceans/frequently-asked-questions.html"]},
+      "cribs": {"policy": "Not applicable", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "Not applicable", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not researched (line ineligible)", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "", "status": "unknown", "sources": []},
+      "atmosphere": "Adults-only across ocean, river and expedition fleets.",
+      "dressCode": "",
+      "dining": "",
+      "diningTogether": "",
+      "reputation": []
+    },
+    {
+      "line": "Regent Seven Seas Cruises",
+      "ships": [
+        {"name": "Seven Seas Grandeur", "guests": 750, "grossTonnage": null, "yearBuilt": null, "notes": "750 = double-occupancy capacity per Costco Travel (secondary). GT and build year were not verified this session. This is the only Regent ship found on short Amalfi/Croatia Mediterranean voyages in the window. Suite categories: Veranda Suite H, Deluxe Veranda Suite G1/G2, Serenity Suite F2, Concierge Suite D/E (~415-464 sq ft), Penthouse, and Seven Seas, Grandeur and Regent Suites."},
+        {"name": "Seven Seas Prestige", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "New ship. Per cruisemapper (possibly stale) it sails the Atlantic in May 2027 (May 11 Barcelona to Southampton, May 27 Southampton to Lisbon). First Med sailings found: PRT270608 Lisbon to Barcelona (Jun 8) and PRT270617 Barcelona to Rome (Jun 17). Neither fits the window or ports."},
+        {"name": "Seven Seas Splendor", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "SPL270518: 14-night transatlantic from Rome (Civitavecchia) on May 18, 2027. Not a short Med option."}
+      ],
+      "minimumAge": {
+        "value": "Infants must be at least 6 months old on the first day of the cruise, or at least 1 year old on voyages with 3+ consecutive days at sea. A guest under 18 must share a suite with an adult 18+. Noah (~17.5 months) meets either threshold.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.rssc.com/frequently-asked-questions/general-reservations-questions (accessed 2026-11-23, via search excerpt)",
+          "https://www.rssc.com/sites/default/files/2024-06/uk-ticket-contract-0724.pdf (accessed 2026-11-23, via search excerpt)",
+          "https://www.rssc.com/legal/terms-conditions (accessed 2026-11-23, via search excerpt)"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {"name": "Club Mariner Youth Program", "ages": "5-17, in groups 5-8, 9-12 and 13-17 (one third-party source says 6+)", "dropOff": true, "cost": "unknown", "hours": "unknown", "availability": "Select summer and holiday sailings only ('featured sailings'). The 2027 sailing list was not found. NOT available for a 17-month-old.", "status": "confirmed-official", "sources": ["https://prod-aws.rssc.com/club-mariner-youth-program (accessed 2026-11-23, via search excerpt)", "https://Cruise.Com/cruise-information/kids-cruises/regent-seven-seas/ (secondary)"]}
+        ],
+        "babysitting": "Not offered (cruise.com, secondary). Regent terms: 'does not provide for the care, entertainment or supervision of children.'",
+        "nursery": "None. No program for ages 1-3.",
+        "notes": "Under-16s may not use the spa or fitness facilities, even with an adult (Regent terms via search excerpt). Regent leadership has said publicly that Regent carries children and will keep doing so (trade press via Cruise Critic/AOL)."
+      },
+      "infantChildFare": {
+        "policy": "'Special Savings for Kids': children 17 and under 'sail for as little as $1,299, inclusive of Unlimited Shore Excursions', per person, cruise-only, as 3rd/4th guest in a suite, on select summer and holiday voyages. The kids page says the accompanying adult must be 21+; a 2027 Prestige brochure says 18+ (conflict). Which May/June 2027 Mediterranean voyages qualify is not confirmed. Outside the promotion, third-guest pricing is quote-required.",
+        "status": "quote-required",
+        "sources": ["https://www.rssc.com/specials/special-savings-kids-us (accessed 2026-11-23, via search excerpt)", "https://brochures.rssc.com/view/906726606 (accessed 2026-11-23, via search excerpt)", "https://rssc.com/sites/default/files/2025-01/kids-sail-free.pdf (older Kids Sail Free promo, Jan 2025)"]
+      },
+      "cribs": {"policy": "No official crib policy found. A Grandeur deck-plan PDF (agency-hosted) says 'up to one rollaway bed can be added to most suites, please inquire at time of booking.' Per-category maximum occupancy for Veranda, Deluxe Veranda and Concierge suites was NOT confirmed; CruiseMapper lists max 4 for the Grand, Grandeur and Seven Seas Suites. Confirm crib plus 3rd-berth capacity by category with Regent.", "status": "quote-required", "sources": ["https://www.Rolcruise.Co.Uk/upload/pdf/f233a6fdc4b2ecdb95599c162f3b5ae8.pdf (secondary)", "https://www.cruisemapper.com/cabins/Seven-Seas-Grandeur-2155 (secondary)"]},
+      "poolAndSwimDiapers": {"policy": "Not found this session. Most lines bar swim diapers from pools under public-health rules; confirm with Regent.", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Reduced single supplements, 'as low as 0%' on select sailings and suite categories, are offered at times (agency guide, Nov 2026). An ACTA advisor page cites a 0% offer on select Mediterranean sailings without naming dates. The standard supplement and any offer on GRA270525/GRA270620 are unknown.", "status": "quote-required", "sources": ["https://cruiseweb.com/blog/regent-seven-seas-solo-travel-guide (secondary)", "https://www.acta.ca/acta_vision_details.php?id=199 (secondary)"]},
+      "inclusions": {
+        "included": ["Shore excursions: official voyage pages show 'up to 41' (GRA270620), 'up to 49' (GRA270613) and 'up to 55' (GRA270627) included"],
+        "extra": [],
+        "gratuities": "Not verified this session. Regent advertises an all-inclusive fare; check whether gratuities, beverages, specialty dining, Wi-Fi and air are included in the 'Featured All-Inclusive Fare' when quoting.",
+        "status": "secondary-source",
+        "sources": ["https://www.rssc.com/cruises/GRA270620/summary", "https://www.rssc.com/cruises/GRA270613/summary"]
+      },
+      "atmosphere": "Not researched in depth this session. Small-ship luxury (~750 guests on Grandeur) with no family facilities.",
+      "dressCode": "unknown (not verified this session)",
+      "dining": "unknown (not verified this session)",
+      "diningTogether": "unknown (not verified this session)",
+      "reputation": [
+        {"claim": "Regent still welcomes under-18s after Oceania went adults-only; leadership said the brand will continue to carry children.", "source": "https://www.cruisecritic.com/news/oceania-adults-only-cruise-line"}
+      ]
+    },
+    {
+      "line": "Silversea Cruises",
+      "ships": [],
+      "minimumAge": {
+        "value": "At least 6 months for most Classic cruises; at least 5 years for Expedition cruises (current US Cruise Ticket Contract). DACH and Australia booking conditions add a 1-year minimum on ocean crossings. Silversea reserves the right to limit the number of children under 3. Noah meets the Classic-ship rule; expedition ships are excluded.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.silversea.com/guest-terms/united-states/united-states-ctc-en/ (accessed 2026-11-23, via search excerpt)",
+          "https://www.silversea.com/guest-terms/germany-austria-switzerland/germany-austria-and-switzerland-booking-conditions-en/ (accessed 2026-11-23, via search excerpt)",
+          "https://www.silversea.com/guest-terms/australia/australia-booking-conditions-en/ (accessed 2026-11-23, via search excerpt)"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [],
+        "babysitting": "Not offered (Cruise Critic luxury family guide, secondary).",
+        "nursery": "None",
+        "notes": "Silversea FAQ, as reproduced by Adventure Life: 'Although Silversea permits children aboard as guests, there are no special programmes for children on board, and Silversea does not provide for the care, entertainment and supervision of children.' A onecause.com page claiming Silversea has nurseries and Kids Sail Free is spam; disregard it."
+      },
+      "infantChildFare": {"policy": "Not found this session", "status": "quote-required", "sources": []},
+      "cribs": {"policy": "No official policy found. A third-party page says Silver Cloud Expedition suites can be fitted with cribs on request; that is an expedition ship, so it is not relevant for Noah.", "status": "quote-required", "sources": ["https://www.cruisebooking.com/ships/silver-cloud-expedition/kids-and-teens (secondary)"]},
+      "poolAndSwimDiapers": {"policy": "Not found", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not researched (search budget exhausted)", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "", "status": "unknown", "sources": []},
+      "atmosphere": "",
+      "dressCode": "",
+      "dining": "",
+      "diningTogether": "",
+      "reputation": []
+    },
+    {
+      "line": "Seabourn",
+      "ships": [],
+      "minimumAge": {
+        "value": "Current cruise contract (bookings made Dec 17, 2024 or later): minimum guest age 6 months at embarkation; 6 years for Antarctica and Expedition voyages. The Seabourn FAQ and accessibility page still say 12 months for trans-ocean crossings and remote itineraries with more than 2 consecutive sea days (conflict). Noah (~17.5 months) meets both.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.seabourn.com/en/us/legal-privacy/cruise-contract (accessed 2026-11-23, via search excerpt)",
+          "https://www.seabourn.com/en/us/faq/health-medical-safety/is-there-a-minimum-age-a-child-must-be-to-take-a-cruise (accessed 2026-11-23, via search excerpt)",
+          "https://seabourn.com/en_US/faq/accessibility.html (accessed 2026-11-23, via search excerpt)"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [],
+        "babysitting": "Conflicting. An older, undated CruiseDirect listing says youth staff are hired on peak sailings and evening babysitting is offered. Cruise Critic says Seabourn will bring a kids counselor only if many families are booked, does not promote it, and tells families only on those few sailings. Treat as not available unless Seabourn confirms.",
+        "nursery": "None",
+        "notes": "No dedicated kids club. Families are rare on board (cruiseable.com)."
+      },
+      "infantChildFare": {"policy": "Not found this session", "status": "quote-required", "sources": []},
+      "cribs": {"policy": "Not found this session", "status": "quote-required", "sources": []},
+      "poolAndSwimDiapers": {"policy": "Not found", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not researched (search budget exhausted)", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "", "status": "unknown", "sources": []},
+      "atmosphere": "",
+      "dressCode": "",
+      "dining": "",
+      "diningTogether": "",
+      "reputation": [
+        {"claim": "Seabourn will bring a kids counselor on board only if a large number of families book a given voyage; the line does not promote this.", "source": "https://www.cruisecritic.co.uk/articles.cfm?ID=2713"}
+      ]
+    },
+    {
+      "line": "Azamara",
+      "ships": [
+        {"name": "Azamara Onward", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Runs the 7-night Venice to Rome 'Italy, Croatia & Montenegro: Dubrovnik, Kotor & Sorrento' voyage, but the only date found is July 10, 2027 (outside the window)."}
+      ],
+      "minimumAge": {
+        "value": "Azamara's own pages conflict. The medical-needs page and the North America ticket contract say at least 6 months on the first day of the cruise, and 12 months for transatlantic, transpacific, Hawaii, select South America, other selected sailings, and any cruise with 3+ consecutive sea days. The FAQ and Grand Voyages pages say infants are 'subject to the 12 month minimum age requirement'. Noah (~17.5 months) meets both.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.azamara.com/our-ships/accessible-cruising/medical-needs (accessed 2026-11-23, via search excerpt)",
+          "https://www.azamara.com/faqs (accessed 2026-11-23, via search excerpt)",
+          "https://www.azamara.com/static-assets/resources/ctc-pdfs/North_America_CTC_Terms_and_Conditions.pdf (accessed 2026-11-23, via search excerpt)"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {"programs": [], "babysitting": "None. CruiseDirect: 'no dedicated activities or babysitting services available.'", "nursery": "None", "notes": "Designed mainly for mature guests. A Frommer's (Jan 2026) piece loosely groups Azamara with adults-only lines, but no formal policy change was found."},
+      "infantChildFare": {"policy": "Not found this session", "status": "quote-required", "sources": []},
+      "cribs": {"policy": "Not found this session", "status": "quote-required", "sources": []},
+      "poolAndSwimDiapers": {"policy": "Not found", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not researched (search budget exhausted)", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "", "status": "unknown", "sources": []},
+      "atmosphere": "",
+      "dressCode": "",
+      "dining": "",
+      "diningTogether": "",
+      "reputation": []
+    }
+  ],
+  "sailings": [
+    {
+      "id": "rssc-gra270620",
+      "line": "Regent Seven Seas Cruises",
+      "ship": "Seven Seas Grandeur",
+      "voyageCode": "GRA270620",
+      "title": "Mystical Italy & Croatia",
+      "departDate": "2027-06-20",
+      "returnDate": "2027-06-27",
+      "nights": 7,
+      "embarkPort": "Rome (Civitavecchia), Italy",
+      "disembarkPort": "Venice (Fusina), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-20", "port": "Rome (Civitavecchia)", "country": "Italy", "arrive": "", "depart": "17:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Departure time from search excerpt of RSSC listing. Dock assumed for Civitavecchia (cruise terminal)."},
+        {"day": 2, "date": "2027-06-21", "port": "Amalfi/Positano", "country": "Italy", "arrive": "07:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Regent lists the call as 'Amalfi/Positano' (anchorage off the Amalfi Coast). Tender vs dock not stated in sources; large ships normally tender here, so confirm."},
+        {"day": 3, "date": "2027-06-22", "port": "Reggio Calabria", "country": "Italy", "arrive": "08:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-23", "port": "Catania (Sicily)", "country": "Italy", "arrive": "09:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-24", "port": "At sea (cruising)", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "RSSC listing shows a cruising day on Jun 24."},
+        {"day": 6, "date": "2027-06-25", "port": "Dubrovnik", "country": "Croatia", "arrive": "07:00", "depart": "16:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Planet Cruise and MyCruise give the same times."},
+        {"day": 7, "date": "2027-06-26", "port": "Rovinj", "country": "Croatia", "arrive": "11:00", "depart": "18:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Rovinj is usually a tender port; confirm."},
+        {"day": 8, "date": "2027-06-27", "port": "Venice (Fusina)", "country": "Italy", "arrive": "07:00", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark at Fusina terminal (mainland Venice lagoon), not Venice Marittima or Trieste."}
+      ],
+      "amalfiCoast": "Amalfi/Positano (Regent's combined port name; the ship anchors off the coast). This is a true Amalfi Coast call, not Naples or Salerno.",
+      "croatiaMontenegro": ["Dubrovnik (Croatia)", "Rovinj (Croatia)"],
+      "pricing": [
+        {"category": "Veranda Suite H", "occupancy": "double", "amount": 7749, "currency": "USD", "basis": "Featured All-Inclusive Fare per person", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270620/summary", "accessed": "2026-11-23", "notes": "Availability: Wait List. Whether taxes are included is unknown."},
+        {"category": "Deluxe Veranda Suite G2", "occupancy": "double", "amount": 8249, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $21,498)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270620/summary", "accessed": "2026-11-23", "notes": "Availability shown as 'Guaranteed'."},
+        {"category": "Deluxe Veranda Suite G1", "occupancy": "double", "amount": 8299, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $21,598)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270620/summary", "accessed": "2026-11-23", "notes": "Availability: Available."},
+        {"category": "Serenity Suite F2", "occupancy": "double", "amount": 8699, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $22,398)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270620/summary", "accessed": "2026-11-23", "notes": ""},
+        {"category": "Seven Seas Suite", "occupancy": "double", "amount": 12499, "currency": "USD", "basis": "Featured All-Inclusive Fare per person", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270620/summary", "accessed": "2026-11-23", "notes": "CruiseMapper lists max occupancy 4 for Seven Seas Suites (secondary), so this is a candidate for 2 adults plus toddler."},
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 5409, "currency": "GBP", "basis": "'from' pp, earliest-bird sale (was £5,609)", "includesTaxes": false, "status": "secondary-source", "source": "https://www.planetcruise.com/en/regent-seven-seas-cruises/regent-seven-seas-grandeur/20-june-2027/416530", "accessed": "2026-11-23", "notes": "UK market lead-in. Category not confirmed. Other UK leads: crui.se £6,149 pp; Pure Holidays £4,878 pp. Global Journeys shows suite from US$9,949 and 'balcony' US$8,799. Cruises.com shows $6,299, which matches GRA270613's fare and may be a mix-up."},
+        {"category": "Kids 17 & under as 3rd guest (promo)", "occupancy": "third-guest", "amount": 1299, "currency": "USD", "basis": "'as little as' per person cruise-only, select summer/holiday voyages", "includesTaxes": false, "status": "quote-required", "source": "https://www.rssc.com/specials/special-savings-kids-us", "accessed": "2026-11-23", "notes": "Not confirmed to apply to this voyage. Infant (under 2) pricing is not published separately."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "(a) 2 adults + toddler + crib: whether H, G and F categories take a 3rd guest or crib is UNCONFIRMED. The deck plan says one rollaway can be added to 'most suites'. The safest choice is a Seven Seas Suite or larger (max 4 per CruiseMapper), at $12,499 pp, which breaks the budget. Concierge Suite D/E occupancy is unknown. (b) Mom solo: Veranda H (waitlisted) or Deluxe Veranda G2; solo supplement quote-required. (c) Sister + partner: Deluxe Veranda G2 ($8,249 pp).",
+      "availability": "H Wait List; G2 'Guaranteed'; G1 Available (as displayed in search excerpt of official page)",
+      "officialUrl": "https://www.rssc.com/cruises/GRA270620/summary",
+      "otherUrls": ["https://www.planetcruise.com/en/regent-seven-seas-cruises/regent-seven-seas-grandeur/20-june-2027/416530", "https://www.crui.se/regent-seven-seas/mystical-italy-croatia/", "https://www.globaljourneys.com/trip/regent-seven-seas-micrvgr7", "https://cruises.com/sc.do?c=41&i=972821&v=1201", "https://mycruise.co.uk/reg-gra270620a?code=reg-gra270620a"],
+      "verdict": "possible",
+      "verdictReason": "This is the best Regent itinerary match: 7 nights, a true Amalfi/Positano call on day 2, plus Dubrovnik and Rovinj, Rome to Venice (Fusina). But it departs June 20, six days after the ideal window (still after May 15). Budget: 5 adults at the G2 fare of $8,249 is about $41,245 before Mom's single supplement, Noah's fare and taxes, so it is likely over the $40k ceiling unless a 0%/reduced single supplement and the kids fare apply. Mom's per-person fare (~$8,249+) is above her ~$5k preference.",
+      "conflictsNoted": "Length: Global Journeys calls it an '8 day' trip (7 nights). GRA270620A is a separate 14-night version continuing to Athens. Cruises.com's 'from $6,299' conflicts with the official $7,749 lead. Port times come from agency and search excerpts; days 2 and 5 confirmed against the RSSC listing."
+    },
+    {
+      "id": "rssc-gra270525",
+      "line": "Regent Seven Seas Cruises",
+      "ship": "Seven Seas Grandeur",
+      "voyageCode": "GRA270525",
+      "title": "Dalmatian Rhapsody",
+      "departDate": "2027-05-25",
+      "returnDate": "2027-06-02",
+      "nights": 8,
+      "embarkPort": "Rome (Civitavecchia), Italy",
+      "disembarkPort": "Venice (Fusina), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-25", "port": "Rome (Civitavecchia)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Departure time not found."},
+        {"day": 2, "date": "2027-05-26", "port": "Naples/Pompeii", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "This is Naples, NOT Amalfi, Positano or Sorrento. The Amalfi Coast is reachable only by long shore excursion."},
+        {"day": 3, "date": "2027-05-27", "port": "Messina (Sicily)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 4, "date": "2027-05-28", "port": "Cruising the Ionian Sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Sea day"},
+        {"day": 5, "date": "2027-05-29", "port": "Kotor", "country": "Montenegro", "arrive": "08:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Times from regentcruises.com (agency site, not RSSC)."},
+        {"day": 6, "date": "2027-05-30", "port": "Dubrovnik", "country": "Croatia", "arrive": "07:00", "depart": "17:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Times from regentcruises.com (agency)."},
+        {"day": 7, "date": "2027-05-31", "port": "Sibenik", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CONFLICT: cruisetimetables.com shows Korcula instead. The agency port list matches Regent's own listing (Sibenik)."},
+        {"day": 8, "date": "2027-06-01", "port": "Rovinj", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "CONFLICT: cruisetimetables.com shows Koper (Slovenia) instead."},
+        {"day": 9, "date": "2027-06-02", "port": "Venice (Fusina)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Fusina, not Marittima or Trieste."}
+      ],
+      "amalfiCoast": "None directly. Naples/Pompeii on day 2 is the nearest call (Naples port, not the Amalfi Coast).",
+      "croatiaMontenegro": ["Kotor (Montenegro)", "Dubrovnik (Croatia)", "Sibenik (Croatia; conflict: Korcula)", "Rovinj (Croatia; conflict: Koper, Slovenia)"],
+      "pricing": [
+        {"category": "Lead-in ('from')", "occupancy": "double", "amount": 9749, "currency": "USD", "basis": "'fares from' per person", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270525/summary", "accessed": "2026-11-23", "notes": "Category not shown in excerpt; probably Veranda Suite H."},
+        {"category": "Deluxe Veranda Suite G2", "occupancy": "double", "amount": 10149, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $25,298)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270525/summary", "accessed": "2026-11-23", "notes": "Availability: Available"},
+        {"category": "Deluxe Veranda Suite G1", "occupancy": "double", "amount": 10199, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $25,398)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270525/summary", "accessed": "2026-11-23", "notes": ""},
+        {"category": "Unspecified category", "occupancy": "double", "amount": 11549, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $28,098)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270525/summary", "accessed": "2026-11-23", "notes": "Category not identified in excerpt."},
+        {"category": "Seven Seas Suite", "occupancy": "double", "amount": 16999, "currency": "USD", "basis": "Featured All-Inclusive Fare per person (Published Fare $38,998)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270525/summary", "accessed": "2026-11-23", "notes": "Max occupancy 4 (CruiseMapper, secondary)."},
+        {"category": "Lead-in", "occupancy": "double", "amount": 7129, "currency": "GBP", "basis": "'from' pp", "includesTaxes": false, "status": "secondary-source", "source": "https://www.crui.se/regent-seven-seas/dalmatian-rhapsody/", "accessed": "2026-11-23", "notes": "Possibly about 14 months stale. Another UK seller quotes a Deluxe Veranda from £8,221 pp. US brokers show $6,599 (after discount) and $9,210, which conflict."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "Same constraints as GRA270620: 3rd-berth/crib capacity in H, G and F suites is unconfirmed (one rollaway allowed in 'most suites'). Seven Seas Suite (max 4) is certain but costs $16,999 pp. Solo supplement for Mom is quote-required.",
+      "availability": "G2 Available (per search excerpt of official page)",
+      "officialUrl": "https://www.rssc.com/cruises/GRA270525/summary",
+      "otherUrls": ["https://regentcruises.com/itinerary/8-night-dalmatian-rhapsody-cruise/727482/1605373", "https://www.crui.se/regent-seven-seas/dalmatian-rhapsody/", "https://www.cruisetimetables.com/visitingkotormontenegro-29may2027.html", "https://cruises.flightcentre.com.au/cruises/civitavecchia-to-fusina-venice-seven-seas-grandeur-2027-05-25/"],
+      "verdict": "weak",
+      "verdictReason": "Ideal dates (May 25) and strong Croatia/Montenegro (Kotor, Dubrovnik and two more Croatian ports), but it is 8 nights (over the 7-night cap), calls at Naples rather than the Amalfi Coast, and is far over budget: 5 adults at ~$9,749-$10,149 is about $48.7k-$50.7k before Mom's supplement, Noah's fare and taxes.",
+      "conflictsNoted": "Ports on days 7-8: Sibenik/Rovinj (Regent and agencies) vs Korcula/Koper (cruisetimetables.com). Lead-in fares range from $6,599 to $9,749 across sellers."
+    },
+    {
+      "id": "rssc-gra270613",
+      "line": "Regent Seven Seas Cruises",
+      "ship": "Seven Seas Grandeur",
+      "voyageCode": "GRA270613",
+      "title": "(title not captured)",
+      "departDate": "2027-06-13",
+      "returnDate": "2027-06-20",
+      "nights": 7,
+      "embarkPort": "Barcelona (one official page version says Barcelona (Tarragona)), Spain",
+      "disembarkPort": "Rome (Civitavecchia), Italy",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-13", "port": "Barcelona (or Tarragona)", "country": "Spain", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "confirmed-official", "notes": "Embark port conflict between page versions."},
+        {"day": 2, "date": "", "port": "Palamos", "country": "Spain", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": "Port order from the official summary; exact dates not captured."},
+        {"day": 3, "date": "", "port": "Cannes", "country": "France", "arrive": "", "depart": "", "tenderOrDock": "tender", "status": "secondary-source", "notes": "Cannes is generally a tender port; not confirmed in sources."},
+        {"day": 4, "date": "", "port": "Monte Carlo", "country": "Monaco", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 5, "date": "", "port": "Cruising the Ligurian Sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 6, "date": "", "port": "Portofino", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 7, "date": "", "port": "Livorno (Tuscany)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "confirmed-official", "notes": ""},
+        {"day": 8, "date": "2027-06-20", "port": "Rome (Civitavecchia)", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "confirmed-official", "notes": ""}
+      ],
+      "amalfiCoast": "None",
+      "croatiaMontenegro": [],
+      "pricing": [
+        {"category": "Lead-in ('from')", "occupancy": "double", "amount": 6299, "currency": "USD", "basis": "'from' per person", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.rssc.com/cruises/GRA270613/summary", "accessed": "2026-11-23", "notes": "Up to 49 shore excursions included."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "Same unknowns as the other Grandeur sailings.",
+      "availability": "unknown",
+      "officialUrl": "https://www.rssc.com/cruises/GRA270613/summary",
+      "otherUrls": ["https://www.keeneluxurytravel.com/rssc/schedule/53/2027-seven-seas-grandeur-schedule"],
+      "verdict": "weak",
+      "verdictReason": "In the window and the cheapest Regent lead-in found ($6,299 pp), but it is a Riviera/Tuscany route with no Amalfi Coast and no Croatia. Listed so the family can see that Regent's in-window 7-night option misses both priorities. It does connect into GRA270620 (Jun 20) as a 14-night back-to-back, which is too long and too expensive.",
+      "conflictsNoted": "Embark port: 'Barcelona' vs 'Barcelona (Tarragona)' on two versions of the official page. One third-party listing shows Jun 20-27 for this code, which is wrong. One schedule shows '$180', probably a per-day figure."
+    }
+  ],
+  "rejected": [
+    {"line": "Oceania Cruises", "ship": "All", "dates": "May-Jun 2027", "reason": "Adults-only (18+) for all new reservations since Jan 7, 2026. Noah cannot be booked. Sailings not researched."},
+    {"line": "Viking (Ocean)", "ship": "All", "dates": "May-Jun 2027", "reason": "18+ minimum age. Sailings not researched."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Grandeur", "dates": "GRA270602: Jun 2-13, 2027 (11 nights, Venice (Fusina) to Barcelona; Split, Dubrovnik, Corfu, Athens, Valletta, Palma; from $8,599)", "reason": "Over 7 nights; no Amalfi."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Grandeur", "dates": "GRA270515 / GRA270515A: from May 15, 2027 (Barcelona; 10 nights to Rome or 18 nights to Venice)", "reason": "Over 7 nights; May 15 departure is not after May 15."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Grandeur", "dates": "GRA270627: Jun 27, 2027 (7 nights, Venice (Fusina) to Athens (Piraeus); Split, Kotor, Corfu, Katakolon, Santorini; from $9,349)", "reason": "Outside the window (Jun 27); no Amalfi."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Grandeur", "dates": "GRA270620A: Jun 20-Jul 4, 2027 (14 nights, Civitavecchia to Piraeus)", "reason": "14 nights. Use GRA270620 (7-night version) instead."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Grandeur", "dates": "GRA270508 / GRA270508A: May 8, 2027 (Lisbon to Barcelona, 7 nights; or Lisbon to Rome, 17 nights)", "reason": "Departs before May 15; Iberian ports."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Splendor", "dates": "SPL270518: May 18, 2027 (14 nights, Rome to transatlantic)", "reason": "Transatlantic, 14 nights."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Prestige", "dates": "PRT270608 (Jun 8 Lisbon to Barcelona), PRT270608A (Lisbon to Rome), PRT270617 (Jun 17 Barcelona to Rome), Historic Croatia Jun 26 (9 nights incl. Sorrento)", "reason": "Wrong region, over 7 nights, or outside the window. Prestige spends May 2027 in the Atlantic/Northern Europe (cruisemapper, possibly stale)."},
+    {"line": "Regent Seven Seas Cruises", "ship": "Seven Seas Voyager", "dates": "Reported 'Treasures & Monuments' May 18, 2027 Civitavecchia to Fusina", "reason": "Unverified. Probably a page-layout artifact: Voyager's known Treasures & Monuments date is Oct 10, 2026, and cruisemapper shows Voyager in Northern Europe in May 2027."},
+    {"line": "Azamara", "ship": "Azamara Onward", "dates": "Jul 10, 2027 (7 nights, Venice to Rome (Civitavecchia); Zadar, Dubrovnik, Kotor, Taormina/Giardini-Naxos, Sorrento)", "reason": "Great ports (Sorrento, Dubrovnik, Kotor) but almost four weeks after the window. Source listings conflict on ports. If Azamara repeats this route in late May or June 2027, it would be a top candidate; not found in this session."},
+    {"line": "Azamara", "ship": "(not captured)", "dates": "Jun 8-20, 2027 'Best of the Mediterranean' Monte Carlo to Venice", "reason": "12 nights."},
+    {"line": "Azamara", "ship": "(not captured)", "dates": "Jun 20-29, 2027 'Croatia Intensive: Zadar, Split & Dubrovnik'", "reason": "9 nights and outside the window; no Amalfi."}
+  ],
+  "blockers": [
+    "WebFetch could not resolve www.oceaniacruises.com, www.seabourn.com or www.rssc.com (session network allowlist / DNS block). Per tool guidance no further sites were fetched. All official-page facts come from search-engine excerpts, not full page reads. To fetch the pages directly, the user must allow these hosts in the session's network settings.",
+    "The shared WebSearch budget (200 calls per turn across all agents) ran out mid-research. NOT completed: Silversea May-June 2027 sailings, Seabourn May-June 2027 sailings, Azamara late-May/June 2027 7-night sailings and fares, and solo, crib and pool policies for Silversea, Seabourn and Azamara. A follow-up session is needed.",
+    "Regent third-guest/crib capacity by suite category (H, G, F, D/E) is not confirmed and needs a Regent reservation agent quote: https://www.rssc.com/cruises/GRA270620/summary",
+    "Regent single supplement for GRA270620 and GRA270525 needs a quote. Regent's booking engine was not reached because of the fetch block.",
+    "Regent taxes/port fees, and whether the 'Featured All-Inclusive Fare' includes air, were not captured.",
+    "Regent 'Special Savings for Kids' ($1,299 kids 17 and under): the list of eligible 2027 voyages was not found."
+  ],
+  "sourcesConsulted": [
+    {"url": "https://www.oceaniacruises.com/oceania-cruises-announces-transition-to-adults-only-experience", "title": "Oceania Cruises Announces Transition to Adults-Only Experience (official)", "accessed": "2026-11-23"},
+    {"url": "https://www.nclhltd.com/investors/news-events/press-releases/detail/755/oceania-cruises-announces-transition-to-adults-only", "title": "NCLH press release: Oceania adults-only", "accessed": "2026-11-23"},
+    {"url": "https://www.oceaniacruises.com/Documents/Legal/10812/US-TicketContract.pdf", "title": "Oceania US Ticket Contract (older infant rule)", "accessed": "2026-11-23"},
+    {"url": "https://www.oceaniacruises.com/sites/default/files/2023-09/oceania-guest-ticket-contract-eu.pdf", "title": "Oceania EU Ticket Contract (older infant rule)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment", "title": "CruiseMapper: Oceania becomes adults-only", "accessed": "2026-11-23"},
+    {"url": "https://www.seatrade-cruise.com/marketing/oceania-cruises-transitions-to-adults-only-experience", "title": "Seatrade Cruise News: Oceania adults-only", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisehive.com/why-oceania-cruises-is-suddenly-going-adults-only/196734", "title": "Cruise Hive: Why Oceania is going adults-only", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.com/news/oceania-adults-only-cruise-line", "title": "Cruise Critic: Oceania adults-only (Regent still accepts children)", "accessed": "2026-11-23"},
+    {"url": "https://www.vikingcruises.com/oceans/frequently-asked-questions.html", "title": "Viking Ocean FAQ (18+)", "accessed": "2026-11-23"},
+    {"url": "https://docs.vikingcruises.com/pdf/3-240101_PassengerTicketContract_Non-US.pdf", "title": "Viking Passenger Ticket Contract (Non-US)", "accessed": "2026-11-23"},
+    {"url": "https://docs.vikingcruises.com/pdf/3-220317_PassengerTicketContract-US.pdf", "title": "Viking Passenger Ticket Contract (US)", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/frequently-asked-questions/general-reservations-questions", "title": "Regent FAQ: General Reservations (infant age)", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/sites/default/files/2024-06/uk-ticket-contract-0724.pdf", "title": "Regent UK Ticket Contract 2024", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/legal/terms-conditions", "title": "Regent Terms & Conditions", "accessed": "2026-11-23"},
+    {"url": "https://prod-aws.rssc.com/club-mariner-youth-program", "title": "Regent Club Mariner Youth Program", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/specials/special-savings-kids-us", "title": "Regent Special Savings for Kids 17 & Under", "accessed": "2026-11-23"},
+    {"url": "https://brochures.rssc.com/view/906726606", "title": "Regent Seven Seas Prestige brochure (kids promo terms)", "accessed": "2026-11-23"},
+    {"url": "https://rssc.com/sites/default/files/2025-01/kids-sail-free.pdf", "title": "Regent Kids Sail Free PDF (Jan 2025)", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270620/summary", "title": "Regent GRA270620 Rome (Civitavecchia) to Venice (Fusina) Jun 20, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270525/summary", "title": "Regent GRA270525 Rome (Civitavecchia) to Venice (Fusina) May 25, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270613/summary", "title": "Regent GRA270613 Barcelona to Rome (Civitavecchia) Jun 13, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270602/summary", "title": "Regent GRA270602 Venice (Fusina) to Barcelona Jun 2, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270627/summary", "title": "Regent GRA270627 Venice (Fusina) to Athens Jun 27, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270515A/summary", "title": "Regent GRA270515A Barcelona to Venice May 15, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/GRA270508/summary", "title": "Regent GRA270508 Lisbon to Barcelona May 8, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/PRT270617/summary", "title": "Regent PRT270617 Barcelona to Rome Jun 17, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.rssc.com/cruises/PRT270608/summary", "title": "Regent PRT270608 Lisbon to Barcelona Jun 8, 2027", "accessed": "2026-11-23"},
+    {"url": "https://regentcruises.com/itinerary/8-night-dalmatian-rhapsody-cruise/727482/1605373", "title": "regentcruises.com (agency) Dalmatian Rhapsody May 25, 2027", "accessed": "2026-11-23"},
+    {"url": "https://regentcruises.com/itinerary/7-night-mystical-italy-and-croatia-cruise/601986/1605391", "title": "regentcruises.com (agency) Mystical Italy & Croatia Jun 20, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/visitingkotormontenegro-29may2027.html", "title": "CruiseTimetables Kotor 29 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisetimetables.com/cruisesonsevenseasgrandeur-jun2027.html", "title": "CruiseTimetables Seven Seas Grandeur June 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ships/Seven-Seas-Prestige-2240", "title": "CruiseMapper Seven Seas Prestige", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/ships/Seven-Seas-Voyager-695", "title": "CruiseMapper Seven Seas Voyager", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/cabins/Seven-Seas-Grandeur-2155", "title": "CruiseMapper Seven Seas Grandeur cabins", "accessed": "2026-11-23"},
+    {"url": "https://www.Rolcruise.Co.Uk/upload/pdf/f233a6fdc4b2ecdb95599c162f3b5ae8.pdf", "title": "Seven Seas Grandeur deck plan PDF (rollaway note)", "accessed": "2026-11-23"},
+    {"url": "https://www.planetcruise.com/en/regent-seven-seas-cruises/regent-seven-seas-grandeur/20-june-2027/416530", "title": "Planet Cruise: Mystical Italy & Croatia Jun 20, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.crui.se/regent-seven-seas/mystical-italy-croatia/", "title": "crui.se: Mystical Italy & Croatia", "accessed": "2026-11-23"},
+    {"url": "https://www.crui.se/regent-seven-seas/dalmatian-rhapsody/", "title": "crui.se: Dalmatian Rhapsody", "accessed": "2026-11-23"},
+    {"url": "https://www.globaljourneys.com/trip/regent-seven-seas-micrvgr7", "title": "Global Journeys: Mystical Italy & Croatia", "accessed": "2026-11-23"},
+    {"url": "https://cruises.com/sc.do?c=41&i=972821&v=1201", "title": "Cruises.com: 7 Night Mystical Italy & Croatia", "accessed": "2026-11-23"},
+    {"url": "https://cruiseweb.com/blog/regent-seven-seas-solo-travel-guide", "title": "Cruiseweb: Regent solo travel guide", "accessed": "2026-11-23"},
+    {"url": "https://www.acta.ca/acta_vision_details.php?id=199", "title": "ACTA: Regent 0% single supplement offer", "accessed": "2026-11-23"},
+    {"url": "https://Cruise.Com/cruise-information/kids-cruises/regent-seven-seas/", "title": "Cruise.com: Regent kids cruises (no babysitting)", "accessed": "2026-11-23"},
+    {"url": "https://www.silversea.com/guest-terms/united-states/united-states-ctc-en/", "title": "Silversea US Cruise Ticket Contract", "accessed": "2026-11-23"},
+    {"url": "https://www.silversea.com/guest-terms/germany-austria-switzerland/germany-austria-and-switzerland-booking-conditions-en/", "title": "Silversea DACH Booking Conditions", "accessed": "2026-11-23"},
+    {"url": "https://www.silversea.com/guest-terms/australia/australia-booking-conditions-en/", "title": "Silversea Australia Booking Conditions", "accessed": "2026-11-23"},
+    {"url": "https://www.adventure-life.com/operators/7211/silversea-cruises", "title": "Adventure Life: Silversea FAQ reproduction (no children's programmes)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.com/articles/family-cruising-on-a-luxury-cruise-what-to-expect", "title": "Cruise Critic: Family cruising on a luxury cruise", "accessed": "2026-11-23"},
+    {"url": "https://www.seabourn.com/en/us/legal-privacy/cruise-contract", "title": "Seabourn Cruise Contract", "accessed": "2026-11-23"},
+    {"url": "https://www.seabourn.com/en/us/faq/health-medical-safety/is-there-a-minimum-age-a-child-must-be-to-take-a-cruise", "title": "Seabourn FAQ: minimum age", "accessed": "2026-11-23"},
+    {"url": "https://seabourn.com/en_US/faq/accessibility.html", "title": "Seabourn Accessibility FAQ", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.co.uk/articles.cfm?ID=2713", "title": "Cruise Critic UK: Seabourn kids counselor note", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisedirect.com/cruise-line/seabourn-cruise-line", "title": "CruiseDirect: Seabourn (youth staff/babysitting claim)", "accessed": "2026-11-23"},
+    {"url": "https://www.azamara.com/our-ships/accessible-cruising/medical-needs", "title": "Azamara: Cruising with Medical Needs (infant age)", "accessed": "2026-11-23"},
+    {"url": "https://www.azamara.com/faqs", "title": "Azamara FAQ (12-month infant minimum)", "accessed": "2026-11-23"},
+    {"url": "https://www.azamara.com/static-assets/resources/ctc-pdfs/North_America_CTC_Terms_and_Conditions.pdf", "title": "Azamara North America Cruise Ticket Contract", "accessed": "2026-11-23"},
+    {"url": "https://www.azamara.com/cruises", "title": "Azamara cruise search (June 2027 listings in search excerpt)", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisekings.co.uk/cruise-details/azamara/azamara-onward/italy-croatia-montenegro-cruise-dubrovnik-kotor-sorrento/depart-10-jul-2027-for-7-nights/2230949/", "title": "Cruise Kings: Azamara Onward Jul 10, 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.globaljourneys.com/trip/azamara-dks-7", "title": "Global Journeys: Azamara Italy, Croatia & Montenegro", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisedirect.com/faq/travelling-with-children/age-requirements/azamara-cruises", "title": "CruiseDirect: Azamara age requirements", "accessed": "2026-11-23"}
+  ]
+}

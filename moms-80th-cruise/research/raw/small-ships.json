@@ -1,0 +1,486 @@
+{
+  "cluster": "small-ships",
+  "retrieved": "2026-11-23",
+  "methodNote": "Every fact below came from WebSearch result extracts. WebFetch could not open any cruise-line host in this session (DNS/network allowlist), so no official page was read in full. 'confirmed-official' means the search extract quoted or paraphrased a page on the line's own domain (or its press site); it has NOT been re-read on the live page. The shared WebSearch budget (200 per turn) ran out after RCYC, Four Seasons Yachts and Hapag-Lloyd EUROPA 2. The other lines in scope were not researched and are listed with status 'unknown'.",
+  "lines": [
+    {
+      "line": "The Ritz-Carlton Yacht Collection",
+      "ships": [
+        {"name": "Evrima", "guests": 298, "grossTonnage": null, "yearBuilt": null, "notes": "298 guests / 149 suites (cleancruising.com.au; cruisemapper.com) - secondary-source. GT and build year not verified this session. Terrace Suite 312 sq ft + 67 sq ft terrace (planetcruise listing, secondary)."},
+        {"name": "Ilma", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Specs not verified this session."},
+        {"name": "Luminara", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Specs not verified. No Luminara Mediterranean sailing found for May-June 2027; press only says an 'expanded program' for 2027 (cruisemapper news)."}
+      ],
+      "minimumAge": {
+        "value": "6 months at time of sailing; 1 year on voyages with 3 or more consecutive sea days. Minors must be with a parent/guardian over 21. No age limit for tender service.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://static.ritzcarltonyachtcollection.com/node/8932",
+          "https://www.ritzcarltonyachtcollection.com/presailing/faq"
+        ]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {
+            "name": "Ritz Kids",
+            "ages": "4-12 (official pre-contract PDF and 2022 press PDF). Cruise Critic's Ilma page says 6-13 (conflict).",
+            "dropOff": true,
+            "cost": "Not confirmed by official source. Cruise Critic (Ilma): $15/hour, 1 hour/day free.",
+            "hours": "Cruise Critic (Ilma): 9am-noon, 1-4pm, 6-9pm sessions (secondary, may be outdated).",
+            "availability": "Official: enhanced programming during holidays and summer months. A parent/guardian must stay on board while a child is in Ritz Kids (pre-contract PDF).",
+            "status": "secondary-source",
+            "sources": [
+              "https://cdn.ritzcarltonyachtcollection.com/2019-12/Malta_Pre-Contract_Acknowledgement.pdf?VersionId=vJ2ucMHemfKOSrHmT4JKo4jHRuvkYE9x",
+              "https://static.ritzcarltonyachtcollection.com/node/9975",
+              "https://www.cruisecritic.com/cruise/ritz-carlton-yacht-collection/ilma-ritz-carlton/activities"
+            ]
+          }
+        ],
+        "babysitting": "Not offered. The official pre-contract PDF says the line 'does not provide for the care, babysitting or supervision of children of any age'. One FAQ extract mentions paid scheduled sessions; that may mean Ritz Kids, not babysitting (unclear).",
+        "nursery": "None. Ritz Kids starts at age 4, so Noah (17.5 months) is not eligible.",
+        "notes": "Noah can sail (over 6 months, and the Med sailings below have fewer than 3 consecutive sea days) but no childcare covers him. The pre-contract PDF is an older (2019) Malta document."
+      },
+      "infantChildFare": {
+        "policy": "Third-guest occupancy is limited but offered in all suite categories, at 50% of the 1st/2nd-berth fare (General Information page). Age caps conflict: 'third and fourth guests must be under 14' (General Information) vs 'third guests in Terrace suites must be under 15' (Pre-Contract page). An infant-specific fare was not found. Luxury Travel Diary (Aug 2025) also reports 50% for a child sharing with two adults.",
+        "status": "confirmed-official",
+        "sources": [
+          "https://dev2static.ritzcarltonyachtcollection.com/index.php/node/2171",
+          "https://dev1static.ritzcarltonyachtcollection.com/node/4207",
+          "https://www.luxurytraveldiary.com/2025/08/how-much-does-a-ritz-carlton-yacht-cruise-cost/amp/"
+        ]
+      },
+      "cribs": {
+        "policy": "Limited number of cribs; request one at booking.",
+        "status": "confirmed-official",
+        "sources": ["https://static.ritzcarltonyachtcollection.com/node/8932"]
+      },
+      "poolAndSwimDiapers": {"policy": "Not found this session.", "status": "unknown", "sources": []},
+      "soloPolicy": {
+        "policy": "Single-occupancy supplement is 200% in all suite categories unless otherwise specified; it may change on select voyages and sail dates.",
+        "status": "confirmed-official",
+        "sources": ["https://dev2static.ritzcarltonyachtcollection.com/index.php/node/2171"]
+      },
+      "inclusions": {
+        "included": [
+          "Suite accommodation with private terrace",
+          "Most dining venues",
+          "Beverages: for bookings on or after 1 July 2025, non-alcoholic drinks plus a curated selection of beers, wines and liquors (booking terms)",
+          "Gratuities for restaurant, bar and housekeeping",
+          "Starlink Wi-Fi (the FAQ says 'premium', the booking terms say 'standard')"
+        ],
+        "extra": [
+          "S.E.A. tasting-menu restaurant on Evrima (nominal surcharge; amount not found)",
+          "Booking terms say specialty-restaurant meals are not part of the fare",
+          "Spa",
+          "Shore excursions (assumed extra; not verified)"
+        ],
+        "gratuities": "Included (restaurant, bar, housekeeping).",
+        "status": "confirmed-official",
+        "sources": [
+          "https://www.ritzcarltonyachtcollection.com/experience/inclusions",
+          "https://www.ritzcarltonyachtcollection.com/legal/booking-terms-conditions",
+          "https://static.ritzcarltonyachtcollection.com/node/10349"
+        ]
+      },
+      "atmosphere": "Hotel-branded all-suite superyacht. No independent atmosphere review was verified this session.",
+      "dressCode": "Yacht casual for breakfast and lunch. In the evening, shirts and shoes everywhere, and 'yacht sophisticated' in indoor venues (collared shirts recommended, not required). No formal nights. (Official FAQ extract.)",
+      "dining": "Multiple venues included; S.E.A. on Evrima carries a surcharge.",
+      "diningTogether": "Unknown. Whether a toddler is allowed in evening venues was not verified.",
+      "reputation": [
+        {"claim": "Headline: 'Ritz-Carlton Yacht Collection Struggling Financially: Will Things Improve?' (article content not read)", "source": "https://onemileatatime.com/news/ritz-carlton-yacht-collection-struggling-financially/"}
+      ]
+    },
+    {
+      "line": "Four Seasons Yachts",
+      "ships": [
+        {"name": "Four Seasons I", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Specs not verified this session. Pricing is per suite, not per person."}
+      ],
+      "minimumAge": {
+        "value": "No children under 6 months. Ages 6-12 months: notify the line at booking and no later than 60 days before final payment, plus a signed, notarized medical risk acknowledgment (from support@fourseasonsyachts.com). Voyages with 3+ sea days: at least 1 year old on the departure date.",
+        "status": "confirmed-official",
+        "sources": ["https://www.fourseasonsyachts.com/ticket-contract", "https://www.fourseasonsyachts.com/faq"]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {"name": "Kids For All Seasons - Kids Club", "ages": "4-12 (secondary listing; not confirmed on an official yacht page)", "dropOff": true, "cost": "Described as complimentary (secondary)", "hours": "unknown", "availability": "Kids Club on Deck 4 (secondary)", "status": "secondary-source", "sources": ["https://www.fourseasonsyachts.com/life-onboard/kids-club"]},
+          {"name": "Teens Club", "ages": "unknown", "dropOff": true, "cost": "unknown", "hours": "unknown", "availability": "unknown", "status": "secondary-source", "sources": ["https://www.fourseasonsyachts.com/life-onboard/kids-club"]}
+        ],
+        "babysitting": "Not found this session.",
+        "nursery": "None found. The Kids Club appears to start at age 4 (secondary).",
+        "notes": "An Out Of Office review says the yacht has no kids club, which contradicts the official Family & Kids page. A guide says meals and drinks for children 12 and under are included in the fare (secondary)."
+      },
+      "infantChildFare": {
+        "policy": "Pricing is per suite. Suite occupancy pages list infants and children separately, e.g. one suite allows '...and one infant or one child (one crib or rollaway - child must be 12 and under)'. Whether a third guest or infant adds to the per-suite fare: unknown.",
+        "status": "quote-required",
+        "sources": ["https://www.fourseasonsyachts.com/vessels/four-seasons-1/suites/loft-suite"]
+      },
+      "cribs": {
+        "policy": "Suite pages refer to 'one crib or rollaway' for an infant or child. Crib eligibility per suite category was not verified.",
+        "status": "secondary-source",
+        "sources": ["https://www.fourseasonsyachts.com/vessels/four-seasons-1/suites/loft-suite"]
+      },
+      "poolAndSwimDiapers": {"policy": "Not found.", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Per-suite pricing; a solo guest presumably pays the full suite price (not verified).", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": ["https://www.cruiseline.co.uk/cruise-news/whats-included-on-a-four-seasons-yacht-cruise/"]},
+      "atmosphere": "Ultra-luxury hotel-branded yacht; not assessed this session.",
+      "dressCode": "unknown",
+      "dining": "unknown",
+      "diningTogether": "unknown",
+      "reputation": [
+        {"claim": "AFAR headline: the yacht 'takes an approach to pricing not seen on other cruises' (per-suite pricing).", "source": "https://www.afar.com/magazine/in-depth-review-of-the-four-seasons-i-yacht-cruise-ship"},
+        {"claim": "One Mile at a Time: Seaview Suite on August 2027 Med departures starts at $3,322/night on one sailing and is above $4,000/night on all others.", "source": "https://onemileatatime.com/guides/four-seasons-yachts/"}
+      ]
+    },
+    {
+      "line": "Hapag-Lloyd Cruises - EUROPA 2",
+      "ships": [
+        {"name": "EUROPA 2", "guests": 500, "grossTonnage": null, "yearBuilt": null, "notes": "'up to 500 guests' (official press release). Drydock refurbishments are scheduled in 2027 (cruisemapper news)."}
+      ],
+      "minimumAge": {
+        "value": "8 months within Europe; 2 years for all other destinations.",
+        "status": "confirmed-official",
+        "sources": ["https://www.hl-cruises.com/service/faq/planning-your-cruise"]
+      },
+      "toddlerEligible": true,
+      "childcare": {
+        "programs": [
+          {"name": "Knopf Club (small children's area)", "ages": "2-3 years", "dropOff": true, "cost": "EUR 65 per day during supervision times", "hours": "Set supervised times (not captured)", "availability": "Limited to 12 children", "status": "confirmed-official", "sources": ["https://www.hl-cruises.com/ships/ms-europa-2/on-board/families?EUROPA="]},
+          {"name": "Kids' Club", "ages": "4-10 years", "dropOff": true, "cost": "unknown (not captured)", "hours": "Set supervised schedule; children may use the club unsupervised outside those times", "availability": "unknown", "status": "confirmed-official", "sources": ["https://hl-cruises.com/cruise-with-us/themed-cruises/family-cruises/programme-for-kids"]},
+          {"name": "Teens' Club", "ages": "11-15 years (older sources say '11 upwards')", "dropOff": true, "cost": "unknown", "hours": "Set supervised schedule", "availability": "unknown", "status": "confirmed-official", "sources": ["https://www.hl-cruises.com/cruise-with-us/themed-cruises/family-cruises/programme-for-teens"]}
+        ],
+        "babysitting": "Babysitters can be booked as a special service so parents can have an evening in the restaurant (official family pages). Cost not captured.",
+        "nursery": "No childcare under age 2. Noah (17.5 months) is too young for the Knopf Club.",
+        "notes": "Travel cot (also usable as a playpen), high chair, baby bath and baby monitor available on request; a press release says baby monitor and travel cot are free. Free baby welcome package for children under 3. Whether English-speaking guests are catered for was not confirmed this session (status unknown)."
+      },
+      "infantChildFare": {"policy": "Not found this session.", "status": "unknown", "sources": []},
+      "cribs": {
+        "policy": "Travel cot on request (free per press release).",
+        "status": "confirmed-official",
+        "sources": ["https://www.hl-cruises.com/press/press-releases/europa-2-family-cruises-spend-the-autumn-holidays-at-sea"]
+      },
+      "poolAndSwimDiapers": {"policy": "Not found.", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "Not found.", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "Shermans: 'All ages are accommodated... especially appreciated by those who enjoy a European ambiance and... international shipmates.'",
+      "dressCode": "unknown",
+      "dining": "unknown",
+      "diningTogether": "unknown",
+      "reputation": [
+        {"claim": "Family-friendly luxury ship with tiered kids' clubs from age 2.", "source": "https://www.worldofcruising.co.uk/advice/luxury-cruises-that-cater-to-families"}
+      ]
+    },
+    {
+      "line": "SeaDream Yacht Club",
+      "ships": [{"name": "SeaDream I / SeaDream II", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Ponant",
+      "ships": [{"name": "Various (Le Lapérouse class etc.)", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Windstar Cruises",
+      "ships": [{"name": "Star Plus / Wind class", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Emerald Yacht Cruises",
+      "ships": [{"name": "Emerald Azzurra / Emerald Sakara", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Star Clippers",
+      "ships": [{"name": "Star Flyer / Star Clipper / Royal Clipper / Flying Clipper", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Aman (Aman at Sea)",
+      "ships": [{"name": "unknown", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched. Whether any Aman vessel sails the Med in May-June 2027 is unverified."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Orient Express Sailing Yachts",
+      "ships": [{"name": "Orient Express Corinthian", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched. Operating status and 2027 schedule unverified."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    },
+    {
+      "line": "Scenic (Scenic Eclipse)",
+      "ships": [{"name": "Scenic Eclipse / Scenic Eclipse II", "guests": null, "grossTonnage": null, "yearBuilt": null, "notes": "Not researched: search budget exhausted."}],
+      "minimumAge": {"value": "unknown", "status": "unknown", "sources": []},
+      "toddlerEligible": null,
+      "childcare": {"programs": [], "babysitting": "unknown", "nursery": "unknown", "notes": "Not researched this session."},
+      "infantChildFare": {"policy": "unknown", "status": "unknown", "sources": []},
+      "cribs": {"policy": "unknown", "status": "unknown", "sources": []},
+      "poolAndSwimDiapers": {"policy": "unknown", "status": "unknown", "sources": []},
+      "soloPolicy": {"policy": "unknown", "status": "unknown", "sources": []},
+      "inclusions": {"included": [], "extra": [], "gratuities": "unknown", "status": "unknown", "sources": []},
+      "atmosphere": "", "dressCode": "", "dining": "", "diningTogether": "", "reputation": []
+    }
+  ],
+  "sailings": [
+    {
+      "id": "rcyc-evrima-20270612",
+      "line": "The Ritz-Carlton Yacht Collection",
+      "ship": "Evrima",
+      "voyageCode": "11270612",
+      "title": "Rome (Civitavecchia) to Venice",
+      "departDate": "2027-06-12",
+      "returnDate": "2027-06-17",
+      "nights": 5,
+      "embarkPort": "Rome (Civitavecchia), Italy",
+      "disembarkPort": "Venice, Italy. The exact terminal (Venice Marittima vs Chioggia vs Fusina) is not stated in sources found; RCYC used 'Venice (Chioggia)' for 2025 voyage 11251001, so verify.",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-12", "port": "Rome (Civitavecchia)", "country": "Italy", "arrive": "", "depart": "18:00", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Departure time per icruise.com; embarkation port is a cruise terminal (dock assumed)."},
+        {"day": 2, "date": "2027-06-13", "port": "Amalfi", "country": "Italy", "arrive": "08:00", "depart": "19:00", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Listed as 'Amalfi' (the town, not Positano/Sorrento/Salerno). Tender vs dock not confirmed. Tenders have no age limit (official FAQ)."},
+        {"day": 3, "date": "2027-06-14", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 4, "date": "2027-06-15", "port": "Dubrovnik", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Times not captured."},
+        {"day": 5, "date": "2027-06-16", "port": "Trogir", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Jetsetter's day numbering folds Trogir into the final day (minor conflict)."},
+        {"day": 6, "date": "2027-06-17", "port": "Venice", "country": "Italy", "arrive": "07:00", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Disembark. Terminal unverified."}
+      ],
+      "amalfiCoast": "Amalfi town (2027-06-13, 08:00-19:00)",
+      "croatiaMontenegro": ["Dubrovnik", "Trogir"],
+      "pricing": [
+        {"category": "Terrace Suite (lead-in)", "occupancy": "double", "amount": 9900, "currency": "USD", "basis": "per guest, double occupancy, cruise-only ('from' fare)", "includesTaxes": false, "status": "confirmed-official", "source": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612", "accessed": "2026-11-23", "notes": "Read via search extract; the official page says fares are per person, cruise-only unless stated. American Discount Vacations shows $9,900 'includes taxes and fees' (conflict)."},
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 9100, "currency": "USD", "basis": "'From $1,820/night, $9,100 total for 5 nights', as of 2026-09-14", "includesTaxes": false, "status": "secondary-source", "source": "https://www.sea.deals/journeys/ritz-carlton-yacht-collection/11270612", "accessed": "2026-11-23", "notes": "sea.deals says it has not verified whether taxes are included. cruceros.com also shows 'desde US$ 9,100' with taxes."},
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 7299, "currency": "GBP", "basis": "per person, 'from'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/", "accessed": "2026-11-23", "notes": "Mundy Cruising shows about GBP 7,300pp. Whether taxes are included is unknown."},
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 7300, "currency": "USD", "basis": "per person, 'from'", "includesTaxes": false, "status": "secondary-source", "source": "https://jetsetterguide.com/cruise-itinerary/RITZ11270612", "accessed": "2026-11-23", "notes": "Much lower than the official $9,900; may be a promo or stale."},
+        {"category": "Terrace Suite, single occupancy", "occupancy": "solo", "amount": 19800, "currency": "USD", "basis": "ESTIMATE: $9,900 x 200% single-supplement policy", "includesTaxes": false, "status": "estimated", "source": "https://dev2static.ritzcarltonyachtcollection.com/index.php/node/2171", "accessed": "2026-11-23", "notes": "Not a quoted fare."},
+        {"category": "Terrace Suite, third guest (toddler)", "occupancy": "third-guest", "amount": 4950, "currency": "USD", "basis": "ESTIMATE: 50% of berth fare per General Information page", "includesTaxes": false, "status": "estimated", "source": "https://dev2static.ritzcarltonyachtcollection.com/index.php/node/2171", "accessed": "2026-11-23", "notes": "Third berths are limited; the Terrace Suite third-berth/crib allocation was not confirmed. Quote required."}
+      ],
+      "taxesFees": {"amount": null, "currency": "USD", "status": "unknown", "source": "Conflicting: official fare is cruise-only; some agencies say taxes are included."},
+      "suitableCabinsForParty": "Need 3 suites: Mom solo Terrace Suite (200%), sister and partner double Terrace Suite, and a family suite for 2 adults plus Noah with a crib. Terrace Suite has a king bed, 312 sq ft. Third-guest/crib capacity per category must be confirmed; cribs are limited. ESTIMATED party total at the official lead-in fare: 4 x $9,900 + $19,800 solo + ~$4,950 toddler = ~$64,350 (about GBP 47,400 at the UK GBP 7,299 lead-in). Well over the $40k ceiling.",
+      "availability": "Not displayed in sources found.",
+      "officialUrl": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612",
+      "otherUrls": [
+        "https://m.icruise.com/itineraries/5-night-rome-(civitavecchia)-to-venice-cruise_evrima_6-12-2027.html",
+        "https://www.cleancruising.com.au/cruise/RCYEVR005_20270612",
+        "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/",
+        "https://www.mundycruising.co.uk/cruises/civitavecchia-to-venice/379531",
+        "https://jetsetterguide.com/cruise-itinerary/RITZ11270612",
+        "https://www.sea.deals/journeys/ritz-carlton-yacht-collection/11270612"
+      ],
+      "verdict": "weak",
+      "verdictReason": "Best itinerary found in this cluster: Amalfi town plus Dubrovnik and Trogir, 5 nights, departs Sat 12 June inside the ideal window, toddler eligible (6 months+). It fails budget: estimated about $64k for 3 suites, and Mom's solo fare alone (~$19.8k) is 4x her $5k target. No childcare for under-4s.",
+      "conflictsNoted": "Lead-in fares: official $9,900 vs agencies $9,100, $7,300 and GBP 7,299. Taxes included or not is inconsistent. Venice terminal not stated."
+    },
+    {
+      "id": "rcyc-ilma-20270529",
+      "line": "The Ritz-Carlton Yacht Collection",
+      "ship": "Ilma",
+      "voyageCode": "unknown (agency code RCYILM007_20270529)",
+      "title": "Venice to Athens (Piraeus)",
+      "departDate": "2027-05-29",
+      "returnDate": "2027-06-05",
+      "nights": 7,
+      "embarkPort": "Venice, Italy (terminal not stated)",
+      "disembarkPort": "Athens (Piraeus), Greece",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-29", "port": "Venice", "country": "Italy", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Terminal unverified."},
+        {"day": 2, "date": "2027-05-30", "port": "Piran", "country": "Slovenia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": "Port order is from secondary sources; this date is inferred."},
+        {"day": 3, "date": "2027-05-31", "port": "Hvar", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "estimated", "notes": "Date inferred from port order."},
+        {"day": 4, "date": "2027-06-01", "port": "Dubrovnik", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 5, "date": "2027-06-02", "port": "Kotor", "country": "Montenegro", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 6, "date": "2027-06-03", "port": "At sea", "country": "", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 7, "date": "2027-06-04", "port": "Nafplion", "country": "Greece", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": ""},
+        {"day": 8, "date": "2027-06-05", "port": "Athens (Piraeus)", "country": "Greece", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Disembark."}
+      ],
+      "amalfiCoast": "None",
+      "croatiaMontenegro": ["Hvar", "Dubrovnik", "Kotor (Montenegro)"],
+      "pricing": [
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 9400, "currency": "GBP", "basis": "per person, 'from'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.mundycruising.co.uk/cruises/venice-to-piraeus/379528", "accessed": "2026-11-23", "notes": "Attribution to Mundy is probable, not certain (search extract)."},
+        {"category": "Suite", "occupancy": "double", "amount": 9100, "currency": "USD", "basis": "per person double occupancy, incl. taxes and fees (agency)", "includesTaxes": true, "status": "secondary-source", "source": "https://m.icruise.com/itineraries/7-night-venice-to-athens-(piraeus)-cruise_ilma_5-29-2027.html", "accessed": "2026-11-23", "notes": ""}
+      ],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "Same 3-suite structure as Evrima. Estimated well over $40k (solo at 200%).",
+      "availability": "Not displayed.",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://www.cleancruising.com.au/cruise/RCYILM007_20270529",
+        "https://m.icruise.com/itineraries/7-night-venice-to-athens-(piraeus)-cruise_ilma_5-29-2027.html",
+        "https://www.mundycruising.co.uk/cruises/venice-to-piraeus/379528"
+      ],
+      "verdict": "weak",
+      "verdictReason": "Strong Croatia/Montenegro (Hvar, Dubrovnik, Kotor) inside the ideal window, but no Amalfi Coast and budget-breaking for 3 suites.",
+      "conflictsNoted": "USD vs GBP lead-ins differ widely."
+    },
+    {
+      "id": "rcyc-ilma-20270522",
+      "line": "The Ritz-Carlton Yacht Collection",
+      "ship": "Ilma",
+      "voyageCode": "unknown (agency code RCYILM007_20270522)",
+      "title": "Athens (Piraeus) to Venice",
+      "departDate": "2027-05-22",
+      "returnDate": "2027-05-29",
+      "nights": 7,
+      "embarkPort": "Athens (Piraeus), Greece",
+      "disembarkPort": "Venice, Italy (terminal not stated)",
+      "itinerary": [
+        {"day": 1, "date": "2027-05-22", "port": "Athens (Piraeus)", "country": "Greece", "arrive": "", "depart": "", "tenderOrDock": "dock", "status": "secondary-source", "notes": "Full port list not captured; sources mention Dubrovnik and Trogir."}
+      ],
+      "amalfiCoast": "None found",
+      "croatiaMontenegro": ["Dubrovnik", "Trogir"],
+      "pricing": [],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "As above.",
+      "availability": "Not displayed.",
+      "officialUrl": "",
+      "otherUrls": [
+        "https://www.cruisecheap.com/itineraries/7-night-athens-(piraeus)-to-venice-cruise_ilma_5-22-2027.html",
+        "https://www.cleancruising.com.au/cruise/RCYILM007_20270522"
+      ],
+      "verdict": "weak",
+      "verdictReason": "Croatia (Dubrovnik, Trogir) in the ideal window, but no Amalfi and over budget. Day-by-day not captured.",
+      "conflictsNoted": ""
+    },
+    {
+      "id": "fsy-fs1-20270601",
+      "line": "Four Seasons Yachts",
+      "ship": "Four Seasons I",
+      "voyageCode": "unknown",
+      "title": "The Adriatic featuring Croatia (Dubrovnik roundtrip)",
+      "departDate": "2027-06-01",
+      "returnDate": "2027-06-06",
+      "nights": 5,
+      "embarkPort": "Dubrovnik, Croatia",
+      "disembarkPort": "Dubrovnik, Croatia",
+      "itinerary": [
+        {"day": 1, "date": "2027-06-01", "port": "Dubrovnik", "country": "Croatia", "arrive": "", "depart": "", "tenderOrDock": "unknown", "status": "secondary-source", "notes": "Intermediate ports not captured."}
+      ],
+      "amalfiCoast": "None",
+      "croatiaMontenegro": ["Dubrovnik (roundtrip; other Croatian ports not captured)"],
+      "pricing": [
+        {"category": "Lead-in suite", "occupancy": "double", "amount": 21000, "currency": "USD", "basis": "PER SUITE, 'from'", "includesTaxes": false, "status": "secondary-source", "source": "https://www.starsdesk.com/blog/four-seasons-yachts-2027-mediterranean-sailings-early-access", "accessed": "2026-11-23", "notes": "Same $21,000 appears in the icruises.jp schedule PDF (dated Jan 2026; rows have no year printed)."}
+      ],
+      "taxesFees": {"amount": null, "currency": "", "status": "unknown", "source": ""},
+      "suitableCabinsForParty": "3 suites needed. ESTIMATED at least 3 x $21,000 = $63,000+. Whether an infant/crib adds cost is unknown.",
+      "availability": "Not displayed.",
+      "officialUrl": "https://www.fourseasonsyachts.com/voyages/the-adriatic-featuring-croatia",
+      "otherUrls": ["https://www.icruises.jp/news/uploads/202602/Four%20Seasons%20Yachts%202026-2027_asofJanuary2026.pdf"],
+      "verdict": "weak",
+      "verdictReason": "In window, Croatia focused, but no Amalfi and roughly 1.6x the budget ceiling even at lead-in.",
+      "conflictsNoted": "The year on the schedule PDF rows is ambiguous. StarsDesk explicitly says June 1-6, 2027."
+    }
+  ],
+  "rejected": [
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Ilma", "dates": "2027-06-17 to 2027-06-24 (7n Athens/Piraeus to Rome/Civitavecchia, includes Amalfi; official 'from $12,300 USD')", "reason": "Departs after the 14 June window. Near-miss: only if dates can stretch. Over budget."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Evrima", "dates": "2027-05-21 to 2027-05-28 (7n Rome to Monte Carlo; from $12,300pp per cruisecheap)", "reason": "Ligurian/French Riviera ports; no Amalfi or Croatia; over budget."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Evrima", "dates": "2027-05-28 to 2027-06-03 (6n Monte Carlo to Rome: Cannes, Calvi, Livorno...; GBP 8,499pp / $10,600pp; cruisecheap shows a May 29 departure, which conflicts)", "reason": "No Amalfi or Croatia; over budget."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Evrima", "dates": "2027-06-08 to 2027-06-12 (4n Nice to Rome: Portofino, Livorno, Portoferraio; GBP 4,899pp)", "reason": "No Amalfi or Croatia. Back-to-back with 12 June makes 9 nights, over the 7-night cap."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Evrima", "dates": "2027-05-17 to 2027-05-21 (4n Monte Carlo to Rome)", "reason": "'Tight' start date; no priority ports."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Evrima", "dates": "2027-06-17 (7n Venice roundtrip) and 2027-06-24 (7n Venice to Rome)", "reason": "Outside window."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Ilma", "dates": "2027-05-06 (7n Rome to Athens, Sorrento call)", "reason": "Before 15 May."},
+    {"line": "The Ritz-Carlton Yacht Collection", "ship": "Ilma", "dates": "Athens roundtrip, 13 or 18 May 2027 (sources conflict)", "reason": "Greece; no Amalfi or Croatia confirmed; date conflict."},
+    {"line": "Four Seasons Yachts", "ship": "Four Seasons I", "dates": "June 2027 'The Rivieras featuring St. Julian's & Positano' (8n, from $30,200/suite per smallshiptravel)", "reason": "8 nights is over the cap; exact dates not captured; far over budget."},
+    {"line": "Four Seasons Yachts", "ship": "Four Seasons I", "dates": "Hvar & Rovinj Dubrovnik to Fusina (Venice), 14 and 28 June", "reason": "Rows appear to be 2026 departures (14 June is a Sunday in 2026); no 2027 equivalent confirmed."},
+    {"line": "Four Seasons Yachts", "ship": "Four Seasons I", "dates": "2027-10-17 to 2027-10-26 Amalfi & Sicily; 3 Oct 2027 Capri & Cannes", "reason": "Outside window."},
+    {"line": "Hapag-Lloyd Cruises", "ship": "EUROPA 2", "dates": "May-June 2027", "reason": "EUX2708 Tokyo to Hong Kong (15 May - 2 June 2027), then four voyages 2 June - 3 Aug 2027 Hong Kong, Singapore, Indian Ocean, Africa and the western Med. No Med/Adriatic sailing in window."}
+  ],
+  "blockers": [
+    "WebFetch could not resolve https://www.ritzcarltonyachtcollection.com/presailing/faq or https://www.fourseasonsyachts.com/faq (ENOTFOUND). The session network allowlist covers only wikimedia/openstreetmap/carto hosts, so no official page could be opened directly; all data came from WebSearch extracts. Allowing cruise-line hosts would let these be re-verified.",
+    "The shared WebSearch budget (200 per turn) ran out mid-task. SeaDream, Ponant, Windstar, Emerald Yacht Cruises, Star Clippers, Aman, Orient Express Corinthian and Scenic Eclipse were NOT researched. A follow-up run is needed.",
+    "Toddler third-berth/crib capacity per RCYC and Four Seasons suite category is unconfirmed (quote-required).",
+    "Whether EUROPA 2 caters to English-speaking guests is unconfirmed (moot for this window: the ship is in Asia/Africa)."
+  ],
+  "sourcesConsulted": [
+    {"url": "https://static.ritzcarltonyachtcollection.com/node/8932", "title": "RCYC Reservation FAQ (static mirror)", "accessed": "2026-11-23"},
+    {"url": "https://www.ritzcarltonyachtcollection.com/presailing/faq", "title": "RCYC Frequently Asked Questions (fetch blocked; via search)", "accessed": "2026-11-23"},
+    {"url": "https://cdn.ritzcarltonyachtcollection.com/2019-12/Malta_Pre-Contract_Acknowledgement.pdf?VersionId=vJ2ucMHemfKOSrHmT4JKo4jHRuvkYE9x", "title": "RCYC Pre-Contract Information and Acknowledgement (Malta, 2019)", "accessed": "2026-11-23"},
+    {"url": "https://static.ritzcarltonyachtcollection.com/node/9975", "title": "RCYC Ritz Kids", "accessed": "2026-11-23"},
+    {"url": "https://dev2static.ritzcarltonyachtcollection.com/index.php/node/2171", "title": "RCYC General Information (single supplement, third guest)", "accessed": "2026-11-23"},
+    {"url": "https://dev1static.ritzcarltonyachtcollection.com/node/4207", "title": "RCYC Pre-Contract Information", "accessed": "2026-11-23"},
+    {"url": "https://www.ritzcarltonyachtcollection.com/experience/inclusions", "title": "RCYC Inclusions", "accessed": "2026-11-23"},
+    {"url": "https://www.ritzcarltonyachtcollection.com/legal/booking-terms-conditions", "title": "RCYC Booking Terms", "accessed": "2026-11-23"},
+    {"url": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612", "title": "RCYC Rome to Venice Voyage 11270612", "accessed": "2026-11-23"},
+    {"url": "https://www.ritzcarltonyachtcollection.com/all-voyages", "title": "RCYC All Voyages", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/5-night-rome-(civitavecchia)-to-venice-cruise_evrima_6-12-2027.html", "title": "iCruise Evrima 12 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/RCYEVR005_20270612", "title": "CleanCruising Evrima 12 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/", "title": "Cruiseline.co.uk Evrima 12 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.mundycruising.co.uk/cruises/civitavecchia-to-venice/379531", "title": "Mundy Cruising Evrima 12 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://jetsetterguide.com/cruise-itinerary/RITZ11270612", "title": "Jetsetter Evrima 12 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.sea.deals/journeys/ritz-carlton-yacht-collection/11270612", "title": "sea.deals 11270612", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/7-night-venice-to-athens-(piraeus)-cruise_ilma_5-29-2027.html", "title": "iCruise Ilma 29 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/RCYILM007_20270529", "title": "CleanCruising Ilma 29 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.mundycruising.co.uk/cruises/venice-to-piraeus/379528", "title": "Mundy Ilma Venice to Piraeus", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecheap.com/itineraries/7-night-athens-(piraeus)-to-venice-cruise_ilma_5-22-2027.html", "title": "CruiseCheap Ilma 22 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/RCYEVR006_20270528", "title": "CleanCruising Evrima 28 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cleancruising.com.au/cruise/RCYEVR004_20270608", "title": "CleanCruising Evrima 8 Jun 2027", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecheap.com/itineraries/7-night-rome-(civitavecchia)-to-monte-carlo-cruise_evrima_5-21-2027.html", "title": "CruiseCheap Evrima 21 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://m.icruise.com/itineraries/4-night-monte-carlo-to-rome-(civitavecchia)-cruise_evrima_5-17-2027.html", "title": "iCruise Evrima 17 May 2027", "accessed": "2026-11-23"},
+    {"url": "https://static.ritzcarltonyachtcollection.com/node/12115", "title": "RCYC Summer 2027 itineraries press release", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisecritic.com/cruise/ritz-carlton-yacht-collection/ilma-ritz-carlton/activities", "title": "Cruise Critic Ilma Activities", "accessed": "2026-11-23"},
+    {"url": "https://www.luxurytraveldiary.com/2025/08/how-much-does-a-ritz-carlton-yacht-cruise-cost/amp/", "title": "Luxury Travel Diary RCYC cost", "accessed": "2026-11-23"},
+    {"url": "https://www.fourseasonsyachts.com/ticket-contract", "title": "Four Seasons Yachts Ticket Contract", "accessed": "2026-11-23"},
+    {"url": "https://www.fourseasonsyachts.com/faq", "title": "Four Seasons Yachts FAQ (fetch blocked; via search)", "accessed": "2026-11-23"},
+    {"url": "https://www.fourseasonsyachts.com/life-onboard/kids-club", "title": "Four Seasons Yachts Family & Kids", "accessed": "2026-11-23"},
+    {"url": "https://www.fourseasonsyachts.com/vessels/four-seasons-1/suites/loft-suite", "title": "Four Seasons I Loft Suite", "accessed": "2026-11-23"},
+    {"url": "https://www.fourseasonsyachts.com/voyages/the-adriatic-featuring-croatia", "title": "FSY The Adriatic featuring Croatia", "accessed": "2026-11-23"},
+    {"url": "https://press.fourseasons.com/news-releases/2025/2027-mediterranean-itineraries", "title": "FSY 2027 Mediterranean press release", "accessed": "2026-11-23"},
+    {"url": "https://www.starsdesk.com/blog/four-seasons-yachts-2027-mediterranean-sailings-early-access", "title": "StarsDesk FSY 2027 Med", "accessed": "2026-11-23"},
+    {"url": "https://www.icruises.jp/news/uploads/202602/Four%20Seasons%20Yachts%202026-2027_asofJanuary2026.pdf", "title": "FSY 2026-2027 schedule PDF (Jan 2026)", "accessed": "2026-11-23"},
+    {"url": "https://www.smallshiptravel.com/destinations/europe/four-seasons-yachts", "title": "Small Ship Travel FSY Europe", "accessed": "2026-11-23"},
+    {"url": "https://onemileatatime.com/guides/four-seasons-yachts/", "title": "OMAAT Four Seasons Yachts guide", "accessed": "2026-11-23"},
+    {"url": "https://www.hl-cruises.com/service/faq/planning-your-cruise", "title": "Hapag-Lloyd FAQ planning your cruise", "accessed": "2026-11-23"},
+    {"url": "https://www.hl-cruises.com/ships/ms-europa-2/on-board/families?EUROPA=", "title": "EUROPA 2 families", "accessed": "2026-11-23"},
+    {"url": "https://www.hl-cruises.com/press/press-releases/europa-2-family-cruises-spend-the-autumn-holidays-at-sea", "title": "EUROPA 2 family cruises press release", "accessed": "2026-11-23"},
+    {"url": "https://www.hl-cruises.com/press/press-releases/Hapag-Lloyd-Cruises-introduces-four-new-summer-cruises-on-the-EUROPA-2-for-the-2027-season", "title": "EUROPA 2 summer 2027 press release", "accessed": "2026-11-23"},
+    {"url": "https://www.cruisemapper.com/news/16826-hapag-lloyd-cruises-plans-upgrades", "title": "Cruisemapper: EUROPA/EUROPA 2 2027 refurbishments", "accessed": "2026-11-23"}
+  ]
+}
