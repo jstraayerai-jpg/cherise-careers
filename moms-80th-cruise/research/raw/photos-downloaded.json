@@ -110,5 +110,20 @@
   "id": "ship-explorer-of-the-seas-1",
   "file": "photos/ship-explorer-of-the-seas-1.jpg",
   "bytes": 130259
+ },
+ {
+  "subject": "dubrovnik-gruz",
+  "subjectType": "place",
+  "title": "File:Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+  "depicts": "Early morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979. The former Republic of Ragusa was a maritime republic centered on the city of Dubrovnik (Ragusa ",
+  "width": 5556,
+  "height": 3574,
+  "id": "place-dubrovnik-gruz",
+  "file": "photos/place-dubrovnik-gruz.jpg",
+  "bytes": 307174
  }
 ]

@@ -85,6 +85,7 @@ export function PhotoImg({
   sizes,
   eager,
   fallback = 'ship',
+  fallbackId,
 }: {
   id?: string
   className?: string
@@ -93,11 +94,14 @@ export function PhotoImg({
   sizes?: string
   eager?: boolean
   fallback?: 'ship' | 'plain'
+  /** a second photo to try if the first is missing or fails to load (e.g. a locally saved one) */
+  fallbackId?: string
 }) {
-  const p: Photo | undefined = id ? photoById[id] : undefined
+  const [failed, setFailed] = useState(0)
+  const candidates = [id, fallbackId].filter((x): x is string => !!x && !!photoById[x])
+  const p: Photo | undefined = candidates[failed] ? photoById[candidates[failed]] : undefined
   const pos = /\babsolute\b|\bfixed\b/.test(className) ? '' : 'relative'
-  const [failed, setFailed] = useState(false)
-  if (!p || failed) {
+  if (!p) {
     return (
       <div className={`${pos} flex items-center justify-center bg-gradient-to-br from-sky to-sea-soft text-navy ${className}`} role="img" aria-label="Photo not available">
         {fallback === 'ship' && (
@@ -116,7 +120,7 @@ export function PhotoImg({
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         sizes={sizes}
-        onError={() => setFailed(true)}
+        onError={() => setFailed((n) => n + 1)}
         className={`h-full w-full object-cover ${imgClassName}`}
       />
       {credit === 'overlay' && (

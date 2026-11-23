@@ -32,7 +32,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="relative -mt-16 overflow-hidden bg-navy-deep text-white sm:-mt-[4.5rem]" aria-labelledby="hero-title">
-        <PhotoImg id="place-positano" className="absolute inset-0 h-full w-full" imgClassName="opacity-80" credit="overlay" eager fallback="plain" />
+        <PhotoImg id="place-positano" fallbackId="place-dubrovnik-gruz" className="absolute inset-0 h-full w-full" imgClassName="opacity-80" credit="overlay" eager fallback="plain" />
         <div className="absolute inset-0 bg-gradient-to-b from-navy-deep/70 via-navy-deep/35 to-navy-deep/85" aria-hidden="true" />
         <div className="container-page relative flex min-h-[88vh] flex-col justify-end pb-14 pt-32 sm:pb-20">
           <p className="eyebrow mb-4 text-gold-bright">A family celebration · 2027</p>
