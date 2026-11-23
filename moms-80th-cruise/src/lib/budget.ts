@@ -77,8 +77,9 @@ const pick = (r: Range, s: Scenario) => r[s]
 /** Default hotel nights for a sailing: a two-night Amalfi stay before or after, plus a safety night before if the stay is after. */
 export function recommendedNights(sailing: Sailing): { before: number; after: number } {
   const a = sailing.amalfi
+  if (a.defaultNights) return a.defaultNights
   const wantsExtension = a.extensionAdvice === 'recommended' || a.extensionAdvice === 'essential'
-  if (!wantsExtension) return { before: 1, after: 1 }
+  if (!wantsExtension) return { before: 1, after: 0 }
   if (a.extensionTiming === 'before') return { before: 2, after: 0 }
   if (a.extensionTiming === 'after') return { before: 1, after: 2 }
   return { before: 2, after: 0 }
@@ -124,7 +125,7 @@ export function computeBudget(
   const fareCouple = pick(coupleCabin.perPersonDouble.amount, scenario)
   const fareMom = pick(momCabin.perPersonDouble.amount, scenario)
   const soloMult = pick(p.soloMultiplier, scenario)
-  const infant = pick(p.infantFare, scenario)
+  const infant = familyCabin.thirdGuest ? pick(familyCabin.thirdGuest.amount, scenario) : pick(p.infantFare, scenario)
 
   // Cabin 1 — family
   if (settings.familyLayout === 'one-cabin') {
@@ -153,17 +154,28 @@ export function computeBudget(
     label: 'Noah’s fare (17–18 months)',
     group: 'cruise',
     amount: infant,
-    detail: p.infantFare.note,
-    status: p.infantFare.status,
+    detail: familyCabin.thirdGuest ? `${familyCabin.thirdGuest.basis} — ${p.infantFare.note}` : p.infantFare.note,
+    status: familyCabin.thirdGuest ? familyCabin.thirdGuest.status : p.infantFare.status,
   })
-  items.push({
-    key: 'cabin-mom',
-    label: `Mom’s cabin (solo) — ${momCabin.short}`,
-    group: 'cruise',
-    amount: fareMom * soloMult,
-    detail: `$${fmt(fareMom)} per-person fare × ${soloMult.toFixed(2)} solo factor — ${p.soloMultiplier.note}`,
-    status: p.soloMultiplier.status === 'confirmed' ? momCabin.perPersonDouble.status : p.soloMultiplier.status,
-  })
+  if (momCabin.soloPrice) {
+    items.push({
+      key: 'cabin-mom',
+      label: `Mom’s cabin (solo) — ${momCabin.short}`,
+      group: 'cruise',
+      amount: pick(momCabin.soloPrice.amount, scenario),
+      detail: `Published single-occupancy price for the whole cabin — ${momCabin.soloPrice.basis}`,
+      status: momCabin.soloPrice.status,
+    })
+  } else {
+    items.push({
+      key: 'cabin-mom',
+      label: `Mom’s cabin (solo) — ${momCabin.short}`,
+      group: 'cruise',
+      amount: fareMom * soloMult,
+      detail: `$${fmt(fareMom)} per-person fare × ${soloMult.toFixed(2)} solo factor — ${p.soloMultiplier.note}`,
+      status: p.soloMultiplier.status === 'confirmed' ? momCabin.perPersonDouble.status : p.soloMultiplier.status,
+    })
+  }
   items.push({
     key: 'cabin-couple',
     label: `Sister & Curtis — ${coupleCabin.short}`,
@@ -233,16 +245,33 @@ export function computeBudget(
   const nightsAfter = settings.nightsAfter ?? rec.after
   const hotelNights = nightsBefore + nightsAfter
   const tier = assumptions.hotelTiers.find((t) => t.id === settings.hotelTier) ?? assumptions.hotelTiers[0]
+  const portTier = assumptions.hotelTiers.find((t) => t.id === 'comfortable') ?? tier
   const rooms = assumptions.roomsNeeded
-  const hotel = pick(tier.perRoomNightUSD, scenario) * rooms * hotelNights
+  // Up to two nights are the Amalfi Coast stay (chosen hotel tier); other nights are a simple hotel near the port or airport.
+  const wantsCoast = sailing.amalfi.extensionAdvice !== 'not-needed'
+  const sideNights = sailing.amalfi.extensionTiming === 'after' ? nightsAfter : nightsBefore
+  const coastNights = wantsCoast && sideNights >= 2 ? 2 : 0
+  const portNights = hotelNights - coastNights
+  const coastHotel = pick(tier.perRoomNightUSD, scenario) * rooms * coastNights
+  const portRate = Math.min(pick(portTier.perRoomNightUSD, scenario), pick(tier.perRoomNightUSD, scenario))
+  const portHotel = portRate * rooms * portNights
   items.push({
     key: 'hotels',
-    label: `Hotels — ${hotelNights} night${hotelNights === 1 ? '' : 's'}, ${rooms} rooms (${tier.label})`,
+    label: `Amalfi Coast hotel — ${coastNights} nights, ${rooms} rooms (${tier.label})`,
     group: 'trip',
-    amount: hotel,
-    detail: `${rooms} rooms × ${hotelNights} nights × $${fmt(pick(tier.perRoomNightUSD, scenario))} — ${tier.note}`,
+    amount: coastHotel,
+    detail: `${rooms} rooms × ${coastNights} nights × $${fmt(pick(tier.perRoomNightUSD, scenario))} — ${tier.note}`,
     status: tier.status,
   })
+  items.push({
+    key: 'hotels-port',
+    label: `Hotel near the port or airport — ${portNights} night${portNights === 1 ? '' : 's'}`,
+    group: 'trip',
+    amount: portHotel,
+    detail: `${rooms} rooms × ${portNights} nights × $${fmt(portRate)} — arrival or departure night, so a delayed flight can’t make us miss the ship`,
+    status: 'estimated',
+  })
+  const hotel = coastHotel + portHotel
 
   const styleFactor = settings.transportStyle === 'private' ? 1 : 0.6
   const transfers =
@@ -279,15 +308,16 @@ export function computeBudget(
     status: 'estimated',
   })
 
-  const tripDays = n + hotelNights + 1
+  // Meals and spending on land days only (hotel nights + the travel day); cruise days are covered by the fare and onboard extras.
+  const landDays = hotelNights + 1
   const miscPer = settings.miscPerPersonDay ?? pick(assumptions.miscPerPersonDayUSD, scenario)
-  const misc = miscPer * PARTY.adults * tripDays
+  const misc = miscPer * PARTY.adults * landDays
   items.push({
     key: 'misc',
-    label: `Meals ashore & miscellaneous — ${tripDays} days`,
+    label: `Meals & spending on land — ${landDays} days`,
     group: 'trip',
     amount: misc,
-    detail: `${PARTY.adults} adults × ${tripDays} days × $${fmt(miscPer)} — ${assumptions.miscPerPersonDayUSD.note}`,
+    detail: `${PARTY.adults} adults × ${landDays} land days × $${fmt(miscPer)} — ${assumptions.miscPerPersonDayUSD.note}`,
     status: 'estimated',
   })
 

@@ -13,7 +13,7 @@ export function useScored(weightsOverride?: Weights) {
       const sc = scoreSailing(s, lineById[s.lineId], scenarios.expected, weights, state.budget.cap)
       return { ...sc, scenarios }
     })
-    const ranked = [...scored].sort((a, b) => b.total - a.total)
+    const ranked = [...scored].sort((a, b) => b.totalExact - a.totalExact)
     const awards = computeAwards(ranked, state.budget.cap)
     const byId = Object.fromEntries(ranked.map((r) => [r.sailing.id, r]))
     return { ranked, awards, byId }

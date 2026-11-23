@@ -67,12 +67,17 @@ export function SailingCard({ r, awards, rank }: { r: Scored; awards: Partial<Re
   const trip = r.scenarios.expected.total
   const cap = r.budget.cappedAmount
   const over = r.hard.find((h) => h.key === 'budget')?.pass
+  const { state } = useStore()
+  const capK = usdK(state.budget.cap)
+  const scope = state.budget.capMode === 'cruise-only' ? 'cruise only' : 'whole trip, flights extra'
   return (
     <article className="card group flex h-full flex-col overflow-hidden transition-shadow hover:shadow-[var(--shadow-lift)]" data-testid="sailing-card" aria-labelledby={`card-${s.id}`}>
       <div className="relative">
         <PhotoImg id={heroPhoto(s)} className="aspect-[16/10] w-full" />
         {rank !== undefined && (
-          <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-sm font-bold text-navy shadow">#{rank} for our family</span>
+          <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-sm font-bold text-navy shadow">
+            #{rank} fit for our family{over === false ? ' · over budget' : ''}
+          </span>
         )}
       </div>
       <div className="flex flex-1 flex-col gap-4 p-5 sm:p-6">
@@ -113,7 +118,7 @@ export function SailingCard({ r, awards, rank }: { r: Scored; awards: Partial<Re
         <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-shell p-4">
           <div>
             <dt className="text-sm text-muted">Cruise, all six</dt>
-            <dd className="font-display text-xl font-semibold text-navy tabular">
+            <dd className="whitespace-nowrap font-display text-lg font-semibold text-navy tabular sm:text-xl">
               {usdK(low)}–{usdK(high)}
             </dd>
           </div>
@@ -125,7 +130,7 @@ export function SailingCard({ r, awards, rank }: { r: Scored; awards: Partial<Re
             </dd>
           </div>
           <p className="col-span-2 text-xs text-muted">
-            Compared against the cap: {usdK(cap)}. Ranges reflect unconfirmed fares — see Budget.
+            {over === false ? `About ${usdK(cap - state.budget.cap)} over the ${capK} cap` : over === 'warn' ? `Just over the ${capK} cap` : `Under the ${capK} cap`} ({scope}). Cruise range = best to worst-case fares.
           </p>
         </dl>
 

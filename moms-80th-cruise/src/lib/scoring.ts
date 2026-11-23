@@ -59,7 +59,8 @@ export function valueScore(s: Sailing, expected: BudgetResult): { score: number;
 export interface ScoredSailing {
   sailing: Sailing
   categoryScores: Record<CategoryKey, number>
-  total: number // 0–100
+  total: number // 0–100, rounded for display
+  totalExact: number // unrounded, used for ranking
   valueWhy: string
   hard: HardCheck[]
   eligible: boolean
@@ -121,7 +122,7 @@ export function scoreSailing(
   const total = (Object.keys(weights) as CategoryKey[]).reduce((acc, k) => acc + categoryScores[k] * weights[k], 0) / wSum
   const hard = hardChecks(s, line, expected, cap)
   const eligible = hard.every((h) => h.pass !== false || h.key === 'budget')
-  return { sailing: s, categoryScores, total: Math.round(total * 10), valueWhy: v.why, hard, eligible, budget: expected }
+  return { sailing: s, categoryScores, total: Math.round(total * 10), totalExact: total * 10, valueWhy: v.why, hard, eligible, budget: expected }
 }
 
 export function round1(n: number) {
@@ -141,6 +142,7 @@ export const AWARD_LABEL: Record<AwardKey, string> = {
 export function computeAwards(scored: ScoredSailing[], cap: number): Partial<Record<AwardKey, string>> {
   const pool = scored.filter((s) => s.eligible && s.sailing.tier === 'shortlist')
   const within = pool.filter((s) => s.budget.cappedAmount <= cap * 1.08)
+  const stretch = pool.filter((s) => s.budget.cappedAmount <= cap * 1.2) // luxury & itinerary awards may be a stretch
   const awards: Partial<Record<AwardKey, string>> = {}
   const top = (list: ScoredSailing[], f: (s: ScoredSailing) => number, margin = 0) => {
     const sorted = [...list].sort((a, b) => f(b) - f(a))
@@ -148,10 +150,10 @@ export function computeAwards(scored: ScoredSailing[], cap: number): Partial<Rec
     if (sorted.length > 1 && f(sorted[0]) - f(sorted[1]) < margin) return sorted[0] // tie → still award the leader
     return sorted[0]
   }
-  awards.overall = top(within, (s) => s.total)?.sailing.id
-  awards.luxury = top(within, (s) => s.categoryScores.ship * 10 + s.categoryScores.group)?.sailing.id
+  awards.overall = top(within, (s) => s.totalExact)?.sailing.id
+  awards.luxury = top(stretch, (s) => s.categoryScores.ship * 10 + s.categoryScores.group)?.sailing.id
   awards.value = top(within, (s) => s.categoryScores.value * 10 + s.total / 100)?.sailing.id
-  awards.itinerary = top(within, (s) => s.categoryScores.itinerary * 10 + s.total / 100)?.sailing.id
+  awards.itinerary = top(stretch, (s) => s.categoryScores.itinerary * 10 + s.total / 100)?.sailing.id
   awards.noah = top(within, (s) => s.categoryScores.noah * 10 + s.total / 100)?.sailing.id
   return awards
 }

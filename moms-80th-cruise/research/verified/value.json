@@ -1,0 +1,3230 @@
+{
+ "lines": [
+  {
+   "lineId": "royal-caribbean",
+   "minimumAge": {
+    "text": "Infants must be at least 6 months old on day 1; at least 12 months for transatlantic/transpacific/Hawaii/select South America and any cruise with 3+ consecutive sea days. Explorer 2027-05-17 has only 1 sea day -> 6-month rule; Noah (~17 months) qualifies.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/international-age-policy",
+     "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Royal Babies & Tots Nursery",
+     "ages": "6-36 months",
+     "dropOff": true,
+     "cost": "$9-12 per hour ('$9-12 hourly fee applies'); exact day/evening split not stated on official pages",
+     "hours": "not stated on official pages (unknown)",
+     "availability": "Select ships only. Official note: 'Nursery drop off not available on: Jewel, Adventure or Explorer of the Seas.' => NOT on Explorer of the Seas. Odyssey, Legend, Brilliance, etc. are not on the exclusion list (inferred to have it - confirm per sailing).",
+     "status": "confirmed",
+     "sources": [
+      "https://www.royalcaribbean.com/cruise-activities/babies-and-tots-programs",
+      "https://www.royalcaribbean.com/experience/cruises-for-kids-and-teens",
+      "https://www.royalcaribbean.com/plan-a-cruise/family-cruises"
+     ]
+    },
+    {
+     "name": "Adventure Ocean (Aquanauts 3-5, Explorers 6-8, Voyagers 9-11)",
+     "ages": "3-11 (12-17 teens separately)",
+     "dropOff": true,
+     "cost": "Included",
+     "hours": "varies by ship; not stated",
+     "availability": "Fleetwide incl. Explorer (listed on Explorer itinerary page). Noah (under 3) is NOT eligible. Toilet-training rule for Adventure Ocean was NOT found on any official page fetched (unknown) - moot for Noah because of age.",
+     "status": "confirmed",
+     "sources": [
+      "https://www.royalcaribbean.com/cruise-activities/adventure-ocean",
+      "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17"
+     ]
+    },
+    {
+     "name": "Late Night Party Zone (group sitting)",
+     "ages": "3-11",
+     "dropOff": true,
+     "cost": "fee applies (amount not stated)",
+     "hours": "10 PM-1 AM per FAQ (family-cruises page says 10 p.m.-2 a.m.; conflict)",
+     "availability": "fleetwide via Adventure Ocean staff; Noah not eligible (under 3)",
+     "status": "confirmed",
+     "sources": [
+      "https://www.royalcaribbean.com/faq/questions/onboard-children-sitter-customer-service",
+      "https://www.royalcaribbean.com/plan-a-cruise/family-cruises"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "RCI no longer offers in-stateroom babysitting (Sitters at Sea discontinued). Only group options: Royal Babies & Tots (select ships, not Explorer) and Late Night Party Zone (ages 3-11).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/onboard-children-sitter-customer-service"
+    ]
+   },
+   "infantFare": {
+    "text": "Infants/children pay a fare plus taxes. Official sailings data does not take a child's age, so infant pricing is quote-required. With a 3rd guest (child, age unspecified) on Explorer 2027-05-17 most categories add only the taxes & fees ($193.69) because of the current '3rd and 4th guests sail free' offer (e.g. Balcony D: $5,552.38 for 2 -> $5,746.07 for 3); Interior V adds $608.69. 'Kids Sail Free' generally = kids 12 and under free when sharing with two full-fare guests on select sailings.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+     "https://www.royalcaribbean.com/plan-a-cruise/family-cruises",
+     "https://www.royalcaribbean.com/cruise-deals/black-friday"
+    ]
+   },
+   "cribs": {
+    "text": "Complimentary cribs on request before the cruise (via web chat 'Need Help'); crib users must weigh <=30 lb (14 kg) and be <=35 in (89 cm); fitted sheet, mesh sides. Limited highchairs/boosters. NOT provided: formula, diapers (not sold onboard), strollers, car seats - bring your own.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/baby-toddler-accommodations-onboard"
+    ]
+   },
+   "pools": {
+    "text": "Children in diapers or not 100% toilet trained may use only 'Baby Splash' facilities, which exist only on Adventure, Allure, Anthem, Freedom, Harmony, Independence, Icon, Legend, Liberty, Navigator, Oasis, Ovation, Odyssey, Quantum, Spectrum, Star, Symphony, Utopia, Wonder. Explorer is NOT on the list; Explorer pool listing: 'Potty Trained is required. Children can not be wearing a diaper.' => Noah cannot use any pool on Explorer. Odyssey and Legend have Splashaway Bay / baby splash.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/are-children-in-diapers-allowed-in-the-onboard-pools",
+     "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+     "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23"
+    ]
+   },
+   "solo": {
+    "text": "All website rates are double occupancy; a single guest pays 200% of the category rate unless otherwise noted. Live Explorer 2027-05-17 solo prices = ~180-197% of the per-person double price (e.g. Interior V $1,729.69 solo vs $962.19 pp double; Balcony D $5,358.69 vs $2,776.19). No Studio cabins on Explorer (none listed on official room list).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/single-occupancy-pricing",
+     "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17"
+    ]
+   },
+   "included": [
+    "Main Dining Room, Windjammer buffet, Cafe Promenade and other cafes",
+    "Standard beverages (water, coffee, juice, tea)",
+    "Shows, live music, most onboard activities (ice skating, FlowRider, mini golf, pools)",
+    "Adventure Ocean (ages 3-11)"
+   ],
+   "extra": [
+    "Gratuities $18.50/guest/day (non-suite) or $21/guest/day (suites), auto-added unless prepaid; 18% added to beverage/specialty dining/room service, 20% to spa",
+    "Specialty restaurants (Chops Grille, Giovanni's Table, Izumi, Chef's Table, Johnny Rockets)",
+    "Cocktails/sodas/bottled water (drink packages)",
+    "Wi-Fi",
+    "Shore excursions",
+    "Royal Babies & Tots Nursery ($9-12/h, select ships - not Explorer)",
+    "Room service (fee)",
+    "Laundry"
+   ],
+   "gratuities": {
+    "text": "$18.50 USD per guest per day (all non-suite staterooms); $21.00 per guest per day (any suite); optional/adjustable. Page says 'per guest' - whether a 17-month-old is charged is not stated.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/onboard-service-gratuity-expense"
+    ]
+   },
+   "dressCode": "Relaxed/casual by day; smart casual at dinner; 6-10-night cruises have two 'Dress Your Best' (formal-optional) nights (official FAQ).",
+   "diningTogether": {
+    "text": "Main Dining Room set seating or My Time Dining; group dining requests possible. Party-of-6 table not verified for this sailing.",
+    "status": "secondary",
+    "sources": [
+     "https://www.royalcaribbean.com/faq/questions/generic-onboard-dress-code"
+    ]
+   },
+   "notes": "Royal Suite Class (Star/Sky/Sea tiers with Coastal Kitchen, lounges, concierge) is available ONLY on Allure, Anthem, Harmony, Hero, Icon, Legend, Oasis, Odyssey, Ovation, Quantum, Spectrum, Star, Symphony, Utopia, Wonder - NOT Explorer. Explorer suites get the classic 'Royal Caribbean Suites Program': Junior Suite = bathrobes, luxury amenities, Lavazza machine, priority boarding; Grand/Owner's = + pillowtop mattress, concierge, Suite Lounge (evening hors d'oeuvres & cocktails; Explorer page: Suite Lounge for Grand Suite-level and above with continental breakfast), priority dining/spa/shore-ex/tendering, VIP pool seating, 24h complimentary room service, private breakfast seating, departure breakfast, reserved theater seating; Royal Suite adds officer escort and Moet. Official 'children' pricing parameter does not take ages, so infant fares remain quote-required."
+  },
+  {
+   "lineId": "norwegian",
+   "minimumAge": {
+    "text": "At least 6 months on the day of boarding; at least 12 months if the cruise has 3+ consecutive days at sea. Sun Ravenna<->Rome 7-night itineraries have no sea days -> 6-month rule; Noah qualifies.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.ncl.com/faq/age-requirements"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Guppies Open Play",
+     "ages": "6 months-3 years and/or children in diapers (youth-programs page); family-cruises page says '6 months to under 4 years old'",
+     "dropOff": false,
+     "cost": "Included",
+     "hours": "scheduled sessions; times/location in onboard Guppies program, vary by ship/itinerary",
+     "availability": "Parent-supervised play only - 'Guppies drop-off is not available.' Norwegian Spirit has no youth programs. Whether every Guppies session runs on Norwegian Sun is not stated.",
+     "status": "confirmed",
+     "sources": [
+      "https://www.ncl.com/ncl-experience/youth-programs",
+      "https://www.ncl.com/faq/what-are-youth-programs-",
+      "https://www.ncl.com/ncl-experience/family-cruises"
+     ]
+    },
+    {
+     "name": "Splash Academy",
+     "ages": "3-12 (drop-off); Norwegian Sun Splash Academy on Deck 7, drop-off age 3-12",
+     "dropOff": true,
+     "cost": "Included (only when ship is sailing per FAQ); fees only for bracelet reprint, pager damage, late pick-up $1/min",
+     "hours": "posted onboard (Freestyle Daily)",
+     "availability": "On Norwegian Sun. Children in diapers may participate if eligible by age, with parent pager. 'Turtles' age-group name not found on current official pages. Noah (under 3) not eligible.",
+     "status": "confirmed",
+     "sources": [
+      "https://www.ncl.com/ncl-experience/youth-programs",
+      "https://www.ncl.com/cruise-ships/norwegian-sun",
+      "https://www.ncl.com/faq/diapers-splash-academy",
+      "https://www.ncl.com/faq/for-the-youth-programs-what-other-fees-should-i-be-aware-of"
+     ]
+    },
+    {
+     "name": "Late Night Fun Zone (group sitting)",
+     "ages": "3-12",
+     "dropOff": true,
+     "cost": "$10 per hour per child",
+     "hours": "Nightly 10:00 pm-12:00 am",
+     "availability": "Fleetwide youth staff; Noah not eligible (under 3)",
+     "status": "confirmed",
+     "sources": [
+      "https://www.ncl.com/faq/do-i-have-pay-splash-academy-entourage-or-late-night-fun-zone-programs"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "'Norwegian Cruise Line does not provide one-on-one care or babysitting on any ship.' No nursery/drop-off for under-3s fleetwide (Guppies is parent-supervised).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.ncl.com/faq/one-one-care-or-babysitting-services-provided-children",
+     "https://www.ncl.com/ncl-experience/youth-programs"
+    ]
+   },
+   "infantFare": {
+    "text": "Current Sun May/June 2027 offers list 'KIDS SAIL FREE: 3rd and 4th guests in the same stateroom sail for taxes, fees and port expenses only' (not valid in Studio/Solo categories; guests 3-4 must share with guests 1-2 paying full fare; select sailings). Amount of Noah's taxes/fees is not displayed -> quote-required.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+     "https://www.ncl.com/cruise-deals/promotion-terms"
+    ]
+   },
+   "cribs": {
+    "text": "No crib/Pack 'n Play policy found on ncl.com pages fetched (FAQ index is script-rendered). Request at booking.",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "Guests must be fully toilet trained to enter pools or hot tubs; diapers, pull-ups or swim diapers may not be used in pools/hot tubs even with a parent (USPH). Norwegian Sun pool deck = two outdoor pools (Oasis Pool, Deck 11); no baby splash area mentioned on the Sun ship page. => Noah cannot swim in Sun's pools.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.ncl.com/terms",
+     "https://www.ncl.com/cruise-ships/norwegian-sun"
+    ]
+   },
+   "solo": {
+    "text": "NCL now lists Solo Balcony, Solo Oceanview and Solo Inside staterooms 'available fleetwide' incl. Norwegian Sun, 'always priced for one' (no single supplement) - but the Sun itinerary pages show only double-occupancy prices, so Mom's solo fare is quote-required. Studios (with Studio Lounge) exist only on Aqua, Bliss, Breakaway, Encore, Epic, Escape, Getaway, Prima, Viva, Pride of America - NOT Sun. Otherwise singles pay 200% of voyage fare (promotion terms).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.ncl.com/staterooms/studio-and-solo",
+     "https://www.ncl.com/cruise-deals/promotion-terms"
+    ]
+   },
+   "included": [
+    "Main dining rooms, buffet, casual cafes",
+    "Entertainment",
+    "Splash Academy (3-12), Guppies Open Play",
+    "Free at Sea (all bookings made on/after 2025-11-05, 2+ nights): Unlimited Open Bar for guests 21+ (guests 1-2 under 21 get soda pkg; guests 3-8 under 21 get nothing), 3 specialty dining meals on 7-night sailings, 150 Wi-Fi minutes per person, $50 shore-excursion credit per port per tour for guest 1 - but the package gratuities must be prepaid"
+   ],
+   "extra": [
+    "Free at Sea open-bar package charge (prepaid gratuity): $28.50 per person per day for 6+ night sailings ($32 for 2-5 nights); soda package $12.50/pp/day",
+    "Specialty dining package charge: $60 pp pre-purchase for 7-8 nights (gratuities included); under-13s free off kids' menu, $20 cover otherwise",
+    "Daily onboard service charge (amount NOT found on official pages fetched - unknown); Free Pre-Paid Service Charges for guests 1-2 offered for bookings Nov 19-Dec 1, 2026 on select Sun sailings 11/29/26-8/29/27 (select staterooms; not guarantee categories)",
+    "20% gratuity on bar purchases/spa",
+    "Late Night Fun Zone $10/h",
+    "Shore excursions beyond credit",
+    "Free at Sea Plus upgrade $49.99/pp/day (includes prepaid service charges)"
+   ],
+   "gratuities": {
+    "text": "Daily service charge exists ('discretionary onboard service charges', prepayable up to 24h before embarkation) but the per-day amount is not stated on any official page fetched. Promotion terms imply prepaid service charges apply to guests aged 3+ (Noah likely exempt - inference). Bar/spa: 20%.",
+    "status": "unknown",
+    "sources": [
+     "https://www.ncl.com/faq/can-i-prepay-service-charges-prior-to-sailing",
+     "https://www.ncl.com/cruise-deals/promotion-terms",
+     "https://www.ncl.com/cruise-deals/free-at-sea"
+    ]
+   },
+   "dressCode": "Not verified this session (no official dress-code page fetched).",
+   "diningTogether": {
+    "text": "Not verified on official pages this session (Freestyle dining is NCL's model).",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": "The Haven is NOT on Norwegian Sun (Sun not in any Haven ship list); Haven ships incl. Epic, Gem, Jade, Jewel, Pearl, Prima, Viva, Breakaway, Escape, Getaway, Aqua, Aura, Luna. Sun staterooms page lists only Suite, Club Balcony Suite ('perfect for up to four guests'), Balcony, Oceanview, Inside. Prices on ncl.com Sun pages are per person, 'INCLUDES TAXES, FEES AND PORT EXPENSES', 2-guest basis (booking link guestCount=2)."
+  },
+  {
+   "lineId": "disney",
+   "minimumAge": {
+    "text": "Not verified (disneycruise.disney.go.com not reachable).",
+    "status": "unknown",
+    "sources": []
+   },
+   "childPrograms": [
+    {
+     "name": "It's a Small World Nursery",
+     "ages": "cruisemapper Disney Wish section: 'Small World Nursery (ages 6 months-3 years, babysitting available)'; another cruisemapper section says 'ages 3 months-3 years' (conflict)",
+     "dropOff": true,
+     "cost": "unknown (hourly fee not found on accessible sources)",
+     "hours": "unknown",
+     "availability": "Onboard Disney Wish per cruisemapper; Disney Wish sails Europe summer 2027",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Nursery acts as group babysitting (cruisemapper: 'babysitting available'); no official confirmation.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary"
+    ]
+   },
+   "infantFare": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "cribs": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "unknown (not verified)",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "included": [],
+   "extra": [
+    "Palo $20 cover / Remy $75 service fee per person (cruisemapper Wish description)"
+   ],
+   "gratuities": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "dressCode": "unknown",
+   "diningTogether": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": "Disney Wish is scheduled for a summer-2027 Europe season (May-Sept) with 3-10 night itineraries from Southampton, Barcelona and Civitavecchia (cruisemapper news). Only in-window <=7-night sailing found: 2027-05-22 7-night round-trip Barcelona (ports unknown). Rome sailings in window are 8-9 nights (exceed limit)."
+  }
+ ],
+ "sailings": [
+  {
+   "id": "rci-explorer-2027-05-17",
+   "lineId": "royal-caribbean",
+   "ship": "Explorer of the Seas",
+   "voyageCode": "EX07M855 (group EX07BLQ-2437069969; only 1 sailing of this port sequence)",
+   "title": "7 Night Italy & Croatia Cruise from Ravenna (Venice)",
+   "departDate": "2027-05-17",
+   "returnDate": "2027-05-24",
+   "nights": 7,
+   "embark": "Ravenna (Venice), Italy",
+   "disembark": "Rome (Civitavecchia), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-17",
+     "port": "Ravenna (Venice), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "EMBARK. Port is Ravenna, marketed as 'Ravenna (Venice)'; RCI port code BLQ."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-18",
+     "port": "Split, Croatia",
+     "country": "Croatia",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official page activity: DOCKED. (Lead said 07:00 conflict - official is 08:00.)"
+    },
+    {
+     "day": 3,
+     "date": "2027-05-19",
+     "port": "Bar, Montenegro",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Bar, not Kotor."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-20",
+     "port": "Dubrovnik, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-21",
+     "port": "Day at Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Sea day (not Corfu)."
+    },
+    {
+     "day": 6,
+     "date": "2027-05-22",
+     "port": "Sicily (Messina), Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Taormina/Etna gateway."
+    },
+    {
+     "day": 7,
+     "date": "2027-05-23",
+     "port": "Amalfi Coast (Salerno), Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "RCI labels it 'Amalfi Coast (Salerno)'; it is Salerno - gateway, not Amalfi/Positano."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-24",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "DEBARK."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "We choose your Interior (ZI) - guarantee (cabin assigned by RCI)",
+     "maxGuests": null,
+     "sizeSqFt": "160 - 256 sq. ft.",
+     "perPersonDoubleUSD": 792.19,
+     "promoPerPersonDoubleUSD": 792.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Interior (V)",
+     "maxGuests": null,
+     "sizeSqFt": "160 sq. ft.",
+     "perPersonDoubleUSD": 962.19,
+     "promoPerPersonDoubleUSD": 962.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 1729.69,
+     "childOrThirdGuestUSD": 608.69,
+     "availabilityNote": "page shows 'Only 1 left'; room total for 2 adults + 1 child (age not entered) = $2533.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Interior with Virtual Balcony (U)",
+     "maxGuests": null,
+     "sizeSqFt": "160 sq. ft.",
+     "perPersonDoubleUSD": 1117.19,
+     "promoPerPersonDoubleUSD": 1117.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 2039.69,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Connecting Promenade Interior (CP)",
+     "maxGuests": null,
+     "sizeSqFt": "160 sq. ft.",
+     "perPersonDoubleUSD": 1183.69,
+     "promoPerPersonDoubleUSD": 1183.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 2172.69,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Promenade View Interior (T)",
+     "maxGuests": null,
+     "sizeSqFt": "167 sq. ft.",
+     "perPersonDoubleUSD": 1183.69,
+     "promoPerPersonDoubleUSD": 1183.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 2172.69,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "We choose your Ocean View (YO) - guarantee (cabin assigned by RCI)",
+     "maxGuests": null,
+     "sizeSqFt": "161 - 328 sq. ft.",
+     "perPersonDoubleUSD": 1066.19,
+     "promoPerPersonDoubleUSD": 1066.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Ocean View (N)",
+     "maxGuests": null,
+     "sizeSqFt": "161 sq. ft.",
+     "perPersonDoubleUSD": 1679.69,
+     "promoPerPersonDoubleUSD": 1679.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 3164.69,
+     "childOrThirdGuestUSD": 113.69,
+     "availabilityNote": "page shows 'Only 3 left'; room total for 2 adults + 1 child (age not entered) = $3473.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Spacious Panoramic Ocean View (L)",
+     "maxGuests": null,
+     "sizeSqFt": "191 sq. ft.",
+     "perPersonDoubleUSD": 2029.69,
+     "promoPerPersonDoubleUSD": 2029.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 3864.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $4253.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "We choose your Ocean View Balcony (XB) - guarantee (cabin assigned by RCI)",
+     "maxGuests": null,
+     "sizeSqFt": "198 - 207 sq. ft. + balcony 42 - 55 sq. ft.",
+     "perPersonDoubleUSD": 1794.19,
+     "promoPerPersonDoubleUSD": 1794.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Ocean View Balcony (D)",
+     "maxGuests": null,
+     "sizeSqFt": "198 sq. ft. + balcony 47 sq. ft.",
+     "perPersonDoubleUSD": 2776.19,
+     "promoPerPersonDoubleUSD": 2776.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 5358.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "page shows 'Only 8 left'; room total for 2 adults + 1 child (age not entered) = $5746.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Spacious Sunset Ocean View Balcony (SG)",
+     "maxGuests": null,
+     "sizeSqFt": "198 - 203 sq. ft. + balcony 47 - 50 sq. ft.",
+     "perPersonDoubleUSD": 2840.69,
+     "promoPerPersonDoubleUSD": 2840.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 5487.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "page shows 'Only 7 left'; room total for 2 adults + 1 child (age not entered) = $5875.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Spacious Ocean View Balcony (B)",
+     "maxGuests": null,
+     "sizeSqFt": "203 sq. ft. + balcony 42 sq. ft.",
+     "perPersonDoubleUSD": 3116.69,
+     "promoPerPersonDoubleUSD": 3116.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 6039.69,
+     "childOrThirdGuestUSD": -922.31,
+     "availabilityNote": "page shows 'Only 1 left'; room total for 2 adults + 1 child (age not entered) = $5311.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "We choose your Suite (WS) - guarantee (cabin assigned by RCI)",
+     "maxGuests": null,
+     "sizeSqFt": "277 - 547 sq. ft. + balcony 50 - 234 sq. ft.",
+     "perPersonDoubleUSD": 2747.19,
+     "promoPerPersonDoubleUSD": 2747.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Sunset Junior Suite (JT)",
+     "maxGuests": null,
+     "sizeSqFt": "277 sq. ft. + balcony 69 sq. ft.",
+     "perPersonDoubleUSD": 3407.69,
+     "promoPerPersonDoubleUSD": 3407.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 6621.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $7009.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Junior Suite (JS)",
+     "maxGuests": null,
+     "sizeSqFt": "277 sq. ft. + balcony 69 sq. ft.",
+     "perPersonDoubleUSD": 3497.69,
+     "promoPerPersonDoubleUSD": 3497.69,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 6801.69,
+     "childOrThirdGuestUSD": 333.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $7329.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Owner's Suite - 1 bedroom (OW)",
+     "maxGuests": null,
+     "sizeSqFt": "506 sq. ft. + balcony 64 sq. ft.",
+     "perPersonDoubleUSD": 4167.01,
+     "promoPerPersonDoubleUSD": 4167.01,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 8140.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $8527.71",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Grand Suite - 1 bedroom (GS)",
+     "maxGuests": null,
+     "sizeSqFt": "381 sq. ft. + balcony 95 sq. ft.",
+     "perPersonDoubleUSD": 4826.09,
+     "promoPerPersonDoubleUSD": 4826.09,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 9458.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $9845.87",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Grand Suite - 2 bedroom (GT)",
+     "maxGuests": null,
+     "sizeSqFt": "547 sq. ft. + balcony 234 sq. ft.",
+     "perPersonDoubleUSD": 6255.19,
+     "promoPerPersonDoubleUSD": 6255.19,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 12316.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "; room total for 2 adults + 1 child (age not entered) = $12704.07",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "Royal Suite - 1 Bedroom (RS)",
+     "maxGuests": null,
+     "sizeSqFt": "1,260 sq. ft. + balcony 170 sq. ft.",
+     "perPersonDoubleUSD": 6318.43,
+     "promoPerPersonDoubleUSD": 6318.43,
+     "promoName": "Black Friday Mega Deals + 60% Off Second Guest/Kids Sail Free + Black Friday Preview Sale (discounts already deducted in price)",
+     "promoEnds": "not stated on page (sale countdown rendered client-side; RCI deals page says Black Friday Nov 27, Cyber Monday Nov 30, Travel Tuesday Dec 1, 2026)",
+     "soloUSD": 12442.69,
+     "childOrThirdGuestUSD": 193.69,
+     "availabilityNote": "page shows 'Only 1 left'; room total for 2 adults + 1 child (age not entered) = $12830.55",
+     "status": "confirmed",
+     "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17 (pricing data loaded by that page from royalcaribbean.com/itinerary/api/v1/sailings, adults=1/2, children=0/1)"
+    },
+    {
+     "name": "We choose your Interior (ZQ) - 3-guest guarantee code",
+     "maxGuests": 3,
+     "sizeSqFt": "160 - 256 sq. ft.",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "as above",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "only offered when 3 guests selected; total for 2 adults + 1 child = $2173.07 (724.36 pp)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api (children=1)"
+    },
+    {
+     "name": "We choose your Ocean View (YQ) - 3-guest guarantee code",
+     "maxGuests": 3,
+     "sizeSqFt": "161 - 328 sq. ft.",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "as above",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "only offered when 3 guests selected; total for 2 adults + 1 child = $2974.07 (991.36 pp)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api (children=1)"
+    },
+    {
+     "name": "We choose your Ocean View Balcony (XQ) - 3-guest guarantee code",
+     "maxGuests": 3,
+     "sizeSqFt": "198 - 203 sq. ft. + balcony 42 - 55 sq. ft.",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "as above",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "only offered when 3 guests selected; total for 2 adults + 1 child = $4871.07 (1623.69 pp)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api (children=1)"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 193.69,
+    "status": "confirmed",
+    "note": "Taxes & fees per guest; INCLUDED in all prices shown ('Prices include taxes and fees (optional gratuities are not included)')."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 18.5,
+    "status": "confirmed",
+    "note": "$18.50/guest/day non-suite; $21.00 in suites; not included in prices."
+   },
+   "includedHighlights": [
+    "Prices include taxes & fees",
+    "Current promos baked into prices: Black Friday Mega Deals, 60% Off Second Guest + Kids Sail Free, Black Friday Preview Sale (up to $950 off + up to $100 onboard credit + 3rd/4th guests sail free)",
+    "Tag: 'Up to $600 Off Europe Flights*'",
+    "Main dining, Windjammer, shows, Adventure Ocean (3-11), Solarium (adults-only)"
+   ],
+   "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Explorer-Of-The-Seas-687?tab=itinerary"
+   ],
+   "verdict": "strong",
+   "verdictReason": "Only RCI sailing in window with an Amalfi-gateway call (Salerno 07:00-18:00) plus Split, Dubrovnik, Bar (Montenegro) and Messina (Sicily), all docked. Party totals incl. taxes (official live prices, 2026-11-23): Mom solo Balcony D $5,358.69 + family (2 adults+child) Balcony D $5,746.07 + sister couple Balcony D $5,552.38 = $16,657.14; with family in Junior Suite JS $7,329.07 = $18,240.14; all three in Junior Suites = $21,126.14; budget (Mom Interior V $1,729.69, family Interior V $2,533.07, sisters guarantee Interior ZI $1,584.38) = $5,847.14. Add gratuities ~$647.50-$777 (non-suite, 5-6 guests x 7 days). Well under $40k. Downsides: NO nursery on Explorer, NO baby splash (Noah cannot use any pool), departs 2027-05-17 (one day before ideal window), embark Ravenna, older mid-size activity ship; no Royal Suite Class.",
+   "notes": "Child price used children=1 with no age; infant price quote-required. Balcony D 'Only 8 left', SG 'Only 7 left', Interior V 'Only 1 left', Ocean View N 'Only 3 left', Royal Suite 'Only 1 left' (page urgency messaging = roomsLeft). Guarantee categories (ZI/YO/XB/WS) are cheapest but RCI assigns the cabin (no adjacency guarantee). Black Friday sale end date not shown in page source."
+  },
+  {
+   "id": "rci-odyssey-2027-05-23",
+   "lineId": "royal-caribbean",
+   "ship": "Odyssey of the Seas",
+   "voyageCode": "OY07M869 (group OY07ROM-3274971603; in-window sailings 2027-05-16, 05-23, 05-30, 06-06, 06-13)",
+   "title": "7 Night Greek Isles Cruise (Rome round-trip)",
+   "departDate": "2027-05-23",
+   "returnDate": "2027-05-30",
+   "nights": 7,
+   "embark": "Rome (Civitavecchia), Italy",
+   "disembark": "Rome (Civitavecchia), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-23",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "15:30",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "EMBARK (times for 2027-05-23 sailing)"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-24",
+     "port": "Day at Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-05-25",
+     "port": "Santorini, Greece",
+     "country": "Greece",
+     "arrive": "09:30",
+     "depart": "23:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-05-26",
+     "port": "Ephesus (Kusadasi), Turkey",
+     "country": "Turkey",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-27",
+     "port": "Mykonos, Greece",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-05-28",
+     "port": "Day at Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-05-29",
+     "port": "Naples / Capri, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Naples is NOT the Amalfi Coast (long transfer)."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-30",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "DEBARK"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1535.35,
+     "promoPerPersonDoubleUSD": 1535.35,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1526.85,
+     "promoPerPersonDoubleUSD": 1526.85,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2150.35,
+     "promoPerPersonDoubleUSD": 2150.35,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Suite lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4065.35,
+     "promoPerPersonDoubleUSD": 4065.35,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Interior lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1126.35,
+     "promoPerPersonDoubleUSD": 1126.35,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1287.85,
+     "promoPerPersonDoubleUSD": 1287.85,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1486.35,
+     "promoPerPersonDoubleUSD": 1486.35,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Suite lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2763.85,
+     "promoPerPersonDoubleUSD": 2763.85,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Interior lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1205.13,
+     "promoPerPersonDoubleUSD": 1205.13,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1464.63,
+     "promoPerPersonDoubleUSD": 1464.63,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1565.63,
+     "promoPerPersonDoubleUSD": 1565.63,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Suite lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3588.63,
+     "promoPerPersonDoubleUSD": 3588.63,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Interior lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1535.22,
+     "promoPerPersonDoubleUSD": 1535.22,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2261.22,
+     "promoPerPersonDoubleUSD": 2261.22,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1730.72,
+     "promoPerPersonDoubleUSD": 1730.72,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Suite lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2668.72,
+     "promoPerPersonDoubleUSD": 2668.72,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Interior lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1363.22,
+     "promoPerPersonDoubleUSD": 1363.22,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1420.72,
+     "promoPerPersonDoubleUSD": 1420.72,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1523.72,
+     "promoPerPersonDoubleUSD": 1523.72,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    },
+    {
+     "name": "Suite lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2579.22,
+     "promoPerPersonDoubleUSD": 2579.22,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for OY07M869 / OY07ROM-3274971603"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 170.35,
+    "status": "confirmed",
+    "note": "Included in prices (05-23: $170.35; 05-30: $188.63; 06-06/06-13: $175.22)."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 18.5,
+    "status": "confirmed",
+    "note": "$21 in suites"
+   },
+   "includedHighlights": [
+    "Ship has Splashaway Bay / Baby Splash (official list)",
+    "Royal Suite Class (Star/Sky/Sea) available",
+    "Nursery: Odyssey is not on the 'no nursery' list (Jewel/Adventure/Explorer) - inferred available"
+   ],
+   "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Odyssey-Of-The-Seas-1862?tab=itinerary"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Toddler-friendly ship (nursery inferred, baby splash, Royal Suite Class) and many in-window dates, but no Amalfi-gateway port (Naples only), no Croatia/Montenegro/Sicily; Greek Isles + Turkey instead.",
+   "notes": "Itinerary times above are for the 2027-05-23 sailing; other dates assumed same port sequence (same package group) - verify times per date."
+  },
+  {
+   "id": "rci-legend-2027-05-30",
+   "lineId": "royal-caribbean",
+   "ship": "Legend of the Seas",
+   "voyageCode": "LE07M870 (group LE07BCN-1495935368; Barcelona embark Sundays 05-16, 05-23, 05-30, 06-06, 06-13)",
+   "title": "7 Night Western Mediterranean Cruise (Barcelona round-trip)",
+   "departDate": "2027-05-30",
+   "returnDate": "2027-06-06",
+   "nights": 7,
+   "embark": "Barcelona, Spain",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-30",
+     "port": "Barcelona, Spain",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "EMBARK"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-31",
+     "port": "Palma De Mallorca, Spain",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-01",
+     "port": "Provence (Marseille), France",
+     "country": "France",
+     "arrive": "09:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-02",
+     "port": "Florence / Pisa (La Spezia), Italy",
+     "country": "Italy",
+     "arrive": "08:30",
+     "depart": "20:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-03",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "20:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Rome embarkation possible on Thursdays per cruisemapper (secondary)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-04",
+     "port": "Naples / Capri, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "19:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Naples is NOT the Amalfi Coast."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-05",
+     "port": "Day at Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-06",
+     "port": "Barcelona, Spain",
+     "country": "Spain",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "DEBARK"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1783.42,
+     "promoPerPersonDoubleUSD": 1783.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1899.92,
+     "promoPerPersonDoubleUSD": 1899.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2005.42,
+     "promoPerPersonDoubleUSD": 2005.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Suite lead - sailing 2027-05-16",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3460.42,
+     "promoPerPersonDoubleUSD": 3460.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Interior lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1783.42,
+     "promoPerPersonDoubleUSD": 1783.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2156.42,
+     "promoPerPersonDoubleUSD": 2156.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2165.92,
+     "promoPerPersonDoubleUSD": 2165.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Suite lead - sailing 2027-05-23",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3860.92,
+     "promoPerPersonDoubleUSD": 3860.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Interior lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1506.42,
+     "promoPerPersonDoubleUSD": 1506.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1821.42,
+     "promoPerPersonDoubleUSD": 1821.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-05-30",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1825.92,
+     "promoPerPersonDoubleUSD": 1825.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Interior lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2025.92,
+     "promoPerPersonDoubleUSD": 2025.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2126.42,
+     "promoPerPersonDoubleUSD": 2126.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2195.92,
+     "promoPerPersonDoubleUSD": 2195.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Suite lead - sailing 2027-06-06",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3830.92,
+     "promoPerPersonDoubleUSD": 3830.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Interior lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1605.42,
+     "promoPerPersonDoubleUSD": 1605.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Ocean View lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1830.42,
+     "promoPerPersonDoubleUSD": 1830.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Balcony lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1934.42,
+     "promoPerPersonDoubleUSD": 1934.42,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    },
+    {
+     "name": "Suite lead - sailing 2027-06-13",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3960.92,
+     "promoPerPersonDoubleUSD": 3960.92,
+     "promoName": "Black Friday Mega Sale tags; discounts included",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lowest price in room type, 2 adults, taxes incl. (2027-05-30 suite lead shown by API was a Royal Loft at $31,870.78 pp - omitted)",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api for LE07M870 / LE07BCN-1495935368"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 166.92,
+    "status": "confirmed",
+    "note": "Included in prices"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 18.5,
+    "status": "confirmed",
+    "note": "$21 in suites"
+   },
+   "includedHighlights": [
+    "Icon-class: Splashaway Bay / Baby Splash",
+    "Royal Suite Class",
+    "Nursery inferred (not on exclusion list)"
+   ],
+   "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-western-mediterranean-cruise-from-barcelona-on-legend-LE07BCN-1495935368?currencyCode=USD&sailDate=2027-05-30",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Legend-Of-The-Seas-2113?tab=itinerary"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Best RCI toddler ship but itinerary misses every priority except a Naples call (not Amalfi); no Croatia/Montenegro/Sicily; very large attraction-heavy ship (family dislikes slides/shows).",
+   "notes": "Times shown are for 2027-05-30."
+  },
+  {
+   "id": "rci-brilliance-2027-05-29",
+   "lineId": "royal-caribbean",
+   "ship": "Brilliance of the Seas",
+   "voyageCode": "BR07M887 (group BR07BLQ-4221023)",
+   "title": "7 Night Greece & Adriatic Cruise (Ravenna round-trip)",
+   "departDate": "2027-05-29",
+   "returnDate": "2027-06-05",
+   "nights": 7,
+   "embark": "Ravenna (Venice), Italy",
+   "disembark": "Ravenna (Venice), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-29",
+     "port": "Ravenna (Venice), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Sequence from official package page: Ravenna > Bay of Kotor (cruising) > Kotor > sea > Athens (Piraeus) > Santorini > sea > Split > Ravenna; per-day times not extracted"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior lead",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 760.55,
+     "promoPerPersonDoubleUSD": 760.55,
+     "promoName": "Black Friday sale (included)",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lead price, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api BR07M887"
+    },
+    {
+     "name": "Ocean View lead",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 840.05,
+     "promoPerPersonDoubleUSD": 840.05,
+     "promoName": "Black Friday sale (included)",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lead price, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api BR07M887"
+    },
+    {
+     "name": "Balcony lead",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1261.05,
+     "promoPerPersonDoubleUSD": 1261.05,
+     "promoName": "Black Friday sale (included)",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lead price, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api BR07M887"
+    },
+    {
+     "name": "Suite lead",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1829.55,
+     "promoPerPersonDoubleUSD": 1829.55,
+     "promoName": "Black Friday sale (included)",
+     "promoEnds": "not stated",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "lead price, 2 adults, taxes incl.",
+     "status": "confirmed",
+     "source": "royalcaribbean.com itinerary api BR07M887"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "included in prices"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 18.5,
+    "status": "confirmed",
+    "note": ""
+   },
+   "includedHighlights": [
+    "Nursery inferred (Brilliance not on exclusion list)"
+   ],
+   "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-greece-adriatic-cruise-from-ravenna-venice-on-brilliance-BR07M887",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Brilliance-Of-The-Seas-720?tab=itinerary"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Cheap, Croatia (Split) + Montenegro (Kotor), nursery likely, but no Amalfi/Sicily - Greek Isles instead. Other Brilliance Ravenna round-trips 05-15/05-22/06-05/06-12 are Greek-Isles variants (no Amalfi).",
+   "notes": "Not a priority match."
+  },
+  {
+   "id": "ncl-sun-2027-05-23",
+   "lineId": "norwegian",
+   "ship": "Norwegian Sun",
+   "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV (packageId 24243795)",
+   "title": "7-Day Mediterranean from Venice (Ravenna) to Rome: Italy, Greece & Croatia",
+   "departDate": "2027-05-23",
+   "returnDate": "2027-05-30",
+   "nights": 7,
+   "embark": "Venice (Ravenna), Italy",
+   "disembark": "Rome (Civitavecchia), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-23",
+     "port": "Venice (Ravenna), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "16:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "NCL markets as \"Venice (Ravenna)\"; port is Ravenna, not Venice. Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-24",
+     "port": "Split, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 3,
+     "date": "2027-05-25",
+     "port": "Dubrovnik, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "23:59",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Late departure 23:59. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-26",
+     "port": "Kotor, Montenegro",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Page labels Kotor \"(Tender Port)\"."
+    },
+    {
+     "day": 5,
+     "date": "2027-05-27",
+     "port": "Corfu, Greece",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 6,
+     "date": "2027-05-28",
+     "port": "Messina (Sicily), Italy",
+     "country": "Italy",
+     "arrive": "08:30",
+     "depart": "18:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 7,
+     "date": "2027-05-29",
+     "port": "Salerno, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Salerno = Amalfi Coast gateway (ferry/road to Amalfi/Positano), not Amalfi town. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-30",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (INSIDE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1199,
+     "promoPerPersonDoubleUSD": 1199,
+     "promoName": "Page shows 'Was' $2158 -> 'Now' $1199 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Oceanview (OCEANVIEW) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1269,
+     "promoPerPersonDoubleUSD": 1269,
+     "promoName": "Page shows 'Was' $2298 -> 'Now' $1269 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Balcony (BALCONY) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2189,
+     "promoPerPersonDoubleUSD": 2189,
+     "promoName": "Page shows 'Was' $4138 -> 'Now' $2189 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Club Balcony Suite (MINISUITE) - lowest category in this type",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2469,
+     "promoPerPersonDoubleUSD": 2469,
+     "promoName": "Page shows 'Was' $4698 -> 'Now' $2469 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE; maxGuests 4 per page text ('perfect for up to four guests')",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Suite (SUITE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4689,
+     "promoPerPersonDoubleUSD": 4689,
+     "promoName": "Page shows 'Was' $9138 -> 'Now' $4689 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "Included in displayed per-person prices ('PP / INCLUDES TAXES, FEES AND PORT EXPENSES'); separate amount not shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Daily service charge amount not found on ncl.com; Free at Sea open bar requires prepaid package charge $28.50/adult/day (7 nights = $199.50 per adult). Free prepaid service charges for guests 1-2 may apply if booked Nov 19-Dec 1, 2026 (select Sun sailings/staterooms) - not shown among this page's offers."
+   },
+   "includedHighlights": [
+    "Free at Sea: Unlimited Open Bar (21+), 3 specialty dining meals, 150 Wi-Fi min/person, $50 excursion credit per port per tour (guest 1)",
+    "Kids Sail Free: 3rd/4th guest pays taxes, fees & port expenses only",
+    "2-for-1 deposits; Risk-Free Cancellation (change/cancel up to 120 days before for full refund)"
+   ],
+   "officialUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary"
+   ],
+   "verdict": "strong",
+   "verdictReason": "All priorities except a true Amalfi town call: Split, Dubrovnik (until 23:59), Kotor (tender), Corfu, Messina (Sicily), Salerno (07:00-18:00). In ideal window. Rough party estimate (balcony, per-person double incl. taxes): sisters 2x$2189=$4378; family 2x$2189=$4378 + Noah taxes/fees (Kids Sail Free); Mom solo = solo-stateroom quote or 200% ($4378) => ~$13134 before Noah's taxes, service charges and Free at Sea package charges (~$199.50/adult).",
+   "notes": "No Haven, no Studios, no nursery (Guppies = parent-supervised), no baby splash; Noah may not use pools (diapers banned). Mom: Solo staterooms listed fleetwide (price quote-required) else 200%. Family cabin: Club Balcony Suite sleeps up to 4 (crib space). Estimate (balcony x3, per-person double incl. taxes): see verdictReason; Noah's taxes/fees extra."
+  },
+  {
+   "id": "ncl-sun-2027-06-06",
+   "lineId": "norwegian",
+   "ship": "Norwegian Sun",
+   "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV (packageId 24243796)",
+   "title": "7-Day Mediterranean from Venice (Ravenna) to Rome: Italy, Greece & Croatia",
+   "departDate": "2027-06-06",
+   "returnDate": "2027-06-13",
+   "nights": 7,
+   "embark": "Venice (Ravenna), Italy",
+   "disembark": "Rome (Civitavecchia), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-06",
+     "port": "Venice (Ravenna), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "16:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "NCL markets as \"Venice (Ravenna)\"; port is Ravenna, not Venice. Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    },
+    {
+     "day": 2,
+     "date": "2027-06-07",
+     "port": "Split, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-08",
+     "port": "Dubrovnik, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "23:59",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Late departure 23:59. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-09",
+     "port": "Kotor, Montenegro",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Page labels Kotor \"(Tender Port)\"."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-10",
+     "port": "Corfu, Greece",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-11",
+     "port": "Messina (Sicily), Italy",
+     "country": "Italy",
+     "arrive": "08:30",
+     "depart": "18:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-12",
+     "port": "Salerno, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Salerno = Amalfi Coast gateway (ferry/road to Amalfi/Positano), not Amalfi town. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-13",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (INSIDE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1099,
+     "promoPerPersonDoubleUSD": 1099,
+     "promoName": "Page shows 'Was' $1938 -> 'Now' $1099 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Oceanview (OCEANVIEW) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1249,
+     "promoPerPersonDoubleUSD": 1249,
+     "promoName": "Page shows 'Was' $2238 -> 'Now' $1249 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Balcony (BALCONY) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2059,
+     "promoPerPersonDoubleUSD": 2059,
+     "promoName": "Page shows 'Was' $3858 -> 'Now' $2059 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Club Balcony Suite (MINISUITE) - lowest category in this type",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2759,
+     "promoPerPersonDoubleUSD": 2759,
+     "promoName": "Page shows 'Was' $5258 -> 'Now' $2759 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE; maxGuests 4 per page text ('perfect for up to four guests')",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    },
+    {
+     "name": "Suite (SUITE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4189,
+     "promoPerPersonDoubleUSD": 4189,
+     "promoName": "Page shows 'Was' $8118 -> 'Now' $4189 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "Included in displayed per-person prices ('PP / INCLUDES TAXES, FEES AND PORT EXPENSES'); separate amount not shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Daily service charge amount not found on ncl.com; Free at Sea open bar requires prepaid package charge $28.50/adult/day (7 nights = $199.50 per adult). Free prepaid service charges for guests 1-2 may apply if booked Nov 19-Dec 1, 2026 (select Sun sailings/staterooms) - not shown among this page's offers."
+   },
+   "includedHighlights": [
+    "Free at Sea: Unlimited Open Bar (21+), 3 specialty dining meals, 150 Wi-Fi min/person, $50 excursion credit per port per tour (guest 1)",
+    "Kids Sail Free: 3rd/4th guest pays taxes, fees & port expenses only",
+    "2-for-1 deposits; Risk-Free Cancellation (change/cancel up to 120 days before for full refund)"
+   ],
+   "officialUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary"
+   ],
+   "verdict": "strong",
+   "verdictReason": "Same ports/times as 05-23 and cheaper: Balcony $2059 pp, Club Balcony Suite $2759 pp. Estimate 3 balconies at 2x each (Mom at 200%) ~ $12354 + Noah taxes/fees + service/package charges.",
+   "notes": "No Haven, no Studios, no nursery (Guppies = parent-supervised), no baby splash; Noah may not use pools (diapers banned). Mom: Solo staterooms listed fleetwide (price quote-required) else 200%. Family cabin: Club Balcony Suite sleeps up to 4 (crib space). Estimate (balcony x3, per-person double incl. taxes): see verdictReason; Noah's taxes/fees extra."
+  },
+  {
+   "id": "ncl-sun-2027-05-30",
+   "lineId": "norwegian",
+   "ship": "Norwegian Sun",
+   "voyageCode": "SUN7CIVSALCTACFUKOTZADKOPRAV (packageId 24243785)",
+   "title": "7-Day Mediterranean from Rome to Venice (Ravenna): Italy, Greece & Croatia",
+   "departDate": "2027-05-30",
+   "returnDate": "2027-06-06",
+   "nights": 7,
+   "embark": "Rome (Civitavecchia), Italy",
+   "disembark": "Venice (Ravenna), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-30",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-31",
+     "port": "Salerno, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Salerno = Amalfi Coast gateway (ferry/road to Amalfi/Positano), not Amalfi town. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-01",
+     "port": "Catania, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-02",
+     "port": "Corfu, Greece",
+     "country": "Greece",
+     "arrive": "10:00",
+     "depart": "19:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-03",
+     "port": "Kotor, Montenegro",
+     "country": "Montenegro",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Page labels Kotor \"(Tender Port)\"."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-04",
+     "port": "Zadar, Croatia",
+     "country": "Croatia",
+     "arrive": "11:00",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-05",
+     "port": "Koper, Slovenia",
+     "country": "Slovenia",
+     "arrive": "08:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-06",
+     "port": "Venice (Ravenna), Italy",
+     "country": "Italy",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "NCL markets as \"Venice (Ravenna)\"; port is Ravenna, not Venice. Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (INSIDE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1189,
+     "promoPerPersonDoubleUSD": 1189,
+     "promoName": "Page shows 'Was' $2138 -> 'Now' $1189 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+    },
+    {
+     "name": "Oceanview (OCEANVIEW) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1339,
+     "promoPerPersonDoubleUSD": 1339,
+     "promoName": "Page shows 'Was' $2438 -> 'Now' $1339 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+    },
+    {
+     "name": "Balcony (BALCONY) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2139,
+     "promoPerPersonDoubleUSD": 2139,
+     "promoName": "Page shows 'Was' $4038 -> 'Now' $2139 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+    },
+    {
+     "name": "Club Balcony Suite (MINISUITE) - lowest category in this type",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2689,
+     "promoPerPersonDoubleUSD": 2689,
+     "promoName": "Page shows 'Was' $5138 -> 'Now' $2689 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE; maxGuests 4 per page text ('perfect for up to four guests')",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+    },
+    {
+     "name": "Suite (SUITE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4439,
+     "promoPerPersonDoubleUSD": 4439,
+     "promoName": "Page shows 'Was' $8638 -> 'Now' $4439 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "Included in displayed per-person prices ('PP / INCLUDES TAXES, FEES AND PORT EXPENSES'); separate amount not shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Daily service charge amount not found on ncl.com; Free at Sea open bar requires prepaid package charge $28.50/adult/day (7 nights = $199.50 per adult). Free prepaid service charges for guests 1-2 may apply if booked Nov 19-Dec 1, 2026 (select Sun sailings/staterooms) - not shown among this page's offers."
+   },
+   "includedHighlights": [
+    "Free at Sea: Unlimited Open Bar (21+), 3 specialty dining meals, 150 Wi-Fi min/person, $50 excursion credit per port per tour (guest 1)",
+    "Kids Sail Free: 3rd/4th guest pays taxes, fees & port expenses only",
+    "2-for-1 deposits; Risk-Free Cancellation (change/cancel up to 120 days before for full refund)"
+   ],
+   "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Salerno on day 2, Catania (Sicily), Corfu, Kotor (tender), but Croatia = ZADAR only (11:00-20:00) - no Split or Dubrovnik (resolves the earlier Split/Zadar conflict) - plus Koper (Slovenia). Balcony $2139 pp.",
+   "notes": "No Haven, no Studios, no nursery (Guppies = parent-supervised), no baby splash; Noah may not use pools (diapers banned). Mom: Solo staterooms listed fleetwide (price quote-required) else 200%. Family cabin: Club Balcony Suite sleeps up to 4 (crib space). Estimate (balcony x3, per-person double incl. taxes): see verdictReason; Noah's taxes/fees extra. Different itinerary code from the 05-16/06-13 Rome->Ravenna sailings."
+  },
+  {
+   "id": "ncl-sun-2027-06-13",
+   "lineId": "norwegian",
+   "ship": "Norwegian Sun",
+   "voyageCode": "SUN7CIVSALCTACFUKOTSPUKOPRAV (packageId 24243786)",
+   "title": "7-Day Mediterranean from Rome to Venice (Ravenna): Italy, Greece & Croatia",
+   "departDate": "2027-06-13",
+   "returnDate": "2027-06-20",
+   "nights": 7,
+   "embark": "Rome (Civitavecchia), Italy",
+   "disembark": "Venice (Ravenna), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-13",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    },
+    {
+     "day": 2,
+     "date": "2027-06-14",
+     "port": "Salerno, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Salerno = Amalfi Coast gateway (ferry/road to Amalfi/Positano), not Amalfi town. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-15",
+     "port": "Catania, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-16",
+     "port": "Corfu, Greece",
+     "country": "Greece",
+     "arrive": "10:00",
+     "depart": "19:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-17",
+     "port": "Kotor, Montenegro",
+     "country": "Montenegro",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Page labels Kotor \"(Tender Port)\"."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-18",
+     "port": "Split, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-19",
+     "port": "Koper, Slovenia",
+     "country": "Slovenia",
+     "arrive": "08:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-20",
+     "port": "Venice (Ravenna), Italy",
+     "country": "Italy",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "NCL markets as \"Venice (Ravenna)\"; port is Ravenna, not Venice. Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (INSIDE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1269,
+     "promoPerPersonDoubleUSD": 1269,
+     "promoName": "Page shows 'Was' $2298 -> 'Now' $1269 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Oceanview (OCEANVIEW) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1339,
+     "promoPerPersonDoubleUSD": 1339,
+     "promoName": "Page shows 'Was' $2438 -> 'Now' $1339 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Balcony (BALCONY) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2339,
+     "promoPerPersonDoubleUSD": 2339,
+     "promoName": "Page shows 'Was' $4438 -> 'Now' $2339 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Club Balcony Suite (MINISUITE) - lowest category in this type",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2759,
+     "promoPerPersonDoubleUSD": 2759,
+     "promoName": "Page shows 'Was' $5278 -> 'Now' $2759 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE; maxGuests 4 per page text ('perfect for up to four guests')",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Suite (SUITE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5139,
+     "promoPerPersonDoubleUSD": 5139,
+     "promoName": "Page shows 'Was' $10038 -> 'Now' $5139 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "Included in displayed per-person prices ('PP / INCLUDES TAXES, FEES AND PORT EXPENSES'); separate amount not shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Daily service charge amount not found on ncl.com; Free at Sea open bar requires prepaid package charge $28.50/adult/day (7 nights = $199.50 per adult). Free prepaid service charges for guests 1-2 may apply if booked Nov 19-Dec 1, 2026 (select Sun sailings/staterooms) - not shown among this page's offers."
+   },
+   "includedHighlights": [
+    "Free at Sea: Unlimited Open Bar (21+), 3 specialty dining meals, 150 Wi-Fi min/person, $50 excursion credit per port per tour (guest 1)",
+    "Kids Sail Free: 3rd/4th guest pays taxes, fees & port expenses only",
+    "2-for-1 deposits; Risk-Free Cancellation (change/cancel up to 120 days before for full refund)"
+   ],
+   "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Salerno day 2, Catania, Corfu, Kotor (tender), Split, Koper; no Dubrovnik. Departs at the very end of the window (returns 06-20). Balcony $2339 pp.",
+   "notes": "No Haven, no Studios, no nursery (Guppies = parent-supervised), no baby splash; Noah may not use pools (diapers banned). Mom: Solo staterooms listed fleetwide (price quote-required) else 200%. Family cabin: Club Balcony Suite sleeps up to 4 (crib space). Estimate (balcony x3, per-person double incl. taxes): see verdictReason; Noah's taxes/fees extra."
+  },
+  {
+   "id": "ncl-sun-2027-05-16",
+   "lineId": "norwegian",
+   "ship": "Norwegian Sun",
+   "voyageCode": "SUN7CIVSALCTACFUKOTSPUKOPRAV (packageId 24243784)",
+   "title": "7-Day Mediterranean from Rome to Venice (Ravenna): Italy, Greece & Croatia",
+   "departDate": "2027-05-16",
+   "returnDate": "2027-05-23",
+   "nights": 7,
+   "embark": "Rome (Civitavecchia), Italy",
+   "disembark": "Venice (Ravenna), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-16",
+     "port": "Rome (Civitavecchia), Italy",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-17",
+     "port": "Salerno, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Salerno = Amalfi Coast gateway (ferry/road to Amalfi/Positano), not Amalfi town. Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 3,
+     "date": "2027-05-18",
+     "port": "Catania, Italy",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-19",
+     "port": "Corfu, Greece",
+     "country": "Greece",
+     "arrive": "10:00",
+     "depart": "19:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 5,
+     "date": "2027-05-20",
+     "port": "Kotor, Montenegro",
+     "country": "Montenegro",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Page labels Kotor \"(Tender Port)\"."
+    },
+    {
+     "day": 6,
+     "date": "2027-05-21",
+     "port": "Split, Croatia",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 7,
+     "date": "2027-05-22",
+     "port": "Koper, Slovenia",
+     "country": "Slovenia",
+     "arrive": "08:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "Not flagged as tender on page (likely docked)."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-23",
+     "port": "Venice (Ravenna), Italy",
+     "country": "Italy",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "NCL markets as \"Venice (Ravenna)\"; port is Ravenna, not Venice. Access \"dock\" inferred (embark/disembark pier); page only flags tender ports. Times confirmed."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (INSIDE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1179,
+     "promoPerPersonDoubleUSD": 1179,
+     "promoName": "Page shows 'Was' $2128 -> 'Now' $1179 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Oceanview (OCEANVIEW) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1279,
+     "promoPerPersonDoubleUSD": 1279,
+     "promoName": "Page shows 'Was' $2328 -> 'Now' $1279 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Balcony (BALCONY) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2199,
+     "promoPerPersonDoubleUSD": 2199,
+     "promoName": "Page shows 'Was' $4168 -> 'Now' $2199 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Club Balcony Suite (MINISUITE) - lowest category in this type",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2879,
+     "promoPerPersonDoubleUSD": 2879,
+     "promoName": "Page shows 'Was' $5528 -> 'Now' $2879 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE; maxGuests 4 per page text ('perfect for up to four guests')",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    },
+    {
+     "name": "Suite (SUITE) - lowest category in this type",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4279,
+     "promoPerPersonDoubleUSD": 4279,
+     "promoName": "Page shows 'Was' $8328 -> 'Now' $4279 pp; current offers listed: 50% Off All Cruises (booking window Nov 19-Dec 1, 2026 11:59pm EST), Kids Sail Free (3rd/4th guests pay taxes/fees/port expenses only), 2-for-1 Deposits, Risk-Free Cancellation; plus Free at Sea (open bar, specialty dining, $50 excursion credit, 150 Wi-Fi min)",
+     "promoEnds": "50% Off: 2026-12-01 23:59 EST (per ncl.com promotion terms)",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "status AVAILABLE",
+     "status": "confirmed",
+     "source": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "confirmed",
+    "note": "Included in displayed per-person prices ('PP / INCLUDES TAXES, FEES AND PORT EXPENSES'); separate amount not shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Daily service charge amount not found on ncl.com; Free at Sea open bar requires prepaid package charge $28.50/adult/day (7 nights = $199.50 per adult). Free prepaid service charges for guests 1-2 may apply if booked Nov 19-Dec 1, 2026 (select Sun sailings/staterooms) - not shown among this page's offers."
+   },
+   "includedHighlights": [
+    "Free at Sea: Unlimited Open Bar (21+), 3 specialty dining meals, 150 Wi-Fi min/person, $50 excursion credit per port per tour (guest 1)",
+    "Kids Sail Free: 3rd/4th guest pays taxes, fees & port expenses only",
+    "2-for-1 deposits; Risk-Free Cancellation (change/cancel up to 120 days before for full refund)"
+   ],
+   "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Same ports as 06-13 (Salerno, Catania, Corfu, Kotor, Split, Koper); departs 05-16 (after the 05-15 hard limit but before the ideal 05-18 start). Balcony $2199 pp.",
+   "notes": "No Haven, no Studios, no nursery (Guppies = parent-supervised), no baby splash; Noah may not use pools (diapers banned). Mom: Solo staterooms listed fleetwide (price quote-required) else 200%. Family cabin: Club Balcony Suite sleeps up to 4 (crib space). Estimate (balcony x3, per-person double incl. taxes): see verdictReason; Noah's taxes/fees extra."
+  },
+  {
+   "id": "ncl-epic-2027-05-23",
+   "lineId": "norwegian",
+   "ship": "Norwegian Epic",
+   "voyageCode": "unknown (official itinerary page not located; 11 code guesses on ncl.com all redirected to 'missingItinerary')",
+   "title": "7 nights Civitavecchia (Rome) -> Barcelona",
+   "departDate": "2027-05-23",
+   "returnDate": "2027-05-30",
+   "nights": 7,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-23",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Only route endpoints confirmed (cruisemapper schedule: Rome->Barcelona 05-23 and 06-06, Barcelona->Rome 05-16/05-30/06-13). Port list (Salerno?) NOT verified."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside lead (cruisemapper)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 1209,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "cruisemapper 'from' price, basis unclear",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/Norwegian-Epic-642?tab=itinerary"
+    },
+    {
+     "name": "The Haven",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Epic has The Haven and Studios (official ncl.com Haven/Studio pages); price not found",
+     "status": "quote-required",
+     "source": "https://www.ncl.com/staterooms/the-haven"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "includedHighlights": [
+    "The Haven (keycard enclave, lounge, restaurant, sundeck) - confirmed on Epic",
+    "Solo Studios + Studio Lounge - confirmed on Epic"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Norwegian-Epic-642?tab=itinerary",
+    "https://www.ncl.com/cruise-ships/norwegian-epic/staterooms",
+    "https://www.ncl.com/staterooms/the-haven"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Only NCL Haven ship found in the Med in window on a 7-night route touching Italy; whether it calls Salerno could not be verified; no Croatia on a Rome-Barcelona route. Haven pricing quote-required.",
+   "notes": "Unverified itinerary - do not rely on Salerno call until the ncl.com Epic page is found."
+  },
+  {
+   "id": "dcl-wish-2027-05-22",
+   "lineId": "disney",
+   "ship": "Disney Wish",
+   "voyageCode": "unknown",
+   "title": "7 nights round-trip Barcelona",
+   "departDate": "2027-05-22",
+   "returnDate": "2027-05-29",
+   "nights": 7,
+   "embark": "Barcelona, Spain",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-22",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Ports not retrievable (Disney site not in allowlist; cruisemapper detail endpoint 403)."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "lead price (cruisemapper)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "cruisemapper shows $6,046 - basis (per person vs per stateroom) unclear",
+     "status": "secondary",
+     "source": "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "includedHighlights": [
+    "It's a Small World Nursery onboard (secondary)"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary",
+    "https://www.cruisemapper.com/news/15850-scheduled-european-deployment-disney-wish"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Disney does sail the Med in the window (Disney Wish, Barcelona/Rome), but the only <=7-night sailing is a Barcelona round-trip with unknown ports; Amalfi/Croatia calls unverified; Disney is typically far pricier (cruisemapper lead $6,046).",
+   "notes": "Other Wish sailings in window exceed 7 nights: 05-29 9-night Barcelona->Rome, 06-07 8-night Rome round-trip, 06-15 8-night Rome round-trip (cruisemapper)."
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-05-24 Rome->Barcelona (EX07M856)",
+   "reason": "Ports: La Spezia, Santa Margherita (tender), Villefranche (tender), Marseille, sea, Palma - no Amalfi/Croatia/Sicily. Interior lead $1,089.66 pp.",
+   "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-spain-french-riviera-from-rome-civitavecchia-on-explorer-EX07ROM-3724418230?currencyCode=USD&sailDate=2027-05-24"
+  },
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-06-14 Rome->Barcelona (EX07M856)",
+   "reason": "Same Riviera/Spain route as 05-24; no priority ports.",
+   "source": "https://www.royalcaribbean.com/itinerary/7-night-italy-spain-french-riviera-from-rome-civitavecchia-on-explorer-EX07ROM-3724418230?currencyCode=USD&sailDate=2027-06-14"
+  },
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-06-07 Athens->Rome (EX07M858)",
+   "reason": "Mykonos, Kusadasi, Santorini, Chania, Katakolon - Greek only. (Earlier note 'Best of Greece 06-07' confirmed.)",
+   "source": "https://www.royalcaribbean.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-explorer-EX07ATH-1129220618?currencyCode=USD&sailDate=2027-06-07"
+  },
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-05-31 Barcelona->Athens (EX07M857)",
+   "reason": "Palermo + Greek Isles; no Amalfi/Croatia.",
+   "source": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-italy-cruise-from-barcelona-on-explorer-EX07M857"
+  },
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-05-10 Barcelona->Ravenna",
+   "reason": "Departs before 2027-05-15.",
+   "source": "https://www.cruisemapper.com/ships/Explorer-Of-The-Seas-687?tab=itinerary"
+  },
+  {
+   "what": "Royal Caribbean Explorer of the Seas 2027-06-21 Barcelona->Ravenna (EX07M859, Salerno+Messina)",
+   "reason": "Departs after 2027-06-14 window.",
+   "source": "https://www.royalcaribbean.com/sitemap/sitemap_itineraries.xml"
+  },
+  {
+   "what": "Royal Caribbean Brilliance 2027-05-08 Barcelona->Ravenna (Salerno, Zadar)",
+   "reason": "Departs before 2027-05-15.",
+   "source": "https://www.royalcaribbean.com/sitemap/sitemap_itineraries.xml"
+  },
+  {
+   "what": "Royal Caribbean Mariner/Rhapsody/Liberty May-June 2027",
+   "reason": "Mariner: Barcelona/Lisbon 7-10 nights (no priority ports in window); Rhapsody: Athens round-trips (Greek/Turkey); Liberty: Galveston.",
+   "source": "https://www.cruisemapper.com/ships/Mariner-Of-The-Seas-609?tab=itinerary"
+  },
+  {
+   "what": "Norwegian Viva 2027-06-04 (9n Barcelona->Ravenna) and 2027-06-13 (9n Ravenna->Istanbul)",
+   "reason": "Exceed 7 nights.",
+   "source": "https://www.cruisemapper.com/ships/Norwegian-Viva-2217?tab=itinerary"
+  },
+  {
+   "what": "Norwegian Prima 2027-05-17 (10n Ravenna->Rome)",
+   "reason": "Exceeds 7 nights; then Northern Europe.",
+   "source": "https://www.cruisemapper.com/ships/Norwegian-Prima-2216?tab=itinerary"
+  },
+  {
+   "what": "Norwegian Gem May-June 2027 Ravenna<->Athens 7n",
+   "reason": "Has The Haven, but Greek-Isles route; no Amalfi-gateway call reported (ports not verified on ncl.com).",
+   "source": "https://www.cruisemapper.com/ships/Norwegian-Gem-573?tab=itinerary"
+  },
+  {
+   "what": "Norwegian Dawn / Star / Jewel / Jade / Pearl / Spirit in window",
+   "reason": "Barcelona-Lisbon, Northern Europe, Alaska, US or Pacific deployments.",
+   "source": "https://www.cruisemapper.com/ships/Norwegian-Dawn-699?tab=itinerary"
+  },
+  {
+   "what": "Disney Wish 2027-05-29 (9n), 06-07 (8n), 06-15 (8n)",
+   "reason": "Exceed 7 nights.",
+   "source": "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary"
+  },
+  {
+   "what": "Disney Magic/Wonder/Dream/Fantasy/Treasure/Destiny/Adventure in window",
+   "reason": "Alaska, US or Singapore deployments - not Mediterranean.",
+   "source": "https://www.cruisemapper.com/cruise-lines/Disney-Cruise-Line-12"
+  },
+  {
+   "what": "Brief's NCL URL https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVCIV",
+   "reason": "Redirects to /vacations?missingItinerary=true; the working official code is SUN7RAVSPUDBVKOTCFUMSNSALCIV.",
+   "source": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVCIV"
+  }
+ ],
+ "blockers": [
+  "Shared WebSearch budget was already exhausted (0 searches available this run); all work done by direct fetches.",
+  "RCI: pricing comes from the official page's own data endpoint (royalcaribbean.com/itinerary/api/v1/sailings, as the page loads it); child age cannot be passed, so infant fares are quote-required. RCI cruise-search GraphQL was not used (denied).",
+  "RCI: Royal Babies & Tots hours and exact hourly split not published on official pages; Adventure Ocean toilet-training rule not found (irrelevant: Noah <3).",
+  "NCL: daily service charge amount, crib policy, dress code and dining-for-6 not found on fetched ncl.com pages (FAQ index is script-rendered; several FAQ slugs 404).",
+  "NCL: Norwegian Epic official itinerary page not found (code unknown) -> Epic ports/Salerno and Haven prices unverified.",
+  "NCL: Solo stateroom prices for Norwegian Sun not displayed (page shows 2-guest pricing only) -> Mom's fare quote-required.",
+  "Disney: disneycruise.disney.go.com not reachable; cruisemapper cruise-detail endpoint returns 403 (not bypassed); cruiseline.co.uk does not list Disney. Disney ports, nursery price/hours unverified.",
+  "Black Friday/Cyber sale end dates on RCI not present in page source; NCL 50% Off ends 2026-12-01 23:59 EST."
+ ],
+ "sources": [
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+   "title": "RCI 7 Night Italy & Croatia Cruise from Ravenna (Venice) - Explorer, 2027-05-17 (itinerary + pricing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/international-age-policy",
+   "title": "RCI FAQ: Age policy",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/cruise-activities/babies-and-tots-programs",
+   "title": "RCI Babies and Tots Programs",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/experience/cruises-for-kids-and-teens",
+   "title": "RCI Cruises for kids and teens",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/plan-a-cruise/family-cruises",
+   "title": "RCI Family cruises",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/cruise-activities/adventure-ocean",
+   "title": "RCI Adventure Ocean",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/onboard-children-sitter-customer-service",
+   "title": "RCI FAQ: in-stateroom babysitting",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/baby-toddler-accommodations-onboard",
+   "title": "RCI FAQ: baby & toddler accommodations",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/are-children-in-diapers-allowed-in-the-onboard-pools",
+   "title": "RCI FAQ: diapers in pools / Baby Splash ships",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/single-occupancy-pricing",
+   "title": "RCI FAQ: single occupancy pricing",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/onboard-service-gratuity-expense",
+   "title": "RCI FAQ: gratuities",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/is-royal-suite-class-available-fleet-wide",
+   "title": "RCI FAQ: Royal Suite Class ships",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/what-are-the-benefits-of-royal-suite-class",
+   "title": "RCI FAQ: Royal Suite Class benefits",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/what-are-the-benefits-of-the-suites-program",
+   "title": "RCI FAQ: Suites program benefits",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/faq/questions/generic-onboard-dress-code",
+   "title": "RCI FAQ: dress code",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/cruise-deals/black-friday",
+   "title": "RCI Black Friday deals",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/guides/best-family-vacation-on-explorer-of-the-seas",
+   "title": "RCI guide: family vacation on Explorer",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23",
+   "title": "RCI Odyssey 7N Greek Isles 2027-05-23",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-western-mediterranean-cruise-from-barcelona-on-legend-LE07BCN-1495935368?currencyCode=USD&sailDate=2027-05-30",
+   "title": "RCI Legend 7N Western Med 2027-05-30",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-greece-adriatic-cruise-from-ravenna-venice-on-brilliance-BR07M887",
+   "title": "RCI Brilliance 7N Greece & Adriatic",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-italy-spain-french-riviera-from-rome-civitavecchia-on-explorer-EX07ROM-3724418230?currencyCode=USD&sailDate=2027-05-24",
+   "title": "RCI Explorer Rome->Barcelona 2027-05-24",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-explorer-EX07ATH-1129220618?currencyCode=USD&sailDate=2027-06-07",
+   "title": "RCI Explorer Athens->Rome 2027-06-07",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-italy-cruise-from-barcelona-on-explorer-EX07M857",
+   "title": "RCI Explorer Barcelona->Athens package",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.royalcaribbean.com/sitemap/sitemap_itineraries.xml",
+   "title": "RCI itinerary sitemap",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+   "title": "NCL SUN7RAVSPUDBVKOTCFUMSNSALCIV itinerary page (sailing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+   "title": "NCL SUN7RAVSPUDBVKOTCFUMSNSALCIV itinerary page (sailing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+   "title": "NCL SUN7CIVSALCTACFUKOTSPUKOPRAV itinerary page (sailing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTSPUKOPRAV",
+   "title": "NCL SUN7CIVSALCTACFUKOTSPUKOPRAV itinerary page (sailing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV",
+   "title": "NCL SUN7CIVSALCTACFUKOTZADKOPRAV itinerary page (sailing data)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/age-requirements",
+   "title": "NCL FAQ: age requirements",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/ncl-experience/youth-programs",
+   "title": "NCL Youth Programs",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/what-are-youth-programs-",
+   "title": "NCL FAQ: what are youth programs",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/ncl-experience/family-cruises",
+   "title": "NCL Family cruises",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/do-i-have-pay-splash-academy-entourage-or-late-night-fun-zone-programs",
+   "title": "NCL FAQ: Late Night Fun Zone fees",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/one-one-care-or-babysitting-services-provided-children",
+   "title": "NCL FAQ: babysitting",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/diapers-splash-academy",
+   "title": "NCL FAQ: diapers / Splash Academy",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/for-the-youth-programs-what-other-fees-should-i-be-aware-of",
+   "title": "NCL FAQ: youth program fees",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/terms",
+   "title": "NCL Terms & Conditions (age policies, pools)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruise-deals/promotion-terms",
+   "title": "NCL Promotional Terms & Conditions",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruise-deals/free-at-sea",
+   "title": "NCL Free at Sea",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/what-is-included-in-free-at-sea",
+   "title": "NCL FAQ: Free at Sea inclusions",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/staterooms/studio-and-solo",
+   "title": "NCL Studio & Solo staterooms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/staterooms/the-haven",
+   "title": "NCL The Haven",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruise-ships/norwegian-sun",
+   "title": "NCL Norwegian Sun ship page",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruise-ships/norwegian-sun/staterooms",
+   "title": "NCL Norwegian Sun staterooms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/cruise-ships/norwegian-epic/staterooms",
+   "title": "NCL Norwegian Epic staterooms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.ncl.com/faq/can-i-prepay-service-charges-prior-to-sailing",
+   "title": "NCL FAQ: prepay service charges",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Explorer-Of-The-Seas-687?tab=itinerary",
+   "title": "cruisemapper Explorer schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Odyssey-Of-The-Seas-1862?tab=itinerary",
+   "title": "cruisemapper Odyssey schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Legend-Of-The-Seas-2113?tab=itinerary",
+   "title": "cruisemapper Legend schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Brilliance-Of-The-Seas-720?tab=itinerary",
+   "title": "cruisemapper Brilliance schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Norwegian-Sun-735?tab=itinerary",
+   "title": "cruisemapper Norwegian Sun schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Norwegian-Epic-642?tab=itinerary",
+   "title": "cruisemapper Norwegian Epic schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Norwegian-Viva-2217?tab=itinerary",
+   "title": "cruisemapper Norwegian Viva schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Norwegian-Gem-573?tab=itinerary",
+   "title": "cruisemapper Norwegian Gem schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Norwegian-Prima-2216?tab=itinerary",
+   "title": "cruisemapper Norwegian Prima schedule",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Disney-Wish-2127?tab=itinerary",
+   "title": "cruisemapper Disney Wish schedule/ship info",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/news/15850-scheduled-european-deployment-disney-wish",
+   "title": "cruisemapper news: Disney Wish Europe 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/Disney-Cruise-Line-12",
+   "title": "cruisemapper Disney Cruise Line fleet",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  }
+ ],
+ "changesVsRawNotes": [
+  "RCI Explorer 5/17 prices now official & taxes-included: from $792.19 pp (guarantee interior) / Balcony guarantee $1,794.19 pp / Junior Suite $3,497.69 pp (2 adults) vs aggregator leads $881/$1,328/$2,503.",
+  "Explorer Split arrival is 08:00 (not 07:00); all Explorer ports docked; day 5 is a sea day (not Corfu).",
+  "Explorer has NO nursery (official) and NO baby splash; Explorer pools require potty-trained children.",
+  "RCI babysitting: in-stateroom Sitters at Sea discontinued; cribs free with 30 lb/35 in limit.",
+  "RCI gratuities confirmed $18.50 / $21 (suites); single = 200% policy; Royal Suite Class not on Explorer.",
+  "NCL Sun 5/23 & 6/6 confirmed official: Inside $1,199/$1,099, Balcony $2,189/$2,059 pp incl. taxes (leads $1,239/$1,349 etc.).",
+  "NCL Sun 5/30 Rome->Ravenna calls ZADAR (not Split) - conflict resolved; it is a separate itinerary code. 5/16 and 6/13 call Split.",
+  "Kotor is a tender port on all Sun itineraries.",
+  "NCL now sells Solo Inside/Oceanview/Balcony staterooms fleetwide incl. Sun (priced for one); Studios still not on Sun; Haven not on Sun.",
+  "NCL: no babysitting; Guppies parent-supervised only; Late Night Fun Zone $10/h ages 3-12; diapers/swim diapers banned from pools.",
+  "'More at Sea' has been replaced by 'Free at Sea' (bookings from 2025-11-05).",
+  "Disney Wish DOES sail the Med in summer 2027 (secondary), but only one <=7-night in-window sailing (05-22 Barcelona RT, ports unknown)."
+ ]
+}

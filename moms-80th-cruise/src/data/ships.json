@@ -1,1 +1,353 @@
-[]
+[
+ {
+  "id": "crystal-symphony",
+  "lineId": "crystal",
+  "name": "Crystal Symphony",
+  "guests": 606,
+  "grossTonnage": 51044,
+  "built": 1995,
+  "refurbished": "fully renovated 2023",
+  "photos": [
+   "ship-crystal-symphony-1",
+   "ship-crystal-symphony-2",
+   "ship-crystal-symphony-3",
+   "ship-crystal-symphony-4"
+  ],
+  "highlights": [
+   "About 600 guests with nearly one crew member each — service is personal and unhurried",
+   "Truly all-inclusive: fine wines, gratuities, Wi-Fi and most specialty dining in the fare",
+   "Nobu Matsuhisa’s Umi Uma and the Alajmo family’s Osteria d’Ovidio on board",
+   "Small enough to anchor off Amalfi itself"
+  ],
+  "feel": "A small, gracious ship where the staff learn your names by the second day. Mornings are quiet, afternoons are for the Palm Court and the pool deck, and evenings are relaxed but elegant — the closest thing on this list to the Oceania and Viking experiences Mom already loves, and it takes Noah.",
+  "diningHighlights": [
+   "Waterside — open-seating main restaurant",
+   "Umi Uma — Nobu Matsuhisa’s Japanese-Peruvian restaurant (one visit each included)",
+   "Osteria d’Ovidio — Italian by the Michelin-starred Alajmo family (one visit each included)",
+   "Beefbar — included with a reservation",
+   "Marketplace casual buffet, Trident Grill by the pool, afternoon tea"
+  ],
+  "officialShipUrl": "https://www.crystalcruises.com/ships/crystal-symphony",
+  "suiteGalleryUrl": "https://www.crystalcruises.com/ships/crystal-symphony",
+  "suitePhotos": []
+ },
+ {
+  "id": "explora-i",
+  "lineId": "explora",
+  "name": "Explora I",
+  "guests": 922,
+  "grossTonnage": 63900,
+  "built": 2023,
+  "photos": [
+   "ship-explora-i-1",
+   "ship-explora-i-2",
+   "ship-explora-i-3"
+  ],
+  "highlights": [
+   "Every suite is at least 377 sq ft with a private terrace",
+   "Nine-plus restaurants and bars, nearly all included",
+   "One of the most spacious ships at sea for its guest count",
+   "Calls at Amalfi and Taormina on this route"
+  ],
+  "feel": "Explora feels like a contemporary Mediterranean resort that happens to float: lots of space, light woods and linen, terraces everywhere and no queues. It is luxurious without formality, and the food is a highlight.",
+  "diningHighlights": [
+   "Marble & Co. Grill — steaks and seafood",
+   "Sakura — pan-Asian",
+   "Med Yacht Club — Mediterranean",
+   "Emporium Marketplace — high-end buffet",
+   "Anthology — tasting-menu restaurant (extra charge)"
+  ],
+  "officialShipUrl": "https://www.explorajourneys.com/us/en/the-ships/explora-i",
+  "suiteGalleryUrl": "https://www.explorajourneys.com/us/en/the-ships/explora-i",
+  "suitePhotos": []
+ },
+ {
+  "id": "explora-ii",
+  "lineId": "explora",
+  "name": "Explora II",
+  "guests": 922,
+  "grossTonnage": 63900,
+  "built": 2024,
+  "photos": [
+   "ship-explora-ii-1",
+   "ship-explora-ii-2",
+   "ship-explora-ii-3"
+  ],
+  "highlights": [
+   "Twin of Explora I: all-terrace suites, huge space per guest",
+   "Dubrovnik, Kotor and Rovinj on this route",
+   "Nearly everything included"
+  ],
+  "feel": "The same calm, modern luxury as Explora I — generous suites, quiet decks and excellent food — on an Adriatic route.",
+  "diningHighlights": [
+   "Marble & Co. Grill",
+   "Sakura",
+   "Med Yacht Club",
+   "Emporium Marketplace",
+   "Anthology (extra charge)"
+  ],
+  "officialShipUrl": "https://www.explorajourneys.com/us/en/the-ships/explora-ii",
+  "suiteGalleryUrl": "https://www.explorajourneys.com/us/en/the-ships/explora-ii",
+  "suitePhotos": []
+ },
+ {
+  "id": "evrima",
+  "lineId": "rcyc",
+  "name": "Evrima",
+  "guests": 298,
+  "grossTonnage": 25000,
+  "built": 2021,
+  "photos": [],
+  "highlights": [
+   "Superyacht scale — about 300 guests",
+   "Marina platform for swimming off the stern",
+   "Every suite has a terrace"
+  ],
+  "feel": "A private-yacht atmosphere with Ritz-Carlton service — wonderful, and priced accordingly.",
+  "diningHighlights": [
+   "S.E.A. tasting menu (extra)",
+   "Several included restaurants"
+  ],
+  "officialShipUrl": "https://www.ritzcarltonyachtcollection.com/",
+  "suiteGalleryUrl": "https://www.ritzcarltonyachtcollection.com/",
+  "suitePhotos": []
+ },
+ {
+  "id": "msc-seaview",
+  "lineId": "msc",
+  "name": "MSC Seaview",
+  "guests": 4132,
+  "grossTonnage": 153516,
+  "built": 2018,
+  "photos": [
+   "ship-msc-seaview-1",
+   "ship-msc-seaview-2"
+  ],
+  "highlights": [
+   "Yacht Club: a private suite enclave with its own restaurant, lounge, pool deck and 24-hour butlers",
+   "Premium drinks included in the Yacht Club",
+   "Big-ship extras for Noah: kids’ splash areas and Baby Club",
+   "Round trip from Naples — the easiest ship for an Amalfi stay"
+  ],
+  "feel": "Two worlds: inside the Yacht Club it is quiet, attentive and calm; step outside and it is a big, lively Italian family ship. That combination works surprisingly well with a toddler, but it never feels like a small luxury ship.",
+  "diningHighlights": [
+   "Yacht Club Restaurant — à la carte, all day, the best food on board",
+   "Top Sail Lounge — afternoon tea and drinks",
+   "Specialty restaurants on the main ship (extra)",
+   "Promenade cafés and gelato"
+  ],
+  "officialShipUrl": "https://www.msccruisesusa.com/cruise-ships/msc-seaview",
+  "suiteGalleryUrl": "https://www.msccruisesusa.com/cruise-ships/msc-seaview",
+  "suitePhotos": []
+ },
+ {
+  "id": "queen-elizabeth",
+  "lineId": "cunard",
+  "name": "Queen Elizabeth",
+  "guests": 2081,
+  "grossTonnage": 90901,
+  "built": 2010,
+  "photos": [
+   "ship-queen-elizabeth-1",
+   "ship-queen-elizabeth-2",
+   "ship-queen-elizabeth-3"
+  ],
+  "highlights": [
+   "Classic ocean-liner style: art deco, a ballroom, afternoon tea",
+   "Princess Grill suites with their own restaurant and lounge",
+   "A free evening Night Nursery for babies 6–23 months",
+   "Kotor, Split, Zadar and Valletta"
+  ],
+  "feel": "Elegant and traditional — waiters in white gloves at tea, dancing in the Queens Room, Gala evenings in black tie. In a Grill suite it feels exclusive and calm. Some families love the sense of occasion; others find it a little formal.",
+  "diningHighlights": [
+   "Princess Grill — à-la-carte restaurant for Grill suites",
+   "Britannia Restaurant — the main dining room",
+   "Afternoon tea in the Queens Room",
+   "Lido buffet"
+  ],
+  "officialShipUrl": "https://www.cunard.com/en-us/cruise-ships/queen-elizabeth",
+  "suiteGalleryUrl": "https://www.cunard.com/en-us/cruise-ships/queen-elizabeth",
+  "suitePhotos": []
+ },
+ {
+  "id": "celebrity-infinity",
+  "lineId": "celebrity",
+  "name": "Celebrity Infinity",
+  "guests": 2170,
+  "grossTonnage": 90940,
+  "built": 2001,
+  "refurbished": "modernised 2015",
+  "photos": [
+   "ship-celebrity-infinity-1",
+   "ship-celebrity-infinity-2",
+   "ship-celebrity-infinity-3"
+  ],
+  "highlights": [
+   "The Retreat suites with Luminae restaurant",
+   "Greek islands plus Dubrovnik and Montenegro"
+  ],
+  "feel": "Polished modern premium cruising with a grown-up feel.",
+  "diningHighlights": [
+   "Luminae (suites)",
+   "Trellis main restaurant",
+   "Specialty dining (extra)"
+  ],
+  "officialShipUrl": "https://www.celebritycruises.com/cruise-ships/celebrity-infinity",
+  "suitePhotos": []
+ },
+ {
+  "id": "norwegian-sun",
+  "lineId": "ncl",
+  "name": "Norwegian Sun",
+  "guests": 1936,
+  "grossTonnage": 78309,
+  "built": 2001,
+  "refurbished": "refurbished 2018",
+  "photos": [
+   "ship-norwegian-sun-1",
+   "ship-norwegian-sun-2"
+  ],
+  "highlights": [
+   "Croatia, Montenegro, Corfu, Sicily and Salerno in one week",
+   "Freestyle dining — eat when and with whom you like",
+   "Mid-sized and easy to get around"
+  ],
+  "feel": "A comfortable, older mid-sized ship with a relaxed, no-dress-code style. Nothing about it is luxurious, but the itinerary does the heavy lifting and the price leaves plenty for a great hotel on the Amalfi Coast.",
+  "diningHighlights": [
+   "Two complimentary main dining rooms (Freestyle)",
+   "Specialty restaurants for a fee: Cagney’s steakhouse, Le Bistro (French), La Cucina (Italian)",
+   "Garden Café buffet"
+  ],
+  "officialShipUrl": "https://www.ncl.com/cruise-ship/sun",
+  "suitePhotos": []
+ },
+ {
+  "id": "explorer-of-the-seas",
+  "lineId": "rci",
+  "name": "Explorer of the Seas",
+  "guests": 3114,
+  "grossTonnage": 137308,
+  "built": 2000,
+  "refurbished": "modernised 2015",
+  "photos": [
+   "ship-explorer-of-the-seas-1",
+   "ship-explorer-of-the-seas-2",
+   "ship-explorer-of-the-seas-3"
+  ],
+  "highlights": [
+   "Croatia, Montenegro, Sicily and Salerno",
+   "Lots for families: Royal Promenade, kids’ pools",
+   "Low fares"
+  ],
+  "feel": "A large, lively family resort ship — busy, fun and good value, but the opposite of quiet luxury.",
+  "diningHighlights": [
+   "Main dining room",
+   "Windjammer buffet",
+   "Chops Grille and Giovanni’s (extra)"
+  ],
+  "officialShipUrl": "https://www.royalcaribbean.com/cruise-ships/explorer-of-the-seas",
+  "suitePhotos": [
+   "ship-explorer-of-the-seas-4"
+  ]
+ },
+ {
+  "id": "oosterdam",
+  "lineId": "hal",
+  "name": "Oosterdam",
+  "guests": 1964,
+  "grossTonnage": 82305,
+  "built": 2003,
+  "photos": [],
+  "highlights": [
+   "Overnight in Naples",
+   "Mid-sized, quiet ship"
+  ],
+  "feel": "Traditional, calm premium cruising.",
+  "diningHighlights": [
+   "Main dining room",
+   "Pinnacle Grill (extra)"
+  ],
+  "suitePhotos": []
+ },
+ {
+  "id": "enchanted-princess",
+  "lineId": "princess",
+  "name": "Enchanted Princess",
+  "guests": 3660,
+  "grossTonnage": 145281,
+  "built": 2020,
+  "photos": [],
+  "highlights": [
+   "Salerno day for the Amalfi Coast",
+   "Newer ship"
+  ],
+  "feel": "Large, modern mainstream-premium ship.",
+  "diningHighlights": [
+   "Main dining",
+   "Specialty dining (extra)"
+  ],
+  "suitePhotos": []
+ },
+ {
+  "id": "seven-seas-grandeur",
+  "lineId": "regent",
+  "name": "Seven Seas Grandeur",
+  "guests": 746,
+  "grossTonnage": 55254,
+  "built": 2023,
+  "photos": [],
+  "highlights": [
+   "All-inclusive including excursions"
+  ],
+  "feel": "Spacious, opulent luxury.",
+  "diningHighlights": [
+   "Compass Rose",
+   "Prime 7",
+   "Chartreuse",
+   "Pacific Rim"
+  ],
+  "suitePhotos": []
+ },
+ {
+  "id": "azamara-onward",
+  "lineId": "azamara",
+  "name": "Azamara Onward",
+  "guests": 702,
+  "grossTonnage": 30277,
+  "built": 2000,
+  "photos": [],
+  "highlights": [
+   "Late nights and overnights in port"
+  ],
+  "feel": "Small, destination-focused.",
+  "diningHighlights": [
+   "Discoveries Restaurant",
+   "Prime C",
+   "Aqualina"
+  ],
+  "suitePhotos": []
+ },
+ {
+  "id": "odyssey-of-the-seas",
+  "lineId": "rci",
+  "name": "Odyssey of the Seas",
+  "guests": 4198,
+  "grossTonnage": 169379,
+  "built": 2021,
+  "photos": [
+   "ship-odyssey-of-the-seas-1",
+   "ship-odyssey-of-the-seas-2",
+   "ship-odyssey-of-the-seas-3",
+   "ship-odyssey-of-the-seas-4"
+  ],
+  "highlights": [
+   "Nursery and baby splash area"
+  ],
+  "feel": "Very large modern resort ship.",
+  "diningHighlights": [
+   "Main dining",
+   "Specialty dining (extra)"
+  ],
+  "suitePhotos": []
+ }
+]

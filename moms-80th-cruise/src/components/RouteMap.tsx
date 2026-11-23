@@ -72,10 +72,11 @@ export function RouteMap({ routes, selectedPortId, onSelectPort, height = '520px
     L.geoJSON(landGeo as never, { pane: 'land', style: { color: '#c9bba4', weight: 1, fillColor: '#f1e9da', fillOpacity: 1 }, interactive: false }).addTo(m)
     L.geoJSON(countriesGeo as never, { pane: 'land', style: { color: '#cdbfa6', weight: 0.8, fill: false, dashArray: '2 3' }, interactive: false }).addTo(m)
     if (showTiles) {
-      L.tileLayer('https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      // OpenStreetMap standard tiles (free with attribution); softened with a CSS filter to suit the palette.
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
         maxZoom: 18,
-        detectRetina: true,
+        className: 'osm-soft',
       }).addTo(m)
     } else {
       m.attributionControl.addAttribution('Coastline: Natural Earth')
@@ -140,12 +141,14 @@ export function RouteMap({ routes, selectedPortId, onSelectPort, height = '520px
         arr.push(d.day)
         seen.set(d.portId!, arr)
       })
+      let n = 0
       seen.forEach((days, pid) => {
         const p = placeById[pid]
+        const dir = n++ % 2 === 0 ? 'right' : 'left'
         const selected = selectedPortId === pid
         const label = days.length > 1 ? `${days[0]}/${days[days.length - 1]}` : String(days[0])
         L.marker([p.lat, p.lng], { icon: numberIcon(label, r.color, selected), title: `Day ${days.join(' & ')}: ${p.name}`, keyboard: true, riseOnHover: true, zIndexOffset: selected ? 1000 : 0 })
-          .bindTooltip(p.name, { direction: 'right', offset: [14, 0], className: 'port-label', permanent: routes.length === 1 })
+          .bindTooltip(p.name, { direction: dir, offset: [dir === 'right' ? 14 : -14, 0], className: 'port-label', permanent: routes.length === 1 })
           .on('click', () => cb.current?.(pid, r.sailing.id))
           .addTo(g)
       })

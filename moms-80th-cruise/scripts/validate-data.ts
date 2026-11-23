@@ -79,7 +79,7 @@ for (const s of sailings) {
       if (st.quotes[s.id] && b.items.some((i) => ['cabin-family', 'cabin-mom', 'cabin-couple', 'taxes', 'infant'].includes(i.key))) err(`${s.id}: quote did not replace fare items`)
       const keys = b.items.map((i) => i.key)
       if (new Set(keys).size !== keys.length) err(`${s.id} ${sc}: duplicate line items (double counting)`)
-      if (p.taxesPerGuest.includedInFare && b.items.find((i) => i.key === 'taxes')!.amount !== 0) err(`${s.id}: taxes included in fare but also charged`)
+      if (p.taxesPerGuest.includedInFare && (b.items.find((i) => i.key === 'taxes')?.amount ?? 0) !== 0) err(`${s.id}: taxes included in fare but also charged`)
     }
     const lo = computeBudget(s, assumptions, st, 'low').total
     const ex = computeBudget(s, assumptions, st, 'expected').total
@@ -93,7 +93,7 @@ for (const s of sailings) {
 const rows = sailings.map((s) => {
   const e = computeBudget(s, assumptions, DEFAULT_SETTINGS, 'expected')
   const sc = scoreSailing(s, lineById[s.lineId], e, DEFAULT_WEIGHTS, 40000)
-  return { id: s.id, tier: s.tier, cruise: e.cruiseTotal, trip: e.total, score: sc.total }
+  return { id: s.id, tier: s.tier, cruise: e.cruiseTotal, trip: e.total, score: Math.round(sc.totalExact * 10) / 10 }
 })
 console.table(rows.sort((a, b) => b.score - a.score))
 warns.forEach((w) => console.warn('WARN', w))

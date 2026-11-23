@@ -1,1 +1,554 @@
-[]
+[
+ {
+  "id": "crystal-csy-0520",
+  "title": "Crystal Symphony CSY-007-270520 voyage page (prices, suites, itinerary data)",
+  "url": "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-csy-0527",
+  "title": "Crystal Symphony CSY-007-270527 voyage page",
+  "url": "https://www.crystalcruises.com/cruises/none-csy-007-270527",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-faq-onboard",
+  "title": "Crystal FAQ: While on board (minimum age, cribs, pools, babysitting, dress)",
+  "url": "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-faq-dining",
+  "title": "Crystal FAQ: Dining and specialty restaurants",
+  "url": "https://www.crystalcruises.com/faq/82ed4866-1253-46ec-ad52-173de85a4370",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-faq-suites",
+  "title": "Crystal FAQ: Suites and guest rooms",
+  "url": "https://www.crystalcruises.com/faq/ddf16904-155c-4c98-a862-df59224fd934",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-terms",
+  "title": "Crystal booking terms & conditions (deposit, cancellation, minors)",
+  "url": "https://www.crystalcruises.com/legal/booking-terms-conditions",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-seasonal",
+  "title": "Crystal Seasonal Savings offer terms (book by Dec 2, 2026)",
+  "url": "https://www.crystalcruises.com/offer/us-seasonal-savings",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "crystal-allinc",
+  "title": "Crystal all-inclusive overview",
+  "url": "https://www.crystalcruises.com/landing/crystal-all-inclusive-cruises",
+  "publisher": "Crystal",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "cl-explora-0517",
+  "title": "Explora I, 17 May 2027 — Barcelona to Civitavecchia",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-explora-0614",
+  "title": "Explora I, 14 June 2027 — Barcelona to Civitavecchia",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-explora2-0531",
+  "title": "Explora II, 31 May 2027 — Fusina (Venice) to Piraeus",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-explora-line",
+  "title": "Explora Journeys line page (inclusions, solo, dress, kids club)",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cm-explora1",
+  "title": "CruiseMapper: Explora I schedule and family programme notes",
+  "url": "https://www.cruisemapper.com/ships/MSC-Explora-1-2014",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cm-explora2",
+  "title": "CruiseMapper: Explora II schedule",
+  "url": "https://www.cruisemapper.com/ships/MSC-Explora-2-2015",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "rcyc-11270612",
+  "title": "Ritz-Carlton Yacht Collection voyage 11270612 (official page)",
+  "url": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612",
+  "publisher": "Ritz-Carlton Yacht Collection",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "cl-evrima-0612",
+  "title": "Evrima, 12 June 2027 — Civitavecchia to Venice",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/the-ritz-carlton-yacht-collection/evrima/civitavecchia-to-venice/120627-5-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cm-evrima",
+  "title": "CruiseMapper: Ritz-Carlton Evrima schedule",
+  "url": "https://www.cruisemapper.com/ships/Ritz-Carlton-Evrima-2100",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "ltm-seaview-0526",
+  "title": "MSC Seaview Yacht Club — 7 nights from Naples, May 26, 2027",
+  "url": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night",
+  "publisher": "Let’s Talk MSC (agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "ltm-yc-included",
+  "title": "What’s included in MSC Yacht Club (updated Nov 20, 2026)",
+  "url": "https://www.letstalkmsc.com/guides/whats-included-in-msc-yacht-club",
+  "publisher": "Let’s Talk MSC (agency)",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "ltm-gratuities",
+  "title": "MSC Cruises gratuities 2026",
+  "url": "https://www.letstalkmsc.com/guides/msc-cruises-gratuities-2026",
+  "publisher": "Let’s Talk MSC (agency)",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "ltm-yc-cabins",
+  "title": "MSC Yacht Club cabins explained",
+  "url": "https://www.letstalkmsc.com/guides/msc-yacht-club-cabins-explained",
+  "publisher": "Let’s Talk MSC (agency)",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "ltm-families",
+  "title": "Best MSC ship for families",
+  "url": "https://www.letstalkmsc.com/guides/best-msc-ship-for-families",
+  "publisher": "Let’s Talk MSC (agency)",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cm-seaview-cabins",
+  "title": "CruiseMapper: MSC Seaview cabins",
+  "url": "https://www.cruisemapper.com/cabins/MSC-Seaview-1343",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cm-msc-line",
+  "title": "CruiseMapper: MSC Cruises (kids clubs, policies)",
+  "url": "https://www.cruisemapper.com/cruise-lines/MSC-Cruises-13",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cl-qe-q712a",
+  "title": "Queen Elizabeth Q712A, 28 May 2027 — Civitavecchia to Trieste",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-qe-q711d",
+  "title": "Queen Elizabeth Q711D, 21 May 2027 — Istanbul to Civitavecchia",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-cunard-faq",
+  "title": "Cunard FAQs (dress code, gratuities, Grills, solo)",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cm-cunard",
+  "title": "CruiseMapper: Cunard (children policy, nursery)",
+  "url": "https://www.cruisemapper.com/cruise-lines/Cunard-31",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cm-qe",
+  "title": "CruiseMapper: Queen Elizabeth (venues, dress code)",
+  "url": "https://www.cruisemapper.com/ships/Queen-Elizabeth-620",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "cunard-q712a",
+  "title": "Cunard Q712A official page (not readable by automated tools)",
+  "url": "https://www.cunard.com/en-us/find-a-cruise/Q712A/Q712A",
+  "publisher": "Cunard",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "celeb-in-0523",
+  "title": "Celebrity Infinity — 7-night Best of Greece & Croatia, May 23, 2027",
+  "url": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&country=USA",
+  "publisher": "Celebrity Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "celeb-faq",
+  "title": "Celebrity FAQs (age, infants, pools, gratuities, The Retreat)",
+  "url": "https://www.celebritycruises.com/faqs/all-faqs",
+  "publisher": "Celebrity Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "celeb-camp",
+  "title": "Celebrity Camp at Sea",
+  "url": "https://www.celebritycruises.com/things-to-do-onboard/camp-at-sea",
+  "publisher": "Celebrity Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "celeb-retreat-in",
+  "title": "Celebrity Infinity suites & The Retreat",
+  "url": "https://www.celebritycruises.com/cruise-ships/celebrity-infinity/the-retreat",
+  "publisher": "Celebrity Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "cl-enchanted-0612",
+  "title": "Enchanted Princess, 12 June 2027 — Rome round trip",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-oosterdam-0612",
+  "title": "Oosterdam, 12 June 2027 — Piraeus to Civitavecchia",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cm-oceania-adults",
+  "title": "Oceania becomes an adults-only cruise line (Jan 7, 2026)",
+  "url": "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "seabourn-age",
+  "title": "Seabourn FAQ: minimum age",
+  "url": "https://www.seabourn.com/en/us/faq/health-medical-safety/is-there-a-minimum-age-a-child-must-be-to-take-a-cruise",
+  "publisher": "Seabourn",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "seabourn-e7m08d",
+  "title": "Seabourn 8-day Croatia, Malta & Italy (June 13, 2027)",
+  "url": "https://www.seabourn.com/en/us/find-a-cruise/e7m08d/8749",
+  "publisher": "Seabourn",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "azamara-on270516",
+  "title": "Azamara Italy Intensive, May 16, 2027 (11 nights)",
+  "url": "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi",
+  "publisher": "Azamara",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "azamara-faq",
+  "title": "Azamara FAQs",
+  "url": "https://www.azamara.com/faqs",
+  "publisher": "Azamara",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "silversea-faq",
+  "title": "Silversea FAQ",
+  "url": "https://www.silversea.com/travel-informations/faq.html",
+  "publisher": "Silversea",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "silversea-ra270521",
+  "title": "Silversea Barcelona to Rome, May 21, 2027 (8 nights)",
+  "url": "https://www.silversea.com/destinations/mediterranean-cruise/barcelona-to-civitavecchia-rome-ra270521008.html",
+  "publisher": "Silversea",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "cl-regent-0525",
+  "title": "Regent Seven Seas Grandeur, May 25, 2027 (8 nights)",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/dalmatian-rhapsody/250527-8-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "cl-regent-0613",
+  "title": "Regent Seven Seas Grandeur, June 13, 2027 — Regal Retreat",
+  "url": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/",
+  "publisher": "The Cruise Line (UK agency)",
+  "accessed": "2026-11-23",
+  "kind": "agency"
+ },
+ {
+  "id": "rssc-gra270620",
+  "title": "Regent GRA270620, June 20, 2027 (Rome to Venice)",
+  "url": "https://www.rssc.com/cruises/GRA270620",
+  "publisher": "Regent Seven Seas",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "ncl-sun-ravciv",
+  "title": "Norwegian Sun — 7-day Greece, Croatia & Italy from Ravenna to Rome",
+  "url": "https://www.ncl.com/cruises/cruisello-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+  "publisher": "Norwegian Cruise Line",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-ex-0517",
+  "title": "Royal Caribbean Explorer of the Seas — 7-night Italy & Croatia from Ravenna, May 17, 2027",
+  "url": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-kids",
+  "title": "Royal Caribbean cruises for kids and teens",
+  "url": "https://www.royalcaribbean.com/usa/en/experience/cruises-for-kids-and-teens",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-deploy-2027",
+  "title": "Royal Caribbean Europe deployment 2027 (PDF)",
+  "url": "https://www.royalcaribbeanincentives.com/content/uploads/Europe-Deployment-2027.pdf",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "viking-faq",
+  "title": "Viking ocean FAQ: guests must be 18 or older",
+  "url": "https://www.vikingcruises.com/oceans/frequently-asked-questions.html",
+  "publisher": "Viking",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "oceania-press",
+  "title": "Oceania Cruises announces transition to adults-only experience",
+  "url": "https://www.oceaniacruises.com/oceania-cruises-announces-transition-to-adults-only-experience",
+  "publisher": "Oceania Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "nclh-oceania",
+  "title": "NCLH press release: Oceania transition to adults-only",
+  "url": "https://www.nclhltd.com/investors/news-events/press-releases/detail/755/oceania-cruises-announces-transition-to-adults-only",
+  "publisher": "Norwegian Cruise Line Holdings",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "hl-europa2",
+  "title": "Hapag-Lloyd EUROPA 2 for families",
+  "url": "https://www.hl-cruises.com/ships/ms-europa-2/on-board/families",
+  "publisher": "Hapag-Lloyd Cruises",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "fsy",
+  "title": "Four Seasons Yachts FAQ",
+  "url": "https://www.fourseasonsyachts.com/faq",
+  "publisher": "Four Seasons Yachts",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "michelin-glicine",
+  "title": "MICHELIN Guide: Glicine, Amalfi",
+  "url": "https://guide.michelin.com/us/en/campania/amalfi/restaurant/glicine",
+  "publisher": "MICHELIN Guide",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ },
+ {
+  "id": "travelmar",
+  "title": "Travelmar ferries (Salerno–Amalfi–Positano) timetables",
+  "url": "https://www.travelmar.it/en/download-pdf",
+  "publisher": "Travelmar",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "venice-ports",
+  "title": "Port of Venice (North Adriatic Sea Port Authority)",
+  "url": "https://www.port.venice.it/",
+  "publisher": "Port of Venice",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "ncl-age",
+  "title": "Norwegian FAQ: age requirements",
+  "url": "https://www.ncl.com/faq/age-requirements",
+  "publisher": "Norwegian Cruise Line",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "ncl-babysit",
+  "title": "Norwegian FAQ: one-on-one care or babysitting",
+  "url": "https://www.ncl.com/faq/one-one-care-or-babysitting-services-provided-children",
+  "publisher": "Norwegian Cruise Line",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "ncl-terms",
+  "title": "Norwegian terms & conditions (age, pools)",
+  "url": "https://www.ncl.com/terms",
+  "publisher": "Norwegian Cruise Line",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "ncl-solo",
+  "title": "Norwegian Studio and Solo staterooms",
+  "url": "https://www.ncl.com/staterooms/studio-and-solo",
+  "publisher": "Norwegian Cruise Line",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-age",
+  "title": "Royal Caribbean FAQ: age policy",
+  "url": "https://www.royalcaribbean.com/faq/questions/international-age-policy",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-cribs",
+  "title": "Royal Caribbean FAQ: baby & toddler accommodations",
+  "url": "https://www.royalcaribbean.com/faq/questions/baby-toddler-accommodations-onboard",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-pools",
+  "title": "Royal Caribbean FAQ: diapers in pools / Baby Splash ships",
+  "url": "https://www.royalcaribbean.com/faq/questions/are-children-in-diapers-allowed-in-the-onboard-pools",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-sitter",
+  "title": "Royal Caribbean FAQ: babysitting",
+  "url": "https://www.royalcaribbean.com/faq/questions/onboard-children-sitter-customer-service",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-grat",
+  "title": "Royal Caribbean FAQ: gratuities",
+  "url": "https://www.royalcaribbean.com/faq/questions/onboard-service-gratuity-expense",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "rci-odyssey",
+  "title": "Royal Caribbean Odyssey of the Seas — Greek Isles from Rome, May 23, 2027",
+  "url": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23",
+  "publisher": "Royal Caribbean",
+  "accessed": "2026-11-23",
+  "kind": "official"
+ },
+ {
+  "id": "cm-disney-wish",
+  "title": "CruiseMapper: Disney Wish (Europe 2027, nursery)",
+  "url": "https://www.cruisemapper.com/ships/Disney-Wish-2127",
+  "publisher": "CruiseMapper",
+  "accessed": "2026-11-23",
+  "kind": "guide"
+ }
+]

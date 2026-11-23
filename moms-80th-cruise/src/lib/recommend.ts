@@ -1,7 +1,7 @@
 import type { Scored } from './useScored'
 
 export interface Pick {
-  role: 'overall' | 'luxury' | 'value'
+  role: 'overall' | 'luxury' | 'value' | 'runnerup'
   title: string
   r: Scored
   alsoBest: string[]
@@ -15,27 +15,46 @@ export interface Pick {
 export function pickRecommendations(ranked: Scored[], cap: number): Pick[] {
   const pool = ranked.filter((r) => r.sailing.tier === 'shortlist' && r.eligible)
   const affordable = pool.filter((r) => r.scenarios.expected.cappedAmount <= cap * 1.08)
+  // Luxury may stretch up to 20% over the cap — shown with a clear over-budget label.
+  const stretch = pool.filter((r) => r.scenarios.expected.cappedAmount <= cap * 1.2)
   if (!affordable.length) return []
   const used = new Set<string>()
+  const usedShips = new Set<string>()
+  const take = (r: Scored) => {
+    used.add(r.sailing.id)
+    usedShips.add(r.sailing.shipId)
+  }
+  const free = (r: Scored) => !used.has(r.sailing.id) && !usedShips.has(r.sailing.shipId)
   const picks: Pick[] = []
 
-  const overall = [...affordable].sort((a, b) => b.total - a.total)[0]
-  used.add(overall.sailing.id)
+  const overall = [...affordable].sort((a, b) => b.totalExact - a.totalExact)[0]
+  take(overall)
   picks.push({ role: 'overall', title: 'Best Overall Choice', r: overall, alsoBest: [] })
 
-  const byShip = [...affordable].sort((a, b) => b.categoryScores.ship - a.categoryScores.ship || b.total - a.total)
+  const byShip = [...stretch].sort((a, b) => b.categoryScores.ship - a.categoryScores.ship || b.total - a.total)
   if (byShip[0]?.sailing.id === overall.sailing.id) picks[0].alsoBest.push('the most luxurious option within budget')
-  const luxury = byShip.find((r) => !used.has(r.sailing.id))
+  const luxury = byShip.find(free)
   if (luxury) {
-    used.add(luxury.sailing.id)
+    take(luxury)
     picks.push({ role: 'luxury', title: 'Best Luxury Choice', r: luxury, alsoBest: [] })
   }
 
   const byValue = [...affordable].sort((a, b) => b.categoryScores.value - a.categoryScores.value || a.scenarios.expected.total - b.scenarios.expected.total)
-  if (byValue[0]?.sailing.id === overall.sailing.id) picks[0].alsoBest.push('the best value for money')
-  const value = byValue.find((r) => !used.has(r.sailing.id))
+  if (byValue[0]?.sailing.id === overall.sailing.id) {
+    // The overall winner is also the best value — rather than promote a weak cheaper ship,
+    // show the strongest remaining option so the family still compares three real choices.
+    picks[0].alsoBest.push('the best value for money')
+    picks[0].title = 'Best Overall & Best Value'
+    const runner = [...affordable].sort((a, b) => b.totalExact - a.totalExact).find(free)
+    if (runner) {
+      take(runner)
+      picks.push({ role: 'runnerup', title: 'Strong Runner-Up', r: runner, alsoBest: [] })
+    }
+    return picks
+  }
+  const value = byValue.find(free)
   if (value) {
-    used.add(value.sailing.id)
+    take(value)
     picks.push({ role: 'value', title: 'Best Value Choice', r: value, alsoBest: [] })
   }
   return picks

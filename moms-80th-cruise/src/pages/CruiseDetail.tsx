@@ -66,6 +66,32 @@ export default function CruiseDetail() {
         </div>
       </header>
 
+      <nav aria-label="On this page" className="no-print sticky top-16 z-40 border-b border-line bg-cream/95 backdrop-blur sm:top-[4.5rem]">
+        <div className="container-page flex gap-1 overflow-x-auto py-2">
+          {[
+            ['exp', 'Experience'],
+            ['itin', 'Route'],
+            ['amalfi', 'Amalfi'],
+            ['dining', 'Dining'],
+            ['cabins', 'Rooms'],
+            ['noah', 'Noah'],
+            ['incl', 'Included'],
+            ['pc', 'Pros & cons'],
+            ['budget', 'Budget'],
+            ['scores', 'Scores'],
+          ].map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+              className="min-h-10 shrink-0 rounded-full px-3 text-[0.95rem] font-semibold text-navy hover:bg-sand"
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+      </nav>
+
       <div className="container-page grid gap-14 py-12 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-12">
         <div className="grid min-w-0 gap-14">
           {s.tier === 'archive' && s.archiveReason && (
@@ -478,7 +504,7 @@ export default function CruiseDetail() {
         </div>
 
         {/* Sidebar */}
-        <aside className="grid content-start gap-6 lg:sticky lg:top-24">
+        <aside className="grid content-start gap-6 lg:sticky lg:top-36">
           <div className="card p-5">
             <p className="eyebrow">At a glance</p>
             <dl className="mt-3 grid gap-3">

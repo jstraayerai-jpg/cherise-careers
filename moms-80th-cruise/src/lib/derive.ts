@@ -14,7 +14,7 @@ export function keyPorts(s: Sailing, max = 6) {
   const seen = new Set<string>()
   const out: string[] = []
   for (const d of s.itinerary) {
-    if (!d.portId) continue
+    if (!d.portId || d.access === 'embark' || d.access === 'disembark') continue
     const p = placeById[d.portId]
     const name = p ? p.name : d.label
     if (seen.has(name)) continue

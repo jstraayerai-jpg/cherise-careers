@@ -129,6 +129,11 @@ export interface CabinChoice {
   maxGuests: number | null
   fitsCrib: Status
   perPersonDouble: PricePoint
+  /** whole-cabin price when one person sails alone, if the line publishes it (USD) */
+  soloPrice?: PricePoint
+  /** what a third guest (Noah) pays in this category, if published (USD) */
+  thirdGuest?: PricePoint
+  availability?: string
   photo?: string
 }
 
@@ -169,6 +174,8 @@ export interface AmalfiPlan {
   extensionTiming: 'before' | 'after' | 'either' | 'n/a'
   extensionReason: string
   suggestedBase: string
+  /** override the default hotel nights for this sailing (e.g. a late-arriving ship needs a night after) */
+  defaultNights?: { before: number; after: number }
 }
 
 export interface ScoreDetail {

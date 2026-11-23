@@ -1,1 +1,5700 @@
-[]
+[
+ {
+  "id": "crystal-symphony-2027-05-20",
+  "tier": "shortlist",
+  "lineId": "crystal",
+  "shipId": "crystal-symphony",
+  "title": "Rome to Malta via Amalfi, Dubrovnik & Kotor",
+  "voyageCode": "CSY-007-270520",
+  "departDate": "2027-05-20",
+  "returnDate": "2027-05-27",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "valletta",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Valletta, Malta",
+  "countries": [
+   "Italy",
+   "Croatia",
+   "Montenegro",
+   "Greece",
+   "Malta"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-20",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "19:00",
+    "note": "Boarding 12:00–17:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-21",
+    "portId": "amalfi",
+    "label": "Amalfi",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "18:00",
+    "note": "Ship anchors in the bay; tender boats to the town pier"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-22",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-23",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "23:00",
+    "note": "Late departure — evening in the Old Town"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-24",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-25",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "16:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-26",
+    "portId": "catania",
+    "label": "Catania (Sicily)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "18:00",
+    "note": "Taormina and Mount Etna are about an hour away"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-27",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "disembark",
+    "status": "confirmed",
+    "note": "Leave the ship 08:00–10:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "itineraryNote": "Ports, times and dock/anchor details from Crystal’s own voyage data.",
+  "hasAmalfiCoast": "direct",
+  "croatia": [
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "Quiet luxury",
+  "diningSummary": "All-inclusive, with Nobu’s Umi Uma and the Alajmo family’s Osteria d’Ovidio",
+  "noahStatus": "Welcome; no under-3 care",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "sow1",
+     "name": "Sapphire Ocean View Suite",
+     "short": "Sapphire Ocean View Suite",
+     "description": "Suite with picture window, sitting area and sofa bed; Sapphire-level extras (dry cleaning, laundry). Plenty showing as bookable on Nov 23.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4790,
+       "expected": 5040,
+       "high": 7200
+      },
+      "status": "confirmed",
+      "basis": "Official per-person fare: $5,040 with Seasonal Savings if booked by Dec 2, 2026; $7,200 standard",
+      "sources": [
+       "crystal-csy-0520",
+       "crystal-seasonal"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 7250,
+       "expected": 7630,
+       "high": 10900
+      },
+      "status": "confirmed",
+      "basis": "official solo price $7,630 with the offer, $10,900 standard",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "thirdGuest": {
+      "amount": {
+       "low": 3500,
+       "expected": 3500,
+       "high": 3500
+      },
+      "status": "quote-required",
+      "basis": "Published third-guest fare $3,500 (not discounted by the offer)",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "availability": "Bookable"
+    },
+    {
+     "id": "avr2",
+     "name": "Aquamarine Deluxe Suite",
+     "short": "Aquamarine Deluxe Suite",
+     "description": "Veranda suite for up to 3, with pressing service and afternoon canapés.",
+     "maxGuests": 3,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 5550,
+       "expected": 5840,
+       "high": 7300
+      },
+      "status": "confirmed",
+      "basis": "Official: $5,840 with the offer, $7,300 standard",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 9420,
+       "expected": 9920,
+       "high": 12400
+      },
+      "status": "confirmed",
+      "basis": "official solo price",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "thirdGuest": {
+      "amount": {
+       "low": 3400,
+       "expected": 3400,
+       "high": 3400
+      },
+      "status": "quote-required",
+      "basis": "Published third-guest fare $3,400",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "availability": "Bookable (limited)"
+    },
+    {
+     "id": "svr3",
+     "name": "Sapphire Suite (veranda)",
+     "short": "Sapphire Suite",
+     "description": "Larger veranda suite for up to 4.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 6610,
+       "expected": 6960,
+       "high": 8700
+      },
+      "status": "confirmed",
+      "basis": "Official: $6,960 with the offer, $8,700 standard",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 11250,
+       "expected": 11840,
+       "high": 14800
+      },
+      "status": "confirmed",
+      "basis": "official solo price",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "thirdGuest": {
+      "amount": {
+       "low": 3600,
+       "expected": 3600,
+       "high": 3600
+      },
+      "status": "quote-required",
+      "basis": "Published third-guest fare $3,600",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "availability": "Bookable"
+    },
+    {
+     "id": "gow2",
+     "name": "Deluxe Ocean View (waitlisted)",
+     "short": "Deluxe Ocean View",
+     "description": "Window room for two. Waitlisted on Nov 23 — only possible if space opens.",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3330,
+       "expected": 3500,
+       "high": 5000
+      },
+      "status": "confirmed",
+      "basis": "Official: $3,500 with the offer, $5,000 standard — waitlist only",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 6000,
+       "expected": 6300,
+       "high": 9000
+      },
+      "status": "confirmed",
+      "basis": "official solo price",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "availability": "Waitlist"
+    },
+    {
+     "id": "gows",
+     "name": "Single Ocean View (waitlisted)",
+     "short": "Single Ocean View",
+     "description": "Crystal’s dedicated solo room. Waitlisted on Nov 23.",
+     "maxGuests": 1,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4790,
+       "expected": 5040,
+       "high": 6300
+      },
+      "status": "confirmed",
+      "basis": "Whole-room price for one: $5,040 with the offer, $6,300 standard — waitlist only",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 4790,
+       "expected": 5040,
+       "high": 6300
+      },
+      "status": "confirmed",
+      "basis": "dedicated single room",
+      "sources": [
+       "crystal-csy-0520"
+      ]
+     },
+     "availability": "Waitlist"
+    }
+   ],
+   "defaults": {
+    "family": "sow1",
+    "mom": "sow1",
+    "couple": "sow1"
+   },
+   "soloMultiplier": {
+    "low": 1.51,
+    "expected": 1.51,
+    "high": 1.51,
+    "status": "confirmed",
+    "note": "Crystal’s published solo price is about 151% of the per-person fare in this suite",
+    "sources": [
+     "crystal-csy-0520"
+    ]
+   },
+   "infantFare": {
+    "low": 3500,
+    "expected": 3500,
+    "high": 3500,
+    "status": "quote-required",
+    "note": "Crystal publishes a third-guest fare by room type ($3,000–3,700 here); ask whether a 17-month-old pays it.",
+    "sources": [
+     "crystal-csy-0520"
+    ]
+   },
+   "taxesPerGuest": {
+    "low": 400,
+    "expected": 400,
+    "high": 400,
+    "status": "confirmed",
+    "note": "Crystal adds a $400 port charge per guest on this voyage (Noah included in Crystal’s own estimator)",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 15,
+    "high": 40,
+    "status": "estimated",
+    "note": "Almost everything is included; this covers spa, premium wines or extra specialty visits"
+   },
+   "priceNote": "Official Crystal prices read on Nov 23, 2026. “Seasonal Savings” (30% off ocean-view suites on this voyage) applies to new bookings by Dec 2, 2026 and only to the first two guests in a suite. Ocean-view rooms, standard verandas and the Aquamarine Suite were waitlisted. Expected = today’s offer price; conservative = the standard fare if the offer lapses; optimistic allows ~5% from stackable offers (e.g. Mom’s 2.5% Welcome Aboard).",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270520"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Naples airport",
+    "to": "Amalfi (2 nights), then Civitavecchia",
+    "minutes": {
+     "low": 360,
+     "expected": 420,
+     "high": 480
+    },
+    "costGroupUSD": {
+     "low": 1000,
+     "expected": 1250,
+     "high": 1500
+    },
+    "note": "Van to Amalfi, then 4–5 h to the ship (or train Salerno → Rome + van)"
+   },
+   "fromShip": {
+    "from": "Valletta port",
+    "to": "Malta airport",
+    "minutes": {
+     "low": 20,
+     "expected": 25,
+     "high": 40
+    },
+    "costGroupUSD": {
+     "low": 40,
+     "expected": 60,
+     "high": 90
+    },
+    "note": "Short taxi; flights home connect via a European hub"
+   },
+   "suggestedArrivalAirport": "Naples (NAP)",
+   "suggestedDepartureAirport": "Malta (MLA), connecting",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "Crystal anchors off Amalfi town on day 2 from 8 am to 6 pm and runs tender boats to the pier — a full day for Amalfi, Ravello or a boat to Positano, if the sea is calm.",
+   "hoursOnCoast": "About 8 usable hours on Fri May 21, plus the optional two nights before boarding",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "Tender calls can be cancelled in swell; two nights on the coast first guarantees Mom’s Amalfi days and makes the ship’s call a bonus.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.0,
+    "why": "About 600 guests, nearly one crew member each, all-inclusive (drinks, tips, Wi-Fi, specialty dining) with Nobu and Alajmo restaurants and open seating — the most Oceania-like ship that accepts Noah.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 9.5,
+    "why": "A real Amalfi town call (8 am–6 pm by tender), Dubrovnik until 11 pm, Kotor, Corfu and Sicily, with one restful sea day.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 5.5,
+    "why": "Noah is welcome and gets a crib, but there is no care for under-3s, sitters won’t change diapers, and toddlers can’t use the pools. Small ship and docked everywhere except Amalfi.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 7.0,
+    "why": "Departs May 20 — ideal. Rome start is easy; ending in Malta means a connecting flight home. With the Amalfi stay first, a 4–5 hour transfer to the ship.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 9.0,
+    "why": "Open seating with tables for up to eight; all three suites in the same category.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Drinks, tips, Wi-Fi and specialty dining are already included, so the real gap with cheaper ships is smaller than the fares suggest. The offer price ends Dec 2, 2026.",
+  "keyAdvantage": "Amalfi town, Dubrovnik and Kotor on a small all-inclusive luxury ship — the closest to what Mom loves.",
+  "biggestDrawback": "At or above the $40k ceiling for the whole trip, and the cheaper rooms are already waitlisted.",
+  "whyLove": [
+   "The only affordable-ish sailing that stops at Amalfi itself and Dubrovnik and Kotor.",
+   "Feels like Oceania: small, gracious, wonderful food, and almost nothing to pay for on board.",
+   "An evening in Dubrovnik (the ship stays until 11 pm) — magical after the day-trippers leave.",
+   "Open seating means a table for six every night without fuss.",
+   "Late May dates are ideal — warm, not hot."
+  ],
+  "whyNot": [
+   "Expected whole-trip cost lands around or above $40,000; the offer price ends Dec 2.",
+   "Nothing for Noah: no under-3 care, no pool, babysitters won’t change diapers.",
+   "Cheaper rooms (and Mom’s single room) are waitlisted, so all three of us are in suites.",
+   "Ends in Malta — one more flight connection home.",
+   "Amalfi is a tender day: rough sea could cancel it (the hotel stay protects against this)."
+  ],
+  "verifyBeforeBooking": [
+   "Book by Dec 2, 2026 for Seasonal Savings — or ask whether a similar offer will follow",
+   "Noah’s fare as third guest ($3,500 published) and whether the $400 port charge applies to him",
+   "Mom’s solo price ($7,630 with the offer) and the waitlist for a Single Ocean View room",
+   "A crib fits in the Sapphire Ocean View Suite alongside the sofa bed",
+   "Mom’s 2.5% Welcome Aboard discount using her Oceania or Viking loyalty number"
+  ],
+  "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270520",
+  "otherUrls": [
+   {
+    "label": "Seasonal Savings terms",
+    "url": "https://www.crystalcruises.com/offer/us-seasonal-savings"
+   },
+   {
+    "label": "Crystal FAQ — children & cribs",
+    "url": "https://www.crystalcruises.com/faq/1fe8a04f-4e0c-4e85-a5ff-7e81b1d8ae66"
+   }
+  ],
+  "sources": [
+   "crystal-csy-0520",
+   "crystal-seasonal",
+   "crystal-faq-onboard",
+   "crystal-faq-dining",
+   "crystal-terms"
+  ]
+ },
+ {
+  "id": "explora-i-2027-05-17",
+  "tier": "shortlist",
+  "lineId": "explora",
+  "shipId": "explora-i",
+  "title": "Barcelona to Rome via Ibiza, Malta, Taormina & Amalfi",
+  "voyageCode": "EX20270517BCNCVV",
+  "departDate": "2027-05-17",
+  "returnDate": "2027-05-24",
+  "nights": 7,
+  "embarkPortId": "barcelona",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Barcelona",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Spain",
+   "Tunisia",
+   "Malta",
+   "Italy"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-17",
+    "portId": "barcelona",
+    "label": "Barcelona",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-18",
+    "portId": "ibiza",
+    "label": "Ibiza",
+    "access": "unknown",
+    "status": "secondary",
+    "note": "Overnight"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-19",
+    "portId": "ibiza",
+    "label": "Ibiza",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-20",
+    "portId": "tunis",
+    "label": "Tunis (La Goulette)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-21",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "dock",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-22",
+    "portId": "giardini-naxos",
+    "label": "Taormina (Sicily)",
+    "access": "tender",
+    "status": "secondary",
+    "note": "Listed as Taormina; ships usually anchor off Giardini Naxos"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-23",
+    "portId": "amalfi",
+    "label": "Amalfi",
+    "access": "tender",
+    "status": "secondary",
+    "note": "Amalfi has no cruise pier — tender boats"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-24",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "itineraryNote": "Ports from agency listings; times not published in sources we could read.",
+  "hasAmalfiCoast": "direct",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "Modern luxury",
+  "diningSummary": "Nine-plus restaurants, nearly all included",
+  "noahStatus": "Welcome; kids’ club 6+",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "ots",
+     "name": "Ocean Terrace Suite",
+     "short": "Ocean Terrace Suite",
+     "description": "Entry suite, about 377 sq ft with terrace; agency lists no sofa bed, so it suits two adults (or Mom alone).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4375,
+       "expected": 4900,
+       "high": 6700
+      },
+      "status": "secondary",
+      "basis": "Agency lead-in: Ocean Terrace Suite from £3,629 pp (≈ $4,830); CruiseMapper from $4,375",
+      "sources": [
+       "cl-explora-0517"
+      ]
+     }
+    },
+    {
+     "id": "ph",
+     "name": "Penthouse (sofa bed)",
+     "short": "Penthouse",
+     "description": "Larger suite the agency lists with a sofa bed — the likely choice for us and Noah. Price not published; estimated at ~1.45× the entry suite.",
+     "maxGuests": 3,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 5906,
+       "expected": 7105,
+       "high": 10720
+      },
+      "status": "estimated",
+      "basis": "Estimate: Penthouse fares were “call for price” on the agency site",
+      "sources": [
+       "cl-explora-0517"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "ph",
+    "mom": "ots",
+    "couple": "ots"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 2.0,
+    "high": 2.0,
+    "status": "secondary",
+    "note": "Explora has no standing solo discount; a solo guest usually pays for the whole suite",
+    "sources": [
+     "cl-explora-line"
+    ]
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 2500,
+    "status": "quote-required",
+    "note": "A 2023 programme let 6–23-month-olds sail free in family suites; current policy needs a quote",
+    "sources": [
+     "cm-explora1"
+    ]
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 250,
+    "high": 350,
+    "status": "estimated",
+    "note": "Taxes and port fees not shown by the agency — our estimate",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "secondary",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 15,
+    "high": 40,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, tips and most dining are included"
+   },
+   "priceNote": "Explora’s own site could not be read by our research tools. Fares are agency “from” prices (UK agency in £, CruiseMapper in $) and are not family quotes; the Penthouse price is our estimate.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.explorajourneys.com/us/en"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Barcelona airport",
+    "to": "Barcelona port",
+    "minutes": {
+     "low": 20,
+     "expected": 30,
+     "high": 45
+    },
+    "costGroupUSD": {
+     "low": 60,
+     "expected": 90,
+     "high": 130
+    },
+    "note": "Taxi or van — night before in Barcelona"
+   },
+   "fromShip": {
+    "from": "Civitavecchia",
+    "to": "Amalfi (2 nights), then Naples airport",
+    "minutes": {
+     "low": 330,
+     "expected": 390,
+     "high": 450
+    },
+    "costGroupUSD": {
+     "low": 1100,
+     "expected": 1350,
+     "high": 1600
+    },
+    "note": "4–5 h van south (or train Rome → Salerno + ferry/van), then 1½–2 h to Naples airport"
+   },
+   "suggestedArrivalAirport": "Barcelona (BCN)",
+   "suggestedDepartureAirport": "Naples (NAP)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "The ship calls at Amalfi on day 7 by tender. Because the cruise leaves just two days after graduation, an Amalfi stay can only come afterwards — which means driving back south from Rome.",
+   "hoursOnCoast": "One tender day (times not yet published) + optional two nights after the cruise",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "after",
+   "extensionReason": "One tender day may be too short for Mom (and can be cancelled); a stay after the cruise adds two relaxed days.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.3,
+    "why": "Newest, most spacious ship here: every suite has a terrace, nine-plus restaurants mostly included, drinks, Wi-Fi and tips included, calm contemporary style.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 7.0,
+    "why": "Amalfi and Taormina are wonderful, Valletta and an Ibiza overnight are pleasant extras — but no Croatia, and Tunis is a long day with a toddler.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 5.0,
+    "why": "Noah can almost certainly sail (and may sail free), but the kids’ club starts at 6, babysitting and cribs are unconfirmed, and the family suite with a sofa bed costs much more.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 4.5,
+    "why": "Departs May 17 — flying out the evening of graduation day. Barcelona start, Rome finish, then a 4–5 hour drive back to the coast.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "No fixed dining times; tables for six are easy. All suites comparable.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Explora includes almost everything, but the family suite with a sofa bed is the expensive part — and its price isn’t published.",
+  "keyAdvantage": "The most beautiful, spacious ship on the list, calling at Amalfi and Taormina.",
+  "biggestDrawback": "No Croatia, leaves two days after graduation, and the suite we need likely pushes it over budget.",
+  "whyLove": [
+   "A brand-new, serene, all-suite ship with exceptional food.",
+   "Amalfi and Taormina are two of the Mediterranean’s most beautiful places.",
+   "Everything included — drinks, tips, Wi-Fi."
+  ],
+  "whyNot": [
+   "No Croatia or Montenegro.",
+   "Leaves May 17 — very tight after the May 15 graduation.",
+   "The suite with room for Noah’s bed isn’t priced publicly; expect several thousand dollars more.",
+   "Nothing for children under 6."
+  ],
+  "verifyBeforeBooking": [
+   "Price for a Penthouse (sofa bed) or connecting suites for the three of us",
+   "Whether Noah sails free (6–23-month policy)",
+   "Mom’s solo price — Explora sometimes offers reduced supplements",
+   "Crib availability and babysitting",
+   "Taxes and port fees"
+  ],
+  "officialUrl": "https://www.explorajourneys.com/us/en",
+  "otherUrls": [
+   {
+    "label": "Agency listing (The Cruise Line)",
+    "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/170527-7-nights/"
+   }
+  ],
+  "sources": [
+   "cl-explora-0517",
+   "cm-explora1",
+   "cl-explora-line"
+  ]
+ },
+ {
+  "id": "explora-i-2027-06-14",
+  "tier": "shortlist",
+  "lineId": "explora",
+  "shipId": "explora-i",
+  "title": "Barcelona to Rome via Ibiza, Malta, Sicily & Amalfi",
+  "voyageCode": "EX20270614BCNCVV",
+  "departDate": "2027-06-14",
+  "returnDate": "2027-06-21",
+  "nights": 7,
+  "embarkPortId": "barcelona",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Barcelona",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Spain",
+   "Tunisia",
+   "Malta",
+   "Italy"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-14",
+    "portId": "barcelona",
+    "label": "Barcelona",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-15",
+    "portId": "ibiza",
+    "label": "Ibiza",
+    "access": "unknown",
+    "status": "secondary",
+    "note": "Overnight"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-16",
+    "portId": "ibiza",
+    "label": "Ibiza",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-17",
+    "portId": "tunis",
+    "label": "Tunis (La Goulette)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-18",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "dock",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-19",
+    "portId": "giardini-naxos",
+    "label": "Giardini Naxos (Taormina)",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-20",
+    "portId": "amalfi",
+    "label": "Amalfi",
+    "access": "tender",
+    "status": "secondary",
+    "note": "Tender boats"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-21",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "itineraryNote": "Ports from agency listings; times not published in sources we could read.",
+  "hasAmalfiCoast": "direct",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "Modern luxury",
+  "diningSummary": "Nine-plus restaurants, nearly all included",
+  "noahStatus": "Welcome; kids’ club 6+",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "ots",
+     "name": "Ocean Terrace Suite",
+     "short": "Ocean Terrace Suite",
+     "description": "Entry suite, about 377 sq ft with terrace; agency lists no sofa bed, so it suits two adults (or Mom alone).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 5600,
+       "expected": 6000,
+       "high": 7200
+      },
+      "status": "secondary",
+      "basis": "CruiseMapper from $5,600; the entry Ocean Terrace Suite showed “call for price” (possibly sold out)",
+      "sources": [
+       "cl-explora-0614"
+      ]
+     }
+    },
+    {
+     "id": "ph",
+     "name": "Penthouse (sofa bed)",
+     "short": "Penthouse",
+     "description": "Larger suite the agency lists with a sofa bed — the likely choice for us and Noah. Price not published; estimated at ~1.45× the entry suite.",
+     "maxGuests": 3,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 7560,
+       "expected": 8700,
+       "high": 11520
+      },
+      "status": "estimated",
+      "basis": "Estimate: Penthouse fares were “call for price” on the agency site",
+      "sources": [
+       "cl-explora-0614"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "ph",
+    "mom": "ots",
+    "couple": "ots"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 2.0,
+    "high": 2.0,
+    "status": "secondary",
+    "note": "Explora has no standing solo discount; a solo guest usually pays for the whole suite",
+    "sources": [
+     "cl-explora-line"
+    ]
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 2500,
+    "status": "quote-required",
+    "note": "A 2023 programme let 6–23-month-olds sail free in family suites; current policy needs a quote",
+    "sources": [
+     "cm-explora1"
+    ]
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 250,
+    "high": 350,
+    "status": "estimated",
+    "note": "Taxes and port fees not shown by the agency — our estimate",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "secondary",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 15,
+    "high": 40,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, tips and most dining are included"
+   },
+   "priceNote": "Explora’s own site could not be read by our research tools. Fares are agency “from” prices (UK agency in £, CruiseMapper in $) and are not family quotes; the Penthouse price is our estimate.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.explorajourneys.com/us/en"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Naples airport",
+    "to": "Amalfi (2 nights), then fly to Barcelona",
+    "minutes": {
+     "low": 300,
+     "expected": 360,
+     "high": 420
+    },
+    "costGroupUSD": {
+     "low": 700,
+     "expected": 900,
+     "high": 1200
+    },
+    "note": "Van to Amalfi, back to Naples, ≈ 2 h flight to Barcelona (6 flights extra, not in the flight-free budget)"
+   },
+   "fromShip": {
+    "from": "Civitavecchia",
+    "to": "Rome airport",
+    "minutes": {
+     "low": 45,
+     "expected": 60,
+     "high": 70
+    },
+    "costGroupUSD": {
+     "low": 160,
+     "expected": 200,
+     "high": 250
+    },
+    "note": "Van to Fiumicino"
+   },
+   "suggestedArrivalAirport": "Naples (NAP)",
+   "suggestedDepartureAirport": "Rome (FCO)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "Same route as the May 17 sailing, a month later — so the Amalfi stay can come first, via a short flight from Naples to Barcelona.",
+   "hoursOnCoast": "One tender day + two nights before the cruise",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "Doing the coast first avoids a long drive at the end, but adds an intra-Europe flight for six.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.3,
+    "why": "Newest, most spacious ship here: every suite has a terrace, nine-plus restaurants mostly included, drinks, Wi-Fi and tips included, calm contemporary style.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 7.0,
+    "why": "Amalfi and Taormina plus Malta and Ibiza; no Croatia; mid-June heat.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 5.0,
+    "why": "Noah can almost certainly sail (and may sail free), but the kids’ club starts at 6, babysitting and cribs are unconfirmed, and the family suite with a sofa bed costs much more.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 5.0,
+    "why": "Departs June 14 — the last day of our window, when it is hotter and busier. An extra Naples–Barcelona flight if we do Amalfi first.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "No fixed dining times; tables for six are easy.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Agency prices are higher than in May and the entry suite may already be gone.",
+  "keyAdvantage": "Explora luxury with an Amalfi call, without the graduation-week rush.",
+  "biggestDrawback": "Mid-June heat, no Croatia, and probably over budget once the family suite is priced.",
+  "whyLove": [
+   "The most spacious, contemporary ship on the list.",
+   "Amalfi and Taormina on one week.",
+   "Not squeezed against graduation."
+  ],
+  "whyNot": [
+   "No Croatia.",
+   "Mid-June is hotter and more crowded.",
+   "Entry suites may be sold out; the family suite is unpriced."
+  ],
+  "verifyBeforeBooking": [
+   "Penthouse price for the three of us",
+   "Noah’s fare",
+   "Mom’s solo price",
+   "Whether Ocean Terrace Suites are still available"
+  ],
+  "officialUrl": "https://www.explorajourneys.com/us/en",
+  "otherUrls": [
+   {
+    "label": "Agency listing (The Cruise Line)",
+    "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-i/a-journey-of-iconic-islands-coastal-wonders/140627-7-nights/"
+   }
+  ],
+  "sources": [
+   "cl-explora-0614",
+   "cm-explora1",
+   "cl-explora-line"
+  ]
+ },
+ {
+  "id": "explora-ii-2027-05-31",
+  "tier": "shortlist",
+  "lineId": "explora",
+  "shipId": "explora-ii",
+  "title": "Venice to Athens via Rovinj, Dubrovnik & Kotor",
+  "voyageCode": "EP20270531FSAPIR",
+  "departDate": "2027-05-31",
+  "returnDate": "2027-06-07",
+  "nights": 7,
+  "embarkPortId": "venice-fusina",
+  "disembarkPortId": "piraeus",
+  "embarkLabel": "Venice (Fusina terminal)",
+  "disembarkLabel": "Athens (Piraeus)",
+  "countries": [
+   "Italy",
+   "Croatia",
+   "Montenegro",
+   "Greece"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-31",
+    "portId": "venice-fusina",
+    "label": "Fusina (Venice)",
+    "access": "embark",
+    "status": "secondary",
+    "note": "Fusina is on the lagoon edge, 25–40 min by water shuttle from central Venice"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-01",
+    "portId": "rovinj",
+    "label": "Rovinj",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-02",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-03",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-04",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "dock",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-05",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-06",
+    "portId": "milos",
+    "label": "Milos",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-07",
+    "portId": "piraeus",
+    "label": "Piraeus (Athens)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "itineraryNote": "Ports from agency listings and CruiseMapper; it really leaves from Fusina (Venice), not the historic Venice terminal or Trieste.",
+  "hasAmalfiCoast": "none",
+  "croatia": [
+   "Rovinj",
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "Modern luxury",
+  "diningSummary": "Nine-plus restaurants, nearly all included",
+  "noahStatus": "Welcome; kids’ club 6+",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "ots",
+     "name": "Ocean Terrace Suite",
+     "short": "Ocean Terrace Suite",
+     "description": "Entry suite, about 377 sq ft with terrace; agency lists no sofa bed, so it suits two adults (or Mom alone).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 5200,
+       "expected": 5900,
+       "high": 6800
+      },
+      "status": "secondary",
+      "basis": "CruiseMapper from $5,550; agency headline £5,079 pp",
+      "sources": [
+       "cl-explora2-0531"
+      ]
+     }
+    },
+    {
+     "id": "ph",
+     "name": "Penthouse (sofa bed)",
+     "short": "Penthouse",
+     "description": "Larger suite the agency lists with a sofa bed — the likely choice for us and Noah. Price not published; estimated at ~1.45× the entry suite.",
+     "maxGuests": 3,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 7020,
+       "expected": 8555,
+       "high": 10880
+      },
+      "status": "estimated",
+      "basis": "Estimate: Penthouse fares were “call for price” on the agency site",
+      "sources": [
+       "cl-explora2-0531"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "ph",
+    "mom": "ots",
+    "couple": "ots"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 2.0,
+    "high": 2.0,
+    "status": "secondary",
+    "note": "Explora has no standing solo discount; a solo guest usually pays for the whole suite",
+    "sources": [
+     "cl-explora-line"
+    ]
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 2500,
+    "status": "quote-required",
+    "note": "A 2023 programme let 6–23-month-olds sail free in family suites; current policy needs a quote",
+    "sources": [
+     "cm-explora1"
+    ]
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 250,
+    "high": 350,
+    "status": "estimated",
+    "note": "Taxes and port fees not shown by the agency — our estimate",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "secondary",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 15,
+    "high": 40,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, tips and most dining are included"
+   },
+   "priceNote": "Explora’s own site could not be read by our research tools. Fares are agency “from” prices (UK agency in £, CruiseMapper in $) and are not family quotes; the Penthouse price is our estimate.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.explorajourneys.com/us/en"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Naples airport",
+    "to": "Amalfi (2 nights), then fly to Venice",
+    "minutes": {
+     "low": 330,
+     "expected": 390,
+     "high": 450
+    },
+    "costGroupUSD": {
+     "low": 700,
+     "expected": 900,
+     "high": 1200
+    },
+    "note": "Van to Amalfi and back to Naples, then ≈ 1¼ h flight to Venice and water shuttle to Fusina (flights extra)"
+   },
+   "fromShip": {
+    "from": "Piraeus",
+    "to": "Athens airport",
+    "minutes": {
+     "low": 45,
+     "expected": 55,
+     "high": 70
+    },
+    "costGroupUSD": {
+     "low": 65,
+     "expected": 90,
+     "high": 110
+    },
+    "note": "Taxi or van"
+   },
+   "suggestedArrivalAirport": "Naples (NAP)",
+   "suggestedDepartureAirport": "Athens (ATH)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "none",
+   "summary": "No Amalfi Coast call. The coast has to be a separate trip before the cruise, with a flight from Naples to Venice.",
+   "hoursOnCoast": "None on the cruise; two days on the coast beforehand",
+   "extensionAdvice": "essential",
+   "extensionTiming": "before",
+   "extensionReason": "Without a hotel stay, Mom’s top priority is missing.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.3,
+    "why": "Newest, most spacious ship here: every suite has a terrace, nine-plus restaurants mostly included, drinks, Wi-Fi and tips included, calm contemporary style.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 6.8,
+    "why": "Lovely Adriatic route — Rovinj, Dubrovnik, Kotor, Corfu, Milos — but no Amalfi Coast at all.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 5.0,
+    "why": "Noah can almost certainly sail (and may sail free), but the kids’ club starts at 6, babysitting and cribs are unconfirmed, and the family suite with a sofa bed costs much more.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 4.0,
+    "why": "Good dates, but three countries’ airports: Naples in, a flight to Venice, and Athens home.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "No fixed dining times; tables for six are easy.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Luxury price for a route that skips Mom’s number-one wish; the Amalfi part has to be added and flown to.",
+  "keyAdvantage": "Dubrovnik and Kotor on Explora’s calm, spacious newest ship.",
+  "biggestDrawback": "No Amalfi Coast, and the most complicated travel of any option.",
+  "whyLove": [
+   "Croatia and Montenegro on a luxury ship.",
+   "Starts in Venice-area Fusina, ends in Athens."
+  ],
+  "whyNot": [
+   "No Amalfi Coast call.",
+   "Needs an extra flight and a 2-night side trip for Amalfi.",
+   "Likely over budget once the family suite is priced."
+  ],
+  "verifyBeforeBooking": [
+   "Family suite price",
+   "Noah’s fare",
+   "Mom’s solo price",
+   "Fusina transfer arrangements"
+  ],
+  "officialUrl": "https://www.explorajourneys.com/us/en",
+  "otherUrls": [
+   {
+    "label": "Agency listing (The Cruise Line)",
+    "url": "https://www.cruiseline.co.uk/cruise-lines/explora-journeys/explora-ii/a-journey-of-adriatic-coastal-beauty-aegean-enchantment/310527-7-nights/"
+   }
+  ],
+  "sources": [
+   "cl-explora2-0531",
+   "cm-explora2",
+   "cl-explora-line"
+  ]
+ },
+ {
+  "id": "msc-seaview-yc-2027-05-26",
+  "tier": "shortlist",
+  "lineId": "msc",
+  "shipId": "msc-seaview",
+  "title": "Yacht Club round trip from Naples: Sicily, Malta, Barcelona, Provence & Genoa",
+  "voyageCode": null,
+  "departDate": "2027-05-26",
+  "returnDate": "2027-06-02",
+  "nights": 7,
+  "embarkPortId": "naples",
+  "disembarkPortId": "naples",
+  "embarkLabel": "Naples",
+  "disembarkLabel": "Naples",
+  "countries": [
+   "Italy",
+   "Malta",
+   "Spain",
+   "France"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-26",
+    "portId": "naples",
+    "label": "Naples",
+    "access": "embark",
+    "status": "secondary",
+    "depart": "21:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-27",
+    "portId": "palermo",
+    "label": "Palermo (Sicily)",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "09:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-28",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "09:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-29",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-30",
+    "portId": "barcelona",
+    "label": "Barcelona",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-31",
+    "portId": "marseille",
+    "label": "Marseille (Provence)",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "16:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-01",
+    "portId": "genoa",
+    "label": "Genoa (Portofino)",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "07:00",
+    "depart": "16:00",
+    "note": "Portofino is an excursion from Genoa"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-02",
+    "portId": "naples",
+    "label": "Naples",
+    "access": "disembark",
+    "status": "secondary",
+    "arrive": "13:00",
+    "note": "Back in Naples at 1 pm"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "itineraryNote": "Ports and times from the Let’s Talk MSC agency listing (matches MSC’s pattern for this ship).",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "Private suites on a big ship",
+  "diningSummary": "Private Yacht Club restaurant; premium drinks included",
+  "noahStatus": "Very family-friendly ship",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "yc1",
+     "name": "Yacht Club Deluxe Suite",
+     "short": "Yacht Club Deluxe Suite",
+     "description": "About 270 sq ft + 85 sq ft balcony, sleeps up to 4, butler service. The only Yacht Club category showing on Nov 23.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3700,
+       "expected": 3996,
+       "high": 4600
+      },
+      "status": "secondary",
+      "basis": "Agency “starting rate per person” $3,996 (USD); double occupancy and tax treatment not stated",
+      "sources": [
+       "ltm-seaview-0526"
+      ]
+     },
+     "sizeSqFt": "≈ 270 + 85 sq ft"
+    }
+   ],
+   "defaults": {
+    "family": "yc1",
+    "mom": "yc1",
+    "couple": "yc1"
+   },
+   "soloMultiplier": {
+    "low": 1.5,
+    "expected": 1.8,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "MSC’s Yacht Club single supplement isn’t published; we assume 50–100% extra"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 300,
+    "high": 1200,
+    "status": "quote-required",
+    "note": "MSC often charges children only port fees as third guests; Yacht Club rules for this sailing need a quote"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Port charges not shown on the agency page — our estimate",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 18.5,
+    "expected": 18.6,
+    "high": 19.5,
+    "status": "secondary",
+    "note": "Yacht Club service charge €16 per adult per night (under-2s free)",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 5,
+    "expected": 15,
+    "high": 35,
+    "status": "estimated",
+    "note": "Yacht Club includes premium drinks; this covers specialty dining, extra Wi-Fi, spa"
+   },
+   "priceNote": "Yacht Club prices from the Let’s Talk MSC agency feed (USD) on Nov 23, 2026 — msccruisesusa.com blocks automated reading. Not a quote: ask for double-occupancy basis, taxes and Noah’s fare.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Naples airport",
+    "to": "Amalfi (2 nights), then Naples port",
+    "minutes": {
+     "low": 165,
+     "expected": 195,
+     "high": 230
+    },
+    "costGroupUSD": {
+     "low": 440,
+     "expected": 540,
+     "high": 660
+    },
+    "note": "Van to Amalfi (1½–2 h), then back to Naples port (1¼–2 h)"
+   },
+   "fromShip": {
+    "from": "Naples port",
+    "to": "Naples airport (next morning)",
+    "minutes": {
+     "low": 20,
+     "expected": 25,
+     "high": 35
+    },
+    "costGroupUSD": {
+     "low": 60,
+     "expected": 80,
+     "high": 110
+    },
+    "note": "Ship returns at 1 pm; one night in Naples before flying home"
+   },
+   "suggestedArrivalAirport": "Naples (NAP)",
+   "suggestedDepartureAirport": "Naples (NAP)",
+   "openJaw": false
+  },
+  "amalfi": {
+   "shipCalls": "naples",
+   "summary": "The cruise starts and ends in Naples, 1½–2 hours from Amalfi — so two nights on the coast before boarding are easy, with one airport for the whole trip.",
+   "hoursOnCoast": "No Amalfi call; two full days on the coast before the cruise",
+   "extensionAdvice": "essential",
+   "extensionTiming": "before",
+   "extensionReason": "The ship never reaches the Amalfi Coast; the hotel stay is how we see it.",
+   "suggestedBase": "amalfi",
+   "defaultNights": {
+    "before": 2,
+    "after": 1
+   }
+  },
+  "scores": {
+   "ship": {
+    "score": 7.3,
+    "why": "The Yacht Club is a genuinely premium, calm enclave with butlers, its own restaurant and premium drinks — but it sits on a 4,000-guest mass-market ship.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 5.5,
+    "why": "Sicily, Malta, Barcelona, Provence and the Italian Riviera — pretty, but no Croatia and no Amalfi call (the coast comes from the hotel stay).",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 6.5,
+    "why": "A very family-friendly ship: Baby Club (with parents), splash areas, docks everywhere, easy with a stroller. Drop-off care for under-3s is unconfirmed.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 9.0,
+    "why": "Easiest trip on the list: fly in and out of Naples, short drives, no open-jaw tickets. May 26 is ideal timing.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "With all three cabins in the Yacht Club, we share its restaurant, lounge and pool deck.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Butler, premium drinks and a private restaurant for about the price of a balcony on a luxury line — but gratuities (€16 pp per night) and port fees are extra.",
+  "keyAdvantage": "The simplest, most affordable premium option — and Naples is on Amalfi’s doorstep.",
+  "biggestDrawback": "No Croatia, and outside the Yacht Club it is a big, busy mass-market ship.",
+  "whyLove": [
+   "Fly in and out of Naples — the least travel of any option.",
+   "Two unhurried days on the Amalfi Coast first.",
+   "Butlers, a quiet private restaurant and pool, drinks included.",
+   "Lots for Noah on a big family ship."
+  ],
+  "whyNot": [
+   "No Croatia or Montenegro.",
+   "Port days are big-city stops (Barcelona, Marseille, Genoa) rather than coastal villages.",
+   "Leave the Yacht Club and it’s crowded.",
+   "Several prices (Noah, Mom’s solo, port fees) still unconfirmed."
+  ],
+  "verifyBeforeBooking": [
+   "Three Yacht Club suites together — only the Deluxe Suite was listed",
+   "Mom’s single-occupancy price in the Yacht Club",
+   "Noah’s fare and whether a crib fits",
+   "Port charges and whether the $3,996 is per person, two sharing",
+   "Baby Club and babysitting rules for under-3s on MSC Seaview"
+  ],
+  "officialUrl": "https://www.msccruisesusa.com/",
+  "otherUrls": [
+   {
+    "label": "Agency sailing page (Let’s Talk MSC)",
+    "url": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night"
+   },
+   {
+    "label": "What Yacht Club includes",
+    "url": "https://www.letstalkmsc.com/guides/whats-included-in-msc-yacht-club"
+   }
+  ],
+  "sources": [
+   "ltm-seaview-0526",
+   "ltm-yc-included",
+   "ltm-gratuities",
+   "cm-seaview-cabins",
+   "ltm-families"
+  ]
+ },
+ {
+  "id": "cunard-qe-2027-05-28",
+  "tier": "shortlist",
+  "lineId": "cunard",
+  "shipId": "queen-elizabeth",
+  "title": "Malta, Croatia & Montenegro — Rome to Trieste",
+  "voyageCode": "Q712A",
+  "departDate": "2027-05-28",
+  "returnDate": "2027-06-04",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "trieste",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Trieste",
+  "countries": [
+   "Italy",
+   "Malta",
+   "Montenegro",
+   "Croatia"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-28",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-29",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-30",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "dock",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-31",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-01",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "unknown",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "18:00",
+    "note": "Large ships may anchor and tender"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-02",
+    "portId": "split",
+    "label": "Split",
+    "access": "unknown",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-03",
+    "portId": "zadar",
+    "label": "Zadar",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-04",
+    "portId": "trieste",
+    "label": "Trieste",
+    "access": "disembark",
+    "status": "secondary",
+    "note": "About 1¾ h by road to Venice airport"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "itineraryNote": "Ports from a UK agency; times from port schedules. cunard.com could not be read by our tools.",
+  "hasAmalfiCoast": "none",
+  "croatia": [
+   "Split",
+   "Zadar"
+  ],
+  "montenegro": true,
+  "atmosphere": "Classic ocean liner",
+  "diningSummary": "Princess Grill restaurant for suite guests",
+  "noahStatus": "Evening Night Nursery 6–23 mo",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "p2",
+     "name": "Princess Grill Suite (P2)",
+     "short": "Princess Grill Suite",
+     "description": "Suite with balcony, sleeps up to 4; dining in the Princess Grill, Grills Lounge and private terrace.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3500,
+       "expected": 3740,
+       "high": 4300
+      },
+      "status": "secondary",
+      "basis": "UK agency “Cunard Fare” £2,809 pp ≈ $3,740",
+      "sources": [
+       "cl-qe-q712a"
+      ],
+      "originalCurrency": "GBP",
+      "originalAmount": 2809
+     }
+    },
+    {
+     "id": "bf",
+     "name": "Britannia Balcony (BF)",
+     "short": "Britannia Balcony",
+     "description": "Standard balcony cabin, sleeps up to 4; main Britannia restaurant.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1800,
+       "expected": 1890,
+       "high": 2300
+      },
+      "status": "secondary",
+      "basis": "UK agency “Early Saver” £1,421 pp ≈ $1,890",
+      "sources": [
+       "cl-qe-q712a"
+      ],
+      "originalCurrency": "GBP",
+      "originalAmount": 1421
+     }
+    },
+    {
+     "id": "q6",
+     "name": "Queens Grill Suite (Q6)",
+     "short": "Queens Grill Suite",
+     "description": "Larger suite with butler; Queens Grill restaurant. Sleeps up to 3.",
+     "maxGuests": 3,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4200,
+       "expected": 4450,
+       "high": 5000
+      },
+      "status": "secondary",
+      "basis": "UK agency £3,349 pp ≈ $4,450",
+      "sources": [
+       "cl-qe-q712a"
+      ],
+      "originalCurrency": "GBP",
+      "originalAmount": 3349
+     }
+    },
+    {
+     "id": "lc",
+     "name": "Single Inside (waitlisted)",
+     "short": "Single Inside",
+     "description": "Dedicated solo cabin in Britannia class — waitlisted, and Mom would eat in a different restaurant from a Grill family.",
+     "maxGuests": 1,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2300,
+       "expected": 2450,
+       "high": 2700
+      },
+      "status": "secondary",
+      "basis": "Whole-cabin solo price £1,839 ≈ $2,450 (waitlist)",
+      "sources": [
+       "cl-qe-q712a"
+      ],
+      "originalCurrency": "GBP",
+      "originalAmount": 1839
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 2300,
+       "expected": 2450,
+       "high": 2700
+      },
+      "status": "secondary",
+      "basis": "dedicated single cabin (waitlist)",
+      "sources": [
+       "cl-qe-q712a"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "p2",
+    "mom": "p2",
+    "couple": "p2"
+   },
+   "soloMultiplier": {
+    "low": 1.75,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price in a Grill suite isn’t published; we assume 75–100% extra"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 0,
+    "high": 600,
+    "status": "secondary",
+    "note": "Children 12–24 months reportedly sail free as third guest (government fees extra) — confirm"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Not shown on the UK agency page — our estimate for US bookings",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 16,
+    "expected": 18,
+    "high": 19,
+    "status": "secondary",
+    "note": "Added automatically: about $18 per person per day for Grills",
+    "appliesToInfant": true
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 25,
+    "expected": 45,
+    "high": 75,
+    "status": "estimated",
+    "note": "Drinks and specialty dining are extra on Cunard"
+   },
+   "priceNote": "Fares from a UK agency in pounds, converted at £1 = $1.33. US fares and taxes may differ; ask for a US quote.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.cunard.com/en-us/find-a-cruise/Q712A/Q712A"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Naples airport",
+    "to": "Amalfi (2 nights), then Civitavecchia",
+    "minutes": {
+     "low": 360,
+     "expected": 420,
+     "high": 480
+    },
+    "costGroupUSD": {
+     "low": 1000,
+     "expected": 1250,
+     "high": 1500
+    },
+    "note": "Van to Amalfi, then 4–5 h to the ship (or train Salerno → Rome + van)"
+   },
+   "fromShip": {
+    "from": "Trieste port",
+    "to": "Venice airport",
+    "minutes": {
+     "low": 105,
+     "expected": 120,
+     "high": 135
+    },
+    "costGroupUSD": {
+     "low": 300,
+     "expected": 375,
+     "high": 450
+    },
+    "note": "Van about 1¾ h (Trieste airport is closer but has fewer connections)"
+   },
+   "suggestedArrivalAirport": "Naples (NAP)",
+   "suggestedDepartureAirport": "Venice (VCE)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "none",
+   "summary": "Cunard’s route has no Amalfi Coast stop, so the coast comes first: fly into Naples, two nights in Amalfi, then drive to Rome’s port.",
+   "hoursOnCoast": "None on the cruise; two days on the coast before",
+   "extensionAdvice": "essential",
+   "extensionTiming": "before",
+   "extensionReason": "Without the hotel stay, Mom’s number-one wish is missing.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 7.0,
+    "why": "In a Princess Grill suite: a private restaurant, lounge and terrace on a graceful classic liner — special, but more formal than the relaxed family trip we want (Gala nights in black tie).",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 6.3,
+    "why": "Kotor, Split and Zadar are lovely and Valletta is grand, but no Amalfi call, no Dubrovnik and two sea days.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 6.5,
+    "why": "A free evening Night Nursery for babies 6–23 months — the only evening drop-off for Noah on these ships — plus a parent-and-toddler play area. From agency guides (sources partly conflict), so confirm.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 5.5,
+    "why": "May 28 is good timing; the Amalfi stay first means a 4–5 hour transfer to Rome’s port, and the trip ends in Trieste, 1¾ hours from Venice airport.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 8.0,
+    "why": "With all three cabins in the Princess Grill we share its restaurant every night.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "Princess Grill suites cost surprisingly little — but drinks, gratuities and Wi-Fi outside suites are extra, and there are Gala nights to dress for.",
+  "keyAdvantage": "A Grill suite on a classic liner for much less than luxury lines — and evening care for Noah.",
+  "biggestDrawback": "More formal than we want (Gala nights), and no Amalfi or Dubrovnik on the cruise.",
+  "whyLove": [
+   "A real sense of occasion — afternoon tea, ballroom, a private Grill restaurant.",
+   "The free Night Nursery could give the adults evenings together.",
+   "Kotor, Split, Zadar and Valletta.",
+   "Grill suites are well within budget."
+  ],
+  "whyNot": [
+   "Two or three Gala evenings with black tie or dark suits.",
+   "No Amalfi call — the coast is a separate stay before the cruise.",
+   "No Dubrovnik; two sea days.",
+   "Ends in Trieste, a drive from Venice airport.",
+   "US prices and Noah’s policy still need confirming."
+  ],
+  "verifyBeforeBooking": [
+   "US fare for three Princess Grill suites together",
+   "Mom’s solo price in a Princess Grill suite",
+   "Noah sails free as third guest (12–24 months)?",
+   "Night Nursery hours and that it runs on this voyage",
+   "Number of Gala evenings and dress expectations"
+  ],
+  "officialUrl": "https://www.cunard.com/en-us/find-a-cruise/Q712A/Q712A",
+  "otherUrls": [
+   {
+    "label": "Agency listing (The Cruise Line)",
+    "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+   }
+  ],
+  "sources": [
+   "cl-qe-q712a",
+   "cl-cunard-faq",
+   "cm-cunard",
+   "cm-qe",
+   "cunard-q712a"
+  ]
+ },
+ {
+  "id": "ncl-sun-2027-05-23",
+  "tier": "shortlist",
+  "lineId": "ncl",
+  "shipId": "norwegian-sun",
+  "title": "Greece, Croatia & Italy — Ravenna to Rome",
+  "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+  "departDate": "2027-05-23",
+  "returnDate": "2027-05-30",
+  "nights": 7,
+  "embarkPortId": "ravenna",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Ravenna (“Venice”)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Croatia",
+   "Montenegro",
+   "Greece"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-23",
+    "portId": "ravenna",
+    "label": "Ravenna (sold as “Venice”)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "16:00",
+    "note": "Ravenna is about 2 hours by road from Venice airport, 1¼ h from Bologna"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-24",
+    "portId": "split",
+    "label": "Split",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-25",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "23:59",
+    "note": "Stays until midnight"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-26",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00",
+    "note": "Tender boats"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-27",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-28",
+    "portId": "messina",
+    "label": "Messina (Sicily)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:30",
+    "depart": "18:30",
+    "note": "Taormina is about an hour away"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-29",
+    "portId": "salerno",
+    "label": "Salerno (Amalfi Coast gateway)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00",
+    "note": "Ferry to Amalfi 35–50 min"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-30",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "07:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "itineraryNote": "Ports and times from Norwegian’s official itinerary page. Dock or tender is published only for Kotor (tender).",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [
+   "Split",
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "Relaxed mainstream",
+  "diningSummary": "Freestyle main dining; specialty restaurants extra",
+  "noahStatus": "Welcome; no childcare under 3",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "club",
+     "name": "Club Balcony Suite",
+     "short": "Club Balcony Suite",
+     "description": "Larger balcony mini-suite that sleeps up to 4 — room for Noah’s crib.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2346,
+       "expected": 2469,
+       "high": 3086
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $2,469 including taxes and port fees (50%-off sale ends Dec 1, 2026)",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "balcony",
+     "name": "Balcony",
+     "short": "Balcony",
+     "description": "Standard balcony cabin (lowest available category).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2080,
+       "expected": 2189,
+       "high": 2736
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $2,189 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "inside",
+     "name": "Inside",
+     "short": "Inside",
+     "description": "Windowless cabin (lowest available category).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1139,
+       "expected": 1199,
+       "high": 1559
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $1,199 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "suite",
+     "name": "Suite",
+     "short": "Suite",
+     "description": "Penthouse-style suite with separate living area (lowest available).",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4455,
+       "expected": 4689,
+       "high": 5627
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $4,689 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "club",
+    "mom": "balcony",
+    "couple": "balcony"
+   },
+   "soloMultiplier": {
+    "low": 1.5,
+    "expected": 1.8,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Norwegian now lists solo cabins “priced for one” on the Sun, but no price was shown; otherwise a single pays 200%"
+   },
+   "infantFare": {
+    "low": 120,
+    "expected": 180,
+    "high": 260,
+    "status": "estimated",
+    "note": "“Kids Sail Free”: a third guest pays only taxes and port fees (amount not shown — our estimate)"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Included in Norwegian’s displayed prices",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 20,
+    "expected": 20,
+    "high": 25,
+    "status": "estimated",
+    "note": "Daily service charge (amount not shown on pages we could read; about $20 is typical)",
+    "appliesToInfant": true
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 10,
+    "expected": 28.5,
+    "high": 50,
+    "status": "estimated",
+    "note": "“Free at Sea” open bar, 3 specialty meals and some Wi-Fi need a prepaid $28.50 per adult per day"
+   },
+   "priceNote": "Official Norwegian prices read on Nov 23, 2026, including taxes and port fees. 50%-off sale ends Dec 1, 2026. “Kids Sail Free” means third guests pay taxes and fees only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Venice or Bologna airport",
+    "to": "Ravenna port",
+    "minutes": {
+     "low": 75,
+     "expected": 120,
+     "high": 165
+    },
+    "costGroupUSD": {
+     "low": 300,
+     "expected": 400,
+     "high": 500
+    },
+    "note": "Van about 2 h from Venice or 1¼ h from Bologna; night before in Ravenna"
+   },
+   "fromShip": {
+    "from": "Civitavecchia",
+    "to": "Amalfi (2 nights), then Naples airport",
+    "minutes": {
+     "low": 330,
+     "expected": 390,
+     "high": 450
+    },
+    "costGroupUSD": {
+     "low": 1100,
+     "expected": 1350,
+     "high": 1600
+    },
+    "note": "4–5 h van south (or train Rome → Salerno + ferry), then 1½–2 h to Naples airport"
+   },
+   "suggestedArrivalAirport": "Venice (VCE) or Bologna (BLQ)",
+   "suggestedDepartureAirport": "Naples (NAP)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "salerno",
+   "summary": "The ship docks at Salerno from 7 am to 6 pm on day 7 — walk off, then a 35–50 minute ferry to Amalfi (or a private van). Not the same as anchoring off Amalfi, but reliable.",
+   "hoursOnCoast": "About 8 hours on the coast from Salerno, plus two nights after the cruise",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "after",
+   "extensionReason": "One day from Salerno is a taste; two nights afterwards give Mom her real Amalfi days.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 4.5,
+    "why": "A comfortable, older mid-sized ship (2001, ~1,900 guests) with decent food and no dress code — but it is the budget-oriented experience the family said it would rather avoid.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 8.8,
+    "why": "The fullest route for our priorities: Split, Dubrovnik until midnight, Kotor, Corfu, Sicily and a docked Salerno day for Amalfi. No sea days — busy.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "Noah sails for taxes only, but Norwegian has no babysitting, Guppies needs a parent present, diapers are banned from the pools, and Kotor is a tender.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 6.5,
+    "why": "Starts in Ravenna (2 h from Venice airport), ends in Rome, then 4–5 h south to the Amalfi Coast before flying home from Naples.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "Freestyle dining makes a table for six easy; Club Balcony and Balcony cabins can be close together.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "By far the cheapest way to see Croatia, Montenegro and the Amalfi Coast — leaving thousands for a lovely Amalfi hotel. The 50%-off sale ends Dec 1, 2026.",
+  "keyAdvantage": "The best Croatia-plus-Amalfi route on the list at about half the price of the luxury options.",
+  "biggestDrawback": "An ordinary ship — Mom may miss the food and calm she loved on Oceania — and no help with Noah.",
+  "whyLove": [
+   "Split, Dubrovnik (until midnight), Kotor, Corfu, Sicily and Salerno in one week.",
+   "Leaves $10,000+ under the cap for a beautiful hotel on the Amalfi Coast.",
+   "Noah sails for taxes only; no dress code.",
+   "Salerno is a dock, so the Amalfi day is reliable."
+  ],
+  "whyNot": [
+   "A 2001 mainstream ship — fine, but not special.",
+   "Port every single day — tiring for Mom and Noah.",
+   "No babysitting; no pools for Noah.",
+   "Ravenna isn’t Venice: a 2-hour transfer to start."
+  ],
+  "verifyBeforeBooking": [
+   "Price for a Club Balcony Suite for three (Kids Sail Free)",
+   "Mom’s solo balcony price",
+   "Daily service charge amount and the Free at Sea package cost",
+   "Crib in the cabin",
+   "Sale ends Dec 1, 2026 — check what replaces it"
+  ],
+  "officialUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+  "otherUrls": [
+   {
+    "label": "Norwegian age & toddler rules",
+    "url": "https://www.ncl.com/faq/age-requirements"
+   }
+  ],
+  "sources": [
+   "ncl-sun-ravciv",
+   "ncl-age",
+   "ncl-babysit",
+   "ncl-terms"
+  ]
+ },
+ {
+  "id": "ncl-sun-2027-06-06",
+  "tier": "shortlist",
+  "lineId": "ncl",
+  "shipId": "norwegian-sun",
+  "title": "Greece, Croatia & Italy — Ravenna to Rome (June)",
+  "voyageCode": "SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+  "departDate": "2027-06-06",
+  "returnDate": "2027-06-13",
+  "nights": 7,
+  "embarkPortId": "ravenna",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Ravenna (“Venice”)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Croatia",
+   "Montenegro",
+   "Greece"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-06",
+    "portId": "ravenna",
+    "label": "Ravenna (sold as “Venice”)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "16:00",
+    "note": "Ravenna is about 2 hours by road from Venice airport, 1¼ h from Bologna"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-07",
+    "portId": "split",
+    "label": "Split",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-08",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "23:59",
+    "note": "Stays until midnight"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-09",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00",
+    "note": "Tender boats"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-10",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-11",
+    "portId": "messina",
+    "label": "Messina (Sicily)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:30",
+    "depart": "18:30",
+    "note": "Taormina is about an hour away"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-12",
+    "portId": "salerno",
+    "label": "Salerno (Amalfi Coast gateway)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00",
+    "note": "Ferry to Amalfi 35–50 min"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-13",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "07:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "itineraryNote": "Ports and times from Norwegian’s official itinerary page. Dock or tender is published only for Kotor (tender).",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [
+   "Split",
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "Relaxed mainstream",
+  "diningSummary": "Freestyle main dining; specialty restaurants extra",
+  "noahStatus": "Welcome; no childcare under 3",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "club",
+     "name": "Club Balcony Suite",
+     "short": "Club Balcony Suite",
+     "description": "Larger balcony mini-suite that sleeps up to 4 — room for Noah’s crib.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2621,
+       "expected": 2759,
+       "high": 3449
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $2,759 including taxes and port fees (50%-off sale ends Dec 1, 2026)",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "balcony",
+     "name": "Balcony",
+     "short": "Balcony",
+     "description": "Standard balcony cabin (lowest available category).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1956,
+       "expected": 2059,
+       "high": 2574
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $2,059 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "inside",
+     "name": "Inside",
+     "short": "Inside",
+     "description": "Windowless cabin (lowest available category).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1044,
+       "expected": 1099,
+       "high": 1429
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $1,099 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    },
+    {
+     "id": "suite",
+     "name": "Suite",
+     "short": "Suite",
+     "description": "Penthouse-style suite with separate living area (lowest available).",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3980,
+       "expected": 4189,
+       "high": 5027
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $4,189 including taxes and port fees",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "club",
+    "mom": "balcony",
+    "couple": "balcony"
+   },
+   "soloMultiplier": {
+    "low": 1.5,
+    "expected": 1.8,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Norwegian now lists solo cabins “priced for one” on the Sun, but no price was shown; otherwise a single pays 200%"
+   },
+   "infantFare": {
+    "low": 120,
+    "expected": 180,
+    "high": 260,
+    "status": "estimated",
+    "note": "“Kids Sail Free”: a third guest pays only taxes and port fees (amount not shown — our estimate)"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Included in Norwegian’s displayed prices",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 20,
+    "expected": 20,
+    "high": 25,
+    "status": "estimated",
+    "note": "Daily service charge (amount not shown on pages we could read; about $20 is typical)",
+    "appliesToInfant": true
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 10,
+    "expected": 28.5,
+    "high": 50,
+    "status": "estimated",
+    "note": "“Free at Sea” open bar, 3 specialty meals and some Wi-Fi need a prepaid $28.50 per adult per day"
+   },
+   "priceNote": "Official Norwegian prices read on Nov 23, 2026, including taxes and port fees. 50%-off sale ends Dec 1, 2026. “Kids Sail Free” means third guests pay taxes and fees only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Venice or Bologna airport",
+    "to": "Ravenna port",
+    "minutes": {
+     "low": 75,
+     "expected": 120,
+     "high": 165
+    },
+    "costGroupUSD": {
+     "low": 300,
+     "expected": 400,
+     "high": 500
+    },
+    "note": "Van about 2 h from Venice or 1¼ h from Bologna; night before in Ravenna"
+   },
+   "fromShip": {
+    "from": "Civitavecchia",
+    "to": "Amalfi (2 nights), then Naples airport",
+    "minutes": {
+     "low": 330,
+     "expected": 390,
+     "high": 450
+    },
+    "costGroupUSD": {
+     "low": 1100,
+     "expected": 1350,
+     "high": 1600
+    },
+    "note": "4–5 h van south (or train Rome → Salerno + ferry), then 1½–2 h to Naples airport"
+   },
+   "suggestedArrivalAirport": "Venice (VCE) or Bologna (BLQ)",
+   "suggestedDepartureAirport": "Naples (NAP)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "salerno",
+   "summary": "The ship docks at Salerno from 7 am to 6 pm on day 7 — walk off, then a 35–50 minute ferry to Amalfi (or a private van). Not the same as anchoring off Amalfi, but reliable.",
+   "hoursOnCoast": "About 8 hours on the coast from Salerno, plus two nights after the cruise",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "after",
+   "extensionReason": "One day from Salerno is a taste; two nights afterwards give Mom her real Amalfi days.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 4.5,
+    "why": "A comfortable, older mid-sized ship (2001, ~1,900 guests) with decent food and no dress code — but it is the budget-oriented experience the family said it would rather avoid.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 8.8,
+    "why": "The fullest route for our priorities: Split, Dubrovnik until midnight, Kotor, Corfu, Sicily and a docked Salerno day for Amalfi. No sea days — busy.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "Noah sails for taxes only, but Norwegian has no babysitting, Guppies needs a parent present, diapers are banned from the pools, and Kotor is a tender.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 6.0,
+    "why": "Starts in Ravenna (2 h from Venice airport), ends in Rome, then 4–5 h south to the Amalfi Coast before flying home from Naples.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "Freestyle dining makes a table for six easy; Club Balcony and Balcony cabins can be close together.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "By far the cheapest way to see Croatia, Montenegro and the Amalfi Coast — leaving thousands for a lovely Amalfi hotel. The 50%-off sale ends Dec 1, 2026.",
+  "keyAdvantage": "The best Croatia-plus-Amalfi route on the list at about half the price of the luxury options.",
+  "biggestDrawback": "An ordinary ship — Mom may miss the food and calm she loved on Oceania — and no help with Noah.",
+  "whyLove": [
+   "Split, Dubrovnik (until midnight), Kotor, Corfu, Sicily and Salerno in one week.",
+   "Leaves $10,000+ under the cap for a beautiful hotel on the Amalfi Coast.",
+   "Noah sails for taxes only; no dress code.",
+   "Salerno is a dock, so the Amalfi day is reliable."
+  ],
+  "whyNot": [
+   "A 2001 mainstream ship — fine, but not special.",
+   "Port every single day — tiring for Mom and Noah.",
+   "No babysitting; no pools for Noah.",
+   "Ravenna isn’t Venice: a 2-hour transfer to start."
+  ],
+  "verifyBeforeBooking": [
+   "Price for a Club Balcony Suite for three (Kids Sail Free)",
+   "Mom’s solo balcony price",
+   "Daily service charge amount and the Free at Sea package cost",
+   "Crib in the cabin",
+   "Sale ends Dec 1, 2026 — check what replaces it"
+  ],
+  "officialUrl": "https://www.ncl.com/cruises/7-day-greece-croatia-and-italy-from-ravenna-to-rome-SUN7RAVSPUDBVKOTCFUMSNSALCIV",
+  "otherUrls": [
+   {
+    "label": "Norwegian age & toddler rules",
+    "url": "https://www.ncl.com/faq/age-requirements"
+   }
+  ],
+  "sources": [
+   "ncl-sun-ravciv",
+   "ncl-age",
+   "ncl-babysit",
+   "ncl-terms"
+  ]
+ },
+ {
+  "id": "rci-explorer-2027-05-17",
+  "tier": "shortlist",
+  "lineId": "rci",
+  "shipId": "explorer-of-the-seas",
+  "title": "Italy & Croatia — Ravenna to Rome",
+  "voyageCode": "EX07M855",
+  "departDate": "2027-05-17",
+  "returnDate": "2027-05-24",
+  "nights": 7,
+  "embarkPortId": "ravenna",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Ravenna (“Venice”)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Croatia",
+   "Montenegro"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-17",
+    "portId": "ravenna",
+    "label": "Ravenna (sold as “Venice”)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "17:00",
+    "note": "About 2 hours by road from Venice airport"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-18",
+    "portId": "split",
+    "label": "Split",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-19",
+    "portId": "bar-montenegro",
+    "label": "Bar (Montenegro)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00",
+    "note": "Kotor is about 1¼ h away by road"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-20",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-21",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-22",
+    "portId": "messina",
+    "label": "Messina (Sicily)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-23",
+    "portId": "salerno",
+    "label": "Salerno (Amalfi Coast gateway)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00",
+    "note": "Ferry to Amalfi 35–50 min"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-24",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "05:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "itineraryNote": "From Royal Caribbean’s own sailing data (an older deployment brochure listed Corfu instead of the sea day).",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [
+   "Split",
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "Big family resort ship",
+  "diningSummary": "Main dining room and buffet; specialty dining extra",
+  "noahStatus": "Welcome; no nursery on this ship",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "d",
+     "name": "Ocean View Balcony (D)",
+     "short": "Ocean View Balcony",
+     "description": "Standard balcony cabin; sleeps up to 4 with the sofa. “Only 8 left” on Nov 23.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2640,
+       "expected": 2776,
+       "high": 3300
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $2,776.19 incl. $193.69 taxes",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 5100,
+       "expected": 5359,
+       "high": 6400
+      },
+      "status": "confirmed",
+      "basis": "official single price $5,358.69",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     },
+     "thirdGuest": {
+      "amount": {
+       "low": 194,
+       "expected": 194,
+       "high": 600
+      },
+      "status": "confirmed",
+      "basis": "Third guest currently adds only the $193.69 taxes (child’s age not entered — confirm)",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     },
+     "availability": "Only 8 left"
+    },
+    {
+     "id": "gty",
+     "name": "Balcony — “we choose your room”",
+     "short": "Guaranteed Balcony",
+     "description": "Royal Caribbean assigns the cabin (cheaper, but you can’t pick its location).",
+     "maxGuests": 2,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1700,
+       "expected": 1794,
+       "high": 2300
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $1,794.19 incl. taxes, guarantee category",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     }
+    },
+    {
+     "id": "js",
+     "name": "Junior Suite (JS)",
+     "short": "Junior Suite",
+     "description": "More space and a bathtub; suite perks.",
+     "maxGuests": 4,
+     "fitsCrib": "estimated",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3320,
+       "expected": 3498,
+       "high": 4100
+      },
+      "status": "confirmed",
+      "basis": "Official per-person price $3,497.69 incl. taxes",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     },
+     "soloPrice": {
+      "amount": {
+       "low": 6460,
+       "expected": 6802,
+       "high": 7900
+      },
+      "status": "confirmed",
+      "basis": "official single price",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     },
+     "thirdGuest": {
+      "amount": {
+       "low": 334,
+       "expected": 334,
+       "high": 800
+      },
+      "status": "confirmed",
+      "basis": "Third guest adds $333.69",
+      "sources": [
+       "rci-ex-0517"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "d",
+    "mom": "d",
+    "couple": "d"
+   },
+   "soloMultiplier": {
+    "low": 1.93,
+    "expected": 1.93,
+    "high": 2.0,
+    "status": "confirmed",
+    "note": "Royal Caribbean charges roughly double for one guest; Explorer has no solo cabins",
+    "sources": [
+     "rci-ex-0517"
+    ]
+   },
+   "infantFare": {
+    "low": 194,
+    "expected": 194,
+    "high": 600,
+    "status": "confirmed",
+    "note": "Under the current sale a third guest pays only taxes ($193.69); the site can’t take a child’s age, so confirm for Noah"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Included in Royal Caribbean’s displayed prices ($193.69 per guest)",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 18.5,
+    "expected": 18.5,
+    "high": 21,
+    "status": "confirmed",
+    "note": "$18.50 per guest per day ($21 in suites)",
+    "appliesToInfant": true
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 20,
+    "expected": 45,
+    "high": 80,
+    "status": "estimated",
+    "note": "Drinks packages, Wi-Fi and specialty dining are extra"
+   },
+   "priceNote": "Official Royal Caribbean prices (Nov 23, 2026) including taxes; Black Friday discounts were built in with no end date shown.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Venice airport",
+    "to": "Ravenna port",
+    "minutes": {
+     "low": 105,
+     "expected": 130,
+     "high": 165
+    },
+    "costGroupUSD": {
+     "low": 350,
+     "expected": 425,
+     "high": 500
+    },
+    "note": "Van about 2–2¾ h; arrive the day before"
+   },
+   "fromShip": {
+    "from": "Civitavecchia",
+    "to": "Amalfi (2 nights), then Naples airport",
+    "minutes": {
+     "low": 330,
+     "expected": 390,
+     "high": 450
+    },
+    "costGroupUSD": {
+     "low": 1100,
+     "expected": 1350,
+     "high": 1600
+    },
+    "note": "4–5 h van south (or train Rome → Salerno + ferry), then 1½–2 h to Naples airport"
+   },
+   "suggestedArrivalAirport": "Venice (VCE)",
+   "suggestedDepartureAirport": "Naples (NAP)",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "salerno",
+   "summary": "The ship docks at Salerno 7 am–6 pm on day 7: walk off, then a 35–50 minute ferry to Amalfi or a private van.",
+   "hoursOnCoast": "About 8 hours from Salerno, plus two nights after the cruise",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "after",
+   "extensionReason": "A day from Salerno is a taste; two nights afterwards give Mom her real Amalfi days.",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 4.5,
+    "why": "A big (3,100+ guests), busy family resort ship from 2000 — climbing wall, ice rink, crowds. We would pay for attractions we don’t want, and it is the opposite of calm and refined.",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 8.0,
+    "why": "Split, Dubrovnik, Messina and a docked Salerno day; Bar instead of Kotor (Kotor is an hour’s drive). Docked everywhere.",
+    "kind": "mixed"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "Noah sails for taxes only and gets a free crib — but Explorer has no nursery and no baby splash area, toddlers in diapers can’t use the pools, and there is no babysitting.",
+    "kind": "mixed"
+   },
+   "logistics": {
+    "score": 4.5,
+    "why": "Leaves May 17 — flying out right after graduation; starts in Ravenna, 2+ hours from Venice airport, ends in Rome.",
+    "kind": "mixed"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "Flexible dining can seat six together; balconies can be booked side by side.",
+    "kind": "mixed"
+   }
+  },
+  "valueNote": "The lowest fares on the list, but drinks, Wi-Fi and gratuities add up — and we’d be paying for attractions we won’t use.",
+  "keyAdvantage": "Croatia, Montenegro and a docked Amalfi-gateway day for the lowest price.",
+  "biggestDrawback": "A crowded big-ship experience with no toddler care, two days after graduation.",
+  "whyLove": [
+   "Lowest cost of any good itinerary.",
+   "Docks everywhere — easy with a stroller.",
+   "Split, Dubrovnik and Salerno."
+  ],
+  "whyNot": [
+   "Mega-ship crowds and noise; not special for Mom.",
+   "Leaves May 17 — very tight after graduation.",
+   "No nursery or baby pool on this ship; no babysitting.",
+   "Bar instead of Kotor."
+  ],
+  "verifyBeforeBooking": [
+   "Noah’s fare with his real age",
+   "Three balconies close together",
+   "Gratuities for Noah",
+   "Whether Corfu or a sea day is on day 5"
+  ],
+  "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-italy-croatia-from-ravenna-venice-on-explorer-EX07BLQ-2437069969?currencyCode=USD&sailDate=2027-05-17",
+  "otherUrls": [
+   {
+    "label": "Royal Caribbean kids & babies",
+    "url": "https://www.royalcaribbean.com/usa/en/experience/cruises-for-kids-and-teens"
+   }
+  ],
+  "sources": [
+   "rci-ex-0517",
+   "rci-kids",
+   "rci-deploy-2027",
+   "rci-age",
+   "rci-cribs",
+   "rci-pools"
+  ]
+ },
+ {
+  "id": "crystal-symphony-2027-05-27",
+  "tier": "archive",
+  "lineId": "crystal",
+  "shipId": "crystal-symphony",
+  "title": "Malta to Barcelona",
+  "departDate": "2027-05-27",
+  "returnDate": "2027-06-03",
+  "nights": 7,
+  "embarkPortId": "valletta",
+  "disembarkPortId": "barcelona",
+  "embarkLabel": "Valletta",
+  "disembarkLabel": "Barcelona",
+  "countries": [
+   "Malta",
+   "Tunisia",
+   "Italy",
+   "Spain"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-27",
+    "portId": "valletta",
+    "label": "Valletta",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "18:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-28",
+    "portId": "tunis",
+    "label": "Tunis",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "19:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-29",
+    "portId": "cagliari",
+    "label": "Cagliari (Sardinia)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-30",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-31",
+    "portId": "alicante",
+    "label": "Alicante",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-01",
+    "portId": "valencia",
+    "label": "Valencia",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-02",
+    "portId": "palma",
+    "label": "Palma de Mallorca",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-03",
+    "portId": "barcelona",
+    "label": "Barcelona",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "07:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "hasAmalfiCoast": "none",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 4800,
+       "expected": 5440,
+       "high": 6800
+      },
+      "status": "confirmed",
+      "basis": "Official Sapphire Ocean View Suite $5,440 with the offer, $6,800 standard",
+      "sources": [
+       "crystal-csy-0527"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.51,
+    "expected": 1.51,
+    "high": 1.55,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 3100,
+    "expected": 3100,
+    "high": 3100,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 400,
+    "expected": 400,
+    "high": 400,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "estimated",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 15,
+    "high": 40,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270527"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "none",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 3.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 5.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 5.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 9.0,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "Cheaper than the May 20 sailing (about $29,000 for the cruise), but no Amalfi Coast, Croatia, Montenegro or Sicily — it misses both of Mom’s priorities.",
+  "whyLove": [],
+  "whyNot": [
+   "Cheaper than the May 20 sailing (about $29,000 for the cruise), but no Amalfi Coast, Croatia, Montenegro or Sicily — it misses both of Mom’s priorities."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.crystalcruises.com/cruises/none-csy-007-270527",
+  "sources": [
+   "crystal-csy-0527"
+  ],
+  "archiveReason": "Cheaper than the May 20 sailing (about $29,000 for the cruise), but no Amalfi Coast, Croatia, Montenegro or Sicily — it misses both of Mom’s priorities."
+ },
+ {
+  "id": "rcyc-evrima-2027-06-12",
+  "tier": "archive",
+  "lineId": "rcyc",
+  "shipId": "evrima",
+  "title": "Rome to Venice via Amalfi, Dubrovnik & Trogir",
+  "departDate": "2027-06-12",
+  "returnDate": "2027-06-17",
+  "nights": 5,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "venice-marittima",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Venice",
+  "countries": [
+   "Italy",
+   "Croatia"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-12",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-13",
+    "portId": "amalfi",
+    "label": "Amalfi",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-14",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-15",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-16",
+    "portId": "trogir",
+    "label": "Trogir",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-17",
+    "portId": "venice-marittima",
+    "label": "Venice",
+    "access": "disembark",
+    "status": "secondary",
+    "note": "Terminal not stated"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "direct",
+  "croatia": [
+   "Dubrovnik",
+   "Trogir"
+  ],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 3,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 9100,
+       "expected": 9900,
+       "high": 11500
+      },
+      "status": "secondary",
+      "basis": "Agency/CruiseMapper “from” $9,100; earlier official snapshot $9,900 (Terrace Suite)",
+      "sources": [
+       "cl-evrima-0612",
+       "cm-evrima"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 2.0,
+    "expected": 2.0,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 2000,
+    "expected": 4900,
+    "high": 5800,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "estimated",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 10,
+    "high": 30,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 9.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 6.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "A dream route (Amalfi, Dubrovnik and Trogir on a 300-guest yacht), but from about $9,100 per person — roughly $60,000+ for three suites, far above the ceiling. Only 5 nights.",
+  "whyLove": [],
+  "whyNot": [
+   "A dream route (Amalfi, Dubrovnik and Trogir on a 300-guest yacht), but from about $9,100 per person — roughly $60,000+ for three suites, far above the ceiling. Only 5 nights."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.ritzcarltonyachtcollection.com/luxury-mediterranean-cruises/romecivitavecchia-to-venice-11270612",
+  "sources": [
+   "cl-evrima-0612",
+   "cm-evrima",
+   "rcyc-11270612"
+  ],
+  "archiveReason": "A dream route (Amalfi, Dubrovnik and Trogir on a 300-guest yacht), but from about $9,100 per person — roughly $60,000+ for three suites, far above the ceiling. Only 5 nights."
+ },
+ {
+  "id": "celebrity-infinity-2027-05-23",
+  "tier": "archive",
+  "lineId": "celebrity",
+  "shipId": "celebrity-infinity",
+  "title": "Best of Greece & Croatia — Athens round trip",
+  "departDate": "2027-05-23",
+  "returnDate": "2027-05-30",
+  "nights": 7,
+  "embarkPortId": "piraeus",
+  "disembarkPortId": "piraeus",
+  "embarkLabel": "Athens (Piraeus)",
+  "disembarkLabel": "Athens (Piraeus)",
+  "countries": [
+   "Greece",
+   "Montenegro",
+   "Croatia"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-23",
+    "portId": "piraeus",
+    "label": "Piraeus (Athens)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "17:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-24",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-25",
+    "portId": "bar-montenegro",
+    "label": "Bar (Montenegro)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-26",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-27",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-28",
+    "portId": "mykonos",
+    "label": "Mykonos",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-29",
+    "portId": "santorini",
+    "label": "Santorini",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "19:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-30",
+    "portId": "piraeus",
+    "label": "Piraeus (Athens)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "05:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "hasAmalfiCoast": "none",
+  "croatia": [
+   "Dubrovnik"
+  ],
+  "montenegro": true,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2750,
+       "expected": 2891,
+       "high": 3500
+      },
+      "status": "confirmed",
+      "basis": "Official Concierge Class $2,890.94 pp incl. taxes",
+      "sources": [
+       "celeb-in-0523"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 1500,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Taxes and port fees",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 20.5,
+    "expected": 20.5,
+    "high": 24.5,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 20,
+    "expected": 40,
+    "high": 70,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&country=USA"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "none",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 7.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 5.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 7.0,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "Real and well-priced (Concierge $2,891 pp incl. taxes; Retreat suites from $4,556), but it never comes near the Amalfi Coast — reaching it means extra flights — and Celebrity has nothing for under-3s.",
+  "whyLove": [],
+  "whyNot": [
+   "Real and well-priced (Concierge $2,891 pp incl. taxes; Retreat suites from $4,556), but it never comes near the Amalfi Coast — reaching it means extra flights — and Celebrity has nothing for under-3s."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&country=USA",
+  "sources": [
+   "celeb-in-0523",
+   "celeb-faq",
+   "celeb-camp",
+   "celeb-retreat-in"
+  ],
+  "archiveReason": "Real and well-priced (Concierge $2,891 pp incl. taxes; Retreat suites from $4,556), but it never comes near the Amalfi Coast — reaching it means extra flights — and Celebrity has nothing for under-3s."
+ },
+ {
+  "id": "cunard-qe-2027-05-21",
+  "tier": "archive",
+  "lineId": "cunard",
+  "shipId": "queen-elizabeth",
+  "title": "Greece & Italy — Istanbul to Rome",
+  "departDate": "2027-05-21",
+  "returnDate": "2027-05-28",
+  "nights": 7,
+  "embarkPortId": "istanbul",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Istanbul",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Türkiye",
+   "Greece",
+   "Italy"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-21",
+    "portId": "istanbul",
+    "label": "Istanbul",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-22",
+    "portId": null,
+    "label": "Dardanelles (scenic cruising)",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-23",
+    "portId": "kusadasi",
+    "label": "Kusadasi (Ephesus)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-24",
+    "portId": "mykonos",
+    "label": "Mykonos",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-25",
+    "portId": "katakolo",
+    "label": "Katakolon (Olympia)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-26",
+    "portId": null,
+    "label": "Strait of Messina (scenic)",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-27",
+    "portId": "sorrento",
+    "label": "Sorrento",
+    "access": "tender",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-28",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 3200,
+       "expected": 3440,
+       "high": 3900
+      },
+      "status": "secondary",
+      "basis": "UK agency Princess Grill £2,589 pp ≈ $3,440",
+      "sources": [
+       "cl-qe-q711d"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 0,
+    "high": 600,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 16,
+    "expected": 18,
+    "high": 19,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 25,
+    "expected": 45,
+    "high": 75,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.cunard.com/en-us/find-a-cruise/Q711D/Q711D"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "sorrento",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 7.6,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 5.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 7.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 8.0,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "Starts in Istanbul and reaches only Sorrento (not Amalfi) for the coast; no Croatia.",
+  "whyLove": [],
+  "whyNot": [
+   "Starts in Istanbul and reaches only Sorrento (not Amalfi) for the coast; no Croatia."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.cunard.com/en-us/find-a-cruise/Q711D/Q711D",
+  "sources": [
+   "cl-qe-q711d"
+  ],
+  "archiveReason": "Starts in Istanbul and reaches only Sorrento (not Amalfi) for the coast; no Croatia."
+ },
+ {
+  "id": "hal-oosterdam-2027-06-12",
+  "tier": "archive",
+  "lineId": "hal",
+  "shipId": "oosterdam",
+  "title": "Mediterranean Splendor — Athens to Rome with a Naples overnight",
+  "departDate": "2027-06-12",
+  "returnDate": "2027-06-19",
+  "nights": 7,
+  "embarkPortId": "piraeus",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Athens (Piraeus)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Greece",
+   "Montenegro",
+   "Italy"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-12",
+    "portId": "piraeus",
+    "label": "Piraeus (Athens)",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-13",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-14",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "unknown",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-15",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "unknown",
+    "status": "secondary",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-16",
+    "portId": "messina",
+    "label": "Messina (Sicily)",
+    "access": "unknown",
+    "status": "secondary",
+    "arrive": "11:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-17",
+    "portId": "naples",
+    "label": "Naples",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "08:00",
+    "note": "Overnight"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-18",
+    "portId": "naples",
+    "label": "Naples",
+    "access": "dock",
+    "status": "secondary",
+    "depart": "17:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-19",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [],
+  "montenegro": true,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 3,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2300,
+       "expected": 2440,
+       "high": 2900
+      },
+      "status": "secondary",
+      "basis": "UK agency “Have It All” interior £1,834 pp ≈ $2,440 (verandas not shown)",
+      "sources": [
+       "cl-oosterdam-0612"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 1500,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 17,
+    "expected": 17,
+    "high": 19,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 10,
+    "expected": 30,
+    "high": 60,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.hollandamerica.com/"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "naples",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 6.3,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 6.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 5.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "Kotor and an overnight in Naples are appealing, but it departs June 12 (late in our window), has no Amalfi call or Croatia, verandas showed no availability, and HAL has nothing for under-3s.",
+  "whyLove": [],
+  "whyNot": [
+   "Kotor and an overnight in Naples are appealing, but it departs June 12 (late in our window), has no Amalfi call or Croatia, verandas showed no availability, and HAL has nothing for under-3s."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.hollandamerica.com/",
+  "sources": [
+   "cl-oosterdam-0612"
+  ],
+  "archiveReason": "Kotor and an overnight in Naples are appealing, but it departs June 12 (late in our window), has no Amalfi call or Croatia, verandas showed no availability, and HAL has nothing for under-3s."
+ },
+ {
+  "id": "princess-enchanted-2027-06-12",
+  "tier": "archive",
+  "lineId": "princess",
+  "shipId": "enchanted-princess",
+  "title": "Mediterranean & Aegean — Rome round trip",
+  "departDate": "2027-06-12",
+  "returnDate": "2027-06-19",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Greece",
+   "Türkiye"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-12",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-13",
+    "portId": "salerno",
+    "label": "Salerno",
+    "access": "dock",
+    "status": "secondary",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-14",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-15",
+    "portId": "santorini",
+    "label": "Santorini",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-16",
+    "portId": "kusadasi",
+    "label": "Kusadasi (Ephesus)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-17",
+    "portId": "katakolo",
+    "label": "Katakolon (Olympia)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-18",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-19",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 1150,
+       "expected": 1210,
+       "high": 1500
+      },
+      "status": "secondary",
+      "basis": "UK agency balcony £908 pp ≈ $1,210",
+      "sources": [
+       "cl-enchanted-0612"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 1500,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 150,
+    "expected": 220,
+    "high": 300,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 17,
+    "expected": 17,
+    "high": 19,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 20,
+    "expected": 45,
+    "high": 75,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.princess.com/"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "salerno",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 6.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 5.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 6.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "A docked Salerno day is good for Amalfi, but no Croatia, a 3,660-guest mainstream ship, two sea days and a June 12 departure.",
+  "whyLove": [],
+  "whyNot": [
+   "A docked Salerno day is good for Amalfi, but no Croatia, a 3,660-guest mainstream ship, two sea days and a June 12 departure."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.princess.com/",
+  "sources": [
+   "cl-enchanted-0612"
+  ],
+  "archiveReason": "A docked Salerno day is good for Amalfi, but no Croatia, a 3,660-guest mainstream ship, two sea days and a June 12 departure."
+ },
+ {
+  "id": "regent-grandeur-2027-06-20",
+  "tier": "archive",
+  "lineId": "regent",
+  "shipId": "seven-seas-grandeur",
+  "title": "Rome to Venice via Amalfi, Sicily & Dubrovnik",
+  "departDate": "2027-06-20",
+  "returnDate": "2027-06-27",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "venice-fusina",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Venice (Fusina)",
+  "countries": [
+   "Italy",
+   "Croatia"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-06-20",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "secondary"
+   },
+   {
+    "day": 2,
+    "date": "2027-06-21",
+    "portId": "amalfi",
+    "label": "Amalfi / Positano",
+    "access": "tender",
+    "status": "secondary",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-22",
+    "portId": "reggio-calabria",
+    "label": "Reggio Calabria",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-23",
+    "portId": "catania",
+    "label": "Catania (Sicily)",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-24",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "secondary"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-25",
+    "portId": "dubrovnik-gruz",
+    "label": "Dubrovnik",
+    "access": "unknown",
+    "status": "secondary"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-26",
+    "portId": "rovinj",
+    "label": "Rovinj",
+    "access": "tender",
+    "status": "secondary"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-27",
+    "portId": "venice-fusina",
+    "label": "Venice (Fusina)",
+    "access": "disembark",
+    "status": "secondary"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "direct",
+  "croatia": [
+   "Dubrovnik",
+   "Rovinj"
+  ],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 3,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 7749,
+       "expected": 8249,
+       "high": 9500
+      },
+      "status": "secondary",
+      "basis": "Regent Veranda $7,749 (waitlisted) / Deluxe Veranda $8,249 pp",
+      "sources": [
+       "rssc-gra270620"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 1299,
+    "expected": 1299,
+    "high": 3000,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Taxes and port fees",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "estimated",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 10,
+    "high": 30,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.rssc.com/cruises/GRA270620"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 9.3,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 9.3,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 8.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "The best luxury route we found (Amalfi/Positano, Sicily, Dubrovnik, Rovinj), but it departs June 20 — after our window — and Veranda suites from $7,749 pp were waitlisted; likely $50,000+.",
+  "whyLove": [],
+  "whyNot": [
+   "The best luxury route we found (Amalfi/Positano, Sicily, Dubrovnik, Rovinj), but it departs June 20 — after our window — and Veranda suites from $7,749 pp were waitlisted; likely $50,000+."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.rssc.com/cruises/GRA270620",
+  "sources": [
+   "rssc-gra270620"
+  ],
+  "archiveReason": "The best luxury route we found (Amalfi/Positano, Sicily, Dubrovnik, Rovinj), but it departs June 20 — after our window — and Veranda suites from $7,749 pp were waitlisted; likely $50,000+."
+ },
+ {
+  "id": "azamara-onward-2027-05-16",
+  "tier": "archive",
+  "lineId": "azamara",
+  "shipId": "azamara-onward",
+  "title": "Italy Intensive — Venice to Rome (11 nights)",
+  "departDate": "2027-05-16",
+  "returnDate": "2027-05-27",
+  "nights": 11,
+  "embarkPortId": "venice-fusina",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Venice (Fusina)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Slovenia",
+   "Croatia",
+   "Montenegro"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-16",
+    "portId": "venice-fusina",
+    "label": "Venice (Fusina)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "17:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-17",
+    "portId": "piran",
+    "label": "Piran (Slovenia)",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "22:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-18",
+    "portId": "sibenik",
+    "label": "Šibenik",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "12:00",
+    "depart": "19:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-19",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "09:30",
+    "depart": "22:00"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-20",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-21",
+    "portId": "taranto",
+    "label": "Taranto",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "22:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-22",
+    "portId": "crotone",
+    "label": "Crotone",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-23",
+    "portId": "siracusa",
+    "label": "Siracusa (Sicily)",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 9,
+    "date": "2027-05-24",
+    "portId": "trapani",
+    "label": "Trapani (Sicily)",
+    "access": "unknown",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 10,
+    "date": "2027-05-25",
+    "portId": "amalfi",
+    "label": "Amalfi",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "22:00"
+   },
+   {
+    "day": 11,
+    "date": "2027-05-26",
+    "portId": "sorrento",
+    "label": "Sorrento",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:30",
+    "depart": "17:30"
+   },
+   {
+    "day": 12,
+    "date": "2027-05-27",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "06:00"
+   }
+  ],
+  "itineraryStatus": "secondary",
+  "hasAmalfiCoast": "direct",
+  "croatia": [
+   "Šibenik"
+  ],
+  "montenegro": true,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 3,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 8000,
+       "expected": 8419,
+       "high": 9500
+      },
+      "status": "confirmed",
+      "basis": "Official Azamara Veranda $8,419 pp (Interior $4,899)",
+      "sources": [
+       "azamara-on270516"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 0,
+    "expected": 500,
+    "high": 1500,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 250,
+    "expected": 300,
+    "high": 350,
+    "status": "estimated",
+    "note": "Taxes and port fees",
+    "includedInFare": false,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "estimated",
+    "note": "Included",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 0,
+    "expected": 10,
+    "high": 30,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "amalfi-direct",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 7.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 9.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 3.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 8.0,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "Kotor, Šibenik, Sicily, Amalfi and Sorrento — a lovely route, but 11 nights, beyond our 7-night maximum, and it leaves the day after graduation.",
+  "whyLove": [],
+  "whyNot": [
+   "Kotor, Šibenik, Sicily, Amalfi and Sorrento — a lovely route, but 11 nights, beyond our 7-night maximum, and it leaves the day after graduation."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi",
+  "sources": [
+   "azamara-on270516"
+  ],
+  "archiveReason": "Kotor, Šibenik, Sicily, Amalfi and Sorrento — a lovely route, but 11 nights, beyond our 7-night maximum, and it leaves the day after graduation."
+ },
+ {
+  "id": "ncl-sun-2027-05-30",
+  "tier": "archive",
+  "lineId": "ncl",
+  "shipId": "norwegian-sun",
+  "title": "Rome to Ravenna via Salerno, Sicily, Corfu, Kotor & Zadar",
+  "departDate": "2027-05-30",
+  "returnDate": "2027-06-06",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "ravenna",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Ravenna (“Venice”)",
+  "countries": [
+   "Italy",
+   "Greece",
+   "Montenegro",
+   "Croatia",
+   "Slovenia"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-30",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "17:00"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-31",
+    "portId": "salerno",
+    "label": "Salerno",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 3,
+    "date": "2027-06-01",
+    "portId": "catania",
+    "label": "Catania (Sicily)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "16:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-06-02",
+    "portId": "corfu",
+    "label": "Corfu",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "10:00",
+    "depart": "19:30"
+   },
+   {
+    "day": 5,
+    "date": "2027-06-03",
+    "portId": "kotor",
+    "label": "Kotor",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-06-04",
+    "portId": "zadar",
+    "label": "Zadar",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "11:00",
+    "depart": "20:00"
+   },
+   {
+    "day": 7,
+    "date": "2027-06-05",
+    "portId": "koper",
+    "label": "Koper (Slovenia)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "08:00",
+    "depart": "19:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-06-06",
+    "portId": "ravenna",
+    "label": "Ravenna",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "06:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [
+   "Zadar"
+  ],
+  "montenegro": true,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2030,
+       "expected": 2139,
+       "high": 2700
+      },
+      "status": "confirmed",
+      "basis": "Official balcony $2,139 pp incl. taxes",
+      "sources": [
+       "ncl-sun-ravciv"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 120,
+    "expected": 180,
+    "high": 260,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Taxes and port fees",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 20,
+    "expected": 20,
+    "high": 25,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 10,
+    "expected": 28.5,
+    "high": 50,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "salerno",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 5.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 7.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 4.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 6.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "The reverse route skips Split and Dubrovnik (Zadar is its only Croatian stop). The May 23 and June 6 sailings are the better Norwegian Sun choices.",
+  "whyLove": [],
+  "whyNot": [
+   "The reverse route skips Split and Dubrovnik (Zadar is its only Croatian stop). The May 23 and June 6 sailings are the better Norwegian Sun choices."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.ncl.com/cruises/cruisello-SUN7CIVSALCTACFUKOTZADKOPRAV",
+  "sources": [
+   "ncl-sun-ravciv"
+  ],
+  "archiveReason": "The reverse route skips Split and Dubrovnik (Zadar is its only Croatian stop). The May 23 and June 6 sailings are the better Norwegian Sun choices."
+ },
+ {
+  "id": "rci-odyssey-2027-05-23",
+  "tier": "archive",
+  "lineId": "rci",
+  "shipId": "odyssey-of-the-seas",
+  "title": "Greek Isles — Rome round trip",
+  "departDate": "2027-05-23",
+  "returnDate": "2027-05-30",
+  "nights": 7,
+  "embarkPortId": "civitavecchia",
+  "disembarkPortId": "civitavecchia",
+  "embarkLabel": "Rome (Civitavecchia)",
+  "disembarkLabel": "Rome (Civitavecchia)",
+  "countries": [
+   "Italy",
+   "Greece",
+   "Türkiye"
+  ],
+  "itinerary": [
+   {
+    "day": 1,
+    "date": "2027-05-23",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "embark",
+    "status": "confirmed",
+    "depart": "15:30"
+   },
+   {
+    "day": 2,
+    "date": "2027-05-24",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 3,
+    "date": "2027-05-25",
+    "portId": "santorini",
+    "label": "Santorini",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "09:30",
+    "depart": "23:00"
+   },
+   {
+    "day": 4,
+    "date": "2027-05-26",
+    "portId": "kusadasi",
+    "label": "Kusadasi (Ephesus)",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "09:00",
+    "depart": "19:00"
+   },
+   {
+    "day": 5,
+    "date": "2027-05-27",
+    "portId": "mykonos",
+    "label": "Mykonos",
+    "access": "tender",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "17:00"
+   },
+   {
+    "day": 6,
+    "date": "2027-05-28",
+    "portId": null,
+    "label": "At sea",
+    "access": "sea",
+    "status": "confirmed"
+   },
+   {
+    "day": 7,
+    "date": "2027-05-29",
+    "portId": "naples",
+    "label": "Naples",
+    "access": "dock",
+    "status": "confirmed",
+    "arrive": "07:00",
+    "depart": "18:00"
+   },
+   {
+    "day": 8,
+    "date": "2027-05-30",
+    "portId": "civitavecchia",
+    "label": "Civitavecchia (Rome)",
+    "access": "disembark",
+    "status": "confirmed",
+    "arrive": "05:00"
+   }
+  ],
+  "itineraryStatus": "confirmed",
+  "hasAmalfiCoast": "nearby",
+  "croatia": [],
+  "montenegro": false,
+  "atmosphere": "",
+  "diningSummary": "",
+  "noahStatus": "",
+  "pricing": {
+   "cabins": [
+    {
+     "id": "std",
+     "name": "Typical cabin for our needs",
+     "short": "Cabin",
+     "description": "Representative category (see the line’s site for exact rooms).",
+     "maxGuests": 4,
+     "fitsCrib": "unknown",
+     "perPersonDouble": {
+      "amount": {
+       "low": 2050,
+       "expected": 2150,
+       "high": 2600
+      },
+      "status": "confirmed",
+      "basis": "Official balcony lead $2,150 pp incl. taxes",
+      "sources": [
+       "rci-odyssey"
+      ]
+     }
+    }
+   ],
+   "defaults": {
+    "family": "std",
+    "mom": "std",
+    "couple": "std"
+   },
+   "soloMultiplier": {
+    "low": 1.8,
+    "expected": 1.9,
+    "high": 2.0,
+    "status": "quote-required",
+    "note": "Solo price needs a quote"
+   },
+   "infantFare": {
+    "low": 194,
+    "expected": 194,
+    "high": 600,
+    "status": "quote-required",
+    "note": "Noah’s fare needs a quote"
+   },
+   "taxesPerGuest": {
+    "low": 0,
+    "expected": 0,
+    "high": 0,
+    "status": "confirmed",
+    "note": "Taxes and port fees",
+    "includedInFare": true,
+    "appliesToInfant": true
+   },
+   "gratuityPerGuestNight": {
+    "low": 18.5,
+    "expected": 18.5,
+    "high": 21,
+    "status": "estimated",
+    "note": "Gratuities",
+    "appliesToInfant": false
+   },
+   "onboardExtrasPerAdultNight": {
+    "low": 20,
+    "expected": 45,
+    "high": 80,
+    "status": "estimated",
+    "note": "Drinks, Wi-Fi, extras"
+   },
+   "priceNote": "Archived option: indicative prices only.",
+   "priceCheckedOn": "2026-11-23",
+   "quoteUrl": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23"
+  },
+  "transfers": {
+   "toShip": {
+    "from": "Arrival airport",
+    "to": "Embarkation port",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "fromShip": {
+    "from": "Final port",
+    "to": "Airport",
+    "minutes": {
+     "low": 60,
+     "expected": 90,
+     "high": 120
+    },
+    "costGroupUSD": {
+     "low": 200,
+     "expected": 300,
+     "high": 400
+    },
+    "note": ""
+   },
+   "suggestedArrivalAirport": "—",
+   "suggestedDepartureAirport": "—",
+   "openJaw": true
+  },
+  "amalfi": {
+   "shipCalls": "naples",
+   "summary": "",
+   "hoursOnCoast": "",
+   "extensionAdvice": "recommended",
+   "extensionTiming": "before",
+   "extensionReason": "",
+   "suggestedBase": "amalfi"
+  },
+  "scores": {
+   "ship": {
+    "score": 5.0,
+    "why": "",
+    "kind": "editorial"
+   },
+   "itinerary": {
+    "score": 4.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "noah": {
+    "score": 7.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "logistics": {
+    "score": 6.5,
+    "why": "",
+    "kind": "editorial"
+   },
+   "group": {
+    "score": 7.5,
+    "why": "",
+    "kind": "editorial"
+   }
+  },
+  "valueNote": "",
+  "keyAdvantage": "",
+  "biggestDrawback": "The best Royal Caribbean ship for a toddler (nursery and baby splash area), but the route is the Greek islands with only Naples for Italy — no Amalfi call and no Croatia.",
+  "whyLove": [],
+  "whyNot": [
+   "The best Royal Caribbean ship for a toddler (nursery and baby splash area), but the route is the Greek islands with only Naples for Italy — no Amalfi call and no Croatia."
+  ],
+  "verifyBeforeBooking": [],
+  "officialUrl": "https://www.royalcaribbean.com/itinerary/7-night-greek-isles-cruise-from-rome-civitavecchia-on-odyssey-OY07ROM-3274971603?currencyCode=USD&sailDate=2027-05-23",
+  "sources": [
+   "rci-odyssey",
+   "rci-kids"
+  ],
+  "archiveReason": "The best Royal Caribbean ship for a toddler (nursery and baby splash area), but the route is the Greek islands with only Naples for Italy — no Amalfi call and no Croatia."
+ }
+]

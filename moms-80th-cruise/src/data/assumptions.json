@@ -1,17 +1,77 @@
 {
   "updated": "2026-11-23",
-  "fx": { "EURtoUSD": 1.16, "GBPtoUSD": 1.33, "note": "Planning rates only (estimated); check on the day you book.", "source": "estimate" },
+  "fx": {
+    "EURtoUSD": 1.16,
+    "GBPtoUSD": 1.33,
+    "note": "Planning rates only (estimated); check on the day you book.",
+    "source": "estimate"
+  },
   "hotelTiers": [
-    { "id": "comfortable", "label": "Comfortable", "perRoomNightUSD": { "low": 250, "expected": 380, "high": 550 }, "note": "Good 4★ hotels in Maiori/Sorrento or near the port, late May–June", "status": "estimated" },
-    { "id": "boutique", "label": "Boutique", "perRoomNightUSD": { "low": 450, "expected": 650, "high": 900 }, "note": "4★-superior waterfront hotel in Amalfi (e.g. Marina Riviera ≈ $662/night in an early-June OTA snapshot)", "status": "secondary" },
-    { "id": "luxury", "label": "Luxury", "perRoomNightUSD": { "low": 900, "expected": 1400, "high": 2000 }, "note": "5★ icons such as Santa Caterina or Palazzo Avino (estimated from snapshots)", "status": "estimated" }
+    {
+      "id": "comfortable",
+      "label": "Comfortable",
+      "perRoomNightUSD": {
+        "low": 250,
+        "expected": 380,
+        "high": 550
+      },
+      "note": "Good 4★ hotels in Maiori/Sorrento or near the port, late May–June",
+      "status": "estimated"
+    },
+    {
+      "id": "boutique",
+      "label": "Boutique",
+      "perRoomNightUSD": {
+        "low": 450,
+        "expected": 650,
+        "high": 900
+      },
+      "note": "4★-superior waterfront hotel in Amalfi (e.g. Marina Riviera ≈ $662/night in an early-June OTA snapshot)",
+      "status": "secondary"
+    },
+    {
+      "id": "luxury",
+      "label": "Luxury",
+      "perRoomNightUSD": {
+        "low": 900,
+        "expected": 1400,
+        "high": 2000
+      },
+      "note": "5★ icons such as Santa Caterina or Palazzo Avino (estimated from snapshots)",
+      "status": "estimated"
+    }
   ],
   "roomsNeeded": 3,
-  "airportTransferGroupUSD": { "low": 160, "expected": 260, "high": 350, "note": "Private 8-seat van per trip" },
-  "excursionPerAdultPortDayUSD": { "low": 40, "expected": 90, "high": 160, "note": "Mix of doing it ourselves and a few private guides; Noah free" },
-  "celebrationDinnerUSD": { "low": 700, "expected": 1200, "high": 2000, "note": "Birthday dinner for five adults + Noah, wine included (Glicine tasting menus ≈ €150–250 pp)" },
-  "boatDayUSD": { "low": 550, "expected": 900, "high": 1400, "note": "Private gozzo, half to full day, per boat (listings from €718)" },
-  "miscPerPersonDayUSD": { "low": 30, "expected": 60, "high": 100, "note": "Lunches ashore, coffees, taxis, tips on land, Noah’s supplies" },
+  "airportTransferGroupUSD": {
+    "low": 160,
+    "expected": 260,
+    "high": 350,
+    "note": "Private 8-seat van per trip"
+  },
+  "excursionPerAdultPortDayUSD": {
+    "low": 30,
+    "expected": 70,
+    "high": 140,
+    "note": "Mix of doing it ourselves and a few private guides; Noah free"
+  },
+  "celebrationDinnerUSD": {
+    "low": 700,
+    "expected": 1200,
+    "high": 2000,
+    "note": "Birthday dinner for five adults + Noah, wine included (Glicine tasting menus ≈ €150–250 pp)"
+  },
+  "boatDayUSD": {
+    "low": 550,
+    "expected": 900,
+    "high": 1400,
+    "note": "Private gozzo, half to full day, per boat (listings from €718)"
+  },
+  "miscPerPersonDayUSD": {
+    "low": 45,
+    "expected": 75,
+    "high": 120,
+    "note": "Meals, coffees, taxis and tips on land days, plus Noah’s supplies"
+  },
   "contingencyPct": 5,
   "sources": []
 }

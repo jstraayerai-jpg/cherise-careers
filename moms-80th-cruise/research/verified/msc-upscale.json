@@ -1,0 +1,3163 @@
+{
+ "lines": [
+  {
+   "lineId": "msc-yacht-club",
+   "minimumAge": {
+    "text": "NOT VERIFIED. MSC official sites (msccruisesusa.com, msccruises.com/.co.uk/.ca) are blocked here and the shared web-search quota was used up. Indirect evidence only: MSC Baby Club Chicco is described for ages 6-36 months and MSC's Extended Baby Care Service (May 2024) is for infants 6 months-2 years (cruisemapper), which suggests a 6-month minimum. Noah (17-18 months) would be well above it.",
+    "status": "unknown",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/MSC-Cruises-13",
+     "https://www.cruisemapper.com/ships/MSC-World-Asia-2185"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Baby Club Chicco",
+     "ages": "6-36 months (cruisemapper ship pages); letstalkmsc says \"0 to 3\"",
+     "dropOff": null,
+     "cost": "unknown",
+     "hours": "unknown",
+     "availability": "Seaview (Deck 18), World Asia (Doremiland), Virtuosa",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/MSC-Seaview-1343",
+      "https://www.cruisemapper.com/ships/MSC-World-Asia-2185",
+      "https://www.letstalkmsc.com/guides/best-msc-ship-for-families"
+     ]
+    },
+    {
+     "name": "Extended Baby Care Services (with Chicco)",
+     "ages": "6 months-2 years",
+     "dropOff": null,
+     "cost": "unknown",
+     "hours": "unknown",
+     "availability": "Announced fleetwide in May 2024 (cruisemapper company history). Whether it is staff-supervised drop-off and what it costs was not verified.",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/cruise-lines/MSC-Cruises-13"
+     ]
+    },
+    {
+     "name": "Mini Club (LEGO)",
+     "ages": "3-6",
+     "dropOff": null,
+     "cost": "kids clubs included in fare (letstalkmsc)",
+     "hours": "unknown",
+     "availability": "Seaview, Virtuosa, World Asia (Mini/Junior 3-11)",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/MSC-Seaview-1343",
+      "https://www.letstalkmsc.com/guides/whats-included-on-msc-cruises"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Not verified (no accessible source).",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "Not verified. The letstalkmsc/Caribbean Breeze quote form prices guests as Adults / Children 12-17 / Kids 2-11 / Infants 0-1, so Noah (under 2) is an infant guest; whether infants or 3rd/4th-guest kids pay only taxes/port charges in Yacht Club is quote-required. The infant does not pay the Hotel Service Charge.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night",
+     "https://www.letstalkmsc.com/guides/msc-cruises-gratuities-2026"
+    ]
+   },
+   "cribs": {
+    "text": "Not verified.",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "Swim-diaper rules not verified. Seaview has the Forest Aquaventure kids water playground; World Asia has a kids Aquapark with pool. Yacht Club has its own pool/sundeck on Seaview (Deck 19), World Asia and Virtuosa.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/ships/MSC-Seaview-1343",
+     "https://www.cruisemapper.com/ships/MSC-World-Asia-2185"
+    ]
+   },
+   "solo": {
+    "text": "Not verified; quote-required for Mom alone in a YC suite. (MSC Virtuosa has 15 Interior Studios for solos with no single supplement, but those are not Yacht Club.) Estimate used: up to 2x the per-person fare.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.cruisemapper.com/ships/MSC-Virtuosa-1981"
+    ]
+   },
+   "included": [
+    "Yacht Club suite",
+    "24h butler and concierge",
+    "Private YC restaurant (flexible times), Top Sail Lounge, private sundeck/pool on many ships",
+    "Premium Extra drinks ship-wide (max 15 alcoholic drinks/day; minibar replenished daily)",
+    "Browse Wi-Fi, 2 devices per person",
+    "24h room service",
+    "Thermal suite access + 10% spa discount",
+    "Priority check-in/embarkation/disembarkation"
+   ],
+   "extra": [
+    "Hotel Service Charge (US bookings)",
+    "Specialty restaurants",
+    "Excursions",
+    "Spa treatments",
+    "Browse & Stream upgrade",
+    "Laundry",
+    "Casino, photos, shopping"
+   ],
+   "gratuities": {
+    "text": "Mediterranean sailings use euro rates: Yacht Club EUR16 per adult (12+) per night, EUR8 per child 2-11, under-2 free (standard cabins EUR12/EUR6). US-market bookings pay onboard unless prepaid by phone/agent; many European markets build it into the fare. US/Caribbean YC rate is $23/person/night (from May 11, 2026). UK bookings include gratuities (cruiseline.co.uk).",
+    "status": "secondary",
+    "sources": [
+     "https://www.letstalkmsc.com/guides/msc-cruises-gratuities-2026",
+     "https://www.cruiseline.co.uk/cruise-lines/msc-yacht-club/"
+    ]
+   },
+   "dressCode": "not verified",
+   "diningTogether": {
+    "text": "Yacht Club areas, including the YC restaurant, are for YC guests only. You \"should not plan on bringing non-Yacht Club guests\" into the YC restaurant (letstalkmsc). YC guests can use the rest of the ship. So a 2 YC + 1 regular-cabin split means no shared dinners in the YC restaurant; the group could still eat together in main/specialty venues. Booking all three cabins in YC is the way to share the YC restaurant and lounge. Children and infants are allowed in YC.",
+    "status": "secondary",
+    "sources": [
+     "https://www.letstalkmsc.com/guides/ocean-cay-for-yacht-club-guests",
+     "https://www.letstalkmsc.com/guides/whats-included-in-msc-yacht-club"
+    ]
+   },
+   "notes": "No MSC Yacht Club sailing of 7 nights or fewer departing 2027-05-16..06-14 calls Salerno/Sorrento/Amalfi/Positano or any Croatian/Montenegrin port (full letstalkmsc YC feed: 347 May-Jun 2027 sailings, 171 of 7 nights or fewer in the window). The only YC ship in Croatia is MSC Splendida, on 9-night Trieste/Bari/Athens/Istanbul loops (Split). letstalkmsc is an independent site (not MSC) run with Caribbean Breeze Travel; its prices are agency-sourced \"starting rates\", so status = secondary. YC suite occupancy (cruisemapper): Deluxe max 4, Interior max 2."
+  },
+  {
+   "lineId": "oceania",
+   "minimumAge": {
+    "text": "Adults-only: all new reservations made from January 7, 2026 are limited to guests 18 and over. Existing bookings with minors are honoured under their original terms. Noah cannot be booked.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment"
+    ]
+   },
+   "childPrograms": [],
+   "babysitting": {
+    "text": "n/a (adults-only)",
+    "status": "secondary",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "n/a",
+    "status": "secondary",
+    "sources": []
+   },
+   "cribs": {
+    "text": "n/a",
+    "status": "secondary",
+    "sources": []
+   },
+   "pools": {
+    "text": "n/a",
+    "status": "secondary",
+    "sources": []
+   },
+   "solo": {
+    "text": "not researched (line ineligible)",
+    "status": "unknown",
+    "sources": []
+   },
+   "included": [],
+   "extra": [],
+   "gratuities": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "dressCode": "",
+   "diningTogether": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": "oceaniacruises.com returned 403 (Akamai) for the announcement page; nclhltd.com press release was refused by the proxy. Best readable source: CruiseMapper news, dated Jan 7, 2026. The status is clear: INELIGIBLE for this family."
+  },
+  {
+   "lineId": "silversea",
+   "minimumAge": {
+    "text": "\"No infants under a specific age (at least six (6) months for most Classic Cruises but five (5) years for Expedition Cruises)\" - US Cruise Ticket Contract s.13d. Noah qualifies for Classic ships.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.silversea.com/guest-terms/united-states/united-states-ctc-en/"
+    ]
+   },
+   "childPrograms": [],
+   "babysitting": {
+    "text": "FAQ: \"there are no special programs for children on board, and Silversea does not provide for the care, entertainment and supervision of children.\"",
+    "status": "confirmed",
+    "sources": [
+     "https://www.silversea.com/travel-informations/faq.html"
+    ]
+   },
+   "infantFare": {
+    "text": "quote-required",
+    "status": "quote-required",
+    "sources": []
+   },
+   "cribs": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "not verified (prices API blocked)",
+    "status": "quote-required",
+    "sources": []
+   },
+   "included": [
+    "Select wines, champagne, spirits",
+    "Onboard service gratuities (except spa)"
+   ],
+   "extra": [],
+   "gratuities": {
+    "text": "Included in all-inclusive fare (except spa).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.silversea.com/travel-informations/faq.html"
+    ]
+   },
+   "dressCode": "From 6 pm: \"modern luxury\"; daytime resort wear",
+   "diningTogether": {
+    "text": "All-suite ship; no class separation.",
+    "status": "estimated",
+    "sources": []
+   },
+   "notes": "Fares are loaded client-side from api2.digital.silversea.com (proxy-refused), so no Silversea prices could be read. Voyage list comes from the official sitemap plus page-data JSON."
+  },
+  {
+   "lineId": "seabourn",
+   "minimumAge": {
+    "text": "Infants must be at least 6 months at embarkation; 12 months for trans-ocean crossings and remote itineraries with more than two consecutive sea days; expeditions 6 years.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.seabourn.com/en/us/faq/health-medical-safety/is-there-a-minimum-age-a-child-must-be-to-take-a-cruise"
+    ]
+   },
+   "childPrograms": [],
+   "babysitting": {
+    "text": "No Seabourn FAQ about kids programmes or babysitting was found in the US sitemap. Treat as none.",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "quote-required",
+    "status": "quote-required",
+    "sources": []
+   },
+   "cribs": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "Not verified. The site runs a solo deal (dealId SBNSOLO_101724 on the homepage); details are quote-required.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.seabourn.com/en/us"
+    ]
+   },
+   "included": [
+    "Fares shown include taxes, fees and port expenses (per guest, double occupancy)"
+   ],
+   "extra": [],
+   "gratuities": {
+    "text": "\"Tipping is neither required nor expected.\"",
+    "status": "confirmed",
+    "sources": [
+     "https://www.seabourn.com/en/us/faq/on-board/are-gratuities-included"
+    ]
+   },
+   "dressCode": "Daytime casual resort wear (FAQ); evening code not extracted",
+   "diningTogether": {
+    "text": "All-suite; no class separation.",
+    "status": "estimated",
+    "sources": []
+   },
+   "notes": "Pricing terms (official): \"Featured prices are per guest based on double occupancy and are inclusive of Cruise Fare, Taxes, Fees and Port Expenses.\""
+  },
+  {
+   "lineId": "azamara",
+   "minimumAge": {
+    "text": "The Azamara FAQ says \"Infants sailing on a cruise must be subject to the 12 month minimum age requirement\". The earlier note cites the medical-needs page and the North America ticket contract as 6 months (12 months for sailings with 3+ consecutive sea days). Noah meets either rule.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.azamara.com/faqs"
+    ]
+   },
+   "childPrograms": [],
+   "babysitting": {
+    "text": "No children's programmes found in FAQ.",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "quote-required",
+    "status": "quote-required",
+    "sources": []
+   },
+   "cribs": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "not verified",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "\"solo voyagers pay a single supplement as low as 125% on select sailings\"",
+    "status": "confirmed",
+    "sources": [
+     "https://www.azamara.com/faqs"
+    ]
+   },
+   "included": [
+    "Gratuities",
+    "Select beverages",
+    "AzAmazing Evenings"
+   ],
+   "extra": [
+    "Premium beverage upgrades"
+   ],
+   "gratuities": {
+    "text": "Included (standard inclusion).",
+    "status": "confirmed",
+    "sources": [
+     "https://www.azamara.com/faqs"
+    ]
+   },
+   "dressCode": "",
+   "diningTogether": {
+    "text": "Single-class ship.",
+    "status": "estimated",
+    "sources": []
+   },
+   "notes": "Fares page: \"Cruise fares listed are starting from/average per person, based on double occupancy ... All taxes, fees and local charges are included.\""
+  },
+  {
+   "lineId": "regent",
+   "minimumAge": {
+    "text": "Not re-verified (rssc.com blocked). See earlier note.",
+    "status": "unknown",
+    "sources": []
+   },
+   "childPrograms": [],
+   "babysitting": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "quote-required",
+    "status": "quote-required",
+    "sources": []
+   },
+   "cribs": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "unknown",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "quote-required",
+    "status": "quote-required",
+    "sources": []
+   },
+   "included": [
+    "Unlimited shore excursions, wines/spirits, gratuities (cruiseline.co.uk)"
+   ],
+   "extra": [],
+   "gratuities": {
+    "text": "Included",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/"
+    ]
+   },
+   "dressCode": "",
+   "diningTogether": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": "A cruiseline.co.uk search (Regent, departures 2027-05-16..06-14, up to 8 nights) returned 5 sailings: GRA270613 (7n, Barcelona-Rome Riviera), GRA270525 (8n), and 3 Seven Seas Explorer Alaska weeks. No Regent sailing of 7 nights or fewer in the window calls Amalfi. GRA270620 (Jun 20, has Amalfi/Positano) is outside the window."
+  }
+ ],
+ "sailings": [
+  {
+   "id": "msc-seaview-2027-05-26-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC Seaview",
+   "voyageCode": "",
+   "title": "MSC Seaview Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-05-26",
+   "returnDate": "2027-06-02",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-26",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "21:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-05-27",
+     "port": "Palermo (Sicily)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-05-28",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-05-29",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-30",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-05-31",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-01",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-02",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "270 sq ft + 85 sq ft balcony",
+     "perPersonDoubleUSD": 3996,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-Seaview-1343"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Naples round trip (embark 21:00 departure = full day ashore; easy land add-on to Amalfi/Positano before or after) + Sicily (Palermo) + Malta; YC1 from $3,996 pp. No Amalfi/Positano/Sorrento/Salerno call and no Croatia/Montenegro.",
+   "notes": "VERIFIED on letstalkmsc sailing page + JSON-LD (priceCurrency USD, lowPrice 3996, InStock). Only YC1 Deluxe Suite is listed as available (no YIN or Royal shown). Deluxe Suite sleeps up to 4 (cruisemapper) so the user+partner+Noah cabin fits; Interior YC suites sleep max 2. Rough family estimate (estimated, not a quote): 4 adults in two YC1 doubles = $15,984; Mom solo assumed up to 2x = $7,992 (MSC solo rule unverified); Noah fare quote-required; + HSC ~EUR560; + any port charges => roughly $24-25k before Noah/taxes. Ship docks Naples 13:00 on return day."
+  },
+  {
+   "id": "msc-seaview-2027-05-19-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC Seaview",
+   "voyageCode": "",
+   "title": "MSC Seaview Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-05-19",
+   "returnDate": "2027-05-26",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-19",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "21:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-05-20",
+     "port": "Palermo (Sicily)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-05-21",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-05-22",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-23",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-05-24",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-05-25",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-05-26",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "270 sq ft + 85 sq ft balcony",
+     "perPersonDoubleUSD": 3876,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-19-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-19-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-Seaview-1343"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Same Seaview rotation one week earlier (Naples-Palermo-Valletta-sea-Barcelona-Marseille-Genoa); YC1 from $3,876 pp. No Amalfi call, no Croatia.",
+   "notes": "Only YC1 listed."
+  },
+  {
+   "id": "msc-seaview-2027-06-09-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC Seaview",
+   "voyageCode": "",
+   "title": "MSC Seaview Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-06-09",
+   "returnDate": "2027-06-16",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-09",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "21:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-06-10",
+     "port": "Palermo (Sicily)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-11",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "09:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-12",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-13",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-14",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-15",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-16",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "270 sq ft + 85 sq ft balcony",
+     "perPersonDoubleUSD": 4096,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-06-09-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-06-09-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-Seaview-1343"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Same Seaview rotation; YC1 from $4,096 pp. No Amalfi call, no Croatia.",
+   "notes": "Only YC1 listed. The Jun 2 Naples departure is NOT in the YC feed (its letstalkmsc URL redirects to the ship page)."
+  },
+  {
+   "id": "msc-world-asia-2027-06-14-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC World Asia",
+   "voyageCode": "",
+   "title": "MSC World Asia Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-06-14",
+   "returnDate": "2027-06-21",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-14",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-06-15",
+     "port": "Messina (Taormina)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-16",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-17",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-18",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-19",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-20",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-21",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "270 sq ft + 50 sq ft balcony",
+     "perPersonDoubleUSD": 4750,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-06-14-naples-7-night"
+    },
+    {
+     "name": "MSC Yacht Club Royal Suite With Whirlpool Bath (YD3)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 7600,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-06-14-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-06-14-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-World-Asia-2185"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Newest ship (World class, entered Med service Dec 2026); Naples embark + Messina/Taormina (Sicily) + Valletta; YC1 from $4,750 pp. No Amalfi call, no Croatia.",
+   "notes": "YC1 $4,750 and YD3 Royal Suite with whirlpool $7,600 pp listed. World Asia YC complex: 144 suites in 7 categories (cruisemapper)."
+  },
+  {
+   "id": "msc-world-asia-2027-05-31-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC World Asia",
+   "voyageCode": "",
+   "title": "MSC World Asia Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-05-31",
+   "returnDate": "2027-06-07",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-31",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-06-01",
+     "port": "Messina (Taormina)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-02",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-03",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-04",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-05",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-06",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-07",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Royal Suite With Whirlpool Bath (YD3)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 7600,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-31-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-31-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-World-Asia-2185"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Naples embark but only the Royal Suite (YD3) is listed, $7,600 pp - far above budget for 3 suites.",
+   "notes": "No YC1/YIN shown for this date."
+  },
+  {
+   "id": "msc-world-asia-2027-05-30-genoa",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC World Asia",
+   "voyageCode": "",
+   "title": "MSC World Asia Yacht Club: 7 nights from Genoa (Portofino), Italy",
+   "departDate": "2027-05-30",
+   "returnDate": "2027-06-06",
+   "nights": 7,
+   "embark": "Genoa (Portofino), Italy",
+   "disembark": "Genoa (Portofino), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-30",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-05-31",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "13:00",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-01",
+     "port": "Messina (Taormina)",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-02",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-03",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-04",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-05",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-06",
+     "port": "Genoa (Portofino)",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Interior Suite (YIN)",
+     "maxGuests": 2,
+     "sizeSqFt": "160 sq ft, no balcony",
+     "perPersonDoubleUSD": 3670,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-30-genoa-portofino-7-night"
+    },
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "270 sq ft + 50 sq ft balcony",
+     "perPersonDoubleUSD": 4640,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-30-genoa-portofino-7-night"
+    },
+    {
+     "name": "MSC Yacht Club Royal Suite With Whirlpool Bath (YD3)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 7610,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-30-genoa-portofino-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-30-genoa-portofino-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-World-Asia-2185"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Genoa embark; Naples on day 2 (13:00-20:00, ~7h - a tight Amalfi/Positano day by road) + Messina/Taormina + Valletta; YIN $3,670, YC1 $4,640, YD3 $7,610 pp.",
+   "notes": "Embark/disembark Genoa. Same rotation also from Genoa May 16 (YIN $3,460 / YC1 $4,430), Jun 6 (YC1 $4,800), Jun 13 (YC1 $4,640 / Duplex YCD $5,330 / Royal YC3 $7,150)."
+  },
+  {
+   "id": "msc-virtuosa-2027-06-05-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC Virtuosa",
+   "voyageCode": "",
+   "title": "MSC Virtuosa Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-06-05",
+   "returnDate": "2027-06-12",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-05",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-06-06",
+     "port": "Livorno",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-06-07",
+     "port": "Marseille (Provence)",
+     "country": "France",
+     "arrive": "10:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-06-08",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "07:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-06-09",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-10",
+     "port": "La Goulette",
+     "country": "Tunisia",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-11",
+     "port": "Palermo (Sicily)",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-12",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Yacht Club Interior Suite (YIN)",
+     "maxGuests": 2,
+     "sizeSqFt": "180 sq ft, no balcony",
+     "perPersonDoubleUSD": 2890,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-virtuosa-2027-06-05-naples-7-night"
+    },
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 4,
+     "sizeSqFt": "305 sq ft + 55 sq ft balcony (cruisemapper lists Deluxe as YC2)",
+     "perPersonDoubleUSD": 3970,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-virtuosa-2027-06-05-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-virtuosa-2027-06-05-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)",
+    "https://www.cruisemapper.com/cabins/MSC-Virtuosa-1981"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Naples embark but rest is Livorno, Marseille, Barcelona, La Goulette (Tunis), Palermo; no Amalfi call, no Croatia. Cheapest YC entry: YIN $2,890 / YC1 $3,970 pp.",
+   "notes": "Jun 12 Naples departure: YIN $3,000 / YC1 $4,190. May 29 Naples: only YJD Duplex with Jacuzzi $4,760. Virtuosa departs Naples 17:00 and returns 06:00."
+  },
+  {
+   "id": "msc-divina-2027-05-27-naples",
+   "lineId": "msc-yacht-club",
+   "ship": "MSC Divina",
+   "voyageCode": "",
+   "title": "MSC Divina Yacht Club: 7 nights from Naples, Italy",
+   "departDate": "2027-05-27",
+   "returnDate": "2027-06-03",
+   "nights": 7,
+   "embark": "Naples, Italy",
+   "disembark": "Naples, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-27",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-05-28",
+     "port": "Rome (Civitavecchia)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-05-29",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-05-30",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "12:00",
+     "depart": "21:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-31",
+     "port": "Marmaris",
+     "country": "Turkey",
+     "arrive": "09:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-06-01",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "20:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-06-02",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-06-03",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "11:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "MSC Yacht Club Deluxe Suite (YC1)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3890,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-divina-2027-05-27-naples-7-night"
+    },
+    {
+     "name": "MSC Yacht Club Deluxe Grand Suite (YCP)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4120,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Only the categories listed are currently shown as bookable in the letstalkmsc Yacht Club feed (other YC categories absent = not offered/sold out/not loaded). Price = \"starting rate per person\", USD; double occupancy assumed (site does not say); taxes/port fees inclusion not stated; excludes Voyagers Club discount.",
+     "status": "secondary",
+     "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-divina-2027-05-27-naples-7-night"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "Not shown on letstalkmsc; msccruisesusa.com blocked. Ask the quote whether taxes/port charges are on top of the YC fare."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": null,
+    "status": "secondary",
+    "note": "Mediterranean Hotel Service Charge is euro-based: Yacht Club EUR16/adult (12+)/night, EUR8/child 2-11/night, under-2 free (letstalkmsc gratuities guide, Aug 2026). For 5 adults x 7 nights = EUR560; Noah free. Charged onboard on US bookings unless prepaid."
+   },
+   "includedHighlights": [
+    "Yacht Club suite, butler + concierge 24h",
+    "Private YC restaurant (open seating) + Top Sail Lounge + private YC sundeck/pool",
+    "Premium Extra drinks package ship-wide (15 alcoholic drinks/day cap)",
+    "Browse Wi-Fi, 2 devices per person",
+    "Thermal suite access, 10% spa discount",
+    "Minibar replenished daily, 24h room service",
+    "Priority embarkation/disembarkation/tendering"
+   ],
+   "officialUrl": "",
+   "otherUrls": [
+    "https://www.letstalkmsc.com/yacht-club/sailings/msc-divina-2027-05-27-naples-7-night",
+    "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Naples round trip to Rome (Civitavecchia), Santorini, Marmaris, Mykonos with 2 sea days - none of the family priority ports. YC1 $3,890 / YCP Deluxe Grand Suite $4,120 pp.",
+   "notes": "Divina YC restaurant redesign due April 2027 (earlier note; not re-verified). Other Divina Naples dates: May 20 ($3,840), Jun 3 ($3,710), Jun 10 ($3,710 / YCP $3,940)."
+  },
+  {
+   "id": "silversea-silver-ray-2027-05-21",
+   "lineId": "silversea",
+   "ship": "Silver Ray",
+   "voyageCode": "RA270521008",
+   "title": "Barcelona to Rome (Civitavecchia), 8 days",
+   "departDate": "2027-05-21",
+   "returnDate": "2027-05-29",
+   "nights": 8,
+   "embark": "Barcelona",
+   "disembark": "Civitavecchia (Rome)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-21",
+     "port": "Barcelona",
+     "country": "",
+     "arrive": "",
+     "depart": "17:30",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "2027-05-22",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "2027-05-23",
+     "port": "Cagliari (Sardinia)",
+     "country": "",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "2027-05-24",
+     "port": "Trapani, Sicily",
+     "country": "",
+     "arrive": "08:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "2027-05-25",
+     "port": "Valletta",
+     "country": "",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "2027-05-26",
+     "port": "Giardini Naxos (Sicily)",
+     "country": "",
+     "arrive": "08:00",
+     "depart": "19:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "2027-05-27",
+     "port": "Agropoli",
+     "country": "",
+     "arrive": "09:00",
+     "depart": "22:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "2027-05-28",
+     "port": "Sorrento",
+     "country": "",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    },
+    {
+     "day": 9,
+     "date": "2027-05-29",
+     "port": "Civitavecchia (Rome)",
+     "country": "",
+     "arrive": "07:00",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Veranda / Premium / Deluxe / Superior / Classic Veranda Suites (categories listed)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Sale (up to 45% off, site banner)",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Prices are loaded from api2.digital.silversea.com, which this container cannot reach.",
+     "status": "quote-required",
+     "source": "https://www.silversea.com/destinations/mediterranean-cruise/barcelona-to-civitavecchia-rome-ra270521008.html"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Onboard service gratuities included in all-inclusive fare (except spa) - Silversea FAQ."
+   },
+   "includedHighlights": [
+    "All-inclusive: select wines/champagne/spirits, onboard gratuities (Silversea FAQ)"
+   ],
+   "officialUrl": "https://www.silversea.com/destinations/mediterranean-cruise/barcelona-to-civitavecchia-rome-ra270521008.html",
+   "otherUrls": [
+    "https://www.silversea.com/page-data/destinations/mediterranean-cruise/barcelona-to-civitavecchia-rome-ra270521008.html/page-data.json"
+   ],
+   "verdict": "ineligible",
+   "verdictReason": "8 nights (limit 7). Otherwise the best Silversea match: Sorrento (May 28, 08:00-18:00), Agropoli (Cilento coast south of Salerno), Giardini Naxos/Taormina, Trapani, Valletta. No Croatia.",
+   "notes": "No Silversea sailing of 7 nights or fewer departing May 16-Jun 14 2027 calls Amalfi/Sorrento/Salerno or Croatia/Montenegro (full sitemap scan). The only <=7-night Med voyage is SN270522007 Silver Nova Athens round trip (Santorini, Nafplion, Bodrum, Rhodes, Patmos). SS270612012 (Silver Shadow, Jun 12-24, 12 nights, Nice to Venice) has Sorrento, Kotor, Dubrovnik, Hvar, Sibenik but is far too long."
+  },
+  {
+   "id": "seabourn-ovation-2027-06-13",
+   "lineId": "seabourn",
+   "ship": "Seabourn Ovation",
+   "voyageCode": "8749 / E7M08D",
+   "title": "8-Day Croatia, Malta & Italy",
+   "departDate": "2027-06-13",
+   "returnDate": "2027-06-21",
+   "nights": 8,
+   "embark": "Fusina (Venice)",
+   "disembark": "Civitavecchia (Rome)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Fusina (Venice), Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Rovinj, Croatia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Vis Island, Croatia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Valletta, Malta",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "Giardini Naxos (Taormina), Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Lipari, Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Sorrento, Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 8,
+     "date": "",
+     "port": "Civitavecchia (Rome), Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Veranda Suite (V3 lowest; V2/V4 $8,838)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 8298,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "promo code NS1 applied; $500 onboard credit amenity",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Penthouse sold out/not priced; Penthouse Spa $19,183; Owners O1 $19,998 / O2 $23,198",
+     "status": "confirmed",
+     "source": "https://www.seabourn.com/api/v2/price/cruise/8749 (official price API; per guest, double occupancy, incl. taxes/fees/port expenses of $32)"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 32,
+    "status": "confirmed",
+    "note": "Included in the fare shown (taxAndFeesCombined)."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "\"Tipping is neither required nor expected\" (Seabourn FAQ)."
+   },
+   "includedHighlights": [
+    "All-suite, ~600 guests",
+    "Drinks and gratuities included (line standard)"
+   ],
+   "officialUrl": "https://www.seabourn.com/en/us/find-a-cruise/e7m08d/8749",
+   "otherUrls": [
+    "https://www.seabourn.com/search/sbncruisesearch (official search JSON)"
+   ],
+   "verdict": "ineligible",
+   "verdictReason": "8 nights (limit 7). Has Sorrento + 2 Croatian ports + Taormina/Lipari - excellent ports. ~$8,300 pp x 6 + solo supplement would exceed $40k.",
+   "notes": ""
+  },
+  {
+   "id": "seabourn-ovation-2027-06-05",
+   "lineId": "seabourn",
+   "ship": "Seabourn Ovation",
+   "voyageCode": "8746 / E7M08C",
+   "title": "8-Day Greece, Italy, Montenegro, Croatia & Slovenia",
+   "departDate": "2027-06-05",
+   "returnDate": "2027-06-13",
+   "nights": 8,
+   "embark": "Piraeus (Athens)",
+   "disembark": "Fusina (Venice)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Piraeus (Athens), Greece",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Nafplion, Greece",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Kotor, Montenegro",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Korcula, Croatia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "Hvar, Croatia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Vodice (Sibenik), Croatia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Piran (Koper), Slovenia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    },
+    {
+     "day": 8,
+     "date": "",
+     "port": "Fusina (Venice), Italy",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "confirmed",
+     "note": "port list from official JSON-LD; times not extracted"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Veranda Suite (V1/V3 lowest; V2/V4 $10,223)",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 9598,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "NS1",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Penthouse/Spa/Owners categories show no price (likely sold out)",
+     "status": "confirmed",
+     "source": "https://www.seabourn.com/api/v2/price/cruise/8746"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 64,
+    "status": "confirmed",
+    "note": "Included in fare shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Tipping not required/expected."
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.seabourn.com/en/us/find-a-cruise/e7m08c/8746",
+   "otherUrls": [],
+   "verdict": "ineligible",
+   "verdictReason": "8 nights; Croatia + Montenegro but no Amalfi; Athens/Venice open-jaw.",
+   "notes": "The only Seabourn <=7-night Med sailings in the window are E7M07C (May 22 Athens-Istanbul, Veranda $11,598 pp) and E7M07D (May 29 Istanbul-Athens, Veranda $7,098 pp) - Greece/Turkey only."
+  },
+  {
+   "id": "azamara-onward-2027-05-16",
+   "lineId": "azamara",
+   "ship": "Azamara Onward",
+   "voyageCode": "ON270516-011",
+   "title": "Italy Intensive Cruise: Taranto, Sicily & Amalfi",
+   "departDate": "2027-05-16",
+   "returnDate": "2027-05-27",
+   "nights": 11,
+   "embark": "Venice (Fusina)",
+   "disembark": "Rome (Civitavecchia)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Venice (Fusina)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 1; Embarks 5:00PM on May 16"
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Piran",
+     "country": "Slovenia",
+     "arrive": "08:00",
+     "depart": "22:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 2; Arrives 8:00AM on May 17  |  Departs 10:00PM on May 17"
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Sibenik",
+     "country": "Croatia",
+     "arrive": "12:00",
+     "depart": "19:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 3; Arrives 12:00PM on May 18  |  Departs 7:00PM on May 18"
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Kotor",
+     "country": "Montenegro",
+     "arrive": "09:30",
+     "depart": "22:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "day 4; Arrives 9:30AM on May 19  |  Departs 10:00PM on May 19"
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "day 5; May 20"
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Taranto",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "22:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 6; Arrives 8:00AM on May 21  |  Departs 10:00PM on May 21"
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Crotone",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 7; Arrives 9:00AM on May 22  |  Departs 6:00PM on May 22"
+    },
+    {
+     "day": 8,
+     "date": "",
+     "port": "Siracusa, Sicily",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 8; Arrives 8:00AM on May 23  |  Departs 5:00PM on May 23"
+    },
+    {
+     "day": 9,
+     "date": "",
+     "port": "Trapani, Sicily",
+     "country": "Italy",
+     "arrive": "09:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 9; Arrives 9:00AM on May 24  |  Departs 6:00PM on May 24"
+    },
+    {
+     "day": 10,
+     "date": "",
+     "port": "Amalfi",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "22:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "day 10; Arrives 8:00AM on May 25  |  Departs 10:00PM on May 25"
+    },
+    {
+     "day": 11,
+     "date": "",
+     "port": "Sorrento",
+     "country": "Italy",
+     "arrive": "07:30",
+     "depart": "17:30",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "day 11; Arrives 7:30AM on May 26  |  Departs 5:30PM on May 26"
+    },
+    {
+     "day": 12,
+     "date": "",
+     "port": "Rome (Civitavecchia)",
+     "country": "Italy",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 12; Debarks 6:00AM on May 27"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4899.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 0 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Oceanview",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 6229.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 7 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Veranda",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 8419.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 5 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Continent Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 12379.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 3 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 170.0,
+    "status": "confirmed",
+    "note": "Included in fares shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Gratuities are a standard inclusion (Azamara FAQ)."
+   },
+   "includedHighlights": [
+    "Gratuities, select drinks, AzAmazing Evenings (FAQ)"
+   ],
+   "officialUrl": "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi",
+   "otherUrls": [
+    "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi/fares"
+   ],
+   "verdict": "ineligible",
+   "verdictReason": "11 nights (limit 7). Port list is the closest to the family wish list of any upscale line: Sibenik, Kotor, Siracusa, Trapani, Amalfi (tender, 08:00-22:00) and Sorrento (tender).",
+   "notes": "Interior shows numberAvailable 0 (guarantee category Z still bookable flag). Solo: \"single supplement as low as 125% on select sailings\" (FAQ)."
+  },
+  {
+   "id": "azamara-onward-2027-05-27",
+   "lineId": "azamara",
+   "ship": "Azamara Onward",
+   "voyageCode": "ON270527-007",
+   "title": "Italy, France & Spain Cruise: Florence, Nice & Barcelona",
+   "departDate": "2027-05-27",
+   "returnDate": "2027-06-03",
+   "nights": 7,
+   "embark": "Rome (Civitavecchia)",
+   "disembark": "Barcelona",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Rome (Civitavecchia)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 1; Embarks 5:00PM on May 27"
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Portoferraio (Elba)",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "20:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "day 2; Arrives 8:00AM on May 28  |  Departs 8:00PM on May 28"
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Florence / Pisa (Livorno)",
+     "country": "Italy",
+     "arrive": "07:30",
+     "depart": "20:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 3 - 4; Arrives 7:30AM on May 29  |  Departs 8:00PM on May 30"
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Portovenere",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "day 5; Arrives 8:00AM on May 31  |  Departs 6:00PM on May 31"
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "Nice",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "20:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 6; Arrives 8:00AM on Jun 01  |  Departs 8:00PM on Jun 01"
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Provence (Marseille)",
+     "country": "France",
+     "arrive": "08:00",
+     "depart": "16:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 7; Arrives 8:00AM on Jun 02  |  Departs 4:00PM on Jun 02"
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "06:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "day 8; Debarks 6:00AM on Jun 03"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2129.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 11 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Oceanview",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 2439.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 45 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Veranda",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 3219.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 84 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Veranda Plus",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 4199.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 6 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Continent Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 5179.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 13 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "Spa Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 8109.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 1 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    },
+    {
+     "name": "World Owner’S Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": 10179.0,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "SUITE INC,Q4 BRAND 26,BLK FRI 26",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "numberAvailable field = 1 (Azamara availability counter; meaning not documented)",
+     "status": "confirmed",
+     "source": "https://www.azamara.com/api/1/services/product/compare-fares-data.json (official; per person double occupancy, taxes/fees included)"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 130.0,
+    "status": "confirmed",
+    "note": "Included in fares shown."
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "confirmed",
+    "note": "Included."
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.azamara.com/cruises/on270527-007-italy-france-spain-cruise-florence-nice-barcelona",
+   "otherUrls": [],
+   "verdict": "weak",
+   "verdictReason": "Only Azamara <=7-night Med sailing in the window, but no Amalfi/Croatia/Sicily (Elba, Livorno overnight, Portovenere, Nice, Marseille). Very affordable.",
+   "notes": "Promotions applied: SUITE INC, Q4 BRAND 26, BLK FRI 26 (end date not shown); original from-price $2,350.38. Other Azamara Med departures in window: ON270603-005 (5n Barcelona-Nice Grand Prix), ON270608-012 (12n Barcelona-Venice incl. Sorrento, Amalfi, Kotor, Sibenik, Koper; from $5,649)."
+  },
+  {
+   "id": "regent-grandeur-2027-06-13",
+   "lineId": "regent",
+   "ship": "Seven Seas Grandeur",
+   "voyageCode": "GRA270613",
+   "title": "Regal Retreat",
+   "departDate": "2027-06-13",
+   "returnDate": "2027-06-20",
+   "nights": 7,
+   "embark": "Barcelona",
+   "disembark": "Civitavecchia (Rome)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Barcelona",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Palamos",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Cannes",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Monaco",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "Cruising the Ligurian Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Portofino",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Livorno",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "",
+     "port": "Civitavecchia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Veranda Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "UK-market fare from GBP 5,219 pp (cruiseline.co.uk; GBP, UK booking terms - not a USD fare)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/"
+    },
+    {
+     "name": "Concierge Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "UK-market fare from GBP 6,339 pp (cruiseline.co.uk; GBP, UK booking terms - not a USD fare)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/"
+    },
+    {
+     "name": "Penthouse Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "UK-market fare from GBP 7,089 pp (cruiseline.co.uk; GBP, UK booking terms - not a USD fare)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "Regent all-inclusive (gratuities, excursions, drinks) per cruiseline.co.uk line page."
+   },
+   "includedHighlights": [
+    "Unlimited shore excursions, fine wines/spirits, gratuities (cruiseline.co.uk)"
+   ],
+   "officialUrl": "https://www.rssc.com/cruises/GRA270613/summary",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/"
+   ],
+   "verdict": "weak",
+   "verdictReason": "The only Regent <=7-night sailing departing in the window (cruiseline.co.uk search, 7-8 nights, 2027-05-16..06-14) - Riviera/Tuscany, no Amalfi, no Croatia.",
+   "notes": ""
+  },
+  {
+   "id": "regent-grandeur-2027-05-25",
+   "lineId": "regent",
+   "ship": "Seven Seas Grandeur",
+   "voyageCode": "GRA270525",
+   "title": "Dalmatian Rhapsody",
+   "departDate": "2027-05-25",
+   "returnDate": "2027-06-02",
+   "nights": 8,
+   "embark": "Civitavecchia (Rome)",
+   "disembark": "Fusina (Venice)",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "",
+     "port": "Civitavecchia",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 2,
+     "date": "",
+     "port": "Naples",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 3,
+     "date": "",
+     "port": "Messina",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 4,
+     "date": "",
+     "port": "Cruising the Ionian Sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 5,
+     "date": "",
+     "port": "Kotor",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 6,
+     "date": "",
+     "port": "Dubrovnik",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 7,
+     "date": "",
+     "port": "Korcula",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 8,
+     "date": "",
+     "port": "Koper",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    },
+    {
+     "day": 9,
+     "date": "",
+     "port": "Fusina",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": ""
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Veranda Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "UK-market fare from GBP 7,739 pp (cruiseline.co.uk; GBP, UK booking terms - not a USD fare)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/dalmatian-rhapsody/250527-8-nights/"
+    },
+    {
+     "name": "Concierge Suite",
+     "maxGuests": 0,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "UK-market fare from GBP 9,169 pp (cruiseline.co.uk; GBP, UK booking terms - not a USD fare)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/dalmatian-rhapsody/250527-8-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 0,
+    "status": "secondary",
+    "note": "Included (all-inclusive)."
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.rssc.com/cruises/GRA270525/summary",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/dalmatian-rhapsody/250527-8-nights/"
+   ],
+   "verdict": "ineligible",
+   "verdictReason": "8 nights; Naples (not Amalfi) + Messina + Kotor + Dubrovnik + Korcula.",
+   "notes": "Ports changed vs the earlier note: now Korcula and Koper (earlier note had Sibenik and Rovinj)."
+  }
+ ],
+ "rejected": [
+  {
+   "what": "MSC World Asia 2027-05-24 and 2027-05-17 Naples departures (Yacht Club)",
+   "reason": "Not in the letstalkmsc Yacht Club feed; the sailing URLs redirect to the ship page (no YC fare shown). World Asia is in Naples those days, but the YC options embark in Genoa, Marseille, Messina or Barcelona.",
+   "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-world-asia-2027-05-24-naples-7-night"
+  },
+  {
+   "what": "MSC Seaview 2027-06-02 Naples (Yacht Club)",
+   "reason": "Not in YC feed (URL redirects to ship page).",
+   "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-06-02-naples-7-night"
+  },
+  {
+   "what": "MSC Splendida Yacht Club, Trieste/Bari/Athens/Istanbul 9-night loops (May 31, Jun 2, 5, 6, 9, 14, 15)",
+   "reason": "9 nights; the only YC itinerary with a Croatian port (Split). From $4,724-5,177 pp.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC World Europa YC (Barcelona/Marseille/Genoa/La Spezia/Civitavecchia/Palma), 21 departures in window",
+   "reason": "No Naples, Amalfi, Sicily or Adriatic. YC from $3,214-4,346 pp.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC Fantasia YC (Civitavecchia/Livorno/Cagliari/Ibiza/Barcelona/Cannes)",
+   "reason": "No priority ports. From $3,366-4,016 pp.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC Musica YC (Civitavecchia/Palermo/Valencia/Ibiza/Marseille/Genoa), from $2,610 pp",
+   "reason": "Only Palermo of the priorities; older ship whose YC is new. Weak.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC Orchestra YC (Bari/Athens Greek loops: Mykonos or Santorini, Katakolon, Argostoli, Corfu), from $3,068 pp YIN",
+   "reason": "Greece only; no Amalfi/Croatia.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC Divina YC Marmaris/Civitavecchia departures",
+   "reason": "Greek/Turkish loop; no priority ports.",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "MSC Virtuosa 2027-05-15 Naples",
+   "reason": "Departs before the May 16 window start.",
+   "source": "https://www.letstalkmsc.com/yacht-club/sailings/msc-virtuosa-2027-05-15-naples-7-night"
+  },
+  {
+   "what": "MSC Grandiosa, Euribia, Seashore, Seascape, Seaside, Bellissima, Poesia, Magnifica, World America YC in May-Jun 2027",
+   "reason": "None sails a Mediterranean YC itinerary departing in the window (non-Med or Northern Europe/Asia/Americas per the feed).",
+   "source": "https://www.letstalkmsc.com/yacht-club/search/results?months=2027-05&months=2027-06&nightsMax=7 (JSON feed behind https://www.letstalkmsc.com/yacht-club/search)"
+  },
+  {
+   "what": "Oceania Cruises (all)",
+   "reason": "Adults-only (18+) for new reservations since Jan 7, 2026.",
+   "source": "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment"
+  },
+  {
+   "what": "Silversea SN270522007 Silver Nova, Athens round trip May 22-29 (7n)",
+   "reason": "Aegean/Turkey only (Santorini, Nafplion, Bodrum, Rhodes, Patmos).",
+   "source": "https://www.silversea.com/destinations/mediterranean-cruise/athens-piraeus-to-athens-piraeus-sn270522007.html"
+  },
+  {
+   "what": "Silversea SS270524008 Silver Shadow, Nice round trip May 24-Jun 1 (8n)",
+   "reason": "8n; Marseille, Sete, Alghero, Ajaccio, Livorno, Portofino - no priorities.",
+   "source": "https://www.silversea.com/destinations/mediterranean-cruise/nice-to-nice-ss270524008.html"
+  },
+  {
+   "what": "Silversea RA270529010 (10n), SS270601011 (11n), SN270529009/SN270607009 (9n), RA270608010 (10n), SS270612012 (12n)",
+   "reason": "Over 7 nights.",
+   "source": "https://www.silversea.com/sitemap-en.xml"
+  },
+  {
+   "what": "Seabourn E7M07C (May 22 Athens-Istanbul, $11,598 pp) / E7M07D (May 29 Istanbul-Athens, $7,098 pp)",
+   "reason": "7n but Greece/Turkey only.",
+   "source": "https://www.seabourn.com/search/sbncruisesearch"
+  },
+  {
+   "what": "Azamara ON270608-012 (Jun 8-20, 12n, Barcelona-Venice; Sorrento, Amalfi, Kotor, Sibenik; from $5,649)",
+   "reason": "12 nights.",
+   "source": "https://www.azamara.com/cruises/on270608-012-best-of-the-mediterranean-cruise-monte-carlo-florence-venice"
+  },
+  {
+   "what": "Azamara ON270603-005 (Jun 3, 5n Barcelona-Saint-Tropez-Nice Grand Prix)",
+   "reason": "No priority ports.",
+   "source": "https://www.azamara.com/sitemap.xml"
+  },
+  {
+   "what": "Regent Seven Seas Explorer Alaska 7n (May 26, Jun 2, Jun 9)",
+   "reason": "Alaska.",
+   "source": "https://www.cruiseline.co.uk/cruises/?cruise_lines=54663"
+  }
+ ],
+ "blockers": [
+  "msccruisesusa.com, msccruises.com, msccruises.co.uk, msccruises.ca: proxy 403. MSC official policies (minimum age, Baby Club drop-off/cost, babysitting, cribs, swim diapers, infant/kid fares, solo supplement, port charges) are NOT verified.",
+  "WebSearch: the shared per-turn quota (200) was already used up before my first query, so 0 searches ran. All findings come from direct fetches of allowed hosts.",
+  "oceaniacruises.com 403; nclhltd.com refused by proxy. Oceania status rests on CruiseMapper (secondary).",
+  "api2.digital.silversea.com refused by proxy, so no Silversea fares.",
+  "rssc.com blocked, so Regent data comes from cruiseline.co.uk (UK market, GBP).",
+  "letstalkmsc shows only the cheapest currently-offered YC categories at a single \"starting rate per person\". It has no solo, infant or 3rd-guest pricing and does not say whether taxes are included. A Caribbean Breeze Travel quote is needed for the real family total.",
+  "Note for other agents: the shared scratchpad file scratchpad/txt.py was overwritten by another agent mid-run; I used scratchpad/msc_agent_tools/ instead."
+ ],
+ "sources": [
+  {
+   "url": "https://www.letstalkmsc.com/yacht-club/sailings/msc-seaview-2027-05-26-naples-7-night",
+   "title": "MSC Seaview Yacht Club: 7 nights from Naples on May 26, 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/yacht-club/search/results?page=1&limit=100&sort=soonest&months=2027-05&months=2027-06&nightsMax=7",
+   "title": "letstalkmsc Yacht Club search JSON (May-Jun 2027, <=7 nights)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/yacht-club/search/results?page=1&limit=100&months=2027-05&months=2027-06&nightsMin=8",
+   "title": "letstalkmsc Yacht Club search JSON (>=8 nights)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/whats-included-in-msc-yacht-club",
+   "title": "What's Included in MSC Yacht Club (updated Nov 20, 2026)",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/how-much-does-msc-yacht-club-cost",
+   "title": "MSC Yacht Club Cost 2026",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/msc-cruises-gratuities-2026",
+   "title": "MSC Cruises Gratuities 2026",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/msc-yacht-club-cabins-explained",
+   "title": "MSC Yacht Club Cabins Explained",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/msc-yacht-club-ships",
+   "title": "MSC Yacht Club ships",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/ocean-cay-for-yacht-club-guests",
+   "title": "Ocean Cay for Yacht Club guests (non-YC access rule)",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/best-msc-ship-for-families",
+   "title": "Best MSC ship for families",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.letstalkmsc.com/guides/whats-included-on-msc-cruises",
+   "title": "What's included on MSC cruises",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/MSC-Seaview-1343",
+   "title": "CruiseMapper MSC Seaview",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/MSC-World-Asia-2185",
+   "title": "CruiseMapper MSC World Asia",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/MSC-Virtuosa-1981",
+   "title": "CruiseMapper MSC Virtuosa",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cabins/MSC-Seaview-1343",
+   "title": "CruiseMapper MSC Seaview cabins",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cabins/MSC-World-Asia-2185",
+   "title": "CruiseMapper MSC World Asia cabins",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cabins/MSC-Virtuosa-1981",
+   "title": "CruiseMapper MSC Virtuosa cabins",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/MSC-Cruises-13",
+   "title": "CruiseMapper MSC Cruises line page",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/msc-yacht-club/",
+   "title": "The Cruise Line - MSC Yacht Club",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/news/15713-oceania-joins-adults-only-segment",
+   "title": "Oceania becomes an adults-only luxury cruise line (Jan 7, 2026)",
+   "accessed": "2026-11-23",
+   "kind": "guide"
+  },
+  {
+   "url": "https://www.silversea.com/sitemap-en.xml",
+   "title": "Silversea sitemap (voyage list)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.silversea.com/destinations/mediterranean-cruise/barcelona-to-civitavecchia-rome-ra270521008.html",
+   "title": "Silversea RA270521008",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.silversea.com/destinations/mediterranean-cruise/nice-to-fusina-venice-ss270612012.html",
+   "title": "Silversea SS270612012",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.silversea.com/travel-informations/faq.html",
+   "title": "Silversea FAQ",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.silversea.com/guest-terms/united-states/united-states-ctc-en/",
+   "title": "Silversea US Cruise Ticket Contract",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/search/sbncruisesearch",
+   "title": "Seabourn cruise search JSON",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/en/us/find-a-cruise/e7m08d/8749",
+   "title": "Seabourn 8-Day Croatia, Malta & Italy",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/en/us/find-a-cruise/e7m08c/8746",
+   "title": "Seabourn 8-Day Greece, Italy, Montenegro, Croatia & Slovenia",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/api/v2/price/cruise/8749",
+   "title": "Seabourn price API 8749",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/en/us/faq/health-medical-safety/is-there-a-minimum-age-a-child-must-be-to-take-a-cruise",
+   "title": "Seabourn minimum age FAQ",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/en/us/faq/on-board/are-gratuities-included",
+   "title": "Seabourn gratuities FAQ",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.seabourn.com/content/experience-fragments/sbn/us/en/taxes_fees_port_expe/taxes-fees-port-expenses-cruise-search-card/master.html",
+   "title": "Seabourn pricing terms",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.azamara.com/sitemap.xml",
+   "title": "Azamara sitemap",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.azamara.com/cruises/on270516-011-italy-intensive-cruise-taranto-sicily-amalfi",
+   "title": "Azamara ON270516-011",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.azamara.com/cruises/on270527-007-italy-france-spain-cruise-florence-nice-barcelona",
+   "title": "Azamara ON270527-007",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.azamara.com/api/1/services/product/compare-fares-data.json?voyageCodeSeaware=ON270516-011&shipCode=ON",
+   "title": "Azamara fares JSON",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.azamara.com/faqs",
+   "title": "Azamara FAQs",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruises/?cruise_lines=54663&date_type=specific&date_specific_start=2027-05-16&date_specific_end=2027-06-14&date_duration_max=8",
+   "title": "The Cruise Line - Regent search",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/regal-retreat/130627-7-nights/",
+   "title": "Regent GRA270613 Regal Retreat",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/regent-seven-seas-cruises/seven-seas-grandeur/dalmatian-rhapsody/250527-8-nights/",
+   "title": "Regent GRA270525 Dalmatian Rhapsody",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  }
+ ]
+}

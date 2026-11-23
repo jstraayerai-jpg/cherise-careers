@@ -1,1 +1,37 @@
-{"intro":"","keyFindings":[],"methodology":[],"blockers":[],"gaps":[]}
+{
+  "intro": "Researched on 23 November 2026. We checked 20 cruise lines and every sailing we could find that departs between May 16 and June 14, 2027, lasts seven nights or fewer and suits a toddler — 19 real sailings in detail. Where a cruise line’s own website could be read, we used it; otherwise reputable agencies. Every fact on this site carries a label saying which.",
+  "keyFindings": [
+    "Only one affordable-ish sailing in our window calls at Amalfi itself and Croatia: Crystal Symphony, May 20–27 (Rome → Malta, with Dubrovnik, Kotor, Corfu and Catania). Its 30% “Seasonal Savings” price ends December 2, 2026.",
+    "Norwegian Sun (May 23 and June 6, Ravenna → Rome) has the fullest Croatia–Montenegro route plus a docked Salerno day — at roughly a third of Crystal’s cruise cost.",
+    "No MSC Yacht Club, Celebrity, Cunard, Princess, Holland America, Silversea, Seabourn, Azamara or Regent sailing of 7 nights or fewer in our window combines the Amalfi Coast with Croatia.",
+    "Oceania became adults-only (18+) for new bookings from January 7, 2026, and Viking and Virgin Voyages are 18+ — none can take Noah.",
+    "Almost no ship offers drop-off care for a 17-month-old: Royal Caribbean’s nursery isn’t on Explorer of the Seas, Norwegian and Celebrity have none, Crystal’s sitters won’t change diapers. Cunard’s free evening Night Nursery (6–23 months, per agency guides) is the notable exception.",
+    "Toddlers in diapers are barred from pools on Crystal, Celebrity, Norwegian and Royal Caribbean (except ships with Baby Splash areas).",
+    "“Venice” cruises usually start somewhere else: Norwegian and Royal Caribbean leave from Ravenna (about 2 hours away); Explora uses Fusina on the lagoon edge.",
+    "Amalfi and Positano are tender ports that can be cancelled in rough seas; Salerno and Naples are docks. A two-night hotel stay is the only way to guarantee Mom’s two Amalfi days.",
+    "Several prices are sale prices with deadlines: Norwegian’s 50%-off sale ends Dec 1, Crystal’s Seasonal Savings Dec 2, Celebrity’s Black Friday fares Nov 23."
+  ],
+  "methodology": [
+    "Hard requirements first: Noah (17–18 months) must be allowed to sail; cruise of 7 nights or fewer; departure after the May 15 graduation; a real, published sailing; and a budget that is achievable or clearly flagged as over.",
+    "Each remaining cruise is scored 0–10 in six categories. Ship, itinerary, Noah, logistics and group scores are written judgements based on the facts shown with each score; the value score is calculated.",
+    "Value = a quality index (50% ship, 30% itinerary, 20% Noah) minus one point for every $3,000 the expected whole-trip cost sits above $30,000 (plus a point for every $3,000 below).",
+    "The overall fit score is the weighted average of the six categories using the family’s weights (starting at 25/25/20/15/10/5), shown out of 100.",
+    "Costs are for all six travellers: three cabins (us with Noah, Mom alone at the solo price, Leah and Curtis), Noah’s fare, taxes and port fees, gratuities, realistic onboard extras, hotels, private transfers, excursions, a birthday dinner and boat day, meals on land and a 5% buffer. Flights are excluded.",
+    "Optimistic, expected and conservative scenarios use the low, middle and high end of every uncertain number at once. Expected uses today’s published prices, including current promotions.",
+    "Prices in pounds or euros are converted at £1 = $1.33 and €1 = $1.16 (planning rates)."
+  ],
+  "blockers": [
+    "Several official sites block automated reading (Cunard, Oceania, Regent, MSC USA, Princess, Holland America, Ritz-Carlton’s booking data, Explora). For those we used UK agency fare data, CruiseMapper and Let’s Talk MSC, and labelled every figure “Agency source”.",
+    "No site would price a 17-month-old as a third guest: child fares are published by Crystal and implied by Norwegian/Royal Caribbean promotions, but every infant fare needs a quote.",
+    "Real-time cabin availability was only visible on Crystal (waitlist flags), Royal Caribbean (“only 8 left”) and Norwegian (“available”). We never claim three cabins are available together.",
+    "A shared web-search allowance ran out during research; later checks relied on reading pages directly, which is why some ports lack published times.",
+    "Wikimedia Commons rate-limited our photo searches, so a few ships and ports have fewer photos than we’d like."
+  ],
+  "gaps": [
+    "Explora’s minimum age, cribs, babysitting and the price of a suite that sleeps three.",
+    "MSC Yacht Club solo supplement, Noah’s fare, port charges and Baby Club rules on MSC Seaview.",
+    "Cunard’s US fares, Night Nursery hours for this voyage and Grill solo pricing.",
+    "Norwegian’s daily service charge amount and solo cabin price on Norwegian Sun.",
+    "2027 Amalfi Coast ferry timetables and US–Naples flights for late May 2027."
+  ]
+}

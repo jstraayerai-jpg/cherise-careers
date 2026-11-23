@@ -47,14 +47,14 @@ export function Layout({ children }: { children: ReactNode }) {
               <span className={`block text-[0.7rem] font-sans font-semibold uppercase tracking-[0.18em] ${isHome ? 'text-gold-bright' : 'text-terracotta'}`}>Mediterranean 2027</span>
             </span>
           </Link>
-          <nav aria-label="Main" className="ml-auto hidden xl:block">
+          <nav aria-label="Main" className="ml-auto hidden min-[1360px]:block">
             <ul className="flex items-center gap-1">
               {NAV.map((n) => (
                 <li key={n.to}>
                   <NavLink
                     to={n.to}
                     className={({ isActive }) =>
-                      `inline-flex min-h-11 items-center rounded-full px-3.5 text-[0.95rem] font-semibold no-underline transition-colors ${
+                      `inline-flex min-h-11 items-center whitespace-nowrap rounded-full px-3 text-[0.95rem] font-semibold no-underline transition-colors ${
                         isActive
                           ? isHome
                             ? 'bg-white text-navy'
@@ -76,7 +76,7 @@ export function Layout({ children }: { children: ReactNode }) {
           </nav>
           <button
             type="button"
-            className={`btn btn-sm ml-auto xl:ml-2 ${isHome ? 'btn-ghost-light' : 'btn-quiet'}`}
+            className={`btn btn-sm ml-auto min-[1360px]:ml-2 ${isHome ? 'btn-ghost-light' : 'btn-quiet'}`}
             aria-expanded={open}
             aria-controls="site-menu"
             onClick={() => setOpen((o) => !o)}
@@ -177,7 +177,7 @@ function Footer() {
             Prices and policies were researched on <strong className="text-white">23 November 2026</strong> from cruise-line websites and reputable agencies. Fares change daily and
             nothing here is a booking quote. Every figure shows whether it is confirmed, an agency figure, an estimate, or needs a quote.
           </p>
-          <p className="mt-3">Photos from Wikimedia Commons under the credited free licences. Map data © OpenStreetMap contributors, © CARTO; coastline from Natural Earth.</p>
+          <p className="mt-3">Photos from Wikimedia Commons under the credited free licences. Map data © OpenStreetMap contributors; coastline from Natural Earth (public domain).</p>
         </div>
       </div>
     </footer>

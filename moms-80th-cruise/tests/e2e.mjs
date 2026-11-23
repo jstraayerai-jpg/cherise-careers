@@ -61,7 +61,11 @@ async function imagesOk(page) {
       img.loading = 'eager'
       if (!img.complete) await new Promise((r) => { img.onload = img.onerror = r; setTimeout(r, 4000) })
     }
-    return imgs.filter((i) => !i.naturalWidth && !i.src.includes('cartocdn')).map((i) => i.src)
+    // Local photos must load. Photos linked from Wikimedia are reported separately: this test machine's
+    // shared IP is rate-limited by Wikimedia, which does not affect the family's own browsers.
+    const broken = imgs.filter((i) => !i.naturalWidth)
+    window.__remoteBroken = (window.__remoteBroken || 0) + broken.filter((i) => i.src.includes('wikimedia.org')).length
+    return broken.filter((i) => !i.src.includes('wikimedia.org')).map((i) => i.src)
   })
 }
 

@@ -1,1 +1,1608 @@
-[]
+[
+ {
+  "id": "crystal",
+  "name": "Crystal",
+  "tier": "luxury",
+  "officialSite": "https://www.crystalcruises.com/",
+  "minimumAge": {
+   "text": "Yes — babies from 6 months may sail; Crystal may limit the number of under-2s per sailing.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard",
+    "crystal-terms"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "No programme for under-3s. A Junior Activities programme runs only on select sailings with 12+ children, from about age 3.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Junior Activities (Fantasia playroom)",
+    "ages": "About 3–17 (age not restated on current pages)",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Set daily schedule",
+    "availability": "Select sailings only, if 12+ children are booked",
+    "status": "confirmed",
+    "sources": [
+     "crystal-faq-onboard"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "In-suite babysitter for children over 1, up to 3 hours, booked through Reception or your butler with 24 hours’ notice. Sitters do not change diapers; hourly fee on request.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard"
+   ]
+  },
+  "infantFare": {
+   "text": "No infant fare is published. Each room type lists a third-guest (child) fare — about $3,000–$3,700 on this voyage — plus the $400 port charge. Ask whether a 17-month-old is priced the same.",
+   "status": "quote-required",
+   "sources": [
+    "crystal-csy-0520"
+   ]
+  },
+  "cribs": {
+   "text": "Cribs or playpens for babies 6–24 months, requested on the booking. Noah qualifies.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard"
+   ]
+  },
+  "pools": {
+   "text": "Babies and toddlers are not allowed in the pools or hot tubs, even in swim diapers.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard"
+   ]
+  },
+  "solo": {
+   "text": "Crystal publishes a solo price for every room type: about 151% of the per-person fare in a Sapphire Ocean View Suite; dedicated Single Ocean View rooms were waitlisted.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-csy-0520"
+   ]
+  },
+  "included": [
+   "All restaurants except The Vintage Room, with open seating in the Waterside main restaurant",
+   "One reservation each at Umi Uma (Nobu Matsuhisa) and Osteria d’Ovidio per guest",
+   "Fine wines, Champagne, spirits, specialty coffees and an in-suite minibar",
+   "Gratuities for housekeeping, bar and dining staff",
+   "Standard Wi-Fi",
+   "Afternoon tea, gelato, self-service laundry"
+  ],
+  "extra": [
+   "The Vintage Room",
+   "Extra specialty-dining visits ($75 pp)",
+   "Premium Wi-Fi ($20/day)",
+   "Spa (20% service charge)",
+   "Shore excursions",
+   "Babysitting",
+   "Port charge ($400 per guest on this voyage)"
+  ],
+  "gratuities": {
+   "text": "Included for housekeeping, bar and dining crew; extra tips are optional.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-faq-onboard"
+   ]
+  },
+  "atmosphere": "Small, quiet and polished — the closest in feel to Oceania. About 600 guests and nearly one crew member per guest.",
+  "dressCode": "Casual by day; “Evening Resort” every night on this voyage (no formal nights, jackets optional).",
+  "dining": "Crystal’s great strength: open-seating Waterside, Nobu’s Umi Uma, Alajmo family’s Osteria d’Ovidio and Beefbar, mostly included.",
+  "diningTogether": {
+   "text": "Yes — open seating with tables for up to eight; specialty-restaurant bookings may need two reservations of three.",
+   "status": "confirmed",
+   "sources": [
+    "crystal-allinc",
+    "crystal-faq-dining"
+   ]
+  },
+  "notes": "Deposit refundable (less a fee) until final payment, 120 days before sailing. Crystal’s “Welcome Aboard” offer gives 2.5% off to guests new to Crystal with another line’s loyalty number — Mom’s Oceania or Viking history may qualify."
+ },
+ {
+  "id": "explora",
+  "name": "Explora Journeys",
+  "tier": "luxury",
+  "officialSite": "https://www.explorajourneys.com/",
+  "minimumAge": {
+   "text": "Yes, very likely — infants have sailed since launch (a 2023 family programme let 6–23-month-olds sail free). The official minimum age could not be read.",
+   "status": "secondary",
+   "sources": [
+    "cm-explora1"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Nautilus Club is for ages 6–17 only. Nothing for under-3s; babysitting not confirmed.",
+   "status": "secondary",
+   "sources": [
+    "cl-explora-line"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Nautilus Club",
+    "ages": "6–17",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Not published in readable sources",
+    "availability": "All sailings (agency)",
+    "status": "secondary",
+    "sources": [
+     "cl-explora-line"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "Not found in any readable source — ask Explora.",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "A 2023 programme let infants 6–23 months sail free in family suites; current policy needs a quote.",
+   "status": "quote-required",
+   "sources": [
+    "cm-explora1"
+   ]
+  },
+  "cribs": {
+   "text": "Not confirmed — ask when booking.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Toddler/swim-diaper rule not found. Nautilus Club has its own pool; Helios pool is adults-only.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "No standing solo discount: a solo guest generally pays for the whole suite (about 2× the per-person fare), though occasional low-supplement offers appear.",
+   "status": "secondary",
+   "sources": [
+    "cl-explora-line"
+   ]
+  },
+  "included": [
+   "Most restaurants (Anthology costs extra) and 24-hour in-suite dining",
+   "Unlimited drinks including Champagne and fine wines",
+   "High-speed Wi-Fi",
+   "All gratuities",
+   "Thermal spa access, fitness"
+  ],
+  "extra": [
+   "Anthology fine-dining restaurant",
+   "Shore excursions",
+   "Spa treatments",
+   "Taxes and port fees (amount not shown by the agency)"
+  ],
+  "gratuities": {
+   "text": "Included.",
+   "status": "secondary",
+   "sources": [
+    "cl-explora-line"
+   ]
+  },
+  "atmosphere": "Modern “ocean residence” — every suite has a terrace, lots of space per guest, quietly contemporary design.",
+  "dressCode": "Relaxed elegance; no formal nights.",
+  "dining": "Nine or more venues from Mediterranean to Asian, almost all included — a genuine foodie ship.",
+  "diningTogether": {
+   "text": "Yes — no fixed seating; the main restaurant takes walk-ins.",
+   "status": "secondary",
+   "sources": [
+    "cl-explora-line"
+   ]
+  },
+  "notes": "explorajourneys.com could not be read from our research tools; all Explora prices come from agencies (UK prices in £ and CruiseMapper US “from” prices)."
+ },
+ {
+  "id": "rcyc",
+  "name": "The Ritz-Carlton Yacht Collection",
+  "tier": "luxury",
+  "officialSite": "https://www.ritzcarltonyachtcollection.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months (1 year if there are 3+ sea days in a row).",
+   "status": "secondary",
+   "sources": [
+    "cl-evrima-0612"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Ritz Kids is for ages 4–12; no babysitting is provided.",
+   "status": "secondary",
+   "sources": [
+    "cl-evrima-0612"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Ritz Kids",
+    "ages": "4–12",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Select sailings",
+    "availability": "Select sailings",
+    "status": "secondary",
+    "sources": []
+   }
+  ],
+  "babysitting": {
+   "text": "Not provided, per an older official document.",
+   "status": "secondary",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "Third guest pays 50% of the fare (age caps conflict); no infant fare found.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Limited number — request at booking.",
+   "status": "secondary",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Solo guests pay 200% in all categories.",
+   "status": "secondary",
+   "sources": []
+  },
+  "included": [
+   "Dining",
+   "Drinks",
+   "Gratuities",
+   "Wi-Fi"
+  ],
+  "extra": [
+   "S.E.A. tasting menu",
+   "Spa",
+   "Excursions"
+  ],
+  "gratuities": {
+   "text": "Included.",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "A private-yacht feel: about 300 guests, a marina platform at the stern, every suite with a terrace.",
+  "dressCode": "“Yacht sophisticated” — smart casual evenings, no formal nights.",
+  "dining": "Small, high-end restaurants including a tasting-menu venue.",
+  "diningTogether": {
+   "text": "Yes — open seating.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": ""
+ },
+ {
+  "id": "msc",
+  "name": "MSC Cruises — Yacht Club",
+  "tier": "upper-premium",
+  "officialSite": "https://www.msccruisesusa.com/",
+  "minimumAge": {
+   "text": "Yes — MSC sails babies from 6 months (official site unreadable; consistent across agency guides).",
+   "status": "secondary",
+   "sources": [
+    "cm-msc-line"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes",
+  "childcareSummary": {
+   "text": "Baby Club for 6–36 months (with parents present) and Mini Club from 3. Whether any drop-off care exists for under-3s is unconfirmed.",
+   "status": "secondary",
+   "sources": [
+    "ltm-families",
+    "cm-msc-line"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Baby Club (with Chicco)",
+    "ages": "6–36 months",
+    "dropOff": false,
+    "cost": "Included",
+    "hours": "Set sessions",
+    "availability": "Most ships",
+    "status": "secondary",
+    "sources": [
+     "ltm-families"
+    ]
+   },
+   {
+    "name": "Mini Club",
+    "ages": "3–6",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Daily, including evenings",
+    "availability": "All ships",
+    "status": "secondary",
+    "sources": [
+     "cm-msc-line"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "Not confirmed in readable sources — ask MSC.",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "MSC often charges children only port fees as 3rd/4th guests, but whether that applies to Yacht Club on this sailing needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Not confirmed — request at booking.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not confirmed; large MSC ships have kids’ splash areas.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Single supplement not published for Yacht Club; assume up to double the per-person fare until quoted.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "Private Yacht Club restaurant, lounge and pool deck",
+   "24-hour butler and concierge",
+   "Premium drinks package in Yacht Club areas",
+   "Wi-Fi (package level varies)",
+   "Priority boarding and tenders"
+  ],
+  "extra": [
+   "Hotel service charge (Yacht Club €16 per adult per night; €8 per child 2–11; under-2 free)",
+   "Specialty restaurants outside the Yacht Club",
+   "Excursions",
+   "Port charges (amount not shown)"
+  ],
+  "gratuities": {
+   "text": "Not included: €16 per adult per night in Yacht Club; Noah (under 2) free.",
+   "status": "secondary",
+   "sources": [
+    "ltm-gratuities"
+   ]
+  },
+  "atmosphere": "A calm, private enclave of about 100 suites on top of a big, busy family ship — quiet when you want it, splash parks when Noah does.",
+  "dressCode": "Casual by day; smart casual evenings with one or two optional “gala” nights.",
+  "dining": "Good, not exceptional: the Yacht Club restaurant is the best food on board; the main ship is mass-market.",
+  "diningTogether": {
+   "text": "Only if all three cabins are Yacht Club — guests outside the Yacht Club cannot use its restaurant.",
+   "status": "secondary",
+   "sources": [
+    "ltm-yc-included"
+   ]
+  },
+  "notes": "msccruisesusa.com blocks automated reading; Yacht Club prices come from the Let’s Talk MSC agency feed (USD)."
+ },
+ {
+  "id": "cunard",
+  "name": "Cunard",
+  "tier": "premium",
+  "officialSite": "https://www.cunard.com/en-us",
+  "minimumAge": {
+   "text": "Yes — sources say 6 months (Night Nursery from 6 months) or 12 months; Noah meets both.",
+   "status": "secondary",
+   "sources": [
+    "cm-cunard"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes",
+  "childcareSummary": {
+   "text": "A free evening Night Nursery for 6–23 months, plus the Play Zone (under-2s with a parent). Details are from agency guides; confirm for this voyage.",
+   "status": "secondary",
+   "sources": [
+    "cm-cunard"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Night Nursery",
+    "ages": "6–23 months",
+    "dropOff": true,
+    "cost": "Free",
+    "hours": "About 6:30–11 pm; child must arrive settled or asleep",
+    "availability": "First come, first served; may not run every voyage",
+    "status": "secondary",
+    "sources": [
+     "cm-cunard"
+    ]
+   },
+   {
+    "name": "Play Zone",
+    "ages": "2–7 (under-2s with a parent)",
+    "dropOff": false,
+    "cost": "Free",
+    "hours": "9–12, 2–5, 6 pm–midnight",
+    "availability": "All voyages",
+    "status": "secondary",
+    "sources": [
+     "cm-cunard"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "Group babysitting is reportedly complimentary; no in-cabin sitters.",
+   "status": "secondary",
+   "sources": [
+    "cm-cunard"
+   ]
+  },
+  "infantFare": {
+   "text": "Children 12–24 months reportedly sail free as 3rd/4th guest, excluding government fees.",
+   "status": "secondary",
+   "sources": [
+    "cm-cunard"
+   ]
+  },
+  "cribs": {
+   "text": "Not found in readable sources — request at booking.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found in readable sources.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Queen Elizabeth has dedicated single cabins (Single Inside £1,839 on Q712A, waitlisted); solo in a Grill suite needs a quote.",
+   "status": "secondary",
+   "sources": [
+    "cl-qe-q712a"
+   ]
+  },
+  "included": [
+   "Meals in your assigned restaurant (Britannia or the Princess/Queens Grill)",
+   "Afternoon tea",
+   "Grills Lounge and private terrace for suite guests",
+   "Wi-Fi for suite guests (agency)"
+  ],
+  "extra": [
+   "Drinks",
+   "Specialty dining",
+   "Gratuities ($16–18 per person per day)",
+   "Spa",
+   "Excursions"
+  ],
+  "gratuities": {
+   "text": "Added automatically: about $16 per person per day (Britannia), $18 (Grills).",
+   "status": "secondary",
+   "sources": [
+    "cl-cunard-faq"
+   ]
+  },
+  "atmosphere": "A classic ocean liner — art deco, ballroom, afternoon tea, a British sense of occasion.",
+  "dressCode": "Two or three Gala evenings a week (black tie or dark suit); smart attire other nights. The most formal option here.",
+  "dining": "Princess Grill suites get their own restaurant with à-la-carte service — the Grill experience is the reason to choose Cunard.",
+  "diningTogether": {
+   "text": "Yes if all three cabins are Princess Grill; Grill and Britannia guests eat in different restaurants.",
+   "status": "secondary",
+   "sources": [
+    "cm-qe"
+   ]
+  },
+  "notes": "cunard.com blocks automated reading; fares come from a UK agency in pounds."
+ },
+ {
+  "id": "celebrity",
+  "name": "Celebrity Cruises",
+  "tier": "premium",
+  "officialSite": "https://www.celebritycruises.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-faq"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Camp at Sea is for potty-trained 3–12-year-olds only. No nursery, no drop-off care for under-3s and no babysitting.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-camp",
+    "celeb-faq"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Camp at Sea",
+    "ages": "3–12, toilet-trained",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Daily",
+    "availability": "All sailings",
+    "status": "confirmed",
+    "sources": [
+     "celeb-camp"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "Not offered.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-faq"
+   ]
+  },
+  "infantFare": {
+   "text": "Third-guest fares need a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Available on request (confirm at booking).",
+   "status": "quote-required",
+   "sources": []
+  },
+  "pools": {
+   "text": "Swim diapers are not allowed in pools.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-faq"
+   ]
+  },
+  "solo": {
+   "text": "Solo fares need a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "Suites (The Retreat): premium drinks, Wi-Fi, Luminae restaurant, Retreat lounge",
+   "Main dining and buffet"
+  ],
+  "extra": [
+   "Gratuities $19.50–24.50 per person per day",
+   "Drinks and Wi-Fi outside suites unless “All Included” is chosen"
+  ],
+  "gratuities": {
+   "text": "Not included: $19.50 (standard), $20.50 (Concierge/Aqua), $24.50 (suites) per person per day.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-faq"
+   ]
+  },
+  "atmosphere": "Modern premium, well run, adult-leaning; Infinity is a 2001 ship modernised in 2015.",
+  "dressCode": "Smart casual; one optional “Evening Chic” night.",
+  "dining": "Good main dining; Luminae for Retreat guests is the highlight.",
+  "diningTogether": {
+   "text": "Retreat guests can bring family to Luminae for a fee; otherwise the main restaurant.",
+   "status": "confirmed",
+   "sources": [
+    "celeb-faq"
+   ]
+  },
+  "notes": "Prices were captured during a Black Friday promotion ending Nov 23, 2026."
+ },
+ {
+  "id": "ncl",
+  "name": "Norwegian Cruise Line",
+  "tier": "mainstream",
+  "officialSite": "https://www.ncl.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months (12 months with 3+ sea days; these routes have none).",
+   "status": "confirmed",
+   "sources": [
+    "ncl-age"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "No drop-off care for under-3s: Guppies (6 months–3 years) is a parent-and-child play session. Splash Academy is 3–12.",
+   "status": "confirmed",
+   "sources": [
+    "ncl-babysit",
+    "ncl-age"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Guppies Open Play",
+    "ages": "6 months–3 years",
+    "dropOff": false,
+    "cost": "Included",
+    "hours": "Scheduled sessions",
+    "availability": "Fleetwide",
+    "status": "confirmed",
+    "sources": [
+     "ncl-age"
+    ]
+   },
+   {
+    "name": "Splash Academy",
+    "ages": "3–12",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Daily when at sea and in port",
+    "availability": "Fleetwide",
+    "status": "confirmed",
+    "sources": [
+     "ncl-age"
+    ]
+   },
+   {
+    "name": "Late Night Fun Zone",
+    "ages": "3–12",
+    "dropOff": true,
+    "cost": "$10 per hour",
+    "hours": "Late evenings",
+    "availability": "Fleetwide",
+    "status": "confirmed",
+    "sources": [
+     "ncl-babysit"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "None: “Norwegian Cruise Line does not provide one-on-one care or babysitting on any ship.”",
+   "status": "confirmed",
+   "sources": [
+    "ncl-babysit"
+   ]
+  },
+  "infantFare": {
+   "text": "“Kids Sail Free” on these sailings: a third guest pays only taxes and port fees.",
+   "status": "confirmed",
+   "sources": [
+    "ncl-sun-ravciv"
+   ]
+  },
+  "cribs": {
+   "text": "Not found on the official pages we could read — request at booking.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Guests must be fully toilet-trained; swim diapers are not allowed in pools or hot tubs. No baby splash area on Norwegian Sun.",
+   "status": "confirmed",
+   "sources": [
+    "ncl-terms"
+   ]
+  },
+  "solo": {
+   "text": "Norwegian lists solo cabins “priced for one” fleetwide, including the Sun, but no price was shown; otherwise 200%.",
+   "status": "confirmed",
+   "sources": [
+    "ncl-solo"
+   ]
+  },
+  "included": [
+   "Main dining rooms, buffet and cafés",
+   "Entertainment",
+   "Splash Academy (3–12) and Guppies sessions",
+   "“Free at Sea” perks (open bar, 3 specialty meals, some Wi-Fi) if the $28.50/day package charge is prepaid"
+  ],
+  "extra": [
+   "Daily service charge",
+   "Free at Sea package charge ($28.50 per adult per day)",
+   "Specialty restaurants beyond the package",
+   "Wi-Fi beyond 150 minutes",
+   "Excursions"
+  ],
+  "gratuities": {
+   "text": "A daily service charge applies; the amount wasn’t shown on pages we could read (about $20 per person per day is typical).",
+   "status": "estimated",
+   "sources": [
+    "ncl-terms"
+   ]
+  },
+  "atmosphere": "Casual, flexible and friendly — no dress code, eat when you like.",
+  "dressCode": "Resort casual every night.",
+  "dining": "Two included main restaurants plus paid specialty restaurants; solid but not memorable.",
+  "diningTogether": {
+   "text": "Yes — Freestyle dining: tables for six on request at any time.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Norwegian Sun has no Haven suite complex."
+ },
+ {
+  "id": "rci",
+  "name": "Royal Caribbean",
+  "tier": "mainstream",
+  "officialSite": "https://www.royalcaribbean.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months (12 months with 3+ sea days).",
+   "status": "confirmed",
+   "sources": [
+    "rci-age"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "The Royal Babies & Tots Nursery (6–36 months, $9–12/hour) exists only on select ships — not Explorer of the Seas. Adventure Ocean starts at 3.",
+   "status": "confirmed",
+   "sources": [
+    "rci-kids",
+    "rci-sitter"
+   ]
+  },
+  "programs": [
+   {
+    "name": "Royal Babies & Tots Nursery",
+    "ages": "6–36 months",
+    "dropOff": true,
+    "cost": "$9–12 per hour",
+    "hours": "Not published",
+    "availability": "Select ships only — not on Explorer of the Seas",
+    "status": "confirmed",
+    "sources": [
+     "rci-kids"
+    ]
+   },
+   {
+    "name": "Adventure Ocean",
+    "ages": "3–11",
+    "dropOff": true,
+    "cost": "Included",
+    "hours": "Daily",
+    "availability": "All ships",
+    "status": "confirmed",
+    "sources": [
+     "rci-kids"
+    ]
+   }
+  ],
+  "babysitting": {
+   "text": "No in-cabin babysitting any more; only group sessions for ages 3+.",
+   "status": "confirmed",
+   "sources": [
+    "rci-sitter"
+   ]
+  },
+  "infantFare": {
+   "text": "Children pay a fare plus taxes; under the current sale a third guest on Explorer adds only the $193.69 taxes.",
+   "status": "confirmed",
+   "sources": [
+    "rci-ex-0517"
+   ]
+  },
+  "cribs": {
+   "text": "Free cribs on request for children up to 30 lb and 35 in.",
+   "status": "confirmed",
+   "sources": [
+    "rci-cribs"
+   ]
+  },
+  "pools": {
+   "text": "Children in diapers may only use “Baby Splash” areas, which Explorer of the Seas doesn’t have.",
+   "status": "confirmed",
+   "sources": [
+    "rci-pools"
+   ]
+  },
+  "solo": {
+   "text": "A single guest pays about 200% of the per-person fare; Explorer has no solo cabins.",
+   "status": "confirmed",
+   "sources": [
+    "rci-ex-0517"
+   ]
+  },
+  "included": [
+   "Main dining room and buffet",
+   "Shows and most activities",
+   "Adventure Ocean (3–11)"
+  ],
+  "extra": [
+   "Gratuities ($18.50 per guest per day)",
+   "Drinks packages",
+   "Wi-Fi",
+   "Specialty dining",
+   "Nursery (on ships that have one)"
+  ],
+  "gratuities": {
+   "text": "$18.50 per guest per day ($21 in suites), added automatically.",
+   "status": "confirmed",
+   "sources": [
+    "rci-grat"
+   ]
+  },
+  "atmosphere": "Big, energetic family resort ships with lots of activities.",
+  "dressCode": "Casual; two optional “Dress Your Best” nights.",
+  "dining": "Reliable main dining; specialty restaurants extra.",
+  "diningTogether": {
+   "text": "Yes — My Time Dining or a set table for six.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Odyssey and Legend of the Seas have the nursery and baby splash areas but their routes miss Amalfi and Croatia."
+ },
+ {
+  "id": "hal",
+  "name": "Holland America Line",
+  "tier": "premium",
+  "officialSite": "https://www.hollandamerica.com/",
+  "minimumAge": {
+   "text": "Not confirmed from a readable official source (6 months is typical).",
+   "status": "unknown",
+   "sources": []
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Club HAL starts at age 3; nothing for under-3s.",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "Main dining"
+  ],
+  "extra": [
+   "Gratuities $17–19 pp/day",
+   "Drinks",
+   "Wi-Fi"
+  ],
+  "gratuities": {
+   "text": "About $17 per person per day (agency guide).",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "Calm, traditional premium.",
+  "dressCode": "Smart casual; dressy nights.",
+  "dining": "Good.",
+  "diningTogether": {
+   "text": "Yes.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Official site not readable by our tools."
+ },
+ {
+  "id": "princess",
+  "name": "Princess Cruises",
+  "tier": "premium",
+  "officialSite": "https://www.princess.com/",
+  "minimumAge": {
+   "text": "Not confirmed from a readable official source (6 months is typical).",
+   "status": "unknown",
+   "sources": []
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Camp Discovery starts at 3; under-3s only with a parent.",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not confirmed.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "Main dining"
+  ],
+  "extra": [
+   "Gratuities $17–19 pp/day",
+   "Drinks",
+   "Wi-Fi"
+  ],
+  "gratuities": {
+   "text": "About $17 per person per day (agency guide).",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "Large modern ships; suites have the Sanctuary.",
+  "dressCode": "Smart casual; optional formal nights.",
+  "dining": "Good.",
+  "diningTogether": {
+   "text": "Yes.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Official site not readable by our tools."
+ },
+ {
+  "id": "disney",
+  "name": "Disney Cruise Line",
+  "tier": "premium",
+  "officialSite": "https://disneycruise.disney.go.com/",
+  "minimumAge": {
+   "text": "Not confirmed (official site not reachable from our tools).",
+   "status": "unknown",
+   "sources": []
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes",
+  "childcareSummary": {
+   "text": "It’s a Small World Nursery for 6 months–3 years (the gold standard for toddler drop-off care); price and hours not confirmed.",
+   "status": "secondary",
+   "sources": [
+    "cm-disney-wish"
+   ]
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "The nursery acts as babysitting (agency guide).",
+   "status": "secondary",
+   "sources": [
+    "cm-disney-wish"
+   ]
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "Big, character-filled family ship — the opposite of what we want for Mom.",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "Rotational dining for families.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Disney Wish is in Europe in summer 2027, but its only ≤7-night sailing in our window (May 22, Barcelona round trip) has unpublished ports."
+ },
+ {
+  "id": "regent",
+  "name": "Regent Seven Seas",
+  "tier": "luxury",
+  "officialSite": "https://www.rssc.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months (1 year with 3+ sea days).",
+   "status": "secondary",
+   "sources": [
+    "rssc-gra270620"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Club Mariner for ages 5–17 on select sailings; nothing for under-3s, no babysitting.",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not offered.",
+   "status": "secondary",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "Third guests 17 and under from $1,299 on select voyages.",
+   "status": "secondary",
+   "sources": []
+  },
+  "cribs": {
+   "text": "On request.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "Almost everything, including excursions and specialty dining"
+  ],
+  "extra": [
+   "Premium wines, spa"
+  ],
+  "gratuities": {
+   "text": "Included.",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "Very spacious all-inclusive luxury.",
+  "dressCode": "Elegant casual.",
+  "dining": "Excellent.",
+  "diningTogether": {
+   "text": "Open seating.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "No ≤7-night sailing in our window calls at the Amalfi Coast (June 13 has none; June 20 is outside the window; May 25 is 8 nights)."
+ },
+ {
+  "id": "silversea",
+  "name": "Silversea",
+  "tier": "luxury",
+  "officialSite": "https://www.silversea.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months on classic ships.",
+   "status": "confirmed",
+   "sources": [
+    "silversea-faq"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "No children’s programme and no babysitting.",
+   "status": "confirmed",
+   "sources": [
+    "silversea-faq"
+   ]
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not offered.",
+   "status": "confirmed",
+   "sources": [
+    "silversea-faq"
+   ]
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "On request.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "All-inclusive"
+  ],
+  "extra": [],
+  "gratuities": {
+   "text": "Included.",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "Intimate, quiet luxury.",
+  "dressCode": "Elegant.",
+  "dining": "Very good.",
+  "diningTogether": {
+   "text": "Open seating.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Nearest fit is 8 nights (May 21 Barcelona–Rome, Sorrento only)."
+ },
+ {
+  "id": "seabourn",
+  "name": "Seabourn",
+  "tier": "luxury",
+  "officialSite": "https://www.seabourn.com/",
+  "minimumAge": {
+   "text": "Yes — 6 months under the current contract (an FAQ still says 12 months on some voyages).",
+   "status": "confirmed",
+   "sources": [
+    "seabourn-age"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "No children’s club.",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not offered.",
+   "status": "secondary",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "On request.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "All-inclusive"
+  ],
+  "extra": [],
+  "gratuities": {
+   "text": "Included.",
+   "status": "confirmed",
+   "sources": []
+  },
+  "atmosphere": "Intimate luxury.",
+  "dressCode": "Elegant casual.",
+  "dining": "Very good.",
+  "diningTogether": {
+   "text": "Open seating.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Nearest fit is 8 nights (June 13 Venice–Rome with Sorrento, from $8,298 pp)."
+ },
+ {
+  "id": "azamara",
+  "name": "Azamara",
+  "tier": "upper-premium",
+  "officialSite": "https://www.azamara.com/",
+  "minimumAge": {
+   "text": "Yes — 12 months for this trip (Azamara’s own pages say 6 or 12 months).",
+   "status": "confirmed",
+   "sources": [
+    "azamara-faq"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "No children’s facilities or babysitting.",
+   "status": "confirmed",
+   "sources": [
+    "azamara-faq"
+   ]
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Not offered.",
+   "status": "confirmed",
+   "sources": [
+    "azamara-faq"
+   ]
+  },
+  "infantFare": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "cribs": {
+   "text": "On request.",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "Not found.",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Needs a quote.",
+   "status": "quote-required",
+   "sources": []
+  },
+  "included": [
+   "House wines and spirits, gratuities"
+  ],
+  "extra": [],
+  "gratuities": {
+   "text": "Included.",
+   "status": "secondary",
+   "sources": []
+  },
+  "atmosphere": "Small-ship, destination-heavy.",
+  "dressCode": "Resort casual.",
+  "dining": "Good.",
+  "diningTogether": {
+   "text": "Open seating.",
+   "status": "secondary",
+   "sources": []
+  },
+  "notes": "Its best match (May 16, Venice–Rome with Amalfi, Sorrento and Kotor) is 11 nights."
+ },
+ {
+  "id": "oceania",
+  "name": "Oceania Cruises",
+  "tier": "upper-premium",
+  "officialSite": "https://www.oceaniacruises.com/",
+  "minimumAge": {
+   "text": "No — Oceania became adults-only (18+) for new bookings from January 7, 2026.",
+   "status": "confirmed",
+   "sources": [
+    "oceania-press",
+    "nclh-oceania",
+    "cm-oceania-adults"
+   ]
+  },
+  "toddlerEligible": false,
+  "noahVerdict": "no",
+  "childcareSummary": {
+   "text": "Not applicable — no children accepted.",
+   "status": "secondary",
+   "sources": [
+    "cm-oceania-adults"
+   ]
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "cribs": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Solo cabins on newer ships",
+   "status": "secondary",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "notes": "Mom loves Oceania, but it changed its policy in 2026 — children used to be welcome from 6 months. The official site blocks automated reading, so confirm with Oceania if in doubt."
+ },
+ {
+  "id": "viking",
+  "name": "Viking",
+  "tier": "upper-premium",
+  "officialSite": "https://www.vikingcruises.com/",
+  "minimumAge": {
+   "text": "No — every guest must be 18 or older.",
+   "status": "confirmed",
+   "sources": [
+    "viking-faq"
+   ]
+  },
+  "toddlerEligible": false,
+  "noahVerdict": "no",
+  "childcareSummary": {
+   "text": "Not applicable.",
+   "status": "confirmed",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "cribs": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "notes": "Adults-only by design."
+ },
+ {
+  "id": "virgin",
+  "name": "Virgin Voyages",
+  "tier": "premium",
+  "officialSite": "https://www.virginvoyages.com/",
+  "minimumAge": {
+   "text": "No — adults only (18+).",
+   "status": "secondary",
+   "sources": []
+  },
+  "toddlerEligible": false,
+  "noahVerdict": "no",
+  "childcareSummary": {
+   "text": "Not applicable.",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "cribs": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "notes": ""
+ },
+ {
+  "id": "europa2",
+  "name": "Hapag-Lloyd Cruises (EUROPA 2)",
+  "tier": "luxury",
+  "officialSite": "https://www.hl-cruises.com/",
+  "minimumAge": {
+   "text": "Yes — from 8 months in Europe.",
+   "status": "secondary",
+   "sources": [
+    "hl-europa2"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes",
+  "childcareSummary": {
+   "text": "Toddler club for ages 2–3 (€65/day), babysitters bookable, free travel cots — the most child-friendly luxury ship, but it is in Asia and Africa all of May–August 2027.",
+   "status": "secondary",
+   "sources": [
+    "hl-europa2"
+   ]
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "Bookable.",
+   "status": "secondary",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "cribs": {
+   "text": "Free travel cots.",
+   "status": "secondary",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "Bilingual German/English luxury.",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "notes": "Not in the Mediterranean during our window."
+ },
+ {
+  "id": "fsy",
+  "name": "Four Seasons Yachts",
+  "tier": "luxury",
+  "officialSite": "https://www.fourseasons.com/yachts/",
+  "minimumAge": {
+   "text": "Yes — 6 months (6–12 months needs a medical form).",
+   "status": "secondary",
+   "sources": [
+    "fsy"
+   ]
+  },
+  "toddlerEligible": true,
+  "noahVerdict": "yes-limited",
+  "childcareSummary": {
+   "text": "Kids’ club about 4–12 (agency).",
+   "status": "secondary",
+   "sources": []
+  },
+  "programs": [],
+  "babysitting": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "infantFare": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "cribs": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "pools": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "solo": {
+   "text": "Fares are per suite.",
+   "status": "secondary",
+   "sources": []
+  },
+  "included": [],
+  "extra": [],
+  "gratuities": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "atmosphere": "Ultra-luxury yacht.",
+  "dressCode": "",
+  "dining": "",
+  "diningTogether": {
+   "text": "—",
+   "status": "unknown",
+   "sources": []
+  },
+  "notes": "June 1–6 Dubrovnik round trip from about $21,000 per suite — roughly $63,000+ for three suites, far over budget."
+ }
+]
