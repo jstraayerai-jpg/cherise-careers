@@ -1,0 +1,2872 @@
+{
+ "cluster": "premium (Celebrity, Princess, Holland America, Cunard)",
+ "verifiedOn": "2026-11-23",
+ "summary": "Celebrity verified from official celebritycruises.com data; Cunard/Princess/HAL from cruiseline.co.uk + cruisemapper only (official sites blocked/not allowlisted). No <=7-night sailing in the window from these four lines combines Amalfi/Salerno with Croatia.",
+ "lines": [
+  {
+   "lineId": "celebrity",
+   "minimumAge": {
+    "text": "Infants must be >=6 months on day 1 (12 months for transatlantic/transpacific, 3+ consecutive sea days, remote areas). Unaccompanied minimum age 18 on Europe sailings (21 from North America). Drinking age 18 on Europe sailings.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Camp at Sea",
+     "ages": "3-12 (Shipmates 3-5, Cadets 6-9, Captains 10-12); Teens 13-17 separate",
+     "dropOff": true,
+     "cost": "Complimentary sessions; paid extras: Breakfast 7-9am, Lunch 12-2pm, Dinner 5-7pm (meal incl.), Slumber Party 10pm-1am (fee per hour per child)",
+     "hours": "9am-noon, 2-5pm, 7-10pm on port & sea days (not embark/debark day)",
+     "availability": "Must be fully potty trained (no diapers/pull-ups). NO nursery and NO drop-off for under-3s. Whether under-3s may attend with a parent: not stated on any page read (unknown).",
+     "status": "confirmed",
+     "sources": [
+      "https://www.celebritycruises.com/things-to-do-onboard/camp-at-sea",
+      "https://www.celebritycruises.com/faqs/all-faqs"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "None - 'Celebrity does not offer babysitting services or any in-room services for children.'",
+    "status": "confirmed",
+    "sources": [
+     "https://www.celebritycruises.com/things-to-do-onboard/camp-at-sea"
+    ]
+   },
+   "infantFare": {
+    "text": "Not published; quote-required. (Upper berths not recommended under age 6; specialty dining free for young children, $14.99 ages 6-12.)",
+    "status": "quote-required",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "cribs": {
+    "text": "Not mentioned on any Celebrity page read (FAQs, Camp at Sea, family, accessibility). Ask Celebrity/advisor to confirm a Pack 'n Play for Noah.",
+    "status": "unknown",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "pools": {
+    "text": "Children in diapers, swim diapers or pull-ups not allowed in pools or whirlpools, even with a parent. Solarium pool/hot tubs 16+. Swim vests available by main pool. Some baby food on request (Access team); no diapers/wipes sold for guest use.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "solo": {
+    "text": "No single staterooms listed on Celebrity Infinity. Single-occupancy fares are not exposed by the public search (occupancy qualifiers ignored) - quote-required. Solo travellers earn 2x Captain's Club points. Drink/Wi-Fi package not doubled for a single guest.",
+    "status": "quote-required",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs",
+     "https://www.celebritycruises.com/cruise-ships/celebrity-infinity/accommodations"
+    ]
+   },
+   "included": [
+    "Main dining room, Oceanview Cafe, entertainment",
+    "Optional 'All Included' rate at booking: Classic Drinks package + Basic Wi-Fi (save $200-800), for Inside/OV/Veranda/Concierge/AquaClass; all guests in a stateroom must choose the same rate; cannot be added later",
+    "All Retreat suites: Premium drinks + Premium Wi-Fi (first two guests; not with special fares or MoveUp upgrades), Luminae, Retreat Lounge (Infinity), butler, Retreat concierge, priority tender/embarkation, in-suite dining",
+    "AquaClass: Blu restaurant, Persian Garden, fitness classes; AquaClass is double-occupancy only"
+   ],
+   "extra": [
+    "Gratuities (optional, auto-added)",
+    "20% added to beverages, spa, specialty dining, room service",
+    "Specialty dining (Tuscan Grille, Le Petit Chef, Sushi on Five on Infinity) unless Royal Suite+",
+    "Camp at Sea extended/late-night sessions"
+   ],
+   "gratuities": {
+    "text": "$19.50 pp/day Inside/OV/Veranda; $20.50 Concierge/AquaClass; $24.50 The Retreat. Optional/adjustable. 20% on bar/spa/specialty purchases.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "dressCode": "Smart Casual evenings; 1-2 'Evening Chic' nights per itinerary (cocktail dress/blazer level; tux optional); Smart Casual acceptable instead (official FAQ).",
+   "diningTogether": {
+    "text": "Luminae is for Retreat guests (children in the suite included). Retreat guests MAY invite friends/family to dine in Luminae for an additional fee, subject to availability. Non-Retreat family cannot enter The Retreat Lounge or Sundeck (guests in staterooms adjoining a suite also excluded). All can dine together in the main restaurant/specialty venues.",
+    "status": "confirmed",
+    "sources": [
+     "https://www.celebritycruises.com/faqs/all-faqs"
+    ]
+   },
+   "notes": "Retreat on Infinity: Luminae + The Retreat Lounge confirmed on official Infinity page; Retreat Sundeck unconfirmed (FAQ: only Edge Series & Revolutionized ships; cruisemapper says Infinity was revolutionized in 2021). Infinity suite sizes (official): Sky Suite 254 sq ft + 57 veranda; Aqua Sky Suite 251+57; Sunset Suite 296+242 (aft); Celebrity Suite 498+89; Royal Suite 562+195; Penthouse 1,432+1,098. Max guests (cruisemapper, secondary): Sky Suite 4, Sunset Suite 5, Celebrity/Royal/Penthouse 4, Aqua 2, Concierge 4. Sky Suites have 'trundle bed in some suites' (official). Third-guest Sky Suite fare and Mom's solo Sky Suite fare: quote-required. Celebrity sells '3rd and 4th Guests Sail Free' on select sailings (offer menu)."
+  },
+  {
+   "lineId": "cunard",
+   "minimumAge": {
+    "text": "Readable sources conflict/possibly outdated: cruisemapper Cunard page says children under 12 months are not allowed and children 12-24 months sail free as 3rd/4th guest (excluding government fees). Earlier lead: Night Nursery 6-23 months. Noah (17-18 months) clears either threshold. Official cunard.com blocked - not verified.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/Cunard-31"
+    ]
+   },
+   "childPrograms": [
+    {
+     "name": "Play Zone / The Zone / nursery (Queen Elizabeth)",
+     "ages": "Cruisemapper line page: nursery with nannies 1-3 yrs; Play Zone 4-6 (open to 1-7 with hours 9-12, 2-5, 6pm-midnight); The Zone up to 17. Cruisemapper QE page: PlayZone 7+, The Zone 8-12, Teen Zone - CONFLICTING",
+     "dropOff": null,
+     "cost": "Complimentary; group babysitting complimentary (cruisemapper)",
+     "hours": "9am-noon, 2-5pm, 6pm-midnight (cruisemapper, secondary)",
+     "availability": "Night Nursery (6-23 months) NOT verified on any readable source.",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/cruise-lines/Cunard-31",
+      "https://www.cruisemapper.com/ships/Queen-Elizabeth-620"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Cruisemapper: group babysitting complimentary, facilities until midnight. Unverified.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/Cunard-31"
+    ]
+   },
+   "infantFare": {
+    "text": "Cruisemapper: 12-24 months free as 3rd/4th guest (excl. government fees); child sharing with one adult pays adult fare. Unverified.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/Cunard-31"
+    ]
+   },
+   "cribs": {
+    "text": "Not found on readable sources.",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "Not found on readable sources.",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "Dedicated Britannia Single Inside/Oceanview staterooms on QE (max 1). Q712A: Single Inside £1,839 (Cunard Fare, wait list); Early Saver singles closed.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/cunard/",
+     "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    ]
+   },
+   "included": [
+    "Main restaurant dining, room service, Afternoon Tea, entertainment, pools/gym (cruiseline FAQ)",
+    "Grills: exclusive Princess/Queens Grill restaurant, Grills Lounge and Grills Terrace (deck 11/12), priority; butler in Queens Grill; complimentary Wi-Fi for suite guests; free mini-bar in Queens Grill Penthouse (cruiseline room data) - all secondary",
+    "Britannia Club: single-seating separate restaurant for Club Balcony guests (max 2 guests per Club Balcony)"
+   ],
+   "extra": [
+    "Drinks, specialty dining, spa, gratuities (cruiseline FAQ)"
+   ],
+   "gratuities": {
+    "text": "cruiseline.co.uk FAQ: auto-added, 'currently $16 pp/day Britannia, $18 Grills'; 15% on bar purchases (may be out of date).",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruiseline.co.uk/cruise-lines/cunard/"
+    ]
+   },
+   "dressCode": "Gala Evenings (typically 2-3 per week) black tie/formal; Smart Attire other evenings; Relaxed by day (cruiseline.co.uk, secondary). Cruisemapper QE page describes Formal / Semi-formal / Elegant casual.",
+   "diningTogether": {
+    "text": "Dining is by fare class: Britannia, Britannia Club, Princess Grill, Queens Grill (Grill restaurants keycard-access). Whether Britannia family members can be hosted in the Grill: unknown/quote-required.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/ships/Queen-Elizabeth-620"
+    ]
+   },
+   "notes": "QE room data (cruiseline, secondary): Princess Grill Suite max 4; Queens Grill Suite max 3; Britannia Balcony BF max 4; Britannia Club Balcony max 2."
+  },
+  {
+   "lineId": "princess",
+   "minimumAge": {
+    "text": "Not found on any readable source (princess.com not allowlisted; WebSearch quota exhausted).",
+    "status": "unknown",
+    "sources": []
+   },
+   "childPrograms": [
+    {
+     "name": "Camp Discovery",
+     "ages": "Not verified",
+     "dropOff": null,
+     "cost": "",
+     "hours": "",
+     "availability": "cruiseline.co.uk: Camp Discovery youth/teen programme on Enchanted Princess. Cruisemapper (Sun Princess): Firefly Park kids centre 'for small children/toddlers and babies aged 6 months to 3 years', Neon Grove 7-14, The Underground teens; group babysitting 10pm-1am at US$5/hr/child for ages 3-12 - secondary, treat as a lead.",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/Sun-Princess-2167",
+      "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "Cruisemapper (Sun Princess): after-hours group babysitting 10pm-1am, US$5/hr/child, ages 3-12.",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/ships/Sun-Princess-2167"
+    ]
+   },
+   "infantFare": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "cribs": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "Interior Single grade exists on Sun Princess but not available in feed.",
+    "status": "secondary",
+    "sources": []
+   },
+   "included": [],
+   "extra": [],
+   "gratuities": {
+    "text": "$17 pp/day interior/OV/balcony, $18 mini-suite/Club Class, $19 suites (since Aug 2024, cruisemapper)",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/Princess-Cruises-3"
+    ]
+   },
+   "dressCode": "Smart casual with optional formal nights on longer sailings (cruiseline.co.uk, secondary).",
+   "diningTogether": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": ""
+  },
+  {
+   "lineId": "hal",
+   "minimumAge": {
+    "text": "Not found on any readable source (hollandamerica.com not allowlisted).",
+    "status": "unknown",
+    "sources": []
+   },
+   "childPrograms": [
+    {
+     "name": "Club HAL + The Loft (teens)",
+     "ages": "Not verified",
+     "dropOff": null,
+     "cost": "Complimentary (cruisemapper)",
+     "hours": "",
+     "availability": "Club HAL and The Loft listed for Oosterdam (cruiseline.co.uk, cruisemapper).",
+     "status": "secondary",
+     "sources": [
+      "https://www.cruisemapper.com/ships/ms-Oosterdam-652"
+     ]
+    }
+   ],
+   "babysitting": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "infantFare": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "cribs": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "pools": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "solo": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "included": [
+    "'Have It All' fare shown by agency (inclusions not stated on page read)"
+   ],
+   "extra": [],
+   "gratuities": {
+    "text": "$17 pp/day non-suite, $19 suite (cruisemapper)",
+    "status": "secondary",
+    "sources": [
+     "https://www.cruisemapper.com/cruise-lines/Holland-America-Line-11"
+    ]
+   },
+   "dressCode": "Smart casual; optional Gala Nights (cruiseline.co.uk, secondary).",
+   "diningTogether": {
+    "text": "",
+    "status": "unknown",
+    "sources": []
+   },
+   "notes": "Pinnacle Grill free for kids under 12 (cruisemapper)."
+  }
+ ],
+ "sailings": [
+  {
+   "id": "celebrity-infinity-2027-05-23",
+   "lineId": "celebrity",
+   "ship": "Celebrity Infinity",
+   "voyageCode": "IN07M848 (groupId IN07ATH-773455220)",
+   "title": "7 Night Best of Greece & Croatia",
+   "departDate": "2027-05-23",
+   "returnDate": "2027-05-30",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Athens (Piraeus), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-23",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-24",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 3,
+     "date": "2027-05-25",
+     "port": "Bar",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-26",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 5,
+     "date": "2027-05-27",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 6,
+     "date": "2027-05-28",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 7,
+     "date": "2027-05-29",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "19:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-30",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data (activity EMBARK/DOCKED/TENDERED/DEBARK); cruisemapper port schedules agree (Bar May 25 07-17, Dubrovnik May 26 07-17, Mykonos May 28)."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (lowest Interior)",
+     "maxGuests": 4,
+     "sizeSqFt": "170-347",
+     "perPersonDoubleUSD": 971.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    },
+    {
+     "name": "Ocean View (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "171-381",
+     "perPersonDoubleUSD": 1150.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    },
+    {
+     "name": "Veranda (lowest)",
+     "maxGuests": null,
+     "sizeSqFt": "175-296 + 38-242 veranda",
+     "perPersonDoubleUSD": 3207.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). ",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    },
+    {
+     "name": "Concierge Class (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "191 + 42 veranda",
+     "perPersonDoubleUSD": 2890.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    },
+    {
+     "name": "AquaClass (lowest) - double occupancy only",
+     "maxGuests": 2,
+     "sizeSqFt": "190-200 + 42-62 veranda",
+     "perPersonDoubleUSD": 3696.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Official: 'AquaClass is exclusive to double occupancy bookings' - cannot hold 2 adults + toddler.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    },
+    {
+     "name": "Suite / The Retreat (lowest suite; category not named in data - likely Sky Suite, 254 sq ft + 57 veranda)",
+     "maxGuests": 4,
+     "sizeSqFt": "254+ (Sky Suite)",
+     "perPersonDoubleUSD": 4555.94,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Max 4 guests for Sky Suite is cruisemapper (secondary); official Sky Suite page says 'Trundle bed in some suites'. Third-guest/crib pricing and Mom's solo Sky Suite price: quote-required.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 239.94,
+    "status": "confirmed",
+    "note": "taxesAndFees per guest; ALREADY INCLUDED in the cabin prices above"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 19.5,
+    "status": "confirmed",
+    "note": "$19.50 Inside/OV/Veranda; $20.50 Concierge/AquaClass; $24.50 Retreat; optional, not in fare"
+   },
+   "includedHighlights": [
+    "Main dining, buffet, entertainment",
+    "Retreat suites: Luminae, Retreat Lounge, butler, Premium drinks + Premium Wi-Fi",
+    "All Included (Classic drinks + Basic Wi-Fi) only if that rate is selected at booking"
+   ],
+   "officialUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Celebrity-Infinity-658",
+    "https://www.cruisemapper.com/ports/bar-montenegro-port-4225?month=2027-05",
+    "https://www.cruisemapper.com/ports/dubrovnik-port-137?month=2027-05"
+   ],
+   "verdict": "possible",
+   "verdictReason": "LEAD VERIFIED: May 23-30 2027 round-trip Piraeus with Bar (Montenegro) + Dubrovnik (both docked, 07-17). No Amalfi/Salerno/Naples/Sicily call. Odd pricing on this date: lowest Veranda ($3,208) is above Concierge ($2,891) - cheaper verandas appear sold.",
+   "notes": "Official per-person price for 2 adults sharing, lowest available stateroom in each class, TAXES & FEES INCLUDED (site text: 'Prices include taxes and fees (optional gratuities are not included)'; 'Pricing shown is per person'). Fare type not labelled in the data: most likely the base 'Cruise Only' rate; the All Included (Classic drinks + Basic Wi-Fi) rate is a separate, higher rate chosen at booking (status of this inference: estimated). Retreat suites always include Premium drinks + Premium Wi-Fi (first two guests). Prices captured during 'Black Friday Kickoff Weekend' (75% off 2nd guest + up to $1,000/stateroom bonus savings + extra $100 off Europe), countdown ends 2026-11-24T04:59Z (= Nov 23, 2026 11:59 pm ET). Retreat on Celebrity Infinity (official Infinity Retreat page): Luminae (suites-only restaurant, breakfast/lunch/dinner) + The Retreat Lounge + butler. Retreat Sundeck NOT mentioned on the Infinity page; official FAQ says the Sundeck is 'only available on Edge Series and Revolutionized ships'; cruisemapper (secondary) says Infinity had a 'Celebrity Revolution' refit Feb-Mar 2021 and Michael's Club became The Retreat Lounge -> Sundeck on Infinity: unknown (likely but unconfirmed). Specialty restaurants on Infinity: Tuscan Grille, Le Petit Chef, Sushi on Five (official FAQ). Infinity has no single staterooms listed. Infant must be >=6 months (Noah ~17.5 months: OK). No nursery/no under-3 drop-off; pools closed to swim diapers."
+  },
+  {
+   "id": "celebrity-infinity-2027-05-30",
+   "lineId": "celebrity",
+   "ship": "Celebrity Infinity",
+   "voyageCode": "IN07M849",
+   "title": "7 Night Best of Greece",
+   "departDate": "2027-05-30",
+   "returnDate": "2027-06-06",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Athens (Piraeus), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-30",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-31",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-01",
+     "port": "Ephesus (Kusadasi)",
+     "country": "Turkiye",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-02",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-03",
+     "port": "Rhodes",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-04",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "22:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-05",
+     "port": "Hydra",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-06",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official master itinerary for IN07M849 (site warns sequence/times may vary by date); cruisemapper shows Infinity at Mykonos May 31 07-18."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (lowest Interior)",
+     "maxGuests": 4,
+     "sizeSqFt": "170-347",
+     "perPersonDoubleUSD": 1647.37,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    },
+    {
+     "name": "Ocean View (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "171-381",
+     "perPersonDoubleUSD": 1647.37,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    },
+    {
+     "name": "Veranda (lowest)",
+     "maxGuests": null,
+     "sizeSqFt": "175-296 + 38-242 veranda",
+     "perPersonDoubleUSD": 2656.37,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). ",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    },
+    {
+     "name": "Concierge Class (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "191 + 42 veranda",
+     "perPersonDoubleUSD": 2003.37,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    },
+    {
+     "name": "AquaClass (lowest) - double occupancy only",
+     "maxGuests": 2,
+     "sizeSqFt": "190-200 + 42-62 veranda",
+     "perPersonDoubleUSD": 2056.37,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Official: 'AquaClass is exclusive to double occupancy bookings' - cannot hold 2 adults + toddler.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    },
+    {
+     "name": "Suite / The Retreat (lowest suite; category not named in data - likely Sky Suite, 254 sq ft + 57 veranda)",
+     "maxGuests": 4,
+     "sizeSqFt": "254+ (Sky Suite)",
+     "perPersonDoubleUSD": 5908.87,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Max 4 guests for Sky Suite is cruisemapper (secondary); official Sky Suite page says 'Trundle bed in some suites'. Third-guest/crib pricing and Mom's solo Sky Suite price: quote-required.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 249.37,
+    "status": "confirmed",
+    "note": "included in prices"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 19.5,
+    "status": "confirmed",
+    "note": "see line policy"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-05-30&packageCode=IN07M849&country=USA",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Celebrity-Infinity-658"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Greece/Turkey only - no Italy, Croatia or Montenegro. Also the priciest Infinity date.",
+   "notes": "Official per-person price for 2 adults sharing, lowest available stateroom in each class, TAXES & FEES INCLUDED (site text: 'Prices include taxes and fees (optional gratuities are not included)'; 'Pricing shown is per person'). Fare type not labelled in the data: most likely the base 'Cruise Only' rate; the All Included (Classic drinks + Basic Wi-Fi) rate is a separate, higher rate chosen at booking (status of this inference: estimated). Retreat suites always include Premium drinks + Premium Wi-Fi (first two guests). Prices captured during 'Black Friday Kickoff Weekend' (75% off 2nd guest + up to $1,000/stateroom bonus savings + extra $100 off Europe), countdown ends 2026-11-24T04:59Z (= Nov 23, 2026 11:59 pm ET)."
+  },
+  {
+   "id": "celebrity-infinity-2027-06-06",
+   "lineId": "celebrity",
+   "ship": "Celebrity Infinity",
+   "voyageCode": "IN07M849 (groupId IN07ATH-4256928906)",
+   "title": "7 Night Best of Greece",
+   "departDate": "2027-06-06",
+   "returnDate": "2027-06-13",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Athens (Piraeus), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-06",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 2,
+     "date": "2027-06-07",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-08",
+     "port": "Ephesus (Kusadasi)",
+     "country": "Turkiye",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-09",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-10",
+     "port": "Rhodes",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-11",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "22:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-12",
+     "port": "Hydra",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-13",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper shows Infinity at Santorini Jun 11 07-22."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (lowest Interior)",
+     "maxGuests": 4,
+     "sizeSqFt": "170-347",
+     "perPersonDoubleUSD": 971.22,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    },
+    {
+     "name": "Ocean View (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "171-381",
+     "perPersonDoubleUSD": 1149.72,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    },
+    {
+     "name": "Veranda (lowest)",
+     "maxGuests": null,
+     "sizeSqFt": "175-296 + 38-242 veranda",
+     "perPersonDoubleUSD": 1889.22,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). ",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    },
+    {
+     "name": "Concierge Class (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "191 + 42 veranda",
+     "perPersonDoubleUSD": 1641.72,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    },
+    {
+     "name": "AquaClass (lowest) - double occupancy only",
+     "maxGuests": 2,
+     "sizeSqFt": "190-200 + 42-62 veranda",
+     "perPersonDoubleUSD": 1744.22,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Official: 'AquaClass is exclusive to double occupancy bookings' - cannot hold 2 adults + toddler.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    },
+    {
+     "name": "Suite / The Retreat (lowest suite; category not named in data - likely Sky Suite, 254 sq ft + 57 veranda)",
+     "maxGuests": 4,
+     "sizeSqFt": "254+ (Sky Suite)",
+     "perPersonDoubleUSD": 4504.72,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Max 4 guests for Sky Suite is cruisemapper (secondary); official Sky Suite page says 'Trundle bed in some suites'. Third-guest/crib pricing and Mom's solo Sky Suite price: quote-required.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 260.72,
+    "status": "confirmed",
+    "note": "included in prices"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 19.5,
+    "status": "confirmed",
+    "note": "see line policy"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-cruise-from-athens-piraeus-on-celebrity-IN07M849?sailDate=2027-06-06&packageCode=IN07M849&groupId=IN07ATH-4256928906&country=USA",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Celebrity-Infinity-658"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Greece/Turkey only - misses all of the family's priority regions.",
+   "notes": "Official per-person price for 2 adults sharing, lowest available stateroom in each class, TAXES & FEES INCLUDED (site text: 'Prices include taxes and fees (optional gratuities are not included)'; 'Pricing shown is per person'). Fare type not labelled in the data: most likely the base 'Cruise Only' rate; the All Included (Classic drinks + Basic Wi-Fi) rate is a separate, higher rate chosen at booking (status of this inference: estimated). Retreat suites always include Premium drinks + Premium Wi-Fi (first two guests). Prices captured during 'Black Friday Kickoff Weekend' (75% off 2nd guest + up to $1,000/stateroom bonus savings + extra $100 off Europe), countdown ends 2026-11-24T04:59Z (= Nov 23, 2026 11:59 pm ET)."
+  },
+  {
+   "id": "celebrity-infinity-2027-06-13",
+   "lineId": "celebrity",
+   "ship": "Celebrity Infinity",
+   "voyageCode": "IN07M850 (groupId IN07ATH-2703209970)",
+   "title": "7 Night Best of Greece & Croatia",
+   "departDate": "2027-06-13",
+   "returnDate": "2027-06-20",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Athens (Piraeus), Greece",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-13",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 2,
+     "date": "2027-06-14",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-15",
+     "port": "Split",
+     "country": "Croatia",
+     "arrive": "09:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 4,
+     "date": "2027-06-16",
+     "port": "Bar",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-17",
+     "port": "Cruising",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 6,
+     "date": "2027-06-18",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "22:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-19",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "tender",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-20",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "05:00",
+     "depart": "",
+     "access": "dock",
+     "status": "confirmed",
+     "note": "Official cruise-search data; cruisemapper agrees (Split Jun 15 09-18, Bar Jun 16 07-17, Santorini Jun 18 07-22)."
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Inside (lowest Interior)",
+     "maxGuests": 4,
+     "sizeSqFt": "170-347",
+     "perPersonDoubleUSD": 872.48,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    },
+    {
+     "name": "Ocean View (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "171-381",
+     "perPersonDoubleUSD": 914.48,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    },
+    {
+     "name": "Veranda (lowest)",
+     "maxGuests": null,
+     "sizeSqFt": "175-296 + 38-242 veranda",
+     "perPersonDoubleUSD": 1334.98,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). ",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    },
+    {
+     "name": "Concierge Class (lowest)",
+     "maxGuests": 4,
+     "sizeSqFt": "191 + 42 veranda",
+     "perPersonDoubleUSD": 1355.48,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). 'Sleeps 2-4' per official Infinity deck-plan data for Inside/Ocean View; Concierge max 4 per cruisemapper (secondary).",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    },
+    {
+     "name": "AquaClass (lowest) - double occupancy only",
+     "maxGuests": 2,
+     "sizeSqFt": "190-200 + 42-62 veranda",
+     "perPersonDoubleUSD": 1612.98,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Official: 'AquaClass is exclusive to double occupancy bookings' - cannot hold 2 adults + toddler.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    },
+    {
+     "name": "Suite / The Retreat (lowest suite; category not named in data - likely Sky Suite, 254 sq ft + 57 veranda)",
+     "maxGuests": 4,
+     "sizeSqFt": "254+ (Sky Suite)",
+     "perPersonDoubleUSD": 4048.48,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Black Friday Kickoff Weekend (75% off 2nd guest + bonus savings) - prices captured while live; unclear if already netted in",
+     "promoEnds": "2026-11-23 23:59 ET",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "Lowest available price in class (sold-out categories not shown). Max 4 guests for Sky Suite is cruisemapper (secondary); official Sky Suite page says 'Trundle bed in some suites'. Third-guest/crib pricing and Mom's solo Sky Suite price: quote-required.",
+     "status": "confirmed",
+     "source": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": 258.98,
+    "status": "confirmed",
+    "note": "included in prices"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 19.5,
+    "status": "confirmed",
+    "note": "see line policy"
+   },
+   "includedHighlights": [
+    "Retreat suites: Luminae, Retreat Lounge, butler, Premium drinks + Wi-Fi"
+   ],
+   "officialUrl": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA",
+   "otherUrls": [
+    "https://www.cruisemapper.com/ships/Celebrity-Infinity-658",
+    "https://www.cruisemapper.com/ports/split-port-74?month=2027-06",
+    "https://www.cruisemapper.com/ports/bar-montenegro-port-4225?month=2027-06"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Departs Jun 13 (inside window). Split (Croatia) + Bar (Montenegro), both docked; cheapest Infinity date (Veranda $1,335, Concierge $1,355, lowest suite $4,048 pp incl. taxes). No Amalfi/Sicily.",
+   "notes": "Official per-person price for 2 adults sharing, lowest available stateroom in each class, TAXES & FEES INCLUDED (site text: 'Prices include taxes and fees (optional gratuities are not included)'; 'Pricing shown is per person'). Fare type not labelled in the data: most likely the base 'Cruise Only' rate; the All Included (Classic drinks + Basic Wi-Fi) rate is a separate, higher rate chosen at booking (status of this inference: estimated). Retreat suites always include Premium drinks + Premium Wi-Fi (first two guests). Prices captured during 'Black Friday Kickoff Weekend' (75% off 2nd guest + up to $1,000/stateroom bonus savings + extra $100 off Europe), countdown ends 2026-11-24T04:59Z (= Nov 23, 2026 11:59 pm ET). Retreat on Celebrity Infinity (official Infinity Retreat page): Luminae (suites-only restaurant, breakfast/lunch/dinner) + The Retreat Lounge + butler. Retreat Sundeck NOT mentioned on the Infinity page; official FAQ says the Sundeck is 'only available on Edge Series and Revolutionized ships'; cruisemapper (secondary) says Infinity had a 'Celebrity Revolution' refit Feb-Mar 2021 and Michael's Club became The Retreat Lounge -> Sundeck on Infinity: unknown (likely but unconfirmed). Specialty restaurants on Infinity: Tuscan Grille, Le Petit Chef, Sushi on Five (official FAQ). Infinity has no single staterooms listed. Infant must be >=6 months (Noah ~17.5 months: OK). No nursery/no under-3 drop-off; pools closed to swim diapers."
+  },
+  {
+   "id": "cunard-qe-q711d-2027-05-21",
+   "lineId": "cunard",
+   "ship": "Queen Elizabeth",
+   "voyageCode": "Q711D",
+   "title": "Greece and Italy, 7 nights",
+   "departDate": "2027-05-21",
+   "returnDate": "2027-05-28",
+   "nights": 7,
+   "embark": "Istanbul, Turkiye",
+   "disembark": "Civitavecchia (Rome), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-21",
+     "port": "Istanbul",
+     "country": "Turkiye",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark (cruisemapper lists QE in Istanbul May 20-21). Times not published on readable sources."
+    },
+    {
+     "day": 2,
+     "date": "2027-05-22",
+     "port": "Dardanelles (scenic cruising)",
+     "country": "Turkiye",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "Port/date from cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown (earlier 08:00-18:00 times came from an unreadable calendar site - unverified)."
+    },
+    {
+     "day": 3,
+     "date": "2027-05-23",
+     "port": "Kusadasi (Ephesus)",
+     "country": "Turkiye",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Call confirmed by cruiseline.co.uk and cruisemapper port schedule (May 23) - resolves earlier doubt."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-24",
+     "port": "Mykonos",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Port/date from cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown (earlier 08:00-18:00 times came from an unreadable calendar site - unverified)."
+    },
+    {
+     "day": 5,
+     "date": "2027-05-25",
+     "port": "Katakolon (Olympia)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Port/date from cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown (earlier 08:00-18:00 times came from an unreadable calendar site - unverified)."
+    },
+    {
+     "day": 6,
+     "date": "2027-05-26",
+     "port": "Strait of Messina (scenic)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "Port/date from cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown (earlier 08:00-18:00 times came from an unreadable calendar site - unverified)."
+    },
+    {
+     "day": 7,
+     "date": "2027-05-27",
+     "port": "Sorrento",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper Sorrento schedule lists QE May 27 (no times). Large ships at Sorrento normally anchor/tender - estimated, not verified."
+    },
+    {
+     "day": 8,
+     "date": "2027-05-28",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Britannia Standard Inside (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1079,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Deluxe Inside (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1151,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Oceanview (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1169,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Balcony BF (Early Saver)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1457,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available (max 4 per cruiseline room data)",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Balcony BF (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1699,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Princess Grill Suite P2 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 2589,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Queens Grill Suite Q6 (Cunard Fare)",
+     "maxGuests": 3,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3019,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Queens Grill Penthouse Q3 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3469,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Club Balcony",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "not available in feed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    },
+    {
+     "name": "Britannia Single Inside / Oceanview",
+     "maxGuests": 1,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "not available in feed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "not stated"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 16,
+    "status": "secondary",
+    "note": "cruiseline.co.uk FAQ: $16 pp/day Britannia, $18 Grills; +15% on bar"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.cunard.com/en-us/find-a-cruise/Q711D/Q711D (blocked to automated requests - not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/",
+    "https://www.cruisemapper.com/ports/sorrento-port-1460?month=2027-05",
+    "https://www.cruisemapper.com/ships/Queen-Elizabeth-620"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Only <=7-night Cunard option in the window with an Amalfi-area call (Sorrento May 27, likely tender). No Croatia/Montenegro; Istanbul embark (open-jaw). Cruisemapper USD lead-in 'from $1,369' (secondary).",
+   "notes": "GBP per person, CRUISE-ONLY fare sets embedded in the cruiseline.co.uk voyage page (airport=null set). 'Early Saver' (deal KU2) = cheapest, Britannia grades only; 'Cunard Fare' (KD1) = higher rate that also lists Club/Grills. Taxes/fees inclusion not stated (UK fares are usually all-in; unverified). Agency banner: 'Black Friday: Save 10% ... exclusive Grill Suite fares' (agency deal, end date not shown). Fares are 2-guest per-person; 3rd-guest/infant and single-occupancy Grill pricing: quote-required."
+  },
+  {
+   "id": "cunard-qe-q712a-2027-05-28",
+   "lineId": "cunard",
+   "ship": "Queen Elizabeth",
+   "voyageCode": "Q712A",
+   "title": "Malta (Malta, Croatia & Montenegro), 7 nights",
+   "departDate": "2027-05-28",
+   "returnDate": "2027-06-04",
+   "nights": 7,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Trieste, Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-05-28",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark"
+    },
+    {
+     "day": 2,
+     "date": "2027-05-29",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary_days + cruisemapper port schedules; no times published on readable sources."
+    },
+    {
+     "day": 3,
+     "date": "2027-05-30",
+     "port": "Valletta",
+     "country": "Malta",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Date now confirmed by cruiseline itinerary (day 3) and cruisemapper Valletta schedule (May 30)."
+    },
+    {
+     "day": 4,
+     "date": "2027-05-31",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary_days + cruisemapper port schedules; no times published on readable sources."
+    },
+    {
+     "day": 5,
+     "date": "2027-06-01",
+     "port": "Kotor",
+     "country": "Montenegro",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper Kotor schedule: QE Jun 1 (no times)"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-02",
+     "port": "Split",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper: QE Jun 2. Cruisemapper port guide says bigger ships anchor and tender at Split - QE may tender (estimated)."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-03",
+     "port": "Zadar",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper: QE Jun 3"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-04",
+     "port": "Trieste",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark (cruisemapper: QE Jun 4)"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Britannia Standard Inside IE (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1016,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available; page display shows 'from £959'",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Deluxe Inside (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1079,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Oceanview (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1115,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Balcony BF (Early Saver)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1421,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available; CB/CA cheaper balconies closed; page display shows 'from £1,339'",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Balcony BF (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1729,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Club Balcony A2 (Cunard Fare)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 2089,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "WAIT LIST; Club Balcony max 2 guests (cruiseline room data) - unsuitable for family of 3",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Princess Grill Suite P2 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 2809,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Princess Grill Suite P1 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3019,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Queens Grill Suite Q6 (Cunard Fare)",
+     "maxGuests": 3,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3349,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Queens Grill Penthouse Q4 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3579,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    },
+    {
+     "name": "Britannia Single Inside LC (solo)",
+     "maxGuests": 1,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1839,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare (Early Saver £1,547 closed)",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "WAIT LIST; this is a whole-cabin solo price",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": "not stated"
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 16,
+    "status": "secondary",
+    "note": "$16 Britannia / $18 Grills per cruiseline.co.uk FAQ"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.cunard.com/en-us/find-a-cruise/Q712A/Q712A (blocked - not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/",
+    "https://www.cruisemapper.com/ports/kotor-port-682?month=2027-06",
+    "https://www.cruisemapper.com/ports/split-port-74?month=2027-06",
+    "https://www.cruisemapper.com/ports/zadar-port-300?month=2027-06",
+    "https://www.cruisemapper.com/ports/valletta-port-724?month=2027-05",
+    "https://www.cruisemapper.com/ports/trieste-port-280?month=2027-06"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Ports and dates now verified on two agency sources: Valletta, Kotor, Split, Zadar; ends Trieste (not Venice). Strong Croatia/Montenegro but NO Amalfi/Naples/Sicily. Cruisemapper USD lead-in 'from $1,149'.",
+   "notes": "GBP per person, CRUISE-ONLY fare sets embedded in the cruiseline.co.uk voyage page (airport=null set). 'Early Saver' (deal KU2) = cheapest, Britannia grades only; 'Cunard Fare' (KD1) = higher rate that also lists Club/Grills. Taxes/fees inclusion not stated (UK fares are usually all-in; unverified). Agency banner: 'Black Friday: Save 10% ... exclusive Grill Suite fares' (agency deal, end date not shown). Fares are 2-guest per-person; 3rd-guest/infant and single-occupancy Grill pricing: quote-required. Agency headline 'Fares from £1,129 -> £1,069 pp'."
+  },
+  {
+   "id": "cunard-qe-q712c-2027-06-04",
+   "lineId": "cunard",
+   "ship": "Queen Elizabeth",
+   "voyageCode": "Q712C",
+   "title": "Spain (Croatia, Sicily, Ibiza), 7 nights",
+   "departDate": "2027-06-04",
+   "returnDate": "2027-06-11",
+   "nights": 7,
+   "embark": "Trieste, Italy",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-04",
+     "port": "Trieste",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-05",
+     "port": "Dalmatian Coast (scenic cruising)",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown."
+    },
+    {
+     "day": 3,
+     "date": "2027-06-06",
+     "port": "Dubrovnik",
+     "country": "Croatia",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper: QE Jun 6"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-07",
+     "port": "Strait of Messina (scenic)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "Cruisemapper Messina list shows QE Jun 7"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-08",
+     "port": "Palermo",
+     "country": "Italy (Sicily)",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Cruisemapper: QE Jun 8"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-09",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown."
+    },
+    {
+     "day": 7,
+     "date": "2027-06-10",
+     "port": "Ibiza",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary + cruisemapper port schedules; times unknown."
+    },
+    {
+     "day": 8,
+     "date": "2027-06-11",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Britannia Standard Inside (Early Saver)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 944,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/"
+    },
+    {
+     "name": "Britannia Balcony BE (Early Saver)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1421,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Early Saver",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/"
+    },
+    {
+     "name": "Britannia Club Balcony A2 (Cunard Fare)",
+     "maxGuests": 2,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1899,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/"
+    },
+    {
+     "name": "Princess Grill Suite P2 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 2549,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/"
+    },
+    {
+     "name": "Queens Grill Penthouse Q3 (Cunard Fare)",
+     "maxGuests": 4,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 3799,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Cunard Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 16,
+    "status": "secondary",
+    "note": ""
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.cunard.com/en-us/find-a-cruise/Q712C/Q712C (blocked - not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/",
+    "https://www.cruisemapper.com/ports/dubrovnik-port-137?month=2027-06",
+    "https://www.cruisemapper.com/ports/palermo-port-140?month=2027-06"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Dubrovnik + Sicily (Palermo) in window; no Amalfi. Trieste embark. Cruisemapper USD lead-in 'from $989'.",
+   "notes": "GBP per person, CRUISE-ONLY fare sets embedded in the cruiseline.co.uk voyage page (airport=null set). 'Early Saver' (deal KU2) = cheapest, Britannia grades only; 'Cunard Fare' (KD1) = higher rate that also lists Club/Grills. Taxes/fees inclusion not stated (UK fares are usually all-in; unverified). Agency banner: 'Black Friday: Save 10% ... exclusive Grill Suite fares' (agency deal, end date not shown). Fares are 2-guest per-person; 3rd-guest/infant and single-occupancy Grill pricing: quote-required."
+  },
+  {
+   "id": "princess-enchanted-2027-06-12",
+   "lineId": "princess",
+   "ship": "Enchanted Princess",
+   "voyageCode": "N717",
+   "title": "7-Day Mediterranean & Aegean",
+   "departDate": "2027-06-12",
+   "returnDate": "2027-06-19",
+   "nights": 7,
+   "embark": "Civitavecchia (Rome), Italy",
+   "disembark": "Civitavecchia (Rome), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-12",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-13",
+     "port": "Salerno (Amalfi Coast)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "Times from cruisemapper Salerno schedule (Jun 13)"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-14",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-15",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "tender",
+     "status": "secondary",
+     "note": "Santorini is a tender port (general); times not found"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-16",
+     "port": "Kusadasi",
+     "country": "Turkiye",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-17",
+     "port": "Katakolon",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-18",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-19",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior IF (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 794,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Balcony BE (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 886,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Deluxe Balcony DF (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 908,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Mini-Suite MF (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1064,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Club Class Mini-Suite M1 (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1409,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Window Suite S7 (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 2360,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    },
+    {
+     "name": "Interior IF (Best Value)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1165,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Value",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 17,
+    "status": "secondary",
+    "note": "cruisemapper: $17 interior/OV/balcony, $18 mini-suite/Club Class, $19 suites (since Aug 2024)"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.princess.com (not allowlisted - not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/",
+    "https://www.cruisemapper.com/ports/salerno-port-290?month=2027-06",
+    "https://www.cruisemapper.com/ships/Enchanted-Princess-2156"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Best Princess fit: Salerno (Amalfi Coast gateway) Jun 13 07-18, cheap (cruisemapper USD lead-in 'from $904'). No Croatia/Montenegro (Greece/Turkey instead).",
+   "notes": "GBP per person cruise-only from cruiseline.co.uk embedded fare sets: 'Best Fare' (NL1, cheapest) and 'Best Value' (NP7, ~£370-400 more; inclusions not stated - possibly Princess Plus-type package, unverified). Taxes/fees inclusion not stated. Princess official site not readable from this container."
+  },
+  {
+   "id": "princess-sun-2027-06-06",
+   "lineId": "princess",
+   "ship": "Sun Princess",
+   "voyageCode": "U723",
+   "title": "7-Day Mediterranean with Greece & Adriatic",
+   "departDate": "2027-06-06",
+   "returnDate": "2027-06-13",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Barcelona, Spain",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-06",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-07",
+     "port": "Santorini",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "tender",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-08",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-09",
+     "port": "Bar",
+     "country": "Montenegro",
+     "arrive": "07:00",
+     "depart": "18:00",
+     "access": "dock",
+     "status": "secondary",
+     "note": "cruisemapper Bar schedule; Bar ships normally dock (cruisemapper port guide)"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-10",
+     "port": "Corfu",
+     "country": "Greece",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruisemapper"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-11",
+     "port": "Messina (Sicily)",
+     "country": "Italy",
+     "arrive": "07:00",
+     "depart": "16:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruisemapper"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-12",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-13",
+     "port": "Barcelona",
+     "country": "Spain",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior IF (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 864,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/"
+    },
+    {
+     "name": "Deluxe Balcony DF (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1221,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/"
+    },
+    {
+     "name": "Mini Suite ME (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1324,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/"
+    },
+    {
+     "name": "Reserve Collection Cabana C2 (Best Fare)",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1473,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Best Fare",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 17,
+    "status": "secondary",
+    "note": "cruisemapper"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.princess.com (not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/",
+    "https://www.cruisemapper.com/ports/bar-montenegro-port-4225?month=2027-06",
+    "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/160527-7-nights/"
+   ],
+   "verdict": "weak",
+   "verdictReason": "Montenegro (Bar) + Sicily (Messina) but no Amalfi or Croatia; one-way to Barcelona; big 4,300-guest ship. Same itinerary also May 16 (U720, pricier: Interior £934, Deluxe Balcony £1,469 Best Fare). Cruisemapper USD lead-in 'from $1,029'.",
+   "notes": "GBP per person cruise-only from cruiseline.co.uk embedded fare sets: 'Best Fare' (NL1, cheapest) and 'Best Value' (NP7, ~£370-400 more; inclusions not stated - possibly Princess Plus-type package, unverified). Taxes/fees inclusion not stated. Princess official site not readable from this container."
+  },
+  {
+   "id": "hal-oosterdam-2027-06-12",
+   "lineId": "hal",
+   "ship": "Oosterdam",
+   "voyageCode": "O733",
+   "title": "7-Day Mediterranean Splendor: Naples",
+   "departDate": "2027-06-12",
+   "returnDate": "2027-06-19",
+   "nights": 7,
+   "embark": "Athens (Piraeus), Greece",
+   "disembark": "Civitavecchia (Rome), Italy",
+   "itinerary": [
+    {
+     "day": 1,
+     "date": "2027-06-12",
+     "port": "Athens (Piraeus)",
+     "country": "Greece",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Embark"
+    },
+    {
+     "day": 2,
+     "date": "2027-06-13",
+     "port": "At sea",
+     "country": "",
+     "arrive": "",
+     "depart": "",
+     "access": "sea",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 3,
+     "date": "2027-06-14",
+     "port": "Kotor (with scenic cruising)",
+     "country": "Montenegro",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruisemapper Kotor schedule Jun 14"
+    },
+    {
+     "day": 4,
+     "date": "2027-06-15",
+     "port": "Corfu",
+     "country": "Greece",
+     "arrive": "08:00",
+     "depart": "17:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruisemapper"
+    },
+    {
+     "day": 5,
+     "date": "2027-06-16",
+     "port": "Messina (Sicily) + Stromboli scenic",
+     "country": "Italy",
+     "arrive": "11:00",
+     "depart": "18:00",
+     "access": "unknown",
+     "status": "secondary",
+     "note": "cruisemapper"
+    },
+    {
+     "day": 6,
+     "date": "2027-06-17",
+     "port": "Naples",
+     "country": "Italy",
+     "arrive": "08:00",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "OVERNIGHT: arrives Jun 17 08:00, departs Jun 18 17:00 (cruisemapper) - two days to reach Amalfi/Positano by land"
+    },
+    {
+     "day": 7,
+     "date": "2027-06-18",
+     "port": "Naples (overnight)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "17:00",
+     "access": "dock",
+     "status": "secondary",
+     "note": "cruiseline.co.uk itinerary"
+    },
+    {
+     "day": 8,
+     "date": "2027-06-19",
+     "port": "Civitavecchia (Rome)",
+     "country": "Italy",
+     "arrive": "",
+     "depart": "",
+     "access": "dock",
+     "status": "secondary",
+     "note": "Disembark"
+    }
+   ],
+   "cabins": [
+    {
+     "name": "Interior MM ('Have It All')",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1834,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Have It All (HAL package fare; inclusions not stated on page)",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/"
+    },
+    {
+     "name": "Ocean View obstructed HH ('Have It All')",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 1904,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Have It All",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/"
+    },
+    {
+     "name": "Neptune Suite SA ('Have It All')",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": 4534,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "Have It All",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "available",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/"
+    },
+    {
+     "name": "Verandah",
+     "maxGuests": null,
+     "sizeSqFt": "",
+     "perPersonDoubleUSD": null,
+     "fareCurrency": "GBP",
+     "perPersonDouble": null,
+     "promoPerPersonDoubleUSD": null,
+     "promoName": "",
+     "promoEnds": "",
+     "soloUSD": null,
+     "childOrThirdGuestUSD": null,
+     "availabilityNote": "not shown as available in feed",
+     "status": "secondary",
+     "source": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/"
+    }
+   ],
+   "portChargesPerGuestUSD": {
+    "amount": null,
+    "status": "unknown",
+    "note": ""
+   },
+   "gratuitiesPerGuestNightUSD": {
+    "amount": 17,
+    "status": "secondary",
+    "note": "cruisemapper: $17 non-suite / $19 suite"
+   },
+   "includedHighlights": [],
+   "officialUrl": "https://www.hollandamerica.com (not allowlisted - not read)",
+   "otherUrls": [
+    "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/",
+    "https://www.cruisemapper.com/ports/naples-port-625?month=2027-06",
+    "https://www.cruisemapper.com/ports/kotor-port-682?month=2027-06"
+   ],
+   "verdict": "possible",
+   "verdictReason": "Montenegro (Kotor) + Sicily (Messina) + Naples overnight (Amalfi day trip possible without a tender); no Croatia. Verandahs not shown available in the agency feed. Cruisemapper USD lead-in 'from $1,494'.",
+   "notes": "GBP per person cruise-only from cruiseline.co.uk; taxes inclusion not stated."
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Celebrity Constellation CS10M407, Jun 4 2027, 10n Rome->Ravenna (La Spezia, Portofino, Salerno, Catania, Kotor, Dubrovnik, Split)",
+   "reason": "Over 7 nights - but it is the only Celebrity sailing in the window combining Amalfi (Salerno) + Kotor + Dubrovnik + Split + Sicily; worth a look if 10 nights is acceptable.",
+   "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+  },
+  {
+   "what": "Celebrity Constellation CS11M302, Jun 14 2027, 11n Ravenna->Rome (Split, Dubrovnik, Kotor, Messina, Salerno, Portofino, Livorno)",
+   "reason": "Over 7 nights",
+   "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+  },
+  {
+   "what": "Celebrity Ascent AT10M397, Jun 4 2027, 10n Rome RT (Messina, Katakolon, Corfu, Split, Bar, Dubrovnik, Naples)",
+   "reason": "Over 7 nights",
+   "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+  },
+  {
+   "what": "Celebrity Constellation CS11M301 (May 24, 11n, Salerno), Xcel XC10M399 (May 28, 10n, Naples), Equinox EQ09M333 (Jun 8, 9n, Naples), Ascent AT11M303/AT11M304, Equinox EQ10M401, Xcel/Equinox Spain-Portugal sailings",
+   "reason": "Over 7 nights; no Croatia on most",
+   "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+  },
+  {
+   "what": "Other Celebrity <=7n sailings in window (Eclipse Norway May 19; Alaska, Bermuda, Caribbean, Galapagos)",
+   "reason": "Not Mediterranean. Official search shows the ONLY Celebrity Med sailings <=7 nights departing May 16-Jun 14 2027 are the four Infinity Piraeus round trips.",
+   "source": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)"
+  },
+  {
+   "what": "Cunard QE Q713A, Jun 11 2027, 7n Barcelona->Civitavecchia (Valencia, Palma, Ajaccio, La Spezia)",
+   "reason": "No priority ports. Early Saver inside £854, balcony £935 (cruiseline).",
+   "source": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/italy/110627-7-nights/"
+  },
+  {
+   "what": "Sun Princess U722, May 30 2027, Rome->Athens (Naples, Khania, Kusadasi, Mykonos)",
+   "reason": "Naples is not the Amalfi Coast; no Croatia/Montenegro",
+   "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-italy-turkey/300527-7-nights/"
+  },
+  {
+   "what": "Sun Princess U721, May 23 2027, Barcelona->Rome (Marseille, Ajaccio, Genoa, La Spezia)",
+   "reason": "No priority ports",
+   "source": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-western-mediterranean-with-italy/230527-7-nights/"
+  },
+  {
+   "what": "HAL Oosterdam O730, Jun 5 2027, Barcelona->Piraeus (Valletta, Khania, Mykonos, Kusadasi)",
+   "reason": "No priority ports",
+   "source": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-greek-isles-malta-santorini/050627-7-nights/"
+  },
+  {
+   "what": "Enchanted Princess Jun 19/Jun 26 7n Rome RT; Oosterdam Jun 19 7n; Cunard QE Jun 18/Jun 25 7n",
+   "reason": "Depart after Jun 14",
+   "source": "https://www.cruisemapper.com/cruise-lines/Princess-Cruises-3"
+  },
+  {
+   "what": "All other Princess/HAL Europe sailings May 16-Jun 14 2027 (Regal/Sky/Majestic/Caribbean Princess from Southampton/Copenhagen; HAL Rotterdam/Zuiderdam/Nieuw Statendam northern Europe; Enchanted Princess 10-11n Med segments)",
+   "reason": "Not Med, or over 7 nights",
+   "source": "https://www.cruisemapper.com/cruise-lines/Holland-America-Line-11"
+  }
+ ],
+ "blockers": [
+  "Cruisemapper per-cruise itinerary endpoint (/ships/cruise.json) returns 403 to plain requests - not bypassed. Used cruisemapper PORT schedules (public pages) for dates/times instead.",
+  "Cunard does not publish port times on readable sources; Q711D/Q712A/Q712C times remain unknown (earlier 08:00-18:00 values from an unreadable calendar site are unverified).",
+  "WebSearch: shared quota was already exhausted before my first search (0 searches run). No search excerpts used.",
+  "cunard.com, princess.com, hollandamerica.com not readable: Cunard Night Nursery/Play Zone, Princess/HAL minimum ages, cribs, pool rules are secondary or unknown.",
+  "Celebrity public search ignores occupancy qualifiers: Mom's solo fares, 3rd-guest (Noah) fares and crib availability are quote-required. The data does not label whether prices are Cruise-Only or All Included (inferred Cruise-Only).",
+  "Cunard/Princess/HAL fares are GBP from a UK agency (cruiseline.co.uk); taxes inclusion not stated; USD figures are cruisemapper lead-ins only."
+ ],
+ "sources": [
+  {
+   "url": "https://www.celebritycruises.com/graph (cruise-search data endpoint used by celebritycruises.com/cruises; queried 2026-11-23)",
+   "title": "Celebrity cruise-search data (Infinity + all sailings May 16-Jun 14 2027)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M848?sailDate=2027-05-23&packageCode=IN07M848&groupId=IN07ATH-773455220&country=USA",
+   "title": "Celebrity 7 Night Best of Greece & Croatia (Infinity, May 23 2027)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/itinerary/7-night-best-of-greece-croatia-cruise-from-athens-piraeus-on-celebrity-IN07M850?sailDate=2027-06-13&packageCode=IN07M850&groupId=IN07ATH-2703209970&country=USA",
+   "title": "Celebrity 7 Night Best of Greece & Croatia (Infinity, Jun 13 2027)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/faqs/all-faqs",
+   "title": "Celebrity All FAQs (age, infants, pools, gratuities, Retreat, Luminae, dress code)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/things-to-do-onboard/camp-at-sea",
+   "title": "Celebrity Camp at Sea",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/cruise-ships/celebrity-infinity/the-retreat",
+   "title": "Celebrity Infinity Suites & The Retreat",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/cruise-ships/celebrity-infinity/accommodations",
+   "title": "Celebrity Infinity accommodations",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/things-to-do-onboard/staterooms/suite-class/sky-suite",
+   "title": "Celebrity Sky Suite",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/cruise-fare-options",
+   "title": "Celebrity Cruise Fare Options",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/things-to-do-onboard/onboard-packages/all-included",
+   "title": "Celebrity All Included package",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/cruise-deals/special-offers",
+   "title": "Celebrity special offers (Black Friday Kickoff Weekend; countdown end 2026-11-24T04:59Z)",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.celebritycruises.com/things-to-do-onboard/family-fun",
+   "title": "Celebrity family cruises",
+   "accessed": "2026-11-23",
+   "kind": "official"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Celebrity-Infinity-658",
+   "title": "Cruisemapper Celebrity Infinity (schedule, refit history)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cabins/Celebrity-Infinity-658",
+   "title": "Cruisemapper Celebrity Infinity cabins (max occupancy)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/malta/280527-7-nights/",
+   "title": "The Cruise Line: QE Q712A 28 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/greece-and-italy/210527-7-nights/",
+   "title": "The Cruise Line: QE Q711D 21 May 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/spain/040627-7-nights/",
+   "title": "The Cruise Line: QE Q712C 4 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/queen-elizabeth/italy/110627-7-nights/",
+   "title": "The Cruise Line: QE Q713A 11 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/cunard/",
+   "title": "The Cruise Line: Cunard FAQs (dress code, gratuities, Grills, solo)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/Cunard-31",
+   "title": "Cruisemapper Cunard line page (children policy, nursery)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Queen-Elizabeth-620",
+   "title": "Cruisemapper Queen Elizabeth (schedule, venues, dress code)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/enchanted-princess/7-day-mediterranean-aegean/120627-7-nights/",
+   "title": "The Cruise Line: Enchanted Princess 12 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/princess-cruises/sun-princess/7-day-mediterranean-with-greece-adriatic/060627-7-nights/",
+   "title": "The Cruise Line: Sun Princess 6 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruiseline.co.uk/cruise-lines/holland-america-line/oosterdam/7-day-mediterranean-splendor-naples/120627-7-nights/",
+   "title": "The Cruise Line: Oosterdam 12 Jun 2027",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ships/Sun-Princess-2167",
+   "title": "Cruisemapper Sun Princess (kids areas, babysitting)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/Princess-Cruises-3",
+   "title": "Cruisemapper Princess line (gratuities)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/cruise-lines/Holland-America-Line-11",
+   "title": "Cruisemapper HAL line (gratuities, Club HAL)",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/kotor-port-682?month=2027-06",
+   "title": "Cruisemapper port schedule kotor-port-682 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/split-port-74?month=2027-06",
+   "title": "Cruisemapper port schedule split-port-74 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/zadar-port-300?month=2027-06",
+   "title": "Cruisemapper port schedule zadar-port-300 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/valletta-port-724?month=2027-05",
+   "title": "Cruisemapper port schedule valletta-port-724 2027-05",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/trieste-port-280?month=2027-06",
+   "title": "Cruisemapper port schedule trieste-port-280 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/sorrento-port-1460?month=2027-05",
+   "title": "Cruisemapper port schedule sorrento-port-1460 2027-05",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/salerno-port-290?month=2027-06",
+   "title": "Cruisemapper port schedule salerno-port-290 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/naples-port-625?month=2027-06",
+   "title": "Cruisemapper port schedule naples-port-625 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/bar-montenegro-port-4225?month=2027-05",
+   "title": "Cruisemapper port schedule bar-montenegro-port-4225 2027-05",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/bar-montenegro-port-4225?month=2027-06",
+   "title": "Cruisemapper port schedule bar-montenegro-port-4225 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/dubrovnik-port-137?month=2027-05",
+   "title": "Cruisemapper port schedule dubrovnik-port-137 2027-05",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/dubrovnik-port-137?month=2027-06",
+   "title": "Cruisemapper port schedule dubrovnik-port-137 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/messina-port-70?month=2027-06",
+   "title": "Cruisemapper port schedule messina-port-70 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/corfu-island-port-60?month=2027-06",
+   "title": "Cruisemapper port schedule corfu-island-port-60 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/kusadasi-port-623?month=2027-05",
+   "title": "Cruisemapper port schedule kusadasi-port-623 2027-05",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  },
+  {
+   "url": "https://www.cruisemapper.com/ports/palermo-port-140?month=2027-06",
+   "title": "Cruisemapper port schedule palermo-port-140 2027-06",
+   "accessed": "2026-11-23",
+   "kind": "agency"
+  }
+ ]
+}
