@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
 import { CompareButton, FavoriteButton } from '../components/SailingCard'
-import { ExternalLink, PhotoImg, ScoreRing, SectionHeading, formatDateRange } from '../components/ui'
+import { Callout, ExternalLink, PhotoImg, ScoreRing, SectionHeading, formatDateRange } from '../components/ui'
 import insights from '../data/insights.json'
 import { usd } from '../lib/budget'
-import { heroPhoto, keyPorts, lineOf, shipOf } from '../lib/derive'
+import { heroPhoto, keyPorts, shipOf, cruiseLabel } from '../lib/derive'
 import { pickRecommendations, uncertainties } from '../lib/recommend'
 import { CATEGORIES, DEFAULT_WEIGHTS } from '../lib/scoring'
 import { useStore } from '../lib/store'
@@ -30,11 +30,23 @@ export default function Recommendation() {
       />
 
       {picks.length === 0 && <p className="rounded-2xl bg-shell p-6 text-lg">No shortlisted cruise fits the current budget. Raise the cap on the Budget page.</p>}
+      {(() => {
+        const within = ranked.filter((r) => r.sailing.tier === 'shortlist' && r.eligible && r.scenarios.expected.cappedAmount <= state.budget.cap * 1.08)
+        if (within.length < 2 || within[0].totalExact - within[1].totalExact > 2) return null
+        return (
+          <div className="mb-10">
+            <Callout tone="sky" title="A close call">
+              Within budget, {shipOf(within[0].sailing).name} ({within[0].totalExact.toFixed(1)}) and {shipOf(within[1].sailing).name} ({within[1].totalExact.toFixed(1)}) are
+              almost tied — they win on very different things. Small changes in what matters most to us will flip the order, so it’s worth trying{' '}
+              <Link to="/decide">Decide Together</Link>.
+            </Callout>
+          </div>
+        )
+      })()}
 
       <div className="grid gap-12">
         {picks.map((p, i) => {
           const s = p.r.sailing
-          const line = lineOf(s)
           const top = [...CATEGORIES].sort((a, b) => p.r.categoryScores[b.key] * state.weights[b.key] - p.r.categoryScores[a.key] * state.weights[a.key]).slice(0, 2)
           return (
             <article key={p.role} className="card overflow-hidden" aria-labelledby={`rec-${p.role}`}>
@@ -47,7 +59,7 @@ export default function Recommendation() {
                   <div className="mt-2 flex items-start justify-between gap-4">
                     <div>
                       <h2 id={`rec-${p.role}`} className="text-3xl sm:text-4xl">
-                        {line.name} · {shipOf(s).name}
+                        {cruiseLabel(s)}
                       </h2>
                       <p className="mt-2 text-lg font-semibold">
                         {formatDateRange(s.departDate, s.returnDate)} · {s.nights} nights · {s.embarkLabel} → {s.disembarkLabel}
@@ -57,6 +69,15 @@ export default function Recommendation() {
                     <ScoreRing value={p.r.total} size={70} />
                   </div>
                   {p.alsoBest.length > 0 && <p className="mt-3 font-semibold text-gold">It is also {p.alsoBest.join(' and ')}.</p>}
+                  {p.r.scenarios.expected.cappedAmount > state.budget.cap && (
+                    <p className="mt-3 rounded-xl border border-[#e8c3ae] bg-terracotta-soft px-4 py-3 text-[0.98rem]">
+                      <strong>Over budget:</strong> about {usd(p.r.scenarios.expected.cappedAmount - state.budget.cap)} above the {usd(state.budget.cap)}{' '}
+                      {state.budget.capMode === 'cruise-only' ? 'cruise-only' : 'whole-trip'} ceiling.
+                      {state.budget.capMode === 'whole-trip' && p.r.scenarios.expected.cruiseTotal <= state.budget.cap && (
+                        <> If Mom’s $40k is for the cruise alone, it fits: the cruise for six is about {usd(p.r.scenarios.expected.cruiseTotal)}.</>
+                      )}
+                    </p>
+                  )}
 
                   <dl className="mt-5 grid gap-4 sm:grid-cols-2">
                     <div className="rounded-2xl bg-shell p-4">

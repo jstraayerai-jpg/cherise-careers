@@ -241,7 +241,7 @@ export default function CruiseDetail() {
               </div>
               <div className="card p-5">
                 <p className="font-semibold text-navy">
-                  Two-night Amalfi stay: <span className="capitalize">{s.amalfi.extensionAdvice.replace('-', ' ')}</span>
+                  Two-night Amalfi stay: {{ 'not-needed': 'not needed', 'nice-to-have': 'nice to have', recommended: 'recommended', essential: 'essential' }[s.amalfi.extensionAdvice]}
                   {s.amalfi.extensionTiming !== 'n/a' && <> · {s.amalfi.extensionTiming === 'either' ? 'before or after' : s.amalfi.extensionTiming} the cruise</>}
                 </p>
                 <p className="mt-2">{s.amalfi.extensionReason}</p>

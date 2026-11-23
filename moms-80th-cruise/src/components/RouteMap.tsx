@@ -32,6 +32,12 @@ const topo = medTopo as unknown as Topology<{ countries: GeometryCollection; lan
 const landGeo = feature(topo, topo.objects.land)
 const countriesGeo = feature(topo, topo.objects.countries)
 
+// Hand-placed label directions for the crowded Amalfi Coast map
+const LABEL_DIR: Record<string, 'right' | 'left' | 'top' | 'bottom'> = {
+  positano: 'bottom', amalfi: 'bottom', ravello: 'top', maiori: 'right', salerno: 'right', sorrento: 'left', naples: 'left', capri: 'left', 'naples-airport': 'right',
+}
+const LABEL_OFFSET: Record<string, [number, number]> = { right: [10, 0], left: [-10, 0], top: [0, -10], bottom: [0, 10] }
+
 function numberIcon(n: string, color: string, selected: boolean) {
   const size = selected ? 38 : 30
   return L.divIcon({
@@ -158,7 +164,7 @@ export function RouteMap({ routes, selectedPortId, onSelectPort, height = '520px
       if (!p) return
       const selected = selectedPortId === pid
       L.circleMarker([p.lat, p.lng], { radius: selected ? 11 : 8, color: '#fff', weight: 3, fillColor: selected ? '#9a7634' : '#a9532f', fillOpacity: 1 })
-        .bindTooltip(p.name, { direction: 'right', offset: [10, 0], className: 'port-label', permanent: true })
+        .bindTooltip(p.name, { direction: LABEL_DIR[pid] ?? 'right', offset: LABEL_OFFSET[LABEL_DIR[pid] ?? 'right'], className: 'port-label', permanent: true })
         .on('click', () => cb.current?.(pid, ''))
         .addTo(g)
       bounds.extend([p.lat, p.lng])

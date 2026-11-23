@@ -119,7 +119,9 @@ export default function Compare() {
       />
 
       <div className="no-print mb-8 rounded-2xl border border-line bg-shell p-4">
-        <p className="mb-3 font-semibold text-navy">Choose cruises to compare ({chosen.length}/3)</p>
+        <p className="mb-3 font-semibold text-navy">
+          Choose cruises to compare ({chosen.length}/3){chosen.length >= 3 && <span className="font-normal text-muted"> — tap a selected cruise to remove it before adding another</span>}
+        </p>
         <div className="flex flex-wrap gap-2">
           {ranked
             .filter((r) => r.sailing.tier === 'shortlist')
@@ -132,7 +134,7 @@ export default function Compare() {
                   onClick={() => toggleCompare(r.sailing.id)}
                   aria-pressed={on}
                   disabled={full}
-                  className={`btn btn-sm ${on ? 'btn-primary' : 'btn-quiet'} disabled:opacity-40`}
+                  className={`btn btn-sm ${on ? 'btn-primary' : 'btn-quiet'} disabled:cursor-not-allowed disabled:opacity-60`}
                 >
                   {on ? '✓ ' : '+ '}
                   {shipOf(r.sailing).name} · {formatDateRange(r.sailing.departDate, r.sailing.returnDate)}
@@ -151,15 +153,15 @@ export default function Compare() {
         <p className="rounded-2xl bg-shell p-8 text-center text-lg">Pick at least one cruise above.</p>
       ) : (
         <div className="overflow-x-auto rounded-[var(--radius-card)] border border-line bg-white" data-testid="compare-table">
-          <table className="w-full min-w-[760px] border-collapse text-left">
+          <table className="w-full min-w-[760px] table-fixed border-collapse text-left">
             <caption className="sr-only">Comparison of selected cruises</caption>
             <thead>
               <tr>
-                <th scope="col" className="w-44 bg-shell p-4 align-bottom text-sm font-semibold uppercase tracking-wide text-muted">
+                <th scope="col" className="w-40 bg-shell p-4 align-bottom text-sm font-semibold uppercase tracking-wide text-muted sm:w-48">
                   Factor
                 </th>
                 {chosen.map((r) => (
-                  <th key={r.sailing.id} scope="col" className="min-w-64 border-l border-line p-0 align-top">
+                  <th key={r.sailing.id} scope="col" className="border-l border-line p-0 align-top">
                     <PhotoImg id={heroPhoto(r.sailing)} className="aspect-[16/9] w-full" credit="none" />
                     <div className="p-4">
                       <p className="text-sm font-bold uppercase tracking-wide text-terracotta">{lineOf(r.sailing).name}</p>

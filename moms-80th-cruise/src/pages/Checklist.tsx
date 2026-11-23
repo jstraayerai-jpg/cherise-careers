@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ExternalLink, SectionHeading } from '../components/ui'
 import { usd } from '../lib/budget'
-import { lineOf, shipOf } from '../lib/derive'
+import { cruiseLabel } from '../lib/derive'
 import { pickRecommendations } from '../lib/recommend'
 import { useStore } from '../lib/store'
 import { useScored } from '../lib/useScored'
@@ -64,7 +64,7 @@ export default function Checklist() {
             <li key={p.role} className="card p-5">
               <p className="eyebrow">{p.title}</p>
               <p className="mt-1 font-display text-xl font-semibold text-navy">
-                {lineOf(p.r.sailing).name} {shipOf(p.r.sailing).name}
+                {cruiseLabel(p.r.sailing)}
               </p>
               <p className="text-sm text-muted">~{usd(p.r.scenarios.expected.total)} whole trip</p>
               <div className="mt-3 grid gap-2">

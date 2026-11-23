@@ -45,3 +45,11 @@ export const TIER_LABEL = {
   premium: 'Premium',
   mainstream: 'Mainstream',
 } as const
+
+/** “Crystal Symphony”, “Royal Caribbean Explorer of the Seas” — the line name is dropped when the ship name already says it. */
+export function cruiseLabel(s: Sailing) {
+  const line = lineOf(s).name
+  const ship = shipOf(s).name
+  const first = line.split(/[\s—-]+/)[0].toLowerCase()
+  return ship.toLowerCase().startsWith(first) ? ship : `${line} ${ship}`
+}

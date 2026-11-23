@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { FavoriteButton } from '../components/SailingCard'
 import { Callout, PhotoImg, ScoreRing, SectionHeading, formatDateRange } from '../components/ui'
 import { usd } from '../lib/budget'
-import { heroPhoto, lineOf, shipOf } from '../lib/derive'
+import { heroPhoto, lineOf, shipOf, cruiseLabel } from '../lib/derive'
 import { CATEGORIES, DEFAULT_WEIGHTS, type Weights } from '../lib/scoring'
 import { encodeState, useStore, type DecisionAnswers } from '../lib/store'
 import { useScored } from '../lib/useScored'
@@ -68,6 +68,11 @@ export default function Decide() {
     .filter((r) => (a.croatia === 'essential' ? r.sailing.croatia.length > 0 : true))
     .filter((r) => (a.childcare === 'essential' ? lineOf(r.sailing).programs.some((p) => p.dropOff) || lineOf(r.sailing).babysitting.status === 'confirmed' : true))
     .filter((r) => r.scenarios.expected.cappedAmount <= capForView * 1.08)
+
+  const overBudget = ranked
+    .filter((r) => r.sailing.tier === 'shortlist' && r.eligible && r.scenarios.expected.cappedAmount > capForView * 1.08)
+    .filter((r) => results.length === 0 || r.totalExact > results[Math.min(results.length, 5) - 1].totalExact)
+    .slice(0, 2)
 
   const applyEverywhere = () =>
     set((s) => ({ ...s, weights: derived.weights, budget: derived.cap ? { ...s.budget, cap: derived.cap } : s.budget }))
@@ -189,7 +194,7 @@ export default function Decide() {
                         <PhotoImg id={heroPhoto(r.sailing)} className="h-16 w-24 shrink-0 rounded-xl" credit="none" />
                         <span className="min-w-0 flex-1">
                           <span className="block font-semibold text-navy">
-                            {lineOf(r.sailing).name} · {shipOf(r.sailing).name}
+                            {cruiseLabel(r.sailing)}
                           </span>
                           <span className="block text-sm text-muted">
                             {formatDateRange(r.sailing.departDate, r.sailing.returnDate)} · about {usd(r.scenarios.expected.total)}
@@ -230,12 +235,22 @@ export default function Decide() {
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-shell font-semibold">{i + 1}</span>
                   <Link to={`/cruise/${r.sailing.id}`} className="flex-1 font-semibold">
                     {shipOf(r.sailing).name}
-                    <span className="block text-sm font-normal text-muted">{lineOf(r.sailing).name}</span>
+                    <span className="block text-sm font-normal text-muted">
+                      {lineOf(r.sailing).name} · {formatDateRange(r.sailing.departDate, r.sailing.returnDate)}
+                    </span>
                   </Link>
-                  <span className="font-display text-xl font-semibold text-navy tabular">{r.total}</span>
+                  <span className="font-display text-xl font-semibold text-navy tabular" title="Fit score out of 100">
+                    {r.totalExact.toFixed(1)}
+                  </span>
                 </li>
               ))}
             </ol>
+            {overBudget.length > 0 && (
+              <p className="mt-4 rounded-xl bg-shell p-3 text-sm">
+                <span className="font-semibold">Over this budget but scoring well: </span>
+                {overBudget.map((r) => `${shipOf(r.sailing).name} (${r.totalExact.toFixed(1)}, ~${usd(r.scenarios.expected.total)})`).join(', ')}
+              </p>
+            )}
             <button className="btn btn-outline btn-sm mt-5" onClick={applyEverywhere}>
               Use these priorities across the site
             </button>

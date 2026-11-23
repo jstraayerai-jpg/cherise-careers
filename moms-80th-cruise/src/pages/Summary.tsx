@@ -1,6 +1,6 @@
 import { assumptions, sourceById } from '../data'
 import { usd } from '../lib/budget'
-import { AMALFI_LABEL, keyPorts, lineOf, shipOf } from '../lib/derive'
+import { AMALFI_LABEL, keyPorts, shipOf, cruiseLabel } from '../lib/derive'
 import { pickRecommendations, uncertainties } from '../lib/recommend'
 import { useStore } from '../lib/store'
 import { useScored } from '../lib/useScored'
@@ -55,7 +55,7 @@ export default function Summary() {
                       {i + 1}. {p.title}
                     </p>
                     <h3 className="mt-1 text-2xl">
-                      {lineOf(s).name} · {shipOf(s).name}
+                      {cruiseLabel(s)}
                     </h3>
                     <p className="font-semibold">
                       {formatDateRange(s.departDate, s.returnDate)} · {s.nights} nights · {s.embarkLabel} → {s.disembarkLabel}

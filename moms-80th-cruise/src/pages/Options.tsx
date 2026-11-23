@@ -4,7 +4,7 @@ import { SailingCard } from '../components/SailingCard'
 import { SectionHeading, formatDateRange } from '../components/ui'
 import { lines } from '../data'
 import { usdK } from '../lib/budget'
-import { lineOf, shipOf } from '../lib/derive'
+import { lineOf, cruiseLabel } from '../lib/derive'
 import { useScored } from '../lib/useScored'
 
 type Sort = 'fit' | 'price' | 'date'
@@ -105,7 +105,7 @@ export default function Options() {
               <li key={r.sailing.id} className="grid gap-2 p-5 md:grid-cols-[1.2fr_2fr_auto] md:items-center">
                 <div>
                   <p className="font-semibold text-navy">
-                    {lineOf(r.sailing).name} — {shipOf(r.sailing).name}
+                    {cruiseLabel(r.sailing)}
                   </p>
                   <p className="text-sm text-muted">
                     {formatDateRange(r.sailing.departDate, r.sailing.returnDate)} · {r.sailing.nights} nights · {r.sailing.embarkLabel} → {r.sailing.disembarkLabel}

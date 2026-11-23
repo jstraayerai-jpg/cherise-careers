@@ -49,7 +49,7 @@
  },
  {
   "id": "ship-explora-i-1",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Explora_I%2C_Monaco_%2820260620-IMG_3838%29.jpg/960px-Explora_I%2C_Monaco_%2820260620-IMG_3838%29.jpg",
+  "file": "photos/ship-explora-i-1.jpg",
   "alt": "Explora I — the ship",
   "caption": "Explora I, Monaco (20260620-IMG 3838)",
   "author": "Matti Blume",
@@ -85,7 +85,7 @@
  },
  {
   "id": "ship-explora-ii-1",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Explora_II_off_the_coast_of_Dubrovnik_20261014_%E2%80%93_1.jpg/960px-Explora_II_off_the_coast_of_Dubrovnik_20261014_%E2%80%93_1.jpg",
+  "file": "photos/ship-explora-ii-1.jpg",
   "alt": "Explora II — the ship",
   "caption": "Explora II off the coast of Dubrovnik 20261014 – 1",
   "author": "VynedJ",
@@ -121,7 +121,7 @@
  },
  {
   "id": "ship-msc-seaview-1",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/MSC_Seaview.jpg/960px-MSC_Seaview.jpg",
+  "file": "photos/ship-msc-seaview-1.jpg",
   "alt": "MSC Seaview — the ship",
   "caption": "MSC Seaview",
   "author": "Knemon",
@@ -334,5 +334,27 @@
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pool_Deck_(54036572575).jpg",
   "subject": "public-space",
   "exactShip": true
+ },
+ {
+  "id": "place-positano",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Amalfi_vista_dal_mare_2_Campania.jpg/960px-Amalfi_vista_dal_mare_2_Campania.jpg",
+  "alt": "Positano, Italy",
+  "caption": "Amalfi vista dal mare 2 Campania",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalfi_vista_dal_mare_2_Campania.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-positano-2",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Positano%2C_Italia%2C_2023-03-26%2C_DD_04.jpg/960px-Positano%2C_Italia%2C_2023-03-26%2C_DD_04.jpg",
+  "alt": "Positano, Italy",
+  "caption": "Positano, Italia, 2023-03-26, DD 04",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_04.jpg",
+  "subject": "place"
  }
 ]

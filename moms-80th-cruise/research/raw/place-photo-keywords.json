@@ -1,0 +1,9 @@
+{
+  "positano": ["positano"], "amalfi": ["amalfi"], "ravello": ["ravello", "cimbrone", "rufolo"], "maiori": ["maiori"], "sorrento": ["sorrento"],
+  "salerno": ["salerno"], "naples": ["napoli", "naples", "vesuv"], "capri": ["capri", "faraglioni"], "dubrovnik-gruz": ["dubrovnik"], "kotor": ["kotor"],
+  "split": ["split"], "corfu": ["corfu", "kerkyra", "kérkyra", "corfù"], "catania": ["catania"], "giardini-naxos": ["taormina", "naxos"], "messina": ["messina"],
+  "valletta": ["valletta", "grand harbour"], "palermo": ["palermo"], "barcelona": ["barcelona"], "marseille": ["marseille"], "genoa": ["portofino", "genova", "genoa"],
+  "civitavecchia": ["civitavecchia"], "ravenna": ["ravenna", "san vitale"], "trieste": ["trieste"], "zadar": ["zadar"], "rovinj": ["rovinj", "rovigno"],
+  "milos": ["milos"], "piraeus": ["acropolis", "athens", "athen"], "ibiza": ["ibiza", "eivissa", "dalt vila"], "bar-montenegro": ["bar,", "bar ", "bar_"],
+  "venice-fusina": ["venice", "venezia", "canal grande", "grand canal"], "tunis": ["sidi bou"], "atrani": ["atrani"], "santorini": ["santorini", "oia"], "mykonos": ["mykonos"]
+}

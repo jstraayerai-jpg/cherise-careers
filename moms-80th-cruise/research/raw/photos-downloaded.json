@@ -14,5 +14,53 @@
   "id": "ship-crystal-symphony-1",
   "file": "photos/ship-crystal-symphony-1.jpg",
   "bytes": 143365
+ },
+ {
+  "subject": "Explora I",
+  "subjectType": "ship",
+  "title": "File:Explora I, Monaco (20260620-IMG 3838).jpg",
+  "author": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Explora_I,_Monaco_(20260620-IMG_3838).jpg",
+  "depicts": "Explora I at Monaco (June 2026)",
+  "interior": false,
+  "width": 6000,
+  "height": 4000,
+  "id": "ship-explora-i-1",
+  "file": "photos/ship-explora-i-1.jpg",
+  "bytes": 183519
+ },
+ {
+  "subject": "Explora II",
+  "subjectType": "ship",
+  "title": "File:Explora II off the coast of Dubrovnik 20261014 – 1.jpg",
+  "author": "VynedJ",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Explora_II_off_the_coast_of_Dubrovnik_20261014_%E2%80%93_1.jpg",
+  "depicts": "Explora II off the coast of Dubrovnik, Croatia (Oct 2026)",
+  "interior": false,
+  "width": 5472,
+  "height": 3648,
+  "id": "ship-explora-ii-1",
+  "file": "photos/ship-explora-ii-1.jpg",
+  "bytes": 121083
+ },
+ {
+  "subject": "MSC Seaview",
+  "subjectType": "ship",
+  "title": "File:MSC Seaview.jpg",
+  "author": "Knemon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:MSC_Seaview.jpg",
+  "depicts": "MSC Seaview, side-to-front view, leaving Rostock-Warnemünde",
+  "interior": false,
+  "width": 4032,
+  "height": 3024,
+  "id": "ship-msc-seaview-1",
+  "file": "photos/ship-msc-seaview-1.jpg",
+  "bytes": 193540
  }
 ]

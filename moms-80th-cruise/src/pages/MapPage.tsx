@@ -4,7 +4,7 @@ import { PortPanel } from '../components/PortPanel'
 import { MapLegend, RouteMap, type MapRoute } from '../components/RouteMap'
 import { Pill, SectionHeading, formatDateRange, formatDay } from '../components/ui'
 import { placeById, sailingById } from '../data'
-import { lineOf, shipOf } from '../lib/derive'
+import { lineOf, shipOf, cruiseLabel } from '../lib/derive'
 import { useScored } from '../lib/useScored'
 import type { Sailing } from '../types'
 
@@ -108,7 +108,7 @@ export default function MapPage() {
               {shortlist.map((r, i) => (
                 <li key={r.sailing.id} className="flex items-center gap-2">
                   <span className="h-3 w-6 rounded-full" style={{ background: COLORS[i % COLORS.length] }} aria-hidden="true" />
-                  {lineOf(r.sailing).name} {shipOf(r.sailing).name}
+                  {cruiseLabel(r.sailing)}
                 </li>
               ))}
             </ul>

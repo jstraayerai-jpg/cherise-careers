@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import type { Photo, Status } from '../types'
 import { photoById } from '../data'
@@ -84,6 +84,7 @@ export function PhotoImg({
   credit = 'overlay',
   sizes,
   eager,
+  fallback = 'ship',
 }: {
   id?: string
   className?: string
@@ -91,15 +92,19 @@ export function PhotoImg({
   credit?: 'overlay' | 'below' | 'none'
   sizes?: string
   eager?: boolean
+  fallback?: 'ship' | 'plain'
 }) {
   const p: Photo | undefined = id ? photoById[id] : undefined
   const pos = /\babsolute\b|\bfixed\b/.test(className) ? '' : 'relative'
-  if (!p) {
+  const [failed, setFailed] = useState(false)
+  if (!p || failed) {
     return (
       <div className={`${pos} flex items-center justify-center bg-gradient-to-br from-sky to-sea-soft text-navy ${className}`} role="img" aria-label="Photo not available">
-        <svg viewBox="0 0 120 60" className="w-28 opacity-50" aria-hidden="true">
-          <path d="M10 44 L30 44 L36 34 L84 34 L92 24 L100 24 L96 44 L110 44 L100 54 L20 54 Z" fill="currentColor" />
-        </svg>
+        {fallback === 'ship' && (
+          <svg viewBox="0 0 120 60" className="w-28 opacity-50" aria-hidden="true">
+            <path d="M10 44 L30 44 L36 34 L84 34 L92 24 L100 24 L96 44 L110 44 L100 54 L20 54 Z" fill="currentColor" />
+          </svg>
+        )}
       </div>
     )
   }
@@ -111,6 +116,7 @@ export function PhotoImg({
         loading={eager ? 'eager' : 'lazy'}
         decoding="async"
         sizes={sizes}
+        onError={() => setFailed(true)}
         className={`h-full w-full object-cover ${imgClassName}`}
       />
       {credit === 'overlay' && (

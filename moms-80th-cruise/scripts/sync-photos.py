@@ -75,9 +75,12 @@ for p in ship_photos:
     })
     for_ship.setdefault(sid, []).append((pid, interior, 'suite' in p['fileTitle'].lower()))
 
+KW = load('place-photo-keywords.json', {})
 for place_id, lst in cands.items():
     if place_id not in place_by:
         continue
+    # only photos whose file title names the place (search results can be of a neighbouring town)
+    lst = [c for c in lst if any(k in c['title'].lower() for k in KW.get(place_id, [place_id]))]
     for i, c in enumerate(lst[:PLACE_COUNT.get(place_id, 1)]):
         pid = f'place-{place_id}' + ('' if i == 0 else f'-{i + 1}')
         if pid in REJECT:
@@ -90,9 +93,11 @@ for place_id, lst in cands.items():
         })
         for_place.setdefault(place_id, []).append(pid)
 
+# Preferred hero photo per ship (chosen after viewing: the ship fills the frame)
+HERO = {'norwegian-sun': 'ship-norwegian-sun-2', 'queen-elizabeth': 'ship-queen-elizabeth-2'}
 for s in ships:
     lst = for_ship.get(s['id'], [])
-    s['photos'] = [pid for pid, interior, suite in sorted(lst, key=lambda x: x[1]) if not suite]
+    s['photos'] = [pid for pid, interior, suite in sorted(lst, key=lambda x: (x[1], x[0] != HERO.get(s['id']), x[0])) if not suite]
     s['suitePhotos'] = [pid for pid, interior, suite in lst if suite]
 for p in places:
     if for_place.get(p['id']):

@@ -9,7 +9,9 @@ import { AMALFI_LABEL, lineOf, shipOf } from '../lib/derive'
 import { useScored } from '../lib/useScored'
 import type { Sailing, Status } from '../types'
 
-const AMALFI_PLACES = ['positano', 'praiano', 'amalfi', 'atrani', 'ravello', 'minori', 'maiori', 'salerno', 'sorrento', 'naples', 'capri', 'naples-airport']
+const AMALFI_PLACES = ['positano', 'amalfi', 'ravello', 'maiori', 'salerno', 'sorrento', 'naples', 'capri', 'naples-airport']
+
+const ADVICE = { 'not-needed': 'Not needed', 'nice-to-have': 'Nice to have', recommended: 'Recommended', essential: 'Essential' } as const
 
 function addDays(iso: string, n: number) {
   const d = new Date(iso + 'T12:00:00Z')
@@ -49,7 +51,7 @@ export default function Amalfi() {
   return (
     <div>
       <section className="relative overflow-hidden bg-navy-deep text-white">
-        <PhotoImg id="place-amalfi" className="absolute inset-0 h-full w-full" imgClassName="opacity-75" eager />
+        <PhotoImg id="place-amalfi" className="absolute inset-0 h-full w-full" imgClassName="opacity-75" eager fallback="plain" />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-deep via-navy-deep/50 to-transparent" aria-hidden="true" />
         <div className="container-page relative pb-14 pt-40 sm:pt-56">
           <p className="eyebrow text-gold-bright">Mom’s number-one wish</p>
@@ -122,7 +124,7 @@ export default function Amalfi() {
                       <td className="px-4 py-3">{s.amalfi.hoursOnCoast}</td>
                       <td className="px-4 py-3">
                         <Pill tone={s.amalfi.extensionAdvice === 'essential' ? 'terracotta' : s.amalfi.extensionAdvice === 'recommended' ? 'gold' : 'sea'}>
-                          {s.amalfi.extensionAdvice.replace('-', ' ')}
+                          {ADVICE[s.amalfi.extensionAdvice]}
                         </Pill>
                         {s.amalfi.extensionTiming !== 'n/a' && <span className="mt-1 block text-sm">{s.amalfi.extensionTiming === 'either' ? 'Before or after' : `Best ${s.amalfi.extensionTiming}`} the cruise</span>}
                         <span className="mt-1 block text-sm text-muted">{s.amalfi.extensionReason}</span>

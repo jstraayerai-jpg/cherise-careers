@@ -5,7 +5,7 @@ import { BudgetBreakdown } from '../components/BudgetBreakdown'
 import { SectionHeading, StatusChip, formatDateRange } from '../components/ui'
 import { assumptions, sourceById } from '../data'
 import { DEFAULT_SETTINGS, recommendedNights, usd, usdK, type BudgetSettings } from '../lib/budget'
-import { lineOf, shipOf } from '../lib/derive'
+import { lineOf, shipOf, cruiseLabel } from '../lib/derive'
 import { useStore } from '../lib/store'
 import { useScored, type Scored } from '../lib/useScored'
 
@@ -27,7 +27,7 @@ export default function Budget() {
       [...shortlist]
         .sort((a, b2) => a.scenarios.expected.total - b2.scenarios.expected.total)
         .map((r) => ({
-          name: `${shipOf(r.sailing).name} · ${formatDateRange(r.sailing.departDate, r.sailing.returnDate).replace(', 2027', '')}`,
+          name: `${shipOf(r.sailing).name}|${formatDateRange(r.sailing.departDate, r.sailing.returnDate).replace(', 2027', '')}`,
           Cruise: r.scenarios.expected.cruiseTotal,
           'On land': r.scenarios.expected.tripExtras + r.scenarios.expected.contingency,
           total: r.scenarios.expected.total,
@@ -38,6 +38,7 @@ export default function Budget() {
 
   if (!sel) return null
   const rec = recommendedNights(sel.sailing)
+  const narrow = typeof window !== 'undefined' && window.innerWidth < 640
 
   return (
     <div className="container-page py-12 sm:py-16">
@@ -183,13 +184,13 @@ export default function Budget() {
         <p className="mt-2 text-muted">Expected cost, cheapest first. The dashed line is the cap. Click a bar to see its full breakdown below.</p>
         <div className="card mt-5 p-3 sm:p-5" style={{ height: Math.max(320, chartData.length * 64 + 90) }} data-testid="budget-chart">
           <ResponsiveContainer width="100%" height="100%">
-            <BarChart data={chartData} layout="vertical" margin={{ top: 8, right: 70, bottom: 8, left: 8 }} barCategoryGap={14}>
+            <BarChart data={chartData} layout="vertical" margin={{ top: 28, right: narrow ? 52 : 70, bottom: 8, left: 4 }} barCategoryGap={14}>
               <CartesianGrid horizontal={false} stroke="#ece2d0" />
               <XAxis type="number" tickFormatter={(v) => usdK(v)} stroke="#4a5260" fontSize={13} domain={[0, (dataMax: number) => Math.max(dataMax, b.cap) * 1.05]} />
-              <YAxis type="category" dataKey="name" width={190} tick={{ fontSize: 13, fill: '#1c2430' }} interval={0} />
-              <Tooltip formatter={(v) => usd(Number(v))} cursor={{ fill: 'rgba(27,47,75,.06)' }} contentStyle={{ borderRadius: 12, borderColor: '#ddd2bf' }} />
+              <YAxis type="category" dataKey="name" width={narrow ? 112 : 170} tick={<TwoLineTick narrow={narrow} />} interval={0} />
+              <Tooltip formatter={(v) => usd(Number(v))} labelFormatter={(l) => String(l).replace('|', ' · ')} cursor={{ fill: 'rgba(27,47,75,.06)' }} contentStyle={{ borderRadius: 12, borderColor: '#ddd2bf' }} />
               <Legend wrapperStyle={{ fontSize: 14 }} />
-              <ReferenceLine x={b.cap} stroke="#9b2c2c" strokeDasharray="6 4" strokeWidth={2} label={{ value: `Cap ${usdK(b.cap)}`, position: 'top', fill: '#9b2c2c', fontSize: 13 }} />
+              <ReferenceLine x={b.cap} stroke="#9b2c2c" strokeDasharray="6 4" strokeWidth={2} label={{ value: `Cap ${usdK(b.cap)}`, position: 'top', fill: '#9b2c2c', fontSize: 13, fontWeight: 700 }} />
               <RBar dataKey="Cruise" stackId="a" fill={CRUISE_COLOR} stroke="#fff" strokeWidth={2} onClick={(d) => setParams({ cruise: (d as unknown as { id: string }).id }, { replace: true })} cursor="pointer" />
               <RBar dataKey="On land" stackId="a" fill={LAND_COLOR} stroke="#fff" strokeWidth={2} radius={[0, 4, 4, 0]} onClick={(d) => setParams({ cruise: (d as unknown as { id: string }).id }, { replace: true })} cursor="pointer">
                 <LabelList dataKey="total" position="right" formatter={(v) => usdK(Number(v))} style={{ fill: '#1c2430', fontSize: 13, fontWeight: 600 }} />
@@ -213,7 +214,7 @@ export default function Budget() {
             <select value={sel.sailing.id} onChange={(e) => setParams({ cruise: e.target.value }, { replace: true })} className="min-h-12 rounded-xl border border-line bg-white px-3">
               {shortlist.map((r) => (
                 <option key={r.sailing.id} value={r.sailing.id}>
-                  {lineOf(r.sailing).name} {shipOf(r.sailing).name} — {formatDateRange(r.sailing.departDate, r.sailing.returnDate)}
+                  {cruiseLabel(r.sailing)} — {formatDateRange(r.sailing.departDate, r.sailing.returnDate)}
                 </option>
               ))}
             </select>
@@ -276,6 +277,21 @@ export default function Budget() {
         </ul>
       </section>
     </div>
+  )
+}
+
+function TwoLineTick(props: { x?: number; y?: number; payload?: { value: string }; narrow?: boolean }) {
+  const { x = 0, y = 0, payload, narrow } = props
+  const [ship, dates] = String(payload?.value ?? '').split('|')
+  return (
+    <g transform={`translate(${x},${y})`}>
+      <text x={-8} y={-3} textAnchor="end" fill="#1c2430" fontSize={narrow ? 11.5 : 13} fontWeight={600}>
+        {ship}
+      </text>
+      <text x={-8} y={13} textAnchor="end" fill="#4a5260" fontSize={narrow ? 11 : 12.5}>
+        {dates}
+      </text>
+    </g>
   )
 }
 
