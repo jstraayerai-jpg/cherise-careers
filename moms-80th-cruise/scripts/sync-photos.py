@@ -94,7 +94,7 @@ for place_id, lst in cands.items():
         for_place.setdefault(place_id, []).append(pid)
 
 # Preferred hero photo per ship (chosen after viewing: the ship fills the frame)
-HERO = {'norwegian-sun': 'ship-norwegian-sun-2', 'queen-elizabeth': 'ship-queen-elizabeth-2'}
+HERO = {'norwegian-sun': 'ship-norwegian-sun-2', 'queen-elizabeth': 'ship-queen-elizabeth-1'}
 for s in ships:
     lst = for_ship.get(s['id'], [])
     s['photos'] = [pid for pid, interior, suite in sorted(lst, key=lambda x: (x[1], x[0] != HERO.get(s['id']), x[0])) if not suite]

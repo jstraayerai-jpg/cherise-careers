@@ -97,7 +97,7 @@ export default function MapPage() {
         </div>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_24rem]">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_24rem]">
         <div className="min-w-0">
           <RouteMap routes={routes} selectedPortId={port} onSelectPort={(pid) => setPort(pid)} height="min(70vh, 620px)" ariaLabel="Mediterranean map of cruise routes" />
           <div className="mt-3">

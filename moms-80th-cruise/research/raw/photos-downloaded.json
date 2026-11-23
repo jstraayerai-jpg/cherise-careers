@@ -94,5 +94,21 @@
   "id": "ship-norwegian-sun-2",
   "file": "photos/ship-norwegian-sun-2.jpg",
   "bytes": 123793
+ },
+ {
+  "subject": "Explorer of the Seas",
+  "subjectType": "ship",
+  "title": "File:Explorer of the Seas in the port of Southampton.jpg",
+  "author": "Spielvogel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Explorer_of_the_Seas_in_the_port_of_Southampton.jpg",
+  "depicts": "Explorer of the Seas in the port of Southampton (2019)",
+  "interior": false,
+  "width": 6016,
+  "height": 4000,
+  "id": "ship-explorer-of-the-seas-1",
+  "file": "photos/ship-explorer-of-the-seas-1.jpg",
+  "bytes": 130259
  }
 ]

@@ -102,7 +102,7 @@ export default function Decide() {
         ))}
       </ol>
 
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
         <section className="card p-6 sm:p-8" aria-live="polite">
           {step === 0 && (
             <Question n={1} title="What are we most excited about?" help="Choose as many as you like.">

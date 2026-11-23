@@ -92,7 +92,7 @@ export default function CruiseDetail() {
         </div>
       </nav>
 
-      <div className="container-page grid gap-14 py-12 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-12">
+      <div className="container-page grid grid-cols-1 gap-14 py-12 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-12">
         <div className="grid min-w-0 gap-14">
           {s.tier === 'archive' && s.archiveReason && (
             <Callout tone="terracotta" title="Why this one is set aside">

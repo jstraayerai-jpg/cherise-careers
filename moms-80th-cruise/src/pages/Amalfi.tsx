@@ -69,7 +69,7 @@ export default function Amalfi() {
             id="geo"
             intro="Cruise brochures often say “Amalfi Coast” when the ship actually stops somewhere else. Here is what each name really means."
           />
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
             <RouteMap routes={[]} extraPlaces={AMALFI_PLACES} fitTo="amalfi" selectedPortId={place} onSelectPort={(pid) => setPlace(pid)} height="480px" ariaLabel="Map of the Amalfi Coast, Sorrento, Salerno and Naples" />
             <ul className="grid content-start gap-3">
               {extension.geography.map((g) => (

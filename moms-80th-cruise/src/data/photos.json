@@ -156,18 +156,6 @@
   "exactShip": true
  },
  {
-  "id": "ship-queen-elizabeth-2",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Cunard_Queen_Elizabeth_Geiranger_Norway_20120709_071807.jpg/960px-Cunard_Queen_Elizabeth_Geiranger_Norway_20120709_071807.jpg",
-  "alt": "Queen Elizabeth — the ship",
-  "caption": "Cunard Queen Elizabeth Geiranger Norway 20120709 071807",
-  "author": "Gary Bembridge from London, UK",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunard_Queen_Elizabeth_Geiranger_Norway_20120709_071807.jpg",
-  "subject": "ship",
-  "exactShip": true
- },
- {
   "id": "ship-queen-elizabeth-3",
   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/140319_MS_Queen_Elizabeth_Kobe_Japan01bs5.jpg/960px-140319_MS_Queen_Elizabeth_Kobe_Japan01bs5.jpg",
   "alt": "Queen Elizabeth — the ship",
@@ -193,7 +181,7 @@
  },
  {
   "id": "ship-norwegian-sun-2",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Norwegian_Sun_Copenhagen.JPG/960px-Norwegian_Sun_Copenhagen.JPG",
+  "file": "photos/ship-norwegian-sun-2.jpg",
   "alt": "Norwegian Sun — the ship",
   "caption": "Norwegian Sun Copenhagen",
   "author": "HenSti",
@@ -337,17 +325,6 @@
  },
  {
   "id": "place-positano",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Amalfi_vista_dal_mare_2_Campania.jpg/960px-Amalfi_vista_dal_mare_2_Campania.jpg",
-  "alt": "Positano, Italy",
-  "caption": "Amalfi vista dal mare 2 Campania",
-  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but ple",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalfi_vista_dal_mare_2_Campania.jpg",
-  "subject": "place"
- },
- {
-  "id": "place-positano-2",
   "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Positano%2C_Italia%2C_2023-03-26%2C_DD_04.jpg/960px-Positano%2C_Italia%2C_2023-03-26%2C_DD_04.jpg",
   "alt": "Positano, Italy",
   "caption": "Positano, Italia, 2023-03-26, DD 04",
@@ -355,6 +332,17 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_04.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-positano-2",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Positano%2C_Italia%2C_2023-03-26%2C_DD_10.jpg/960px-Positano%2C_Italia%2C_2023-03-26%2C_DD_10.jpg",
+  "alt": "Positano, Italy",
+  "caption": "Positano, Italia, 2023-03-26, DD 10",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_10.jpg",
   "subject": "place"
  }
 ]

@@ -74,6 +74,9 @@
   }
   button, [role="button"], select, input { font: inherit; }
   img { max-width: 100%; }
+  /* Grid columns may shrink below their content (wide tables scroll inside their own box instead of stretching the page). */
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  select { max-width: 100%; }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }

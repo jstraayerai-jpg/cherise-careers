@@ -209,9 +209,9 @@ export default function Budget() {
             </h2>
             <p className="mt-2 text-muted">Optimistic, expected and conservative versions of the same trip.</p>
           </div>
-          <label className="no-print flex flex-col gap-1 font-semibold text-navy">
+          <label className="no-print flex w-full flex-col gap-1 font-semibold text-navy sm:w-auto">
             Cruise
-            <select value={sel.sailing.id} onChange={(e) => setParams({ cruise: e.target.value }, { replace: true })} className="min-h-12 rounded-xl border border-line bg-white px-3">
+            <select value={sel.sailing.id} onChange={(e) => setParams({ cruise: e.target.value }, { replace: true })} className="min-h-12 w-full rounded-xl border border-line bg-white px-3 sm:w-auto">
               {shortlist.map((r) => (
                 <option key={r.sailing.id} value={r.sailing.id}>
                   {cruiseLabel(r.sailing)} — {formatDateRange(r.sailing.departDate, r.sailing.returnDate)}

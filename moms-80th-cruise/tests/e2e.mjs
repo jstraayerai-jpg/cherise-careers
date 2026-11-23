@@ -86,7 +86,8 @@ for (const vp of VIEWPORTS) {
       await page.waitForTimeout(300)
       const h1 = await page.locator('h1').first().textContent()
       assert(h1 && h1.length > 3, 'no h1')
-      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+      // compare with the device's real width (mobile emulation would otherwise widen the layout to fit)
+      const overflow = await page.evaluate((w) => document.documentElement.scrollWidth - w, page.viewportSize().width)
       assert(overflow <= 1, `horizontal overflow ${overflow}px`)
       const broken = await imagesOk(page)
       assert(broken.length === 0, `broken images: ${broken.slice(0, 3).join(', ')}`)
@@ -95,6 +96,23 @@ for (const vp of VIEWPORTS) {
       return h1.trim().slice(0, 50)
     })
   }
+  await ctx.close()
+}
+
+// 1b. Every cruise detail page fits a phone screen
+{
+  const { ctx, page } = await newPage(VIEWPORTS[2].opts)
+  await page.goto(`${BASE}#/options`, { waitUntil: 'networkidle' })
+  const hrefs = await page.locator('a[href*="#/cruise/"]').evaluateAll((as) => [...new Set(as.map((a) => a.getAttribute('href')))])
+  await check('iphone cruise pages have no sideways scrolling', async () => {
+    for (const h of hrefs) {
+      await page.goto(`${BASE}${h}`, { waitUntil: 'networkidle' })
+      const overflow = await page.evaluate((w) => document.documentElement.scrollWidth - w, page.viewportSize().width)
+      assert(overflow <= 1, `${h} overflows by ${overflow}px`)
+      assert(!page.errors.length, `console error on ${h}: ${page.errors[0]}`)
+    }
+    return `${hrefs.length} pages`
+  })
   await ctx.close()
 }
 

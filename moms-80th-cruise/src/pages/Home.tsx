@@ -1,8 +1,11 @@
 import { Link } from 'react-router-dom'
-import { PhotoImg } from '../components/ui'
+import { PhotoImg, formatDateRange } from '../components/ui'
 import { SailingCard } from '../components/SailingCard'
 import { lineById, sailings } from '../data'
 import { useScored } from '../lib/useScored'
+import { useStore } from '../lib/store'
+import { pickRecommendations } from '../lib/recommend'
+import { cruiseLabel } from '../lib/derive'
 import { usd } from '../lib/budget'
 
 const ESSENTIALS = [
@@ -20,6 +23,10 @@ export default function Home() {
   const shortlistCount = sailings.filter((s) => s.tier === 'shortlist').length
   const linesChecked = Object.keys(lineById).length
   const best = top3[0]
+  const { state } = useStore()
+  const picks = pickRecommendations(ranked, state.budget.cap)
+  const overallPick = picks.find((p) => p.role === 'overall')
+  const luxuryPick = picks.find((p) => p.role === 'luxury')
 
   return (
     <>
@@ -55,20 +62,35 @@ export default function Home() {
       {/* The short answer */}
       {best && (
         <section className="container-page py-16 sm:py-20" aria-labelledby="short-answer">
-          <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
             <div>
               <p className="eyebrow mb-3">The short answer</p>
               <h2 id="short-answer" className="text-3xl sm:text-4xl">
                 If we had to choose today
               </h2>
               <p className="mt-5 text-xl leading-relaxed text-ink">
-                We researched <strong>{linesChecked} cruise lines</strong> and every real sailing that fits our dates. {shortlistCount} made the shortlist. Using the
-                family’s priorities, the strongest fit right now is{' '}
-                <Link to={`/cruise/${best.sailing.id}`} className="font-semibold">
-                  {lineById[best.sailing.lineId].name}’s {best.sailing.title}
-                </Link>{' '}
-                — about <strong>{usd(best.scenarios.expected.total)}</strong> for the whole trip, including a couple of nights on the Amalfi Coast.
+                We researched <strong>{linesChecked} cruise lines</strong> and every real sailing that fits our dates. {shortlistCount} made the shortlist.
+                {overallPick && (
+                  <>
+                    {' '}
+                    Within the {usd(state.budget.cap)} ceiling, the strongest fit for our priorities is{' '}
+                    <Link to={`/cruise/${overallPick.r.sailing.id}`} className="font-semibold">
+                      {cruiseLabel(overallPick.r.sailing)}, {formatDateRange(overallPick.r.sailing.departDate, overallPick.r.sailing.returnDate)}
+                    </Link>{' '}
+                    — about <strong>{usd(overallPick.r.scenarios.expected.total)}</strong> for the whole trip, including two nights on the Amalfi Coast.
+                  </>
+                )}
               </p>
+              {luxuryPick && (
+                <p className="mt-4 text-xl leading-relaxed text-ink">
+                  If we can stretch, the most beautiful option is{' '}
+                  <Link to={`/cruise/${luxuryPick.r.sailing.id}`} className="font-semibold">
+                    {cruiseLabel(luxuryPick.r.sailing)}, {formatDateRange(luxuryPick.r.sailing.departDate, luxuryPick.r.sailing.returnDate)}
+                  </Link>{' '}
+                  at about <strong>{usd(luxuryPick.r.scenarios.expected.total)}</strong>
+                  {luxuryPick.r.scenarios.expected.cappedAmount > state.budget.cap ? ` — roughly ${usd(luxuryPick.r.scenarios.expected.cappedAmount - state.budget.cap)} over the ceiling` : ''}.
+                </p>
+              )}
               <p className="mt-4 text-lg text-muted">
                 That answer changes if your priorities change. Try <Link to="/decide">Decide Together</Link> to see how.
               </p>
