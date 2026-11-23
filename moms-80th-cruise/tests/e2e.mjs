@@ -9,7 +9,15 @@ const BASE = `http://127.0.0.1:${PORT}/`
 const SHOTS = new URL('./screenshots/', import.meta.url).pathname
 mkdirSync(SHOTS, { recursive: true })
 
-const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', '--host', '127.0.0.1'], { stdio: 'pipe' })
+const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', '--host', '127.0.0.1'], { stdio: 'pipe', detached: true })
+const stopServer = () => {
+  try {
+    process.kill(-server.pid)
+  } catch {
+    /* already stopped */
+  }
+}
+process.on('exit', stopServer)
 await new Promise((resolve, reject) => {
   const t = setTimeout(() => reject(new Error('preview server did not start')), 20000)
   server.stdout.on('data', (d) => {
@@ -245,7 +253,7 @@ for (const vp of VIEWPORTS) {
 }
 
 await browser.close()
-server.kill()
+stopServer()
 const failed = results.filter((r) => !r.ok)
 for (const r of results) console.log(`${r.ok ? '✓' : '✗'} ${r.name}${r.msg ? ` — ${r.msg}` : ''}`)
 console.log(`\n${results.length - failed.length}/${results.length} passed. Screenshots in tests/screenshots/`)

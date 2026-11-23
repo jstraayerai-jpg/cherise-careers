@@ -94,7 +94,10 @@ export default function Summary() {
                   </div>
                 </div>
                 <p className="mt-3 text-sm">
-                  Official page: <a href={s.officialUrl}>{s.officialUrl}</a>
+                  Official page:{' '}
+                  <a href={s.officialUrl} className="print-url break-all">
+                    {s.officialUrl}
+                  </a>
                 </p>
               </article>
             )
@@ -135,7 +138,11 @@ export default function Summary() {
             .filter(Boolean)
             .map((s) => (
               <li key={s.id}>
-                {s.title} — <a href={s.url}>{s.url}</a> (checked {s.accessed})
+                {s.title} —{' '}
+                <a href={s.url} className="print-url break-all">
+                  {s.url}
+                </a>{' '}
+                (checked {s.accessed})
               </li>
             ))}
         </ul>

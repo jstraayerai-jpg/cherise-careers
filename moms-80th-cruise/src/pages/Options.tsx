@@ -53,12 +53,12 @@ export default function Options() {
       />
 
       <div className="no-print mb-8 flex flex-col gap-4 rounded-2xl border border-line bg-shell p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
-        <fieldset className="flex flex-wrap gap-2">
+        <fieldset className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 sm:flex-wrap">
           <legend className="sr-only">Show only</legend>
           {FILTERS.map((f) => (
             <label
               key={f.key}
-              className={`inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border px-4 font-semibold transition-colors ${
+              className={`inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap rounded-full border px-4 font-semibold transition-colors ${
                 on[f.key] ? 'border-navy bg-navy text-white' : 'border-line bg-white text-navy hover:bg-sand'
               }`}
             >

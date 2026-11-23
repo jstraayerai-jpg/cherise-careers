@@ -1,4 +1,4 @@
-import { useEffect, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { PhotoImg, SectionHeading, formatDateRange } from '../components/ui'
 import { usd } from '../lib/budget'
@@ -108,6 +108,7 @@ export default function Compare() {
   }, [params.get('top')])
 
   const chosen = state.compare.map((id) => byId[id]).filter(Boolean)
+  const [pickerOpen, setPickerOpen] = useState(false)
 
   return (
     <div className="container-page py-12 sm:py-16">
@@ -119,6 +120,10 @@ export default function Compare() {
       />
 
       <div className="no-print mb-8 rounded-2xl border border-line bg-shell p-4">
+        <button type="button" className="btn btn-quiet btn-sm w-full sm:hidden" aria-expanded={pickerOpen} onClick={() => setPickerOpen((o) => !o)}>
+          {pickerOpen ? 'Done choosing' : `Change cruises (${chosen.length}/3 chosen)`}
+        </button>
+        <div className={pickerOpen ? 'mt-4 block' : 'hidden sm:block'}>
         <p className="mb-3 font-semibold text-navy">
           Choose cruises to compare ({chosen.length}/3){chosen.length >= 3 && <span className="font-normal text-muted"> — tap a selected cruise to remove it before adding another</span>}
         </p>
@@ -147,12 +152,15 @@ export default function Compare() {
             Reset to our top three
           </Link>
         </div>
+        </div>
       </div>
 
       {chosen.length === 0 ? (
         <p className="rounded-2xl bg-shell p-8 text-center text-lg">Pick at least one cruise above.</p>
       ) : (
-        <div className="overflow-x-auto rounded-[var(--radius-card)] border border-line bg-white" data-testid="compare-table">
+        <>
+        <MobileCompare chosen={chosen} />
+        <div className="hidden overflow-x-auto rounded-[var(--radius-card)] border border-line bg-white sm:block" data-testid="compare-table">
           <table className="w-full min-w-[760px] table-fixed border-collapse text-left">
             <caption className="sr-only">Comparison of selected cruises</caption>
             <thead>
@@ -235,7 +243,63 @@ export default function Compare() {
             </tbody>
           </table>
         </div>
+        </>
       )}
+    </div>
+  )
+}
+
+const DOTS = ['#24507a', '#3f7f72', '#a9532f']
+
+/** Phone layout: one factor at a time, the chosen cruises stacked underneath. */
+function MobileCompare({ chosen }: { chosen: Scored[] }) {
+  return (
+    <div className="grid gap-4 sm:hidden" data-testid="compare-mobile">
+      <ul className="grid gap-2">
+        {chosen.map((r, i) => (
+          <li key={r.sailing.id} className="flex items-center gap-3 rounded-2xl border border-line bg-white p-3">
+            <span className="h-4 w-4 shrink-0 rounded-full" style={{ background: DOTS[i] }} aria-hidden="true" />
+            <PhotoImg id={heroPhoto(r.sailing)} className="h-12 w-16 shrink-0 rounded-lg" credit="none" />
+            <Link to={`/cruise/${r.sailing.id}`} className="font-semibold">
+              {shipOf(r.sailing).name}
+              <span className="block text-sm font-normal text-muted">{formatDateRange(r.sailing.departDate, r.sailing.returnDate)}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {ROWS.map((row) => {
+        let best: number | null = null
+        let differ = false
+        if (row.metric && chosen.length > 1) {
+          const vals = chosen.map((r) => row.metric!(r))
+          best = row.lowerIsBetter ? Math.min(...vals) : Math.max(...vals)
+          const spread = Math.max(...vals) - Math.min(...vals)
+          differ = row.lowerIsBetter ? spread > 1500 : spread >= 0.75
+        }
+        return (
+          <section key={row.label} className="rounded-2xl border border-line bg-white p-4">
+            <h2 className="font-sans text-lg font-bold text-navy">
+              {row.label}
+              {differ && <span className="ml-2 align-middle text-xs font-bold uppercase tracking-wide text-terracotta">Real difference</span>}
+            </h2>
+            <ul className="mt-2 grid gap-3">
+              {chosen.map((r, i) => {
+                const isBest = row.metric && best !== null && differ && row.metric(r) === best
+                return (
+                  <li key={r.sailing.id} className={`flex gap-3 rounded-xl p-2 ${isBest ? 'bg-sea-soft' : ''}`}>
+                    <span className="mt-1.5 h-3 w-3 shrink-0 rounded-full" style={{ background: DOTS[i] }} aria-hidden="true" />
+                    <div className="text-[0.98rem]">
+                      <span className="font-semibold">{shipOf(r.sailing).name}: </span>
+                      {row.cell(r)}
+                      {isBest && <span className="ml-1 rounded-full bg-sea px-2 py-0.5 text-xs font-bold text-white">Best here</span>}
+                    </div>
+                  </li>
+                )
+              })}
+            </ul>
+          </section>
+        )
+      })}
     </div>
   )
 }

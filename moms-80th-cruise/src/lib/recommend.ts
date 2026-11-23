@@ -1,5 +1,7 @@
 import type { Scored } from './useScored'
 
+export const LUXURY_MIN = 7
+
 export interface Pick {
   role: 'overall' | 'luxury' | 'value' | 'runnerup'
   title: string
@@ -31,7 +33,8 @@ export function pickRecommendations(ranked: Scored[], cap: number): Pick[] {
   take(overall)
   picks.push({ role: 'overall', title: 'Best Overall Choice', r: overall, alsoBest: [] })
 
-  const byShip = [...stretch].sort((a, b) => b.categoryScores.ship - a.categoryScores.ship || b.total - a.total)
+  // Only a genuinely premium or luxury ship (ship score ≥ 7) can be called the luxury choice.
+  const byShip = [...stretch].filter((r) => r.categoryScores.ship >= LUXURY_MIN).sort((a, b) => b.categoryScores.ship - a.categoryScores.ship || b.total - a.total)
   if (byShip[0]?.sailing.id === overall.sailing.id) picks[0].alsoBest.push('the most luxurious option within budget')
   const luxury = byShip.find(free)
   if (luxury) {

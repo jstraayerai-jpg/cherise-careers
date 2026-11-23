@@ -151,7 +151,7 @@ export function computeAwards(scored: ScoredSailing[], cap: number): Partial<Rec
     return sorted[0]
   }
   awards.overall = top(within, (s) => s.totalExact)?.sailing.id
-  awards.luxury = top(stretch, (s) => s.categoryScores.ship * 10 + s.categoryScores.group)?.sailing.id
+  awards.luxury = top(stretch.filter((s) => s.categoryScores.ship >= 7), (s) => s.categoryScores.ship * 10 + s.categoryScores.group)?.sailing.id
   awards.value = top(within, (s) => s.categoryScores.value * 10 + s.total / 100)?.sailing.id
   awards.itinerary = top(stretch, (s) => s.categoryScores.itinerary * 10 + s.total / 100)?.sailing.id
   awards.noah = top(within, (s) => s.categoryScores.noah * 10 + s.total / 100)?.sailing.id

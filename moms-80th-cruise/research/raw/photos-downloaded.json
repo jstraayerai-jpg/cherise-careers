@@ -62,5 +62,37 @@
   "id": "ship-msc-seaview-1",
   "file": "photos/ship-msc-seaview-1.jpg",
   "bytes": 193540
+ },
+ {
+  "subject": "Queen Elizabeth (2010)",
+  "subjectType": "ship",
+  "title": "File:Cunard Queen Elizabeth Geiranger Norway 20120709 071807.jpg",
+  "author": "Gary Bembridge from London, UK",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Cunard_Queen_Elizabeth_Geiranger_Norway_20120709_071807.jpg",
+  "depicts": "Cunard Queen Elizabeth in Geirangerfjord, Norway (July 2012)",
+  "interior": false,
+  "width": 4896,
+  "height": 3672,
+  "id": "ship-queen-elizabeth-2",
+  "file": "photos/ship-queen-elizabeth-2.jpg",
+  "bytes": 161027
+ },
+ {
+  "subject": "Norwegian Sun",
+  "subjectType": "ship",
+  "title": "File:Norwegian Sun Copenhagen.JPG",
+  "author": "HenSti",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Norwegian_Sun_Copenhagen.JPG",
+  "depicts": "Norwegian Sun in Copenhagen harbour",
+  "interior": false,
+  "width": 4608,
+  "height": 3456,
+  "id": "ship-norwegian-sun-2",
+  "file": "photos/ship-norwegian-sun-2.jpg",
+  "bytes": 123793
  }
 ]

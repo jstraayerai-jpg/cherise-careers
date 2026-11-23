@@ -44,6 +44,15 @@ export default function Recommendation() {
         )
       })()}
 
+      {picks.length > 0 && !picks.some((p) => p.role === 'luxury') && (
+        <div className="mb-10">
+          <Callout tone="terracotta" title="No luxury ship fits this budget">
+            None of the premium or luxury ships on our shortlist comes within 20% of a {usd(state.budget.cap)} ceiling. Raise the budget on the{' '}
+            <Link to="/budget">Budget page</Link> to see them.
+          </Callout>
+        </div>
+      )}
+
       <div className="grid gap-12">
         {picks.map((p, i) => {
           const s = p.r.sailing
