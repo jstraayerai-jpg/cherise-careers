@@ -17,7 +17,8 @@
   "toddler": "Best of the 'famous' towns for a stroller: the waterfront, ferry piers, bus terminal and Piazza Duomo are at or near sea level and within a ~5-minute flat walk. Via Lorenzo d'Amalfi (main street) rises gently and is stroller-OK; side alleys become stairs.",
   "mom": "Sitting in Piazza Duomo with a granita, then a short ferry ride to see Positano from the water without climbing anything.",
   "mobility": "Cathedral entrance is up 62 steps (no lift at the facade).",
-  "sources": []
+  "sources": [],
+  "photo": "place-amalfi"
  },
  {
   "id": "positano",
@@ -58,7 +59,8 @@
   "toddler": "Piazza Duomo and the lane to Villa Rufolo are fairly flat and stroller-OK. Villa Cimbrone is a 10-15 min walk along narrow lanes with steps - carry the toddler.",
   "mom": "The Villa Rufolo terrace view over Minori/Maiori - one of the coast's great vistas, reachable with modest walking.",
   "mobility": "Bus/taxi drop-off at the tunnel near Piazza Duomo (a few minutes' walk).",
-  "sources": []
+  "sources": [],
+  "photo": "place-ravello"
  },
  {
   "id": "maiori",
@@ -138,7 +140,8 @@
   "toddler": "Dock port = no tender; walk straight off with stroller. Seafront promenade is flat and long.",
   "mom": "Most reliable way to get Amalfi time on a cruise: dock here, then a 35-50 min ferry or private driver to Amalfi.",
   "mobility": "Flat terminal and seafront.",
-  "sources": []
+  "sources": [],
+  "photo": "place-salerno"
  },
  {
   "id": "sorrento",
@@ -158,7 +161,8 @@
   "toddler": "Flat, compact town center on a plateau (Corso Italia and Piazza Tasso are stroller-OK); widest choice of family hotels with pools. Cliff separates town from the sea; use the public lift or hotel lifts.",
   "mom": "Easy, flat evening strolls and sunset over the Bay of Naples and Vesuvius.",
   "mobility": "Center flat; sea access by lift or long stairs.",
-  "sources": []
+  "sources": [],
+  "photo": "place-sorrento"
  },
  {
   "id": "naples",
@@ -292,7 +296,8 @@
   "toddler": "Stradun and the main squares are flat, car-free polished limestone (slippery when wet) and fine for a stroller; side streets climb as steep staircases. Walls are not stroller-friendly.",
   "mom": "Flat Stradun stroll plus the cable car to Srđ for the classic view - no stair climbing required.",
   "mobility": "Pile Gate entrance has a ramp/bridge with a few steps; City walls are about a thousand-plus steps in total - skip for Mom.",
-  "sources": []
+  "sources": [],
+  "photo": "place-dubrovnik-gruz"
  },
  {
   "id": "dubrovnik-old-town",
@@ -431,7 +436,8 @@
   "toddler": "Old Town inside walls is compact and largely flat (polished stone); fortress climb unsuitable.",
   "mom": "Perast + Our Lady of the Rocks boat trip; scenic and low-effort.",
   "mobility": "Flat Old Town; fortress very steep.",
-  "sources": []
+  "sources": [],
+  "photo": "place-kotor"
  },
  {
   "id": "tivat",

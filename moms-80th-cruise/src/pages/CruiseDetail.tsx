@@ -281,7 +281,7 @@ export default function CruiseDetail() {
               Rooms for our party
             </h2>
             <p className="mt-3 text-muted">
-              We need three: one for the three of us with space for Noah’s crib, one for Mom on her own, and one for Leah &amp; Curtis. Prices are per person, two sharing,
+              We need three: one for the three of us with space for Noah’s crib, one for Mom on her own, and one for my sister &amp; Curtis. Prices are per person, two sharing,
               before taxes.
             </p>
             <div className="mt-4 overflow-x-auto rounded-2xl border border-line bg-white">
@@ -321,7 +321,7 @@ export default function CruiseDetail() {
                           </span>
                         </td>
                         <td className="px-4 py-3 text-sm">
-                          {uses.map((u) => (u === 'family' ? 'Us + Noah' : u === 'mom' ? 'Mom' : 'Leah & Curtis')).join(', ') || '—'}
+                          {uses.map((u) => (u === 'family' ? 'Us + Noah' : u === 'mom' ? 'Mom' : 'Sister & Curtis')).join(', ') || '—'}
                         </td>
                       </tr>
                     )

@@ -193,7 +193,7 @@
  },
  {
   "id": "ship-explorer-of-the-seas-1",
-  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Explorer_of_the_Seas_in_the_port_of_Southampton.jpg/960px-Explorer_of_the_Seas_in_the_port_of_Southampton.jpg",
+  "file": "photos/ship-explorer-of-the-seas-1.jpg",
   "alt": "Explorer of the Seas — the ship",
   "caption": "Explorer of the Seas in the port of Southampton",
   "author": "Spielvogel",
@@ -343,6 +343,105 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positano,_Italia,_2023-03-26,_DD_10.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-amalfi",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Amalfi_Coast%2C_Italy_Panoramic.jpg/960px-Amalfi_Coast%2C_Italy_Panoramic.jpg",
+  "alt": "Amalfi, Italy",
+  "caption": "Amalfi Coast, Italy Panoramic",
+  "author": "Mайкл Гиммельфарб",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalfi_Coast,_Italy_Panoramic.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-amalfi-2",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Amalfi_Coast%2C_Italy_Panoramic.jpg/960px-Amalfi_Coast%2C_Italy_Panoramic.jpg",
+  "alt": "Amalfi, Italy",
+  "caption": "Amalfi Coast, Italy Panoramic",
+  "author": "Mайкл Гиммельфарб",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amalfi_Coast,_Italy_Panoramic.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-dubrovnik-gruz",
+  "file": "photos/place-dubrovnik-gruz.jpg",
+  "alt": "Dubrovnik, Croatia",
+  "caption": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 07",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+  "subject": "place"
+ },
+ {
+  "id": "place-dubrovnik-gruz-2",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Casco_viejo_de_Dubrovnik%2C_Croacia%2C_2014-04-14%2C_DD_04.JPG/960px-Casco_viejo_de_Dubrovnik%2C_Croacia%2C_2014-04-14%2C_DD_04.JPG",
+  "alt": "Dubrovnik, Croatia",
+  "caption": "Casco viejo de Dubrovnik, Croacia, 2014-04-14, DD 04",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG",
+  "subject": "place"
+ },
+ {
+  "id": "place-kotor",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Monasterio_de_San_Jorge%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_21.JPG/960px-Monasterio_de_San_Jorge%2C_Perast%2C_Bah%C3%ADa_de_Kotor%2C_Montenegro%2C_2014-04-19%2C_DD_21.JPG",
+  "alt": "Kotor, Montenegro",
+  "caption": "Monasterio de San Jorge, Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 21",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Jorge,_Perast,_Bah%C3%ADa_de_Kotor,_Montenegro,_2014-04-19,_DD_21.JPG",
+  "subject": "place"
+ },
+ {
+  "id": "place-kotor-2",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Bay_of_Kotor_from_Lepetani%27s_road.jpg/960px-Bay_of_Kotor_from_Lepetani%27s_road.jpg",
+  "alt": "Kotor, Montenegro",
+  "caption": "Bay of Kotor from Lepetani's road",
+  "author": "Gzzz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bay_of_Kotor_from_Lepetani%27s_road.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-ravello",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Cimbrone_IMG_9846.JPG/960px-Cimbrone_IMG_9846.JPG",
+  "alt": "Ravello, Italy",
+  "caption": "Cimbrone IMG 9846",
+  "author": "Deror_avi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cimbrone_IMG_9846.JPG",
+  "subject": "place"
+ },
+ {
+  "id": "place-salerno",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/44_Lungomare_Trieste_Salerno.jpg/960px-44_Lungomare_Trieste_Salerno.jpg",
+  "alt": "Salerno, Italy",
+  "caption": "44 Lungomare Trieste Salerno",
+  "author": "Andrea Novello",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:44_Lungomare_Trieste_Salerno.jpg",
+  "subject": "place"
+ },
+ {
+  "id": "place-sorrento",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Sorrento_017.jpg/960px-Sorrento_017.jpg",
+  "alt": "Sorrento, Italy",
+  "caption": "Sorrento 017",
+  "author": "Simon Burchell",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorrento_017.jpg",
   "subject": "place"
  }
 ]

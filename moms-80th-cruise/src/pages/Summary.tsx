@@ -108,7 +108,7 @@ export default function Summary() {
       <section className="mt-8 break-inside-avoid">
         <h2 className="text-2xl">Price assumptions</h2>
         <ul className="mt-3 list-disc pl-5 text-[0.98rem]">
-          <li>Three cabins: us + Noah together, Mom solo, Leah & Curtis together. Recommended cabin categories as shown on each cruise page.</li>
+          <li>Three cabins: us + Noah together, Mom solo, my sister & Curtis together. Recommended cabin categories as shown on each cruise page.</li>
           <li>
             Hotels: {state.budget.hotelTier} tier, 3 rooms; nights before/after per cruise plan
             {state.budget.nightsBefore !== null || state.budget.nightsAfter !== null ? ' (set manually)' : ' (two Amalfi nights + an arrival night)'}.

@@ -368,7 +368,7 @@ function Finalists() {
                     value={state.notes[r.sailing.id] ?? ''}
                     onChange={(e) => setNote(r.sailing.id, e.target.value)}
                     className="mt-1 w-full rounded-xl border border-line bg-cream p-3"
-                    placeholder="Mom loves… / Leah is worried about…"
+                    placeholder="Mom loves… / we’re not sure about…"
                   />
                   <div className="mt-2">
                     <FavoriteButton id={r.sailing.id} />

@@ -73,7 +73,7 @@ export default function Budget() {
           <Field label={`Maximum budget: ${usd(b.cap)}`}>
             <input type="range" min={25000} max={50000} step={500} value={b.cap} onChange={(e) => update({ cap: Number(e.target.value) })} className="w-full accent-[#1b2f4b]" aria-label="Maximum budget" />
           </Field>
-          <Field label="Room level for us and for Leah & Curtis">
+          <Field label="Room level for us and for my sister & Curtis">
             <Segmented
               value={b.cabinTier}
               onChange={(v) => update({ cabinTier: v as BudgetSettings['cabinTier'] })}
