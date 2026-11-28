@@ -7,7 +7,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, Download, Palette as PaletteIcon } from "lucide-react";
 import type { Language, Media, PaletteId, PhotoPlacement, PostcardDesign, Voice } from "@shared/types";
 import { LANGUAGES } from "@shared/types";
-import { dateRange, weekLabel } from "@shared/i18n";
+import { cardDates, dateRange, weekLabel } from "@shared/i18n";
 import { placePhoto, type RenderPlan } from "@shared/postcard/render";
 import { rankTemplates } from "@shared/postcard/select";
 import { getSpec, PRINT_SPECS } from "@shared/postcard/specs";
@@ -157,7 +157,7 @@ function EditorBody({ bundle }: { bundle: PostcardBundle }) {
 
   const chooseLanguage = (language: Language) => {
     const week = Number(edition.weekKey.split("-W")[1]);
-    setDesign((d) => ({ ...d, language, text: { ...d.text, kicker: weekLabel(language, week), dateline: dateRange(language, edition.periodStart, new Date(Date.parse(edition.periodEnd) - 1).toISOString(), zone) } }));
+    setDesign((d) => ({ ...d, language, text: { ...d.text, kicker: weekLabel(language, week), dateline: dateRange(language, ...cardDates(edition.periodEnd), zone) } }));
   };
 
   const onPlan = useCallback((p: RenderPlan) => setPlan(p), []);

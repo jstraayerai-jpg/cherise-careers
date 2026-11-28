@@ -75,7 +75,7 @@ export function Home() {
           </div>
         </div>
         {hero && (
-          <button className={`hero-card ${hero.design.orientation}`} onClick={() => navigate("/review")} aria-label="Open this week's postcard">
+          <button className={`hero-card ${hero.design.orientation}`} onClick={() => navigate("/review")} aria-label={`${hero.recipientName} · ${hero.design.text.kicker} — open this week's postcard`}>
             <PostcardFace design={hero.design} specId={hero.specId} side="front" lift />
             <span className="tiny faint">
               {hero.recipientName} · {hero.design.text.kicker}
@@ -226,7 +226,7 @@ export function Home() {
           </header>
           <ul className="list" style={{ listStyle: "none", margin: 0, padding: 0 }}>
             <li className="row top">
-              <Check aria-hidden size={17} style={{ marginTop: 3, color: "var(--sage)" }} />
+              {o.counts.recipients ? <Check aria-hidden size={17} style={{ marginTop: 3, color: "var(--sage)" }} /> : <Info aria-hidden size={17} style={{ marginTop: 3, color: "var(--ink-3)" }} />}
               <span>
                 {o.counts.recipients ? `${plural(o.counts.recipients, "recipient")} receiving postcards` : "No recipients yet"}
                 <span className="small muted"> · {plural(o.counts.weeks, "week")} sent so far</span>

@@ -49,6 +49,12 @@ function isoWeekKey(date: string): string {
   return `${d.getUTCFullYear()}-W${String(week).padStart(2, "0")}`;
 }
 
+/** Keep the subject in frame wherever a photograph is cropped to fit a spread. */
+const focusStyle = (m: Media): React.CSSProperties => {
+  const f = m.analysis?.focus ?? m.metrics?.focus;
+  return f ? ({ "--focus": `${Math.round(f.x * 100)}% ${Math.round(f.y * 100)}%` } as React.CSSProperties) : {};
+};
+
 const dayOf = (date: string) => fmtDate(`${date.slice(0, 10)}T12:00:00Z`, { day: "numeric", month: "long" });
 
 export function TimelinePage() {
@@ -237,7 +243,7 @@ function Week({ week, variant, milestones, onCard, onPhoto }: { week: TimelineWe
           <div className={`spread ${layout}`}>
             {order.map((m) => (
               <button key={m.id} className="photo-btn" onClick={() => onPhoto(m)} aria-label={alt(m)}>
-                <Photo media={m} variant={m.id === lead.id ? "display" : "thumb"} alt="" />
+                <Photo media={m} variant={m.id === lead.id ? "display" : "thumb"} alt="" style={focusStyle(m)} />
               </button>
             ))}
           </div>
@@ -246,7 +252,7 @@ function Week({ week, variant, milestones, onCard, onPhoto }: { week: TimelineWe
           <div className="rest">
             {rest.slice(0, 6).map((m) => (
               <button key={m.id} className="photo-btn" onClick={() => onPhoto(m)} aria-label={alt(m)}>
-                <Photo media={m} alt="" />
+                <Photo media={m} alt="" style={focusStyle(m)} />
               </button>
             ))}
           </div>
@@ -261,7 +267,7 @@ function Week({ week, variant, milestones, onCard, onPhoto }: { week: TimelineWe
             <span className="label">{cards.some((c) => c.status === "ordered") ? "Sent that week" : "This week's cards"}</span>
             <div className="sentcards">
               {cards.map((c) => (
-                <button key={c.id} className="sentcard" onClick={() => onCard(c, week.label)} aria-label={`Postcard for ${c.recipientName}, ${week.label}. Open it.`}>
+                <button key={c.id} className="sentcard" onClick={() => onCard(c, week.label)}>
                   <span className={c.design.orientation === "portrait" ? "w-port" : "w-land"}>
                     <PostcardFace design={c.design} specId={c.specId} side="front" quality="thumb" />
                   </span>
@@ -537,7 +543,7 @@ function PostcardsView({ onCard }: { onCard: (c: Postcard, label: string) => voi
           </header>
           <div className="cardwall">
             {g.cards.map(({ card, edition }) => (
-              <button key={card.id} className="sentcard" onClick={() => onCard(card, edition.label)} aria-label={`${edition.label} postcard for ${card.recipientName}. Open it.`}>
+              <button key={card.id} className="sentcard" onClick={() => onCard(card, edition.label)}>
                 <span className={card.design.orientation === "portrait" ? "w-port" : "w-land"}>
                   <PostcardFace design={card.design} specId={card.specId} side="front" quality="thumb" />
                 </span>

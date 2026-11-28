@@ -6,7 +6,7 @@
 import fsp from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
-import sharp from "sharp";
+import sharp, { type Sharp } from "sharp";
 import { afterEach } from "vitest";
 import type { FastifyInstance } from "fastify";
 import type { Edition, MediaAnalysis, MediaSource, Recipient, Sharing } from "../../shared/types.ts";
@@ -141,7 +141,7 @@ export interface ImageOptions {
   blur?: number;
   /** Brightness multiplier: a re-saved copy of the same picture. */
   brightness?: number;
-  exif?: Parameters<sharp.Sharp["withExif"]>[0];
+  exif?: Parameters<Sharp["withExif"]>[0];
   /** EXIF orientation tag (6 = the phone was held upright; pixels are stored sideways). */
   orientation?: number;
   format?: "jpeg" | "png";
@@ -398,9 +398,9 @@ export interface Requester {
   cookie: string | null;
   get(url: string, headers?: Record<string, string>): Promise<HttpResult>;
   post(url: string, json?: unknown, headers?: Record<string, string>): Promise<HttpResult>;
-  put(url: string, json?: unknown): Promise<HttpResult>;
-  patch(url: string, json?: unknown): Promise<HttpResult>;
-  del(url: string, json?: unknown): Promise<HttpResult>;
+  put(url: string, json?: unknown, headers?: Record<string, string>): Promise<HttpResult>;
+  patch(url: string, json?: unknown, headers?: Record<string, string>): Promise<HttpResult>;
+  del(url: string, json?: unknown, headers?: Record<string, string>): Promise<HttpResult>;
   upload(url: string, files: { filename: string; contentType: string; data: Buffer }[], fields?: Record<string, string>, headers?: Record<string, string>): Promise<HttpResult>;
 }
 

@@ -131,7 +131,7 @@ export function getPostcard(ctx: Ctx, householdId: string, id: string): Postcard
 }
 
 export function editionPostcards(ctx: Ctx, householdId: string, editionId: string): Postcard[] {
-  const rows = ctx.db.prepare(`${POSTCARD_SELECT} WHERE p.edition_id = ? AND p.household_id = ? ORDER BY r.created_at ASC`).all(editionId, householdId) as PostcardRow[];
+  const rows = ctx.db.prepare(`${POSTCARD_SELECT} WHERE p.edition_id = ? AND p.household_id = ? ORDER BY r.created_at ASC, r.rowid ASC`).all(editionId, householdId) as PostcardRow[];
   return rows.map((r) => toPostcard(ctx, r));
 }
 

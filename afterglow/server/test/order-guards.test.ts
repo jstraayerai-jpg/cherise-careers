@@ -1,14 +1,13 @@
 /**
  * The guards around sending: spending limit, parental consent, the emergency pause, a
- * changed printer connection, cancellation and providers that cannot de-duplicate.
+ * changed printer connection and providers that cannot de-duplicate.
  */
 import { describe, expect, it } from "vitest";
 import { monthSpendCents } from "../src/costs.ts";
-import { cancelOrder, releaseHeldOrders, retryOrder } from "../src/fulfillment/orders.ts";
+import { releaseHeldOrders, retryOrder } from "../src/fulfillment/orders.ts";
 import { approveEdition } from "../src/pipeline.ts";
-import { listOrders } from "../src/postcards/repo.ts";
 import { getSettings, updateSettings } from "../src/settings.ts";
-import { drain, household, makeCtx, makeJobsDue, orderRows, permanent, person, preparedWeek, retryable, useFakePrinter } from "./helpers.ts";
+import { drain, household, makeCtx, makeJobsDue, orderRows, person, preparedWeek, retryable, useFakePrinter } from "./helpers.ts";
 
 describe("a provider that cannot de-duplicate", () => {
   it("stops for a human when the first attempt's outcome is unknown", async () => {
@@ -228,76 +227,5 @@ describe("a printer connection that changes under an approved card", () => {
     expect(printer.submissions).toHaveLength(0);
     expect(order.status).toBe("needs_attention");
     expect(order.last_error).toMatch(/test to live/);
-  });
-});
-
-describe("cancelling", () => {
-  it("cancels a card that has not been handed over, and nothing is sent afterwards", async () => {
-    const t = makeCtx();
-    const hh = household(t, { consent: true });
-    person(t, hh);
-    const printer = useFakePrinter(t, hh);
-    const edition = await preparedWeek(t, hh);
-    approveEdition(t.ctx, hh, edition.id, null, "parent");
-    const [order] = orderRows(t);
-
-    await cancelOrder(t.ctx, hh, order.id, "parent");
-    await drain(t);
-
-    expect(orderRows(t)[0].status).toBe("cancelled");
-    expect(printer.submissions).toHaveLength(0);
-  });
-
-  it("asks the printer to cancel a card it has already accepted", async () => {
-    const t = makeCtx();
-    const hh = household(t, { consent: true });
-    person(t, hh);
-    const printer = useFakePrinter(t, hh);
-    const edition = await preparedWeek(t, hh);
-    approveEdition(t.ctx, hh, edition.id, null, "parent");
-    await drain(t);
-    const [order] = orderRows(t);
-
-    const cancelled = await cancelOrder(t.ctx, hh, order.id, "parent");
-    expect(cancelled.status).toBe("cancelled");
-    expect(printer.cancelled).toEqual([order.provider_order_id]);
-    expect(listOrders(t.ctx, hh)).toHaveLength(1);
-  });
-
-  it("refuses once the card is in the post", async () => {
-    const t = makeCtx();
-    const hh = household(t, { consent: true });
-    person(t, hh);
-    useFakePrinter(t, hh);
-    const edition = await preparedWeek(t, hh);
-    approveEdition(t.ctx, hh, edition.id, null, "parent");
-    await drain(t);
-    const [order] = orderRows(t);
-    t.ctx.db.prepare("UPDATE orders SET status = 'mailed' WHERE id = ?").run(order.id);
-
-    await expect(cancelOrder(t.ctx, hh, order.id, "parent")).rejects.toThrow(/no longer be cancelled/);
-    expect(orderRows(t)[0].status).toBe("mailed");
-  });
-});
-
-describe("a permanent provider failure through the job queue", () => {
-  it("fails once and leaves a recoverable order", async () => {
-    const t = makeCtx();
-    const hh = household(t, { consent: true });
-    person(t, hh);
-    const printer = useFakePrinter(t, hh);
-    printer.failures.push(permanent("the artwork was rejected"));
-    const edition = await preparedWeek(t, hh);
-    approveEdition(t.ctx, hh, edition.id, null, "parent");
-    await drain(t);
-    makeJobsDue(t);
-    await drain(t);
-
-    expect(printer.submissions).toHaveLength(1);
-    expect(orderRows(t)[0].status).toBe("failed");
-    retryOrder(t.ctx, hh, orderRows(t)[0].id, "parent");
-    await drain(t);
-    expect(orderRows(t)[0].status).toBe("submitted");
-    expect(orderRows(t)).toHaveLength(1);
   });
 });

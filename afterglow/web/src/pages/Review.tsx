@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeftRight, Check, ChevronDown, CircleAlert, Images, Mail, PenLine, RefreshCw, Shuffle, SkipForward, Undo2 } from "lucide-react";
 import type { Edition, Job, Media, Order, Postcard, SelectionReason } from "@shared/types";
+import { cardDates, dateRange } from "@shared/i18n";
 import { getTemplate } from "@shared/postcard/templates";
 import { api, useEdition, useMe, useRecipients, useRefresh, type EditionBundle } from "../api";
 import { PostcardFace, PostcardFlip } from "../postcard";
@@ -152,7 +153,7 @@ function ReviewBody({ bundle, prepare }: { bundle: EditionBundle; prepare: Retur
       {pending && <AutoRefresh />}
       <header className="pagehead">
         <span className="label">
-          {e.label} · {fmtDate(e.periodStart, { day: "numeric", month: "short" })} – {fmtDate(new Date(Date.parse(e.periodEnd) - 1).toISOString(), { day: "numeric", month: "short" })}
+          {e.label} · {dateRange("en", ...cardDates(e.periodEnd), me.data?.settings.household.timezone ?? "Europe/Lisbon")}
         </span>
         <h1>{drafts.length ? "This week's postcards" : e.status === "skipped" ? "You skipped this week" : "This week is taken care of"}</h1>
         {e.curation && <p className="lede">{e.curation.summary}</p>}
@@ -160,7 +161,7 @@ function ReviewBody({ bundle, prepare }: { bundle: EditionBundle; prepare: Retur
 
       <div className="chips" role="tablist" aria-label="Recipients">
         {e.postcards.map((p) => (
-          <button key={p.id} role="tab" aria-selected={p.id === card.id} className="chip" aria-pressed={p.id === card.id} onClick={() => (setActive(p.id), setSide("front"))}>
+          <button key={p.id} role="tab" aria-selected={p.id === card.id} className="chip" onClick={() => (setActive(p.id), setSide("front"))}>
             <span className={`dot ${p.status === "ordered" ? "ok" : p.status === "approved" ? "live" : p.status === "skipped" ? "" : "warn"}`} aria-hidden />
             {p.recipientName}
             <span className="count">{p.status === "draft" ? "to review" : p.status === "ordered" ? "sent" : p.status}</span>

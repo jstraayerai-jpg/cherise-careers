@@ -8,7 +8,7 @@
   --card: #fcfaf5;
   --ink: #26221e;
   --ink-2: #5f564c;
-  --ink-3: #746a5e; /* 4.7:1 on paper — small labels must stay readable */
+  --ink-3: #6b6155; /* ≥4.5:1 on every paper tone — small labels must stay readable */
   --line: #ddd3c2;
   --line-2: #cbbfab;
   --accent: #ad5c41; /* 4.8:1 under white text */
@@ -793,15 +793,20 @@ p {
   white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
 }
-.chip[aria-pressed="true"] {
+.chip[aria-pressed="true"],
+.chip[aria-selected="true"] {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--paper);
 }
 .chip .count {
   font-size: 0.74rem;
-  opacity: 0.7;
+  color: var(--ink-3);
   font-variant-numeric: tabular-nums;
+}
+.chip[aria-pressed="true"] .count,
+.chip[aria-selected="true"] .count {
+  color: #d6cdbf;
 }
 
 .tag {

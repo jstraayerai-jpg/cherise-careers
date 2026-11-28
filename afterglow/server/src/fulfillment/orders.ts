@@ -64,12 +64,26 @@ export function createOrder(ctx: Ctx, householdId: string, postcardId: string, a
   if (card.status !== "approved" && card.status !== "ordered") throw new HttpError(409, "Approve this card before sending it.", "not_approved");
   const edition = ctx.db.prepare("SELECT week_key FROM editions WHERE id = ?").get(card.editionId) as { week_key: string };
   const key = `afterglow:${householdId}:${edition.week_key}:${card.recipientId}`;
-  const existing = ctx.db.prepare("SELECT id FROM orders WHERE idempotency_key = ?").get(key) as { id: string } | undefined;
-  if (existing) return getOrder(ctx, householdId, existing.id);
-
+  const existing = ctx.db.prepare("SELECT id, status FROM orders WHERE idempotency_key = ?").get(key) as { id: string; status: OrderStatus } | undefined;
   const adapter = getAdapter(ctx, card.provider);
   const est = card.estimate ?? adapter.quote(getRecipient(ctx, householdId, card.recipientId).address.country);
   const blocker = sendBlocker(ctx, householdId, adapter.mode(), est.totalCents, est.currency);
+
+  if (existing) {
+    // Still one order per person per week — but a cancelled one (the parent reopened the
+    // card, fixed something and approved again) must go out, not sit there looking approved.
+    if (existing.status !== "cancelled") return getOrder(ctx, householdId, existing.id);
+    ctx.db
+      .prepare(
+        `UPDATE orders SET status = ?, provider = ?, mode = ?, provider_order_id = NULL, submitted_at = NULL, expected_delivery = NULL,
+         print_cents = ?, postage_cents = ?, total_cents = ?, currency = ?, last_error = ?, updated_at = ? WHERE id = ?`,
+      )
+      .run(blocker ? "needs_attention" : "pending", adapter.id, adapter.mode(), est.printCents, est.postageCents, est.totalCents, est.currency, blocker, now(), existing.id);
+    addEvent(ctx, existing.id, blocker ? "needs_attention" : "pending", blocker ?? `Approved again by ${actor}`);
+    if (!blocker) enqueue(ctx, { householdId, type: "order.submit", label: `Send postcard to ${card.recipientName}`, payload: { orderId: existing.id }, dedupeKey: `order.submit:${existing.id}`, requeue: true, maxAttempts: 5 });
+    audit(ctx, householdId, actor, "order.reapproved", `${adapter.id}/${adapter.mode()} ${edition.week_key} → ${card.recipientName}`);
+    return getOrder(ctx, householdId, existing.id);
+  }
   const id = newId("ord");
   ctx.db
     .prepare(
@@ -102,6 +116,12 @@ export async function archiveArtwork(ctx: Ctx, householdId: string, postcardId: 
   await ctx.storage.put(`${base}/card.pdf`, pdf);
   ctx.db.prepare("UPDATE postcards SET front_key = ?, back_key = ?, pdf_key = ? WHERE id = ?").run(`${base}/front.jpg`, `${base}/back.jpg`, `${base}/card.pdf`, postcardId);
   return { front, back };
+}
+
+function providerKey(ctx: Ctx, orderId: string, base: string): string {
+  const row = ctx.db.prepare("SELECT events_json FROM orders WHERE id = ?").get(orderId) as { events_json: string };
+  const cancellations = parseJson<Order["events"]>(row.events_json, []).filter((e) => e.status === "cancelled").length;
+  return cancellations ? `${base}:r${cancellations}` : base;
 }
 
 interface OrderRow {
@@ -153,7 +173,9 @@ export async function submitOrder(ctx: Ctx, orderId: string, log: (m: string, le
   const week = (ctx.db.prepare("SELECT week_key FROM editions WHERE id = ?").get(card.editionId) as { week_key: string }).week_key;
   try {
     const result = await adapter.submit({
-      idempotencyKey: order.idempotency_key,
+      // A card cancelled at the printer and approved again is a new request to the provider
+      // (its old key now names a cancelled card), so each cancellation starts a new key.
+      idempotencyKey: providerKey(ctx, orderId, order.idempotency_key),
       description: `Afterglow ${week} ${recipient.address.country}`,
       to: { name: recipient.addressee, address: recipient.address },
       from: route(ctx, hh, recipient.address.country).returnAddress,

@@ -5,7 +5,7 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { keepPreviousData, useInfiniteQuery, useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useInfiniteQuery, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Check, CircleAlert, Columns2, Download, Heart, ImagePlus, Images, Laptop, Layers, Lock, Pause, Play, RefreshCw, Search, Send, Smartphone, Trash2, Upload, Video, X } from "lucide-react";
 import type { Media, Sharing } from "@shared/types";
 import { api, mediaUrl, useMe, useMilestones, useRecipients, useRefresh, type MediaPage, type UploadResult } from "../api";
@@ -58,6 +58,12 @@ function describedBy(m: Media): string {
   if (a.provider === "anthropic") return `Described by Claude (${a.model})`;
   return `Described by ${a.provider}`;
 }
+
+/** Keep the subject in frame when a photograph is cropped to a square tile. */
+const focusStyle = (m: Media): React.CSSProperties => {
+  const f = m.analysis?.focus ?? m.metrics?.focus;
+  return f ? ({ "--focus": `${Math.round(f.x * 100)}% ${Math.round(f.y * 100)}%` } as React.CSSProperties) : {};
+};
 
 const sharpWords = (v: number | undefined) => (v == null ? "not measured" : v >= 0.6 ? "sharp" : v >= 0.4 ? "fairly sharp" : v >= 0.25 ? "a little soft" : "soft");
 
@@ -248,7 +254,7 @@ export function Inbox() {
         <span className="label">Memory inbox</span>
         <h1>Everything you’ve kept</h1>
         {counts && !archiveEmpty && (
-          <div className="inbox-legend" aria-label="What may be shared">
+          <div className="inbox-legend" role="group" aria-label="What may be shared">
             <span>
               <ShareMark sharing="eligible" />
               <span>
@@ -376,7 +382,7 @@ export function Inbox() {
 
       {selecting && (
         <div className="bulkbar" role="toolbar" aria-label="Actions for the selected memories">
-          <span className="n" aria-live="polite" aria-label={`${selected.size} selected`}>
+          <span className="n" aria-live="polite">
             {selected.size}
             <span className="long">&nbsp;selected</span>
           </span>
@@ -402,7 +408,7 @@ export function Inbox() {
             <Trash2 aria-hidden />
             Delete
           </button>
-          <button onClick={stopSelecting} aria-label="Stop selecting">
+          <button onClick={stopSelecting}>
             <X aria-hidden />
             Done
           </button>
@@ -461,7 +467,6 @@ function Tile({ media: m, zone, time, selecting, selected, onOpen, onToggle, onL
     <button
       className={`tile ${m.sharing}`}
       aria-pressed={selecting ? selected : undefined}
-      aria-label={`${what}. ${words.long}. ${inZone(m.capturedAt, zone, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}${m.favorite ? ". Favourite" : ""}`}
       onClick={() => {
         if (swallow.current) return void (swallow.current = false);
         if (selecting) onToggle(m.id);
@@ -489,7 +494,9 @@ function Tile({ media: m, zone, time, selecting, selected, onOpen, onToggle, onL
       onPointerCancel={cancel}
       onContextMenu={(e) => (e.nativeEvent as PointerEvent).pointerType !== "mouse" && (e.nativeEvent as PointerEvent).pointerType !== undefined && e.preventDefault()}
     >
-      <Photo media={m} alt="">
+      {/* No aria-label: the button is named by what it shows — the picture's description,
+          then its badges — so what is read out always matches what is seen. */}
+      <Photo media={m} alt={what} style={focusStyle(m)}>
         {m.status === "processing" && (
           <span className="waiting skeleton">
             <span>Preparing…</span>
@@ -501,23 +508,26 @@ function Tile({ media: m, zone, time, selecting, selected, onOpen, onToggle, onL
             <span>Couldn't be read</span>
           </span>
         )}
-        <span className="marks" aria-hidden>
+        <span className="marks">
           {m.duplicateCount > 0 && (
             <span className="pill" title={`${m.duplicateCount} similar frames set aside`}>
-              <Layers />
+              <Layers aria-hidden />
               {m.duplicateCount + 1}
+              <span className="sr-only"> similar frames</span>
             </span>
           )}
           {m.isLive && <span className="pill">Live</span>}
           {m.kind === "video" && (
             <span className="pill">
-              <Video />
+              <Video aria-hidden />
+              <span className="sr-only">Video </span>
               {duration}
             </span>
           )}
           {m.favorite && (
             <span className="fav">
-              <Heart />
+              <Heart aria-hidden />
+              <span className="sr-only">Favourite</span>
             </span>
           )}
         </span>
@@ -532,8 +542,9 @@ function Tile({ media: m, zone, time, selecting, selected, onOpen, onToggle, onL
             <Check />
           </span>
         ) : (
-          time && <span className="pill time" aria-hidden>{time}</span>
+          time && <span className="pill time">{time}</span>
         )}
+        <span className="sr-only">{inZone(m.capturedAt, zone, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}</span>
       </Photo>
     </button>
   );
@@ -763,7 +774,7 @@ function UploadSheet({ initial, onClose }: { initial: File[]; onClose: () => voi
           <p>
             Sending {plural(files.length, "file")} — {sharing === "eligible" ? "they may go on postcards" : "they will stay private"}.
           </p>
-          <div className="bar accent" aria-label={`${Math.round(progress * 100)} percent sent`}>
+          <div className="bar accent" role="progressbar" aria-label="Sent" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress * 100)}>
             <i style={{ width: `${Math.round(progress * 100)}%` }} />
           </div>
           <p className="small muted num">
@@ -823,6 +834,7 @@ function UploadSheet({ initial, onClose }: { initial: File[]; onClose: () => voi
 
 function DetailSheet({ id, zone, onClose, onOpen }: { id: string; zone: string; onClose: () => void; onOpen: (id: string) => void }) {
   const refresh = useRefresh();
+  const queryClient = useQueryClient();
   const me = useMe();
   const recipients = useRecipients();
   const milestones = useMilestones();
@@ -854,6 +866,19 @@ function DetailSheet({ id, zone, onClose, onOpen }: { id: string; zone: string; 
     } catch (err) {
       fail(err);
     } finally {
+      setBusy("");
+    }
+  };
+  // Refresh everything except this memory's own record: nothing should ask the server for one that is gone.
+  const remove = async () => {
+    setBusy("delete");
+    try {
+      await api(`/media/${id}`, { method: "DELETE" });
+      onClose();
+      toast("Deleted.");
+      await queryClient.invalidateQueries({ predicate: (q) => !(q.queryKey[0] === "media" && q.queryKey[1] === "detail" && q.queryKey[2] === id) });
+    } catch (err) {
+      fail(err);
       setBusy("");
     }
   };
@@ -892,7 +917,7 @@ function DetailSheet({ id, zone, onClose, onOpen }: { id: string; zone: string; 
             <button className="btn ghost" onClick={() => setConfirming(false)}>
               Keep it
             </button>
-            <Busy busy={busy === "delete"} className="btn danger" onClick={() => act("delete", () => api(`/media/${id}`, { method: "DELETE" }), "Deleted.").then(onClose)}>
+            <Busy busy={busy === "delete"} className="btn danger" onClick={remove}>
               Delete forever
             </Busy>
           </>

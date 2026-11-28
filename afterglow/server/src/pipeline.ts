@@ -6,7 +6,7 @@
 import { DateTime } from "luxon";
 import type { Edition, FocusPoint, Language, Media, PaletteId, Postcard, PostcardDesign, Recipient, Settings, Voice } from "../../shared/types.ts";
 import { FREQUENCIES } from "../../shared/types.ts";
-import { ageLabel, dateRange, defaultGreeting, defaultSignoff, fallbackMessage, UNTRANSLATED_NOTE, weekLabel } from "../../shared/i18n.ts";
+import { ageLabel, cardDates, dateRange, defaultGreeting, defaultSignoff, fallbackMessage, UNTRANSLATED_NOTE, weekLabel } from "../../shared/i18n.ts";
 import { chooseTemplate, rankTemplates } from "../../shared/postcard/select.ts";
 import { getSpec, PRINT_SPECS } from "../../shared/postcard/specs.ts";
 import { getTemplate } from "../../shared/postcard/templates.ts";
@@ -121,7 +121,7 @@ function compose(ctx: Ctx, householdId: string, input: ComposeInput): Postcard {
       title: subject.name,
       kicker: weekLabel(lang, week),
       caption: input.caption,
-      dateline: dateRange(lang, edition.periodStart, new Date(Date.parse(edition.periodEnd) - 1).toISOString(), settings.household.timezone),
+      dateline: dateRange(lang, ...cardDates(edition.periodEnd), settings.household.timezone),
       greeting: recipient.greeting || defaultGreeting(lang, recipient.name),
       message: input.message,
       signoff: recipient.signoff || defaultSignoff(lang, recipient.tone, subject.name),

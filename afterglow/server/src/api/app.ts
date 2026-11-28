@@ -60,8 +60,15 @@ export async function buildApp(ctx: Ctx): Promise<FastifyInstance> {
     // State-changing requests from a browser must come from this origin (cookies are SameSite=Lax as well).
     if (req.principal?.kind === "session" && req.method !== "GET" && req.method !== "HEAD") {
       const origin = req.headers.origin;
-      if (origin && new URL(origin).host !== req.headers.host && origin !== ctx.config.baseUrl) {
-        throw new HttpError(403, "Cross-site request refused.", "bad_origin");
+      if (origin && origin !== ctx.config.baseUrl) {
+        // "null" (sandboxed pages, some redirects) and anything unparsable are refused, not trusted.
+        let host: string | null = null;
+        try {
+          host = new URL(origin).host;
+        } catch {
+          host = null;
+        }
+        if (!host || host !== req.headers.host) throw new HttpError(403, "Cross-site request refused.", "bad_origin");
       }
     }
   });

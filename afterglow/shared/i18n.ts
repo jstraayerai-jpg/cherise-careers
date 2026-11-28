@@ -28,6 +28,14 @@ export function dateRange(lang: Language, startIso: string, endIso: string, time
   return `${day(start)} ${part(start, { month: "short" })} – ${day(end)} ${part(end, { month: "short" })} ${year}`;
 }
 
+/**
+ * The seven calendar days a card speaks for: the day it was prepared and the six before.
+ * (The collection window itself runs from run time to run time, which touches eight dates.)
+ */
+export function cardDates(periodEndIso: string): [string, string] {
+  return [new Date(Date.parse(periodEndIso) - 6 * 86400e3).toISOString(), periodEndIso];
+}
+
 export function monthLabel(lang: Language, iso: string, timeZone: string): string {
   const s = new Intl.DateTimeFormat(LOCALE[lang], { timeZone, month: "long", year: "numeric" }).format(new Date(iso));
   return s.charAt(0).toUpperCase() + s.slice(1);

@@ -323,26 +323,6 @@
     bottom: calc(var(--tabbar) + 12px + env(safe-area-inset-bottom));
   }
 }
-@media (max-width: 520px) {
-  .bulkbar {
-    left: 10px;
-    right: 10px;
-    width: auto;
-    max-width: none;
-    justify-content: space-between;
-  }
-  .bulkbar button {
-    min-width: 0;
-    flex: 1;
-    padding: 2px;
-  }
-  .bulkbar .n {
-    padding: 0 8px 0 8px;
-  }
-  .bulkbar .n .long {
-    display: none;
-  }
-}
 .bulkbar .n {
   display: grid;
   place-items: center;
@@ -387,6 +367,32 @@
 }
 .bulkbar button.danger {
   color: #f0b6ad;
+}
+@media (max-width: 520px) {
+  .bulkbar {
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    justify-content: space-between;
+  }
+  .bulkbar button {
+    min-width: 0;
+    flex: 1;
+    padding: 2px;
+  }
+  .bulkbar .n {
+    padding: 0 8px;
+  }
+  /* still read out, just not shown where space is tight */
+  .bulkbar .n .long {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 .dropveil {
@@ -1011,4 +1017,11 @@
   max-height: 66dvh;
   width: auto;
   max-width: 100%;
+}
+
+/* Crops follow the photograph's own point of interest, not the geometric centre. */
+.tile .photo img,
+.spread .photo img,
+.rest .photo img {
+  object-position: var(--focus, 50% 50%);
 }

@@ -176,9 +176,10 @@ describe("each recipient's own rhythm", () => {
       if (week === 0) {
         expect(edition.postcards.find((c) => c.recipientId === grandma.id)!.design.text.kicker).toBe("Week 36");
         expect(edition.postcards.find((c) => c.recipientId === farmor.id)!.design.text.kicker).toBe("Uge 36");
-        // the window is 30 August – 6 September; each card names it in its own language
-        expect(edition.postcards.find((c) => c.recipientId === grandma.id)!.design.text.dateline).toMatch(/^30 Aug – 6 Sept? 2026$/);
-        expect(edition.postcards.find((c) => c.recipientId === farmor.id)!.design.text.dateline).toMatch(/^30\. aug\.? – 6\. sep\.? 2026$/);
+        // the card speaks for the seven days ending on the day it was prepared (Monday 31 August –
+        // Sunday 6 September), not the eight dates the collection window touches
+        expect(edition.postcards.find((c) => c.recipientId === grandma.id)!.design.text.dateline).toMatch(/^31 Aug – 6 Sept? 2026$/);
+        expect(edition.postcards.find((c) => c.recipientId === farmor.id)!.design.text.dateline).toMatch(/^31\. aug\.? – 6\. sep\.? 2026$/);
       }
       approveEdition(t.ctx, hh, edition.id, null, "parent");
     }

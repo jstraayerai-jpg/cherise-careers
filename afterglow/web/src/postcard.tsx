@@ -3,7 +3,6 @@
  * what you approve is what is printed — the type is outlines, the crops are identical.
  */
 import { useEffect, useId, useMemo, useState } from "react";
-import opentype from "opentype.js";
 import type { PostalAddress, PostcardDesign } from "@shared/types";
 import { buildBackPlan, buildFrontPlan, planToSvg, type RenderPlan } from "@shared/postcard/render";
 import { getSpec } from "@shared/postcard/specs";
@@ -25,13 +24,19 @@ let loaded: FontSet | null = null;
 let loading: Promise<FontSet> | null = null;
 
 function loadFonts(): Promise<FontSet> {
-  loading ??= Promise.all(
-    (Object.keys(URLS) as FontKey[]).map(async (key) => {
+  // The font engine is the heaviest thing in the app; fetch it alongside the fonts rather
+  // than in the first script, so the page itself appears before any card is drawn.
+  loading ??= Promise.all([
+    import("opentype.js"),
+    ...(Object.keys(URLS) as FontKey[]).map(async (key) => {
       const res = await fetch(URLS[key]);
       if (!res.ok) throw new Error(`font ${key} failed to load`);
-      return [key, opentype.parse(await res.arrayBuffer())] as const;
+      return [key, await res.arrayBuffer()] as const;
     }),
-  ).then((entries) => (loaded = Object.fromEntries(entries) as FontSet));
+  ]).then(([engine, ...files]) => {
+    const opentype = engine.default;
+    return (loaded = Object.fromEntries(files.map(([key, data]) => [key, opentype.parse(data)])) as FontSet);
+  });
   return loading;
 }
 

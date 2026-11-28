@@ -28,10 +28,11 @@ in it is real, and nothing in it can print, post or call an AI.
 Then choose **Set up your household** to start your own.
 
 ```bash
-npm test             # automated tests (no network, never a real order)
+npm test             # 354 automated tests (no network, never a real order)
 npm run typecheck
 npm run build && npm start     # production build, served on :8787
 npm run test:e2e     # browser walk-through of a running instance (needs Playwright)
+npm run test:a11y    # axe-core accessibility audit of every screen
 npm run demo:seed    # build the demonstration ahead of time
 ```
 
@@ -125,7 +126,10 @@ spending limit are set in the app, not in the environment.
   focus point when available; adjust in the studio if a crop is off.
 - **Storage is local disk.** Back up the data folder.
 - **Emoji and non-Latin scripts** are dropped from printed text (the card typefaces cover
-  English, Danish and Portuguese).
+  English, Danish and Portuguese; other Latin letters are transliterated, so "Michał"
+  prints as "Michal").
+- **The timeline is organised by month, week, milestone and postcard** — not yet by event
+  or by family member.
 
 ## What is left to do
 

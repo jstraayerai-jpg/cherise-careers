@@ -200,7 +200,32 @@ export function cardRoutes(app: FastifyInstance, ctx: Ctx): void {
     const settings = getSettings(ctx, p.householdId);
     const zone = settings.household.timezone;
     const subject = (ctx.db.prepare("SELECT name, birth_date AS birthDate FROM subjects WHERE household_id = ? ORDER BY created_at ASC LIMIT 1").get(p.householdId) as { name: string; birthDate: string | null } | undefined) ?? null;
-    const media = listMedia(ctx, p.householdId, { status: "ready", limit: 500 }).items;
+    // The whole archive, lightly: enough to count every week and to pick each week's nine
+    // strongest photographs. Only those are then loaded in full, so years of memories stay quick.
+    const light = ctx.db
+      .prepare(
+        `SELECT m.id, m.captured_at AS capturedAt,
+           (m.favorite * 3.0)
+           + (CASE WHEN EXISTS (SELECT 1 FROM postcard_media pm JOIN postcards pc ON pc.id = pm.postcard_id WHERE pm.media_id = m.id AND pc.status IN ('approved','ordered')) THEN 2.0 ELSE 0 END)
+           + COALESCE((SELECT (json_extract(a.result_json, '$.scores.emotion') + json_extract(a.result_json, '$.scores.story')) / 20.0 FROM media_analysis a WHERE a.media_id = m.id ORDER BY a.created_at DESC LIMIT 1), 0.5) AS weight
+         FROM media m WHERE m.household_id = ? AND m.deleted_at IS NULL AND m.status = 'ready' AND m.duplicate_of IS NULL
+         ORDER BY m.captured_at DESC`,
+      )
+      .all(p.householdId) as { id: string; capturedAt: string; weight: number }[];
+    const perWeek = new Map<string, { id: string; weight: number }[]>();
+    for (const m of light) {
+      const dt = DateTime.fromISO(m.capturedAt, { zone });
+      const key = `${dt.toFormat("yyyy-MM")}|${weekKeyOf(dt)}`;
+      perWeek.set(key, [...(perWeek.get(key) ?? []), { id: m.id, weight: m.weight }]);
+    }
+    const wanted = [...perWeek.values()].flatMap((list) => list.sort((x, y) => y.weight - x.weight).slice(0, 9).map((x) => x.id));
+    const full = new Map<string, Media>();
+    for (let i = 0; i < wanted.length; i += 400) {
+      for (const m of listMedia(ctx, p.householdId, { ids: wanted.slice(i, i + 400), limit: 500 }).items) full.set(m.id, m);
+    }
+    const counts = new Map<string, number>();
+    for (const [key, list] of perWeek) counts.set(key, list.length);
+    const media = light.map((l) => full.get(l.id)).filter((m): m is Media => !!m);
     const editions = listEditions(ctx, p.householdId, 200);
     const milestones = listMilestones(ctx, p.householdId).filter((m) => m.confirmed);
 
@@ -214,7 +239,6 @@ export function cardRoutes(app: FastifyInstance, ctx: Ctx): void {
         month = { key, label: monthLabel("en", m.capturedAt, zone), age: subject ? ageLabel("en", subject.birthDate, dt.endOf("month").toUTC().toISO()!) : null, count: 0, weeks: new Map(), milestones: [] };
         months.set(key, month);
       }
-      month.count++;
       const wk = weekKeyOf(dt);
       let week = month.weeks.get(wk);
       if (!week) {
@@ -222,14 +246,21 @@ export function cardRoutes(app: FastifyInstance, ctx: Ctx): void {
         week = { weekKey: wk, label: weekLabel("en", dt.weekNumber), range: dateRange("en", start.toUTC().toISO()!, start.plus({ days: 6 }).toUTC().toISO()!, zone), count: 0, photos: [] };
         month.weeks.set(wk, week);
       }
-      week.count++;
       week.photos.push(m);
+    }
+    for (const [key, n] of counts) {
+      const [monthKey, wk] = key.split("|");
+      const month = months.get(monthKey);
+      if (!month) continue;
+      month.count += n;
+      const week = month.weeks.get(wk);
+      if (week) week.count = n;
     }
     for (const ms of milestones) months.get(ms.date.slice(0, 7))?.milestones.push(ms);
     const byWeek = new Map(editions.map((e) => [e.weekKey, e]));
     return {
       subject,
-      totals: { memories: media.length, postcards: editions.reduce((n, e) => n + e.postcards.filter((c) => c.status === "ordered" || c.status === "approved").length, 0), milestones: milestones.length, since: media.length ? media[media.length - 1].capturedAt : null },
+      totals: { memories: light.length, postcards: editions.reduce((n, e) => n + e.postcards.filter((c) => c.status === "ordered" || c.status === "approved").length, 0), milestones: milestones.length, since: light.length ? light[light.length - 1].capturedAt : null },
       months: [...months.values()]
         .sort((a, b) => b.key.localeCompare(a.key))
         .map((month) => ({

@@ -31,7 +31,17 @@ export interface TextStyle {
   opacity?: number;
 }
 
-const REPLACEMENTS: Record<string, string> = { "№": "No.", "…": "...", " ": " ", " ": " ", " ": " " };
+// Letters the card typefaces lack and that Unicode cannot decompose: keep a name readable
+// ("Michał" → "Michal") rather than silently dropping a letter.
+const REPLACEMENTS: Record<string, string> = {
+  "№": "No.",
+  "…": "...",
+  "\u00a0": " ",
+  "\u2009": " ",
+  "\u202f": " ",
+  ł: "l", Ł: "L", đ: "d", Đ: "D", ħ: "h", Ħ: "H", ı: "i", ŀ: "l", ŋ: "n", Ŋ: "N", ŧ: "t", Ŧ: "T", ĸ: "k", ſ: "s", ƒ: "f",
+  "‘": "'", "’": "'", "‚": ",", "“": '"', "”": '"', "„": '"', "–": "-", "—": "-", "‑": "-", "′": "'", "″": '"',
+};
 
 /** Replace characters the font cannot draw, so nothing renders as a missing-glyph box. */
 export function prepare(font: Font, raw: string, upper = false): string {

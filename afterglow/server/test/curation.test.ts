@@ -3,7 +3,7 @@
  * over everything — and an honest account of how each choice was made.
  */
 import { describe, expect, it } from "vitest";
-import type { Media } from "../../shared/types.ts";
+import type { Media, MediaAnalysis } from "../../shared/types.ts";
 import { assignMoments, buildPool, chooseSet, scoreMedia, selectForRecipient, type Candidate } from "../src/curation/curate.ts";
 import { getMedia } from "../src/media/repo.ts";
 import { approveEdition, runWeekly } from "../src/pipeline.ts";
@@ -83,7 +83,7 @@ describe("meaning over sharpness", () => {
       usedOn: 0,
     };
     const sc = { sent: [], milestonesByMedia: new Map<string, string>(), hashes: new Map<string, string | null>(), hasVision: true };
-    const withScores = (scores: Partial<Media["analysis"] & object>["scores"]) => scoreMedia({ ...base, analysis: analysis({ scores: { emotion: 5, story: 5, quality: 5, interaction: 5, ...scores } }) }, sc).score;
+    const withScores = (scores: Partial<MediaAnalysis["scores"]>) => scoreMedia({ ...base, analysis: analysis({ scores: { emotion: 5, story: 5, quality: 5, interaction: 5, ...scores } }) }, sc).score;
     const flat = withScores({});
     // The same four-point improvement is worth more in feeling or story than in quality.
     expect(withScores({ emotion: 9 }) - flat).toBeGreaterThan((withScores({ quality: 9 }) - flat) * 2);

@@ -84,7 +84,7 @@ export function isDue(frequency: Frequency, lastSentAt: string | null, periodEnd
 }
 
 export function listRecipients(ctx: Ctx, householdId: string, opts: { withStats?: boolean } = {}): Recipient[] {
-  const rows = ctx.db.prepare("SELECT * FROM recipients WHERE household_id = ? AND deleted_at IS NULL ORDER BY created_at ASC").all(householdId) as Row[];
+  const rows = ctx.db.prepare("SELECT * FROM recipients WHERE household_id = ? AND deleted_at IS NULL ORDER BY created_at ASC, rowid ASC").all(householdId) as Row[];
   return rows.map((row) => {
     const r = toRecipient(row);
     if (opts.withStats) {

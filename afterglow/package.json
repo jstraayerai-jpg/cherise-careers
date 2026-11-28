@@ -2,7 +2,7 @@
   "name": "afterglow",
   "version": "0.1.0",
   "private": true,
-  "description": "Afterglow — an automated personal memory engine. Life happens. Memories arrive.",
+  "description": "Afterglow \u2014 an automated personal memory engine. Life happens. Memories arrive.",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -19,7 +19,9 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "node e2e/smoke.mjs",
-    "demo:seed": "tsx scripts/seed-demo.ts"
+    "demo:seed": "tsx scripts/seed-demo.ts",
+    "test:a11y": "node e2e/a11y.mjs",
+    "perf": "node e2e/perf.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
@@ -57,6 +59,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
     "concurrently": "^10.0.7",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
