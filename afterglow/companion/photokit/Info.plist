@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>app.afterglow.photos-exporter</string>
+	<key>CFBundleName</key>
+	<string>AfterglowExport</string>
+	<key>CFBundleDisplayName</key>
+	<string>Afterglow Export</string>
+	<key>CFBundleExecutable</key>
+	<string>afterglow-export</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<!-- No Dock icon, no menu bar: it runs, exports, and exits. -->
+	<key>LSUIElement</key>
+	<true/>
+	<!-- Shown in the one-time permission prompt. Accessing Photos without this crashes the app. -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Afterglow copies the photographs you put in your “Afterglow” album to a folder on this Mac, so they can be sent to your own Afterglow server. It reads only that album and never changes your library.</string>
+</dict>
+</plist>

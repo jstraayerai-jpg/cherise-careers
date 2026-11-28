@@ -1,0 +1,423 @@
+/* Page-specific layout. Shared pieces live in styles.css. */
+
+/* ───────────── welcome ───────────── */
+.welcome {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+}
+.welcome-copy {
+  display: grid;
+  align-content: center;
+  gap: clamp(28px, 5vh, 56px);
+  padding: clamp(28px, 5vw, 76px);
+  max-width: 720px;
+}
+.welcome-art {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 30% 100%, #f1d8c6 0%, #f4e6d6 38%, var(--paper-2) 72%);
+}
+.welcome-art .sun {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(34vw, 420px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.9;
+  box-shadow: 0 0 0 44px rgba(181, 101, 74, 0.13), 0 0 0 104px rgba(181, 101, 74, 0.07);
+}
+.welcome-art .card {
+  position: absolute;
+  width: min(26vw, 320px);
+  aspect-ratio: 3 / 2;
+  background: var(--card);
+  box-shadow: var(--shadow-lift);
+  border-radius: 2px;
+}
+.welcome-art .c1 {
+  left: 14%;
+  top: 18%;
+  transform: rotate(-7deg);
+  background: linear-gradient(#e9dcc7 0 62%, var(--card) 62%);
+}
+.welcome-art .c2 {
+  right: 10%;
+  top: 52%;
+  transform: rotate(5deg);
+  background: linear-gradient(90deg, #c9d2c0 0 58%, var(--card) 58%);
+}
+.welcome-art .c3 {
+  left: 22%;
+  bottom: 9%;
+  transform: rotate(-2deg);
+  width: min(18vw, 220px);
+  aspect-ratio: 2 / 3;
+  background: linear-gradient(#d7b9a6 0 70%, var(--card) 70%);
+}
+@media (max-width: 900px) {
+  .welcome {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(210px, 32dvh) auto;
+  }
+  .welcome-art .sun {
+    width: 150px;
+    top: 58%;
+    box-shadow: 0 0 0 22px rgba(181, 101, 74, 0.13), 0 0 0 52px rgba(181, 101, 74, 0.07);
+  }
+  .welcome-art .card {
+    width: 132px;
+  }
+  .welcome-art .c3 {
+    width: 86px;
+  }
+  .welcome-copy {
+    align-content: start;
+    padding-top: 30px;
+    padding-bottom: 48px;
+  }
+}
+
+/* ───────────── home ───────────── */
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 80px);
+  align-items: center;
+  padding-top: clamp(4px, 2vw, 24px);
+}
+.hero-card {
+  all: unset;
+  cursor: pointer;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  transform: rotate(1.6deg);
+  transition: transform 0.6s var(--ease);
+  max-width: 520px;
+  justify-self: center;
+  width: 100%;
+}
+.hero-card:hover {
+  transform: rotate(0.4deg) translateY(-3px);
+}
+.hero-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 10px;
+}
+.hero-card.portrait {
+  max-width: 340px;
+}
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-card {
+    order: -1;
+    max-width: 420px;
+    transform: rotate(1deg);
+  }
+  .hero-card.portrait {
+    max-width: 250px;
+  }
+}
+.figures {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.figures > div {
+  display: grid;
+  gap: 8px;
+  padding: 22px 18px 20px 0;
+}
+.figures > div + div {
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+  .figures {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .figures > div:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .figures > div:nth-child(4) {
+    border-top: 1px solid var(--line);
+  }
+}
+.chosen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2.4vw, 28px);
+  align-items: start;
+}
+.chosen figure {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+@media (max-width: 640px) {
+  .chosen {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chosen figure:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ───────────── review ───────────── */
+.review .chips {
+  margin-bottom: 20px;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(24px, 4.5vw, 60px);
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.review .stage {
+  min-height: min(52dvh, 520px);
+}
+.quick {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--r-3);
+  overflow: hidden;
+}
+.quick button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 58px;
+  padding: 0 16px;
+  background: var(--card);
+  border: 0;
+  cursor: pointer;
+  font-size: 0.92rem;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+}
+.quick button:hover:not(:disabled) {
+  background: var(--paper-2);
+}
+.quick button:disabled {
+  opacity: 0.55;
+}
+.quick svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.5;
+  color: var(--ink-2);
+  flex: none;
+}
+.why {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.factors {
+  margin: 4px 0 0;
+  display: grid;
+  gap: 7px;
+}
+.factors > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  font-size: 0.82rem;
+}
+.factors dt {
+  color: var(--ink-2);
+}
+.factors dd {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.factors .bar {
+  flex: 1;
+  height: 4px;
+}
+.note-btn {
+  all: unset;
+  cursor: pointer;
+  display: block;
+  padding: 14px 16px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--r-2);
+  font-size: 0.93rem;
+}
+.note-btn:hover {
+  border-color: var(--ink-3);
+}
+.note-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ───────────── studio ───────────── */
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
+  gap: clamp(22px, 4vw, 52px);
+  align-items: start;
+}
+.studio .canvas {
+  position: sticky;
+  top: 24px;
+  display: grid;
+  gap: 14px;
+}
+@media (max-width: 960px) {
+  .studio {
+    grid-template-columns: 1fr;
+  }
+  .studio .canvas {
+    position: static;
+  }
+}
+.crop-window {
+  position: absolute;
+  touch-action: none;
+  cursor: grab;
+  outline: 0 solid transparent;
+  transition: outline-color 0.15s;
+}
+.crop-window:hover,
+.crop-window.active {
+  outline: 2px solid rgba(255, 255, 255, 0.9);
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 3px rgba(38, 34, 30, 0.35);
+}
+.crop-window:active {
+  cursor: grabbing;
+}
+.crop-window:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+.swatches {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  cursor: pointer;
+  position: relative;
+  padding: 0;
+}
+.swatch[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+}
+.templates {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.template {
+  all: unset;
+  cursor: pointer;
+  display: grid;
+  gap: 6px;
+  padding: 8px;
+  border-radius: var(--r-2);
+  border: 1px solid transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+.template:hover {
+  background: var(--paper-2);
+}
+.template[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--card);
+}
+.template:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.template .thumbwrap {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+}
+.template .postcard {
+  box-shadow: 0 1px 2px rgba(38, 34, 30, 0.2);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: clamp(18px, 3vw, 36px);
+  align-items: center;
+}
+.gallery figure {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  justify-items: center;
+}
+.gallery .thumbwrap {
+  width: 100%;
+  display: grid;
+  place-items: center;
+  min-height: 190px;
+}
+
+/* ───────────── first steps (a new household's home) ───────────── */
+.firststeps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+.firststeps li {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.firststeps li:first-child {
+  border-top: 0;
+}
+.firststeps .n {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  display: grid;
+  place-items: center;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: var(--ink-2);
+}
+.firststeps li.done .n {
+  background: var(--sage-wash);
+  border-color: transparent;
+  color: var(--sage);
+}

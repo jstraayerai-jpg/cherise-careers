@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Reference copy of the LaunchAgent that install.sh writes to
+  ~/Library/LaunchAgents/app.afterglow.sync.plist (with the __PLACEHOLDERS__ filled in).
+
+  Do not copy this file into LaunchAgents by hand from a download: on recent macOS, launchd
+  refuses property lists that carry the quarantine attribute. install.sh creates the real
+  one locally for that reason.
+
+  · RunAtLoad + StartInterval: at login and every hour. If the Mac was asleep, launchd runs
+    the job once when it wakes.
+  · AssociatedBundleIdentifiers ties the job to AfterglowExport.app, so macOS attributes the
+    Photos permission to the app you approved rather than to an anonymous script.
+  · LimitLoadToSessionType Aqua: only inside your logged-in desktop session, where Photos
+    and iCloud are available.
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>app.afterglow.sync</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>__HOME__/Library/Application Support/Afterglow/run-sync.sh</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StartInterval</key>
+	<integer>3600</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>LimitLoadToSessionType</key>
+	<string>Aqua</string>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>app.afterglow.photos-exporter</string>
+	</array>
+	<key>StandardOutPath</key>
+	<string>__HOME__/Library/Logs/Afterglow/sync.log</string>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/Library/Logs/Afterglow/sync.log</string>
+</dict>
+</plist>

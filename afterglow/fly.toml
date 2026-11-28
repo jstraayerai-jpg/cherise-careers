@@ -1,0 +1,38 @@
+# Afterglow on Fly.io — one small machine in the EU with a persistent volume.
+#   fly launch --no-deploy --copy-config   (choose a name; keep the region in the EU)
+#   fly volumes create afterglow_data --size 10 --region mad
+#   fly secrets set ANTHROPIC_API_KEY=... LOB_API_KEY=... AFTERGLOW_BASE_URL=https://<app>.fly.dev
+#   fly deploy
+app = "afterglow-change-me"
+primary_region = "mad"
+
+[build]
+
+[env]
+  HOST = "0.0.0.0"
+  PORT = "8787"
+  AFTERGLOW_DATA_DIR = "/data"
+
+[mounts]
+  source = "afterglow_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8787
+  force_https = true
+  # The scheduler lives in this process, so the machine must stay awake.
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    interval = "30s"
+    timeout = "4s"
+    grace_period = "15s"
+    method = "GET"
+    path = "/api/health"
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

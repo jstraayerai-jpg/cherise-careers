@@ -1,0 +1,32 @@
+# Afterglow on a small server, with HTTPS from Caddy.
+#   1. Point a DNS name at the server and put it in AFTERGLOW_DOMAIN in .env
+#   2. docker compose up -d
+services:
+  afterglow:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      AFTERGLOW_DATA_DIR: /data
+      AFTERGLOW_BASE_URL: https://${AFTERGLOW_DOMAIN:?set AFTERGLOW_DOMAIN in .env}
+    volumes:
+      - afterglow-data:/data
+    expose:
+      - "8787"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    command: caddy reverse-proxy --from ${AFTERGLOW_DOMAIN} --to afterglow:8787
+    volumes:
+      - caddy-data:/data
+    depends_on:
+      - afterglow
+
+volumes:
+  afterglow-data:
+  caddy-data:
