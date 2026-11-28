@@ -47,8 +47,8 @@ orders wear a striped tag in every list, and their ids start with `SIM-`.
 | Capability | Status |
 |---|---|
 | Web app (all nine sections), accounts, private storage | **Working**, tested in a browser at desktop and phone sizes |
-| Upload from a browser, including iPhone Photos picker | **Working** |
-| HEIC decoding, EXIF dates, metadata stripping, duplicate & burst grouping, Live Photo pairing | **Working**, covered by tests |
+| Upload from a browser | **Working** in desktop and emulated-phone browsers. The iPhone's Photos picker has not been tried on a physical phone |
+| HEIC decoding, EXIF dates, metadata stripping, duplicate & burst grouping, Live Photo pairing | **Working**, covered by tests with generated files. Reading the capture date from a genuine iPhone HEIC is unverified (the upload time is used if it cannot be read) |
 | Ingest API with scoped tokens (`/api/ingest`) | **Working**, covered by tests |
 | Mac folder sync (`companion/afterglow-sync.mjs`) | **Working** — tested on Linux against a live server; not yet run on macOS |
 | Mac PhotoKit exporter (reads your "Afterglow" album) | **Written against Apple's documentation; never compiled or run.** Expect small fixes on first build |
