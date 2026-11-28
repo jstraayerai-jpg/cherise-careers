@@ -12,6 +12,7 @@ import { getSettings, isDemoHousehold } from "../settings.ts";
 import { hammingDistance } from "../media/process.ts";
 import { listMedia } from "../media/repo.ts";
 import { recordCost } from "../costs.ts";
+import { WEIGHTS } from "../../../shared/curation.ts";
 import { clamp, newId, now } from "../util.ts";
 import { AnthropicStory, AnthropicVision } from "./anthropic.ts";
 import { DemoStory } from "../demo/story.ts";
@@ -180,16 +181,7 @@ export async function look(ctx: Ctx, householdId: string, mediaIds: string[], pr
 
 // ───────────────────────────── 2. score ─────────────────────────────
 
-export const WEIGHTS = {
-  emotion: 0.26,
-  story: 0.2,
-  novelty: 0.14,
-  favorite: 0.12,
-  quality: 0.1,
-  interaction: 0.08,
-  note: 0.06,
-  milestone: 0.2, // a bonus on top: a first the parent confirmed outranks almost anything
-} as const;
+export { WEIGHTS };
 
 interface SentPhoto {
   mediaId: string;

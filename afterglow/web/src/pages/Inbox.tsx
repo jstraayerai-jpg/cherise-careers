@@ -3,6 +3,7 @@
  * moments. Its most important job is to make one thing unmistakable on every tile —
  * whether a photograph stays PRIVATE in the archive or MAY BE SHARED on a postcard.
  */
+import { WEIGHTS } from "@shared/curation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { keepPreviousData, useInfiniteQuery, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -78,7 +79,7 @@ function curatorScore(m: Media): number {
   const k = m.metrics;
   const measured = k ? Math.max(0, Math.min(1, k.sharpness * 0.7 + (1 - Math.abs(k.exposure - 0.5) * 2) * 0.3)) : 0.5;
   const quality = looked ? ((a!.scores.quality ?? 5) / 10) * 0.6 + measured * 0.4 : measured;
-  return 0.26 * ((a?.scores.emotion ?? 5) / 10) + 0.2 * ((a?.scores.story ?? 5) / 10) + 0.08 * ((a?.scores.interaction ?? 5) / 10) + 0.1 * quality + (m.favorite ? 0.12 : 0) + (m.note ? 0.06 : 0);
+  return WEIGHTS.emotion * ((a?.scores.emotion ?? 5) / 10) + WEIGHTS.story * ((a?.scores.story ?? 5) / 10) + WEIGHTS.interaction * ((a?.scores.interaction ?? 5) / 10) + WEIGHTS.quality * quality + (m.favorite ? WEIGHTS.favorite : 0) + (m.note ? WEIGHTS.note : 0);
 }
 
 interface Day {

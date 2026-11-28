@@ -27,7 +27,7 @@ meaningful post while the parent does almost nothing. A weekly review must take 
    milestone" is always a question to the parent, never a statement.
 2. **Meaning over sharpness.** A slightly blurry first step beats a perfect empty portrait.
    Technical quality is a minor factor and a tie-breaker (`WEIGHTS` in
-   `server/src/curation/curate.ts`).
+   `shared/curation.ts`).
 3. **Private by default.** Photographs are of a child. Nothing is public; every media byte
    is served through an authenticated route; derivatives carry no EXIF/GPS. A photograph is
    either *private* (archive only), *eligible* (may go on a card) or *held* (flagged — a
