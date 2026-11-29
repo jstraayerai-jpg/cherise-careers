@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces Variable", ui-serif, Georgia, "Times New Roman", serif;
+  --font-sans: "Figtree Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-paper: #f6f1e8;
+  --color-surface: #fcf9f3;
+  --color-raised: #ffffff;
+  --color-line: #e4dbcb;
+  --color-line-strong: #cfc4b0;
+  --color-ink: #2b2925;
+  --color-ink-soft: #524d44;
+  --color-ink-faint: #6b6459;
+
+  --color-sage-50: #eff3ec;
+  --color-sage-100: #dfe8db;
+  --color-sage-300: #a8bca5;
+  --color-sage-500: #6b8770;
+  --color-sage-600: #557059;
+  --color-sage-700: #425946;
+  --color-sage-800: #334538;
+
+  --color-blue-50: #edf2f6;
+  --color-blue-100: #dbe6ee;
+  --color-blue-300: #9db5c9;
+  --color-blue-500: #62839f;
+  --color-blue-600: #4d6b86;
+  --color-blue-700: #3d566d;
+
+  --color-sand-50: #f8f1e1;
+  --color-sand-100: #f0e5cc;
+  --color-sand-700: #745c2c;
+
+  --color-clay-50: #f8ece6;
+  --color-clay-100: #f0d9cf;
+  --color-clay-700: #8f4f3a;
+
+  --shadow-soft: 0 1px 2px rgb(60 50 30 / 0.04), 0 8px 24px -12px rgb(60 50 30 / 0.12);
+  --animate-rise: rise 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade: fade 0.25s ease-out both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100dvh;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.012em;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  /* 16px minimum stops iOS zooming into focused fields. */
+  input, textarea, select { font-size: 1.0625rem; font-family: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--color-blue-600);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  ::selection { background: var(--color-sage-100); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+}
+
+@utility agreement-text {
+  font-family: var(--font-serif);
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@utility eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-faint);
+}
+
+@utility safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@media print {
+  html, body { background: #fff; font-size: 11.5pt; }
+  .no-print { display: none !important; }
+  .print-page { max-width: none !important; padding: 0 !important; }
+  h2 { break-after: avoid; }
+  article, tr, li { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}

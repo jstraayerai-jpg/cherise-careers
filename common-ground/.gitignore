@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-e2e
+.env
+.env.*
+!.env.example
+test-results
+playwright-report
+supabase/.temp
+supabase/.branches
+
+# Private family documents never go into version control. See source-material/README.md.
+source-material/*
+!source-material/README.md
