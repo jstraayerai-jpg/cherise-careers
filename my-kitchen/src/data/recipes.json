@@ -1,0 +1,100 @@
+{
+  "pantryStaples": ["Salt", "Black pepper", "Olive oil"],
+  "recipes": [
+    {
+      "id": "sample-lemon-garlic-chicken",
+      "name": "Lemon & Garlic Chicken Traybake",
+      "sample": true,
+      "servings": "4",
+      "time": "50 min",
+      "ingredients": [
+        { "name": "Chicken thighs", "qty": "8", "note": "bone-in, skin-on", "pt": "sobrecoxas de frango", "dept": "meat" },
+        { "name": "Baby potatoes", "qty": "750", "unit": "g", "note": "halved", "pt": "batatas novas", "dept": "produce" },
+        { "name": "Red onions", "qty": "2", "note": "cut into wedges", "pt": "cebola roxa", "dept": "produce" },
+        { "name": "Lemons", "qty": "2", "pt": "limões", "dept": "produce" },
+        { "name": "Garlic", "qty": "6", "unit": "cloves", "note": "left whole, skin on", "pt": "alho", "dept": "produce" },
+        { "name": "Fresh thyme", "qty": "1", "unit": "small bunch", "pt": "tomilho fresco", "dept": "produce" },
+        { "name": "Olive oil", "qty": "3", "unit": "tbsp", "pt": "azeite", "dept": "pantry" }
+      ],
+      "spices": [
+        { "name": "Smoked paprika", "qty": "2", "unit": "tsp", "pt": "pimentão fumado", "dept": "spices" },
+        { "name": "Dried oregano", "qty": "1", "unit": "tsp", "pt": "orégãos secos", "dept": "spices" },
+        { "name": "Salt", "qty": "1", "unit": "tsp", "pt": "sal", "dept": "spices" },
+        { "name": "Black pepper", "qty": "½", "unit": "tsp", "pt": "pimenta-preta", "dept": "spices" }
+      ],
+      "steps": [
+        "Heat the oven to 200°C (180°C fan).",
+        "Put the potatoes, onion wedges and garlic cloves in a large roasting tray. Add 2 tbsp of the olive oil and half of the spice mix, and toss.",
+        "Rub the chicken with the remaining 1 tbsp olive oil and the rest of the spices. Sit the thighs on top of the vegetables, skin side up.",
+        "Squeeze 1 lemon over everything. Cut the other lemon into wedges and tuck them into the tray with the thyme.",
+        "Roast for 40–45 minutes, until the chicken skin is crisp and the juices run clear.",
+        "Rest for 5 minutes, then serve straight from the tray."
+      ],
+      "notes": "This is a sample recipe so you can try the app. Replace it with your own."
+    },
+    {
+      "id": "sample-tomato-chickpea-stew",
+      "name": "Tomato & Chickpea Stew",
+      "sample": true,
+      "servings": "4",
+      "time": "35 min",
+      "ingredients": [
+        { "name": "Onion", "qty": "1", "note": "finely chopped", "pt": "cebola", "dept": "produce" },
+        { "name": "Garlic", "qty": "3", "unit": "cloves", "note": "crushed", "pt": "alho", "dept": "produce" },
+        { "name": "Spinach", "qty": "200", "unit": "g", "pt": "espinafres", "dept": "produce" },
+        { "name": "Lemon", "qty": "1", "pt": "limão", "dept": "produce" },
+        { "name": "Crusty bread", "note": "to serve", "pt": "pão rústico", "dept": "bakery" },
+        { "name": "Chopped tomatoes", "qty": "2", "unit": "cans", "note": "400 g each", "pt": "tomate em pedaços (lata)", "dept": "pantry" },
+        { "name": "Chickpeas", "qty": "2", "unit": "cans", "note": "400 g each, drained", "pt": "grão-de-bico cozido", "dept": "pantry" },
+        { "name": "Vegetable stock", "qty": "300", "unit": "ml", "pt": "caldo de legumes", "dept": "pantry" },
+        { "name": "Olive oil", "qty": "2", "unit": "tbsp", "pt": "azeite", "dept": "pantry" }
+      ],
+      "spices": [
+        { "name": "Ground cumin", "qty": "2", "unit": "tsp", "pt": "cominhos moídos", "dept": "spices" },
+        { "name": "Smoked paprika", "qty": "1", "unit": "tsp", "pt": "pimentão fumado", "dept": "spices" },
+        { "name": "Chilli flakes", "qty": "½", "unit": "tsp", "pt": "flocos de malagueta", "dept": "spices" },
+        { "name": "Salt", "qty": "½", "unit": "tsp", "pt": "sal", "dept": "spices" }
+      ],
+      "steps": [
+        "Warm the olive oil in a large pot over a medium heat. Cook the onion for 8 minutes, until soft.",
+        "Add the garlic and all the spices. Stir for 1 minute.",
+        "Add the chopped tomatoes, chickpeas and stock. Bring to a simmer and cook for 15 minutes, uncovered.",
+        "Stir in the spinach and cook for 2 minutes, until wilted.",
+        "Squeeze in the juice of the lemon, taste, and serve with crusty bread."
+      ],
+      "notes": "This is a sample recipe so you can try the app. Replace it with your own."
+    },
+    {
+      "id": "sample-creamy-mushroom-pasta",
+      "name": "Creamy Mushroom Pasta",
+      "sample": true,
+      "servings": "2",
+      "time": "25 min",
+      "ingredients": [
+        { "name": "Mushrooms", "qty": "300", "unit": "g", "note": "sliced", "pt": "cogumelos", "dept": "produce" },
+        { "name": "Garlic", "qty": "2", "unit": "cloves", "note": "finely chopped", "pt": "alho", "dept": "produce" },
+        { "name": "Fresh parsley", "qty": "1", "unit": "small bunch", "note": "chopped", "pt": "salsa fresca", "dept": "produce" },
+        { "name": "Lemon", "qty": "½", "pt": "limão", "dept": "produce" },
+        { "name": "Butter", "qty": "30", "unit": "g", "pt": "manteiga", "dept": "dairy" },
+        { "name": "Cooking cream", "qty": "200", "unit": "ml", "pt": "natas para culinária", "dept": "dairy" },
+        { "name": "Parmesan", "qty": "40", "unit": "g", "note": "finely grated", "pt": "queijo parmesão", "dept": "dairy" },
+        { "name": "Tagliatelle", "qty": "200", "unit": "g", "pt": "massa tagliatelle", "dept": "pantry" },
+        { "name": "Olive oil", "qty": "1", "unit": "tbsp", "pt": "azeite", "dept": "pantry" }
+      ],
+      "spices": [
+        { "name": "Black pepper", "qty": "½", "unit": "tsp", "pt": "pimenta-preta", "dept": "spices" },
+        { "name": "Ground nutmeg", "qty": "a pinch", "pt": "noz-moscada moída", "dept": "spices" },
+        { "name": "Salt", "note": "for the pasta water", "pt": "sal", "dept": "spices" }
+      ],
+      "steps": [
+        "Bring a large pot of salted water to the boil and cook the tagliatelle according to the packet. Keep a cup of the cooking water before draining.",
+        "Meanwhile, heat the butter and olive oil in a wide pan over a medium-high heat. Cook the mushrooms for 6–8 minutes without crowding, until golden.",
+        "Add the garlic and cook for 1 minute.",
+        "Lower the heat. Pour in the cream, add the black pepper and nutmeg, and simmer for 2 minutes.",
+        "Add the drained pasta and the parmesan. Toss, loosening with a splash of the cooking water.",
+        "Finish with the juice of the half lemon and the parsley."
+      ],
+      "notes": "This is a sample recipe so you can try the app. Replace it with your own."
+    }
+  ]
+}
