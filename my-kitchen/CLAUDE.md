@@ -41,3 +41,17 @@ Then run `npm test` (it checks the recipe file) and `npm run build`.
 - Amounts are only added together when certain (`summarizeParts`). Never guess
   a unit conversion.
 - The service worker (`sw/sw.js`) is filled in by `vite.config.ts` at build.
+
+## Where it runs
+
+- Code: this folder, on branch `claude/my-kitchen-recipe-app-oolfvq` (not on
+  `main` unless it has since been merged).
+- Hosting: Vercel project `my-kitchen`, Root Directory `my-kitchen`. The
+  address the owner installed from is https://my-kitchen-delta-nine.vercel.app
+  — keep it the same, because the Home Screen app is tied to it.
+- A push alone does not update the live app while this is off `main`. After
+  pushing, create a **production** deployment of the branch (Vercel:
+  create deployment, `target: production`, git source = this repo and branch).
+- The address is open to anyone who has it (the owner chose this on
+  2026-11-29). Before adding real recipes, remind them once that recipe notes
+  are readable by anyone with the link.
