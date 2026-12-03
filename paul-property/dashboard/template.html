@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paúl property dossier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a field investigator's case file — exact, sourced, honest about gaps.
+   IDEA: a cadastral survey sheet: grid, parcel line, stamped verdicts on each claim.
+   PICTURE: the live map with the target point and an imagery time-strip beneath it.
+   COLOUR and TYPE: limestone white ground, schist ink, olive for living things, roof-tile terracotta accent; IBM Plex Sans / Condensed.
+   LAYOUT: map first; numbered dossier sections below; tables that stack on phones. */
+/*LEAFLET_CSS*/
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#15171a);--panel:light-dark(#ffffff,#1d2024);--ink:light-dark(#1b1e22,#e9e7e2);--mute:light-dark(#5d636b,#a7acb3);--line:light-dark(#d9d6cf,#33373d);--olive:light-dark(#55652a,#a9bd6c);--tile:light-dark(#b4472a,#f08a62);--hi:light-dark(#fff1c2,#4a3d12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 12px;text-wrap:balance;font-weight:700}
+h2{font-size:26px;line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h3{font-size:18px;margin:18px 0 6px}
+.lab{font:600 13px/1.3 "IBM Plex Sans Condensed",sans-serif;color:var(--mute)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--tile)}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav.scroll a{flex:none;font:500 14px "IBM Plex Sans Condensed";text-decoration:none;padding:8px 10px;border:1px solid var(--line);border-radius:4px;color:var(--ink)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:1000}}
+html{scroll-padding-top:72px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.answers{display:grid;gap:10px;margin-top:16px}
+.ans{background:var(--panel);border:1px solid var(--line);padding:12px 14px;border-radius:4px}
+.ans b{display:block}
+.stamp{display:inline-block;font:600 12px "IBM Plex Sans Condensed";padding:2px 7px;border:1.5px solid currentColor;border-radius:3px;transform:rotate(-1.5deg);white-space:nowrap}
+.s-v{color:var(--olive)}.s-i{color:#9a7b1a}.s-u{color:var(--tile)}.s-s{color:var(--mute)}
+#map,#map2{height:min(70vh,620px);border:1px solid var(--line);border-radius:4px;background:#ddd}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+button,select{font:500 16px "IBM Plex Sans";min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--ink)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--tile);outline-offset:1px}
+button.on{background:var(--ink);color:var(--bg)}
+.note{font-size:14px;color:var(--mute)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.card{flex:none;width:240px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.vp{position:relative;width:240px;height:240px;overflow:hidden;background:#888}
+.vp img{position:absolute;width:256px;height:256px;max-width:none}
+.vp .x{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px;border:2px solid #ff3b1f;border-radius:50%;box-shadow:0 0 0 1px #fff}
+.card .meta{padding:8px 10px;font-size:13px;line-height:1.35}
+.card .meta b{font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}
+th{font:600 13px "IBM Plex Sans Condensed";color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:4px}.bar i{display:block;height:100%;background:var(--olive);border-radius:4px}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+img.static{width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+pre{background:var(--panel);border:1px solid var(--line);padding:12px;font-size:13px;white-space:pre-wrap}
+details{border:1px solid var(--line);border-radius:4px;padding:10px 14px;background:var(--panel);margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+.warn{background:var(--hi);padding:12px 14px;border-radius:4px}
+#pdmout td:first-child{width:38%}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll" aria-label="Sections">
+<a href="#summary">1 Summary</a><a href="#mapsec">2 Map</a><a href="#cadastre">3 Boundaries</a><a href="#timeline">4 Imagery timeline</a><a href="#compare">5 Compare</a><a href="#photos">6 Architecture</a><a href="#hyp">7 Hypotheses</a><a href="#owner">8 Ownership</a><a href="#history">9 Local history</a><a href="#planning">10 Planning</a><a href="#questions">11 Open questions</a><a href="#actions">12 Next actions</a><a href="#sources">13 Sources</a>
+</nav>
+
+<section class="band" id="summary"><div class="wrap hero">
+<div>
+<div class="lab">Rua das Ladeiras · lugar de Paul · freguesia e concelho de Mafra · 38.9551944, −9.3802778</div>
+<h1>The parcel can be identified from the 1944 rural cadastre. What it was is still open.</h1>
+<p>Mafra's rustic land has been surveyed since 1944, so this plot has a <em>secção</em> and <em>artigo</em> number that the public land register will accept. Nothing in news, directories, listings or heritage inventories shows it was ever a business. The features you describe point most strongly to a private garden or weekend plot built round an older farm water supply. The decisive tests are the historical imagery below and your photos and video.</p>
+<div class="answers">
+<div class="ans"><span class="stamp s-i">Inference</span><b>1 · What was it?</b>Most likely a private garden or weekend plot with an outdoor cooking area, and possibly a former farm well or water supply turned ornamental. See <a href="#hyp">Hypotheses</a>.</div>
+<div class="ans"><span class="stamp s-u">Open</span><b>2 · When built, when left?</b>Not dated yet. Sentinel-2 shows woody regrowth on the plot from 2019 to 2025, then a sharp drop in summer 2026. The imagery strip (section 4) and DGT orthophotos will narrow both dates.</div>
+<div class="ans"><span class="stamp s-v">Verified route</span><b>3 · Who owns it?</b>Not public by name. Lawful route: DGT cadastre viewer (secção and artigo), then a €1 Informação Predial Simplificada, which shows the registered owner. See <a href="#owner">Ownership</a>.</div>
+<div class="ans"><span class="stamp s-u">Open</span><b>4 · Potential?</b>Depends on its PDM class and on RAN/REN. The planning lookup (section 10) queries the municipal maps from your browser. If it is agricultural land, new housing needs 2–4 ha, so for a small plot expect rehabilitation of what legally exists, not a new house.</div>
+</div>
+</div>
+<div><div id="map" role="application" aria-label="Interactive property map"></div>
+<div class="note" id="mapnote">Live layers load in your browser from OpenStreetMap, Esri, DGT and GeoMafra. If tiles stay grey, this viewer blocks remote images: open the file directly in Chrome, Safari or Firefox.</div></div>
+</div></section>
+
+<section class="band" id="mapsec"><div class="wrap">
+<h2>2 · Interactive property map</h2>
+<div class="ctl" role="group" aria-label="Base layer">
+<select id="base" aria-label="Base layer"></select>
+<select id="over" aria-label="Overlay"><option value="">No overlay</option></select>
+<button id="loc" type="button">Centre on target</button>
+</div>
+<p class="note">Base layers: OpenStreetMap, current Esri imagery, every Esri Wayback release, and DGT national orthophotos. Overlays: PDM classification (GeoMafra) and DGT cadastre, where those services allow it. Target in ETRS89/PT-TM06 (EPSG:3763): <code>M −108 107.7, P −78 425.6</code>. OSM: unpaved lane, junction with Caminho das Soldadas ~10 m north; residential area across the lane; windmills ~350 m north; Ribeiro do Brejo ~250 m south-east.</p>
+<div class="two">
+<figure style="margin:0"><img class="static" alt="OpenStreetMap at about 1 m per pixel around the target" src="__OSM17__"><figcaption class="note">OSM context, about 1.2 × 1.2 km. © OpenStreetMap contributors (ODbL).</figcaption></figure>
+<figure style="margin:0"><img class="static" alt="OpenStreetMap close-up around the target" src="__OSM19__"><figcaption class="note">OSM close-up, about 300 × 300 m. No buildings are mapped on the target plot.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="cadastre"><div class="wrap">
+<h2>3 · Potential cadastral boundaries</h2>
+<p>This environment could not reach DGT's cadastre service, so <strong>no official boundary is drawn here</strong>. Two ways to get one:</p>
+<ol>
+<li><b>Official:</b> open the <a href="https://snic.dgterritorio.gov.pt/visualizadorCadastro">DGT cadastre viewer</a>, zoom to the target, and note the <em>secção</em> and parcel number (artigo rústico, freguesia de Mafra) and the parcel shape. Enable the "Cadastro DGT" overlay above if it loads.</li>
+<li><b>Field trace:</b> press <em>Trace boundary</em>, then tap the corners of the walls you can see on the imagery. Area is computed on the ellipsoid; copy the GeoJSON into the report.</li>
+</ol>
+<div class="ctl"><button id="runcad" type="button">Fetch official parcels (DGT)</button><span id="cadstat" class="lab" aria-live="polite"></span></div>
+<div class="scroll"><table id="cadout"><tbody></tbody></table></div>
+<div class="ctl"><button id="trace" type="button">Trace boundary</button><button id="undo" type="button">Undo point</button><button id="clear" type="button">Clear</button><button id="copygj" type="button">Copy GeoJSON</button></div>
+<p id="area" class="lab">No boundary traced.</p>
+<p class="note">Independent parcel or part of a neighbour's? Check whether the cadastre parcel boundary follows the stone retaining walls, and whether paths in the older imagery run through to the neighbouring house across Rua das Ladeiras.</p>
+</div></section>
+
+<section class="band" id="timeline"><div class="wrap">
+<h2>4 · Historical imagery timeline</h2>
+<p>Each card is the real image tile for the same ~150 m square, loaded live. <b>Esri Wayback</b> has 199 archived releases from 2014 to 2026; the dashboard asks Esri which releases actually changed at this point, then reads each one's capture date, source and resolution. <b>DGT orthophotos</b> follow wherever their services answer.</p>
+<div class="ctl"><button id="runwb" type="button">Find distinct image dates</button><span id="wbstat" class="lab" aria-live="polite">Not run yet.</span></div>
+<div class="strip" id="wbstrip" tabindex="0" aria-label="Imagery cards"></div>
+<div class="ctl"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+<h3>DGT national orthophotos (same square, same scale)</h3>
+<div class="strip" id="dgtstrip"></div>
+<p class="note" id="dgtnote"></p>
+<h3>Copernicus Sentinel-2, summers 2017–2026 (retrieved for this dossier)</h3>
+<img class="static" alt="Sentinel-2 true-colour 600 m crops each summer 2017 to 2026, red square on target" src="__S2STRIP__">
+<p class="note">10 m pixels: structures are invisible, but you can follow how the land around the plot changes. The bright patch 80–120 m south-west appears between Aug 2017 and Aug 2018 (probably neighbouring construction).</p>
+<div class="fig" id="ndvi" aria-label="NDVI chart"><svg></svg></div>
+<p class="note">Vegetation index (NDVI). Lines: the ~30 m target window and its 60–200 m surroundings, mean of up to 3 cloud-free scenes per season. Summer is the telling season, when grass is dry and woody growth stays green. The target sat 0.10–0.15 below its surroundings in 2017–19, closed to 0.04 by 2025 (woody regrowth?), then dropped back in 2026 (cutting or clearing?).</p>
+<h3>Before 1995</h3>
+<div class="ctl"><button id="runfoto" type="button">List DGT aerial photos covering this spot</button><span id="fotostat" class="lab" aria-live="polite"></span></div>
+<div class="scroll"><table class="stack" id="fotoout"><tbody></tbody></table></div>
+<p>DGT holds about 500,000 analogue aerial photos from 1944–2002, partly online via WebFototeca, including the 1947 RAF coverage and the 1958 US Air Force "voo americano". These are the best test of whether a farm well, threshing floor or building predates the garden. Request frames for M −108 108 / P −78 426 (draft letter in section 12).</p>
+</div></section>
+
+<section class="band" id="compare"><div class="wrap">
+<h2>5 · Side-by-side comparison</h2>
+<div class="ctl"><select id="left" aria-label="Left layer"></select><select id="right" aria-label="Right layer"></select></div>
+<div id="map2" aria-label="Swipe comparison map"></div>
+<input id="swipe" type="range" min="0" max="100" value="50" aria-label="Swipe position" style="width:100%;min-height:44px">
+<p class="note">Drag the slider to reveal the right-hand layer. Compare the earliest and latest distinct dates, then a DGT year against Esri.</p>
+</div></section>
+
+<section class="band" id="photos"><div class="wrap">
+<h2>6 · Architectural forensics</h2>
+<p class="warn"><b>Your screenshot and video did not reach this research session.</b> Send them and frames will be extracted (<code>scripts/extract_frames.sh</code>) and annotated here. Until then, this is a checklist of what each feature can prove.</p>
+<table class="stack"><thead><tr><th>Feature</th><th>What would date or explain it</th><th>Look for in the video</th></tr></thead><tbody id="feat"></tbody></table>
+</div></section>
+
+<section class="band" id="hyp"><div class="wrap">
+<h2>7 · Competing hypotheses</h2>
+<p class="note">Ranked on current evidence: your description, the absence of any business record (E13), the setting, and the vegetation trend. The ranking will change with the imagery and video.</p>
+<table class="stack"><thead><tr><th>#</th><th>Hypothesis</th><th>Weight</th><th>For</th><th>Against</th><th>Decisive test</th></tr></thead><tbody id="hyps"></tbody></table>
+</div></section>
+
+<section class="band" id="owner"><div class="wrap">
+<h2>8 · Ownership investigation</h2>
+<div class="two">
+<div>
+<h3>Three registers, three different things</h3>
+<table class="stack"><thead><tr><th>Register</th><th>Holds</th><th>Public?</th></tr></thead><tbody>
+<tr><td>Cadastro (DGT)</td><td>Parcel geometry, secção + number. Mafra has been surveyed (CGPR) since 1944.</td><td>Yes: viewer and certified extracts</td></tr>
+<tr><td>Matriz (Finanças)</td><td>Artigo matricial, tax value, taxpayer</td><td>No: sigilo fiscal (LGT art. 64; TC 426/2024)</td></tr>
+<tr><td>Registo Predial (Conservatória)</td><td>Descrição, <b>registered owner</b>, mortgages, seizures</td><td>Yes, to anyone, by artigo or descrição number</td></tr>
+</tbody></table>
+</div>
+<div>
+<h3>Lawful route, in order</h3>
+<ol>
+<li>Confirm the freguesia (CAOP): very likely Mafra.</li>
+<li>DGT cadastre viewer: secção + artigo rústico.</li>
+<li>Informação Predial Simplificada online (≈ €1) with freguesia + artigo. It shows whether the parcel is described and who holds it. Certidão Permanente ≈ €15 if needed.</li>
+<li>If not described: certidão de prédio não descrito (unregistered).</li>
+<li>Câmara: building files at this location (LADA, personal data redacted).</li>
+<li>Check e-leilões.pt and the AT "Venda de bens" pages for a sale.</li>
+<li>Overgrown and a fire risk? A fuel-management complaint (DL 82/2021) makes the authorities contact the owner. You won't get the name, but you'll get action.</li>
+</ol>
+<p class="note">Not done here: no owner was searched or named. Do not ask Finanças for the owner: it will refuse. Fees come from secondary sources; confirm on justica.gov.pt.</p>
+</div></div>
+</div></section>
+
+<section class="band" id="history"><div class="wrap">
+<h2>9 · Local historical context</h2>
+<div class="two"><div>
+<p><b>Paul (Paúl).</b> A lugar in the freguesia de Mafra, postcode 2640-565, shared with Caminho do Paul, Caminho das Soldadas, Rua Vale de Linhares, Rua do Vale Formoso and Caminho da Giralda. INE lists "Paúl (Paúl de Cima)" in Mafra with 68 residents (2021), though another Paúl near Azueira may share the name. <i>Paul</i> means marsh or wet ground: the name fits a valley floor with a high water table, which suits wells and irrigated vegetable plots. This is saloio country, which fed Lisbon.</p>
+<p><b>Sobreiro</b> (~700 m west). A documented pottery village. José Franco (1920–2009) revived his grandfather's workshop at 17 and from the 1960s built the Aldeia Típica, with workshops, mills, a bakery and figures. Later olarias were founded by his former workers.</p>
+</div><div>
+<p><b>What was searched and found nothing:</b> businesses, restaurants, tascas, picnic parks, event grounds, nurseries, chapels, pottery or kilns on Rua das Ladeiras or in Paúl; SIPA heritage entries; DigitArq items; real-estate listings for this street.</p>
+<p><b>Leads for the archive:</b> Boletim Cultural da CM Mafra (1999 pottery issue; 2022–23 ceramics); the Carta de Património Municipal in the 2023 PDM; obras particulares files at the Arquivo Municipal; the 2021 monograph on Murgeira, Cachouça and Barreiralva as a model for village history.</p>
+</div></div>
+</div></section>
+
+<section class="band" id="planning"><div class="wrap">
+<h2>10 · Planning and development constraints</h2>
+<div class="ctl"><button id="runpdm" type="button">Query municipal PDM at this point</button><span id="pdmstat" class="lab" aria-live="polite"></span></div>
+<div class="scroll"><table id="pdmout"><tbody><tr><td colspan="2" class="note">Press the button. The dashboard lists every GeoMafra PDM_2023 service and asks each what lies at the target (land class, RAN, REN, heritage). If your browser blocks it, use the direct links below.</td></tr></tbody></table></div>
+<div class="ctl"><button id="runogc" type="button">Query DGT national layers (freguesia, PDM regime, REN, RAN)</button><span id="ogcstat" class="lab" aria-live="polite"></span></div>
+<div class="scroll"><table id="ogcout"><tbody></tbody></table></div>
+<p class="note">Direct: <a href="https://geomafra.cm-mafra.pt/arcgisext/rest/services/PDM_2023">GeoMafra PDM_2023 services</a> · <a href="https://snit-mais.dgterritorio.gov.pt/PortalSobreposicoes">SNIT overlap portal</a> · <a href="https://www.cm-mafra.pt/cmmafra/uploads/writer_file/document/6284/pdmmafra_2023_regulamento.pdf">PDM Regulamento 2023</a></p>
+<table class="stack"><thead><tr><th>If the point is…</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Espaço agrícola de produção</td><td>New house only on ≥ 40,000 m², max 300 m². Legally existing buildings can be rehabilitated, with limited extension.</td></tr>
+<tr><td>Espaço agrícola complementar</td><td>New house on ≥ 20,000 m², max 300 m².</td></tr>
+<tr><td>Área de edificação dispersa / aglomerado rural</td><td>Most permissive rustic classes: housing on smaller plots under arts. 38–42 (2023 text). Verify the minimums.</td></tr>
+<tr><td>RAN</td><td>Non-farm uses only by exception (DL 73/2009 art. 22), with a binding opinion from DRAP LVT.</td></tr>
+<tr><td>REN</td><td>Only Anexo II uses, by comunicação prévia to CCDR-LVT (DL 166/2008).</td></tr>
+</tbody></table>
+<p><b>Existing structures:</b> if a building predates 7 Aug 1951 (RGEU), the Câmara can certify it is exempt; otherwise it needs a licence or legalização (RJUE art. 102-A). Proof comes from the matriz, the 1947/1958 aerial photos, and a Junta attestation. A garden wall, fountain or pergola may count as minor works (obras de escassa relevância). <b>Physical vs legal:</b> repairing a fountain or roof is physically easy; using the plot for housing, events or tourism needs a planning title, which a <em>Pedido de Informação Prévia</em> (form AT-04) would settle. Heritage: the Real Edifício de Mafra UNESCO buffer is ~5 km away, almost certainly not relevant.</p>
+</div></section>
+
+<section class="band" id="questions"><div class="wrap">
+<h2>11 · Outstanding questions</h2>
+<ol id="qs"></ol>
+</div></section>
+
+<section class="band" id="actions"><div class="wrap">
+<h2>12 · Recommended next actions</h2>
+<ol id="acts"></ol>
+<details><summary>Draft letters in Portuguese (not sent)</summary><pre id="letters"></pre><button type="button" id="copyl">Copy letters</button></details>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+<h2>13 · Evidence log and source library</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Claim</th><th>Confidence</th><th>Support / against</th><th>Uncertainty</th><th>Source</th></tr></thead><tbody id="ev"></tbody></table></div>
+<h3>Inaccessible from the research environment (open them yourself)</h3>
+<ul id="inacc"></ul>
+<p class="note">Retrieved and analysed: OSM renders; 59 Sentinel-2 L2A scenes (Copernicus via AWS Open Data); the Esri Wayback release catalogue. Everything else came from web search. Prepared 3 Dec 2026.</p>
+</div></section>
+
+<script>/*LEAFLET_JS*/</script>
+<script>
+{
+const T={lat:38.9551944,lon:-9.3802778};
+const WB=/*WAYBACK*/;
+const EV=/*EVIDENCE*/;
+const NDVI=/*NDVI*/;
+const DGT=/*DGT*/;
+const LETTERS=/*LETTERS*/;
+const GEOMAFRA='https://geomafra.cm-mafra.pt/arcgisext/rest/services/PDM_2023';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const WBT=id=>`https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/${id}/{z}/{y}/{x}`;
+
+/* ---------- layer catalogue ---------- */
+const LAYERS={};
+const add=(k,label,mk)=>LAYERS[k]={label,mk};
+add('osm','OpenStreetMap',()=>L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:20,maxNativeZoom:19,attribution:'© OpenStreetMap contributors'}));
+add('esri','Esri World Imagery (current)',()=>L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:19,attribution:'Esri, Maxar, Earthstar Geographics'}));
+for(const d of DGT.filter(d=>!d.overlay)) add('dgt'+d.year,`DGT orthophoto ${d.year}`,()=>d.type==='wmts'?L.tileLayer(d.url,{maxZoom:21,maxNativeZoom:d.maxz||19,attribution:'DGT'}):L.tileLayer.wms(d.url,{layers:d.layer,format:'image/png',version:d.version||'1.3.0',maxZoom:21,attribution:'DGT'}));
+for(const r of WB) add('wb'+r.id,`Esri Wayback ${r.date}`,()=>L.tileLayer(WBT(r.id),{maxZoom:21,maxNativeZoom:19,attribution:'Esri Wayback '+r.date}));
+const OVER={pdm:{label:'PDM classification (GeoMafra)',mk:()=>arcDyn(GEOMAFRA+'/1A_ClassificacaoSolo/MapServer',0.6)}};
+for(const d of DGT.filter(d=>d.overlay)) OVER[d.key]={label:d.label,mk:()=>L.tileLayer.wms(d.url,{layers:d.layer,format:'image/png',transparent:true,version:d.version||'1.3.0',maxZoom:21,opacity:.8})};
+
+/* ArcGIS dynamic MapServer export as a single image refreshed on move */
+function arcDyn(url,op){
+  const g=L.layerGroup(); let img=null,map=null;
+  const upd=()=>{const b=map.getBounds(),s=map.getSize(),p1=L.CRS.EPSG3857.project(b.getSouthWest()),p2=L.CRS.EPSG3857.project(b.getNorthEast());
+    const src=`${url}/export?bbox=${p1.x},${p1.y},${p2.x},${p2.y}&bboxSR=3857&imageSR=3857&size=${s.x},${s.y}&format=png32&transparent=true&f=image`;
+    const n=L.imageOverlay(src,b,{opacity:op}); n.addTo(g); if(img) g.removeLayer(img); img=n;};
+  g.onAdd=function(m){map=m;L.LayerGroup.prototype.onAdd.call(this,m);m.on('moveend',upd);upd();};
+  g.onRemove=function(m){m.off('moveend',upd);L.LayerGroup.prototype.onRemove.call(this,m);};
+  return g;
+}
+
+/* ---------- main map ---------- */
+const map=L.map('map',{zoomControl:true}).setView([T.lat,T.lon],19);
+let base=LAYERS.esri.mk().addTo(map), over=null;
+L.circleMarker([T.lat,T.lon],{radius:9,color:'#ff3b1f',weight:3,fill:false}).addTo(map).bindTooltip('Target 38.95519, −9.38028');
+let tileFail=0,tileOk=0;
+base.on('tileerror',()=>{if(++tileFail>6&&!tileOk)$('mapnote').innerHTML='<b>This viewer is blocking map images.</b> Open the saved file <code>paul-property/dashboard/index.html</code> directly in a browser to use the live map, timeline and comparison.'}).on('tileload',()=>tileOk++);
+const opt=(o,sel)=>Object.entries(o).map(([k,v])=>`<option value="${esc(k)}"${k===sel?' selected':''}>${esc(v.label)}</option>`).join('');
+$('base').innerHTML=opt(LAYERS,'esri');
+$('over').innerHTML+=opt(OVER);
+$('base').onchange=e=>{map.removeLayer(base);base=LAYERS[e.target.value].mk().addTo(map);base.bringToBack();};
+$('over').onchange=e=>{if(over)map.removeLayer(over);over=e.target.value?OVER[e.target.value].mk().addTo(map):null;};
+$('loc').onclick=()=>map.setView([T.lat,T.lon],19);
+
+/* ---------- boundary tracer ---------- */
+let tracing=false,pts=[],poly=L.polygon([],{color:'#b4472a',weight:2,fillOpacity:.15}).addTo(map);
+const areaM2=ll=>{if(ll.length<3)return 0;const R=6371008.8,r=Math.PI/180;let s=0;for(let i=0;i<ll.length;i++){const a=ll[i],b=ll[(i+1)%ll.length];s+=(b.lng-a.lng)*r*(2+Math.sin(a.lat*r)+Math.sin(b.lat*r));}return Math.abs(s*R*R/2);};
+const perim=ll=>ll.reduce((s,p,i)=>s+(ll.length>1?map.distance(p,ll[(i+1)%ll.length]):0),0);
+const redraw=()=>{poly.setLatLngs(pts);const a=areaM2(pts);$('area').textContent=pts.length<3?`${pts.length} point(s), need at least 3.`:`Area ≈ ${Math.round(a).toLocaleString()} m² (${(a/1e4).toFixed(3)} ha), perimeter ≈ ${Math.round(perim(pts))} m, ${pts.length} vertices. A trace on imagery, not a legal boundary.`;};
+$('trace').onclick=e=>{tracing=!tracing;e.target.classList.toggle('on',tracing);e.target.textContent=tracing?'Tracing… tap the map':'Trace boundary';if(tracing)$('map').scrollIntoView({behavior:'smooth',block:'center'});};
+map.on('click',e=>{if(tracing){pts.push(e.latlng);redraw();}});
+$('undo').onclick=()=>{pts.pop();redraw();};
+$('clear').onclick=()=>{pts=[];redraw();};
+$('copygj').onclick=async e=>{const gj={type:'Feature',properties:{note:'traced on imagery',area_m2:Math.round(areaM2(pts))},geometry:{type:'Polygon',coordinates:[[...pts,pts[0]].filter(Boolean).map(p=>[+p.lng.toFixed(7),+p.lat.toFixed(7)])]}};try{await navigator.clipboard.writeText(JSON.stringify(gj));e.target.textContent='Copied';}catch{ $('area').textContent+=' '+JSON.stringify(gj);}};
+
+/* ---------- tile crop cards ---------- */
+const Z=18;
+const tf=()=>{const n=2**Z;return{x:(T.lon+180)/360*n,y:(1-Math.asinh(Math.tan(T.lat*Math.PI/180))/Math.PI)/2*n};};
+function cropHTML(tpl){const {x,y}=tf(),tx=Math.floor(x),ty=Math.floor(y),ox=(x-tx)*256,oy=(y-ty)*256;let h='';
+  for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++){const u=tpl.replace('{z}',Z).replace('{x}',tx+dx).replace('{y}',ty+dy);h+=`<img alt="" loading="lazy" src="${esc(u)}" style="left:${120-ox+dx*256}px;top:${120-oy+dy*256}px">`;}
+  return `<div class="vp">${h}<span class="x"></span></div>`;}
+function wmsCrop(d){const half=75;const xm=-1044207.748,ym=4715255.585;/* EPSG:3857 of target */
+  const u=`${d.url}${d.url.includes('?')?'&':'?'}service=WMS&request=GetMap&version=1.3.0&layers=${encodeURIComponent(d.layer)}&styles=&crs=EPSG:3857&bbox=${xm-half},${ym-half},${xm+half},${ym+half}&width=480&height=480&format=image/jpeg`;
+  return `<div class="vp"><img alt="" loading="lazy" src="${esc(u)}" style="left:0;top:0;width:240px;height:240px"><span class="x"></span></div>`;}
+$('dgtstrip').innerHTML=DGT.filter(d=>!d.overlay).map(d=>`<div class="card">${d.type==='wmts'?cropHTML(d.url):wmsCrop(d)}<div class="meta"><b>${esc(d.year)}</b><br>${esc(d.label)}<br><span class="note">${esc(d.res||'')} · DGT</span></div></div>`).join('')||'<p class="note">No DGT service address could be confirmed from this environment.</p>';
+$('dgtnote').textContent=DGT.length?'A blank card means that year\'s service refused the request from your browser. Try the same year in the map layer list.':'';
+
+/* Wayback: which releases changed here (tilemap), then capture metadata */
+async function wbDistinct(){
+  $('wbstat').textContent='Asking Esri which releases differ here…';
+  const {x,y}=tf(),col=Math.floor(x),row=Math.floor(y);const ids=WB.map(r=>r.id);const out=[];let i=0,guard=0;
+  try{
+    while(i<ids.length&&guard++<220){
+      const r=await fetch(`https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer/tilemap/${ids[i]}/${Z}/${row}/${col}`).then(r=>r.json());
+      if(!r.data||!r.data[0])break;
+      const sel=r.select&&r.select[0]?r.select[0]:ids[i];
+      if(!out.includes(sel))out.push(sel);
+      const j=ids.indexOf(sel);i=(j>=i?j:i)+1;
+      $('wbstat').textContent=`${out.length} distinct so far…`;
+    }
+  }catch(e){$('wbstat').textContent='Esri tilemap not reachable from this viewer. Showing one release per year instead.';const seen={};for(const r of WB){const yy=r.date.slice(0,4);if(!seen[yy]){seen[yy]=1;out.push(r.id);}}}
+  const rel=out.map(id=>WB.find(r=>r.id===id)).filter(Boolean);
+  $('wbstrip').innerHTML=rel.map(r=>`<div class="card" id="c${r.id}">${cropHTML(WBT(r.id))}<div class="meta"><b>Release ${esc(r.date)}</b><br><span class="m">capture date: looking up…</span></div></div>`).join('');
+  $('wbstat').textContent=`${rel.length} distinct images. Reading capture dates…`;
+  for(const r of rel){
+    const q=`${r.meta}/${Math.min(23-Z,13)}/query?f=json&where=1%3D1&geometry=${encodeURIComponent(JSON.stringify({spatialReference:{wkid:4326},x:T.lon,y:T.lat}))}&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&returnGeometry=false&outFields=SRC_DATE2,NICE_DESC,SRC_DESC,SAMP_RES,SRC_ACC`;
+    let txt='capture metadata unavailable';
+    try{const j=await fetch(q).then(x=>x.json());const res=(j.features||[])[0];
+      if(res){const a=res.attributes,g=k=>a[k]??a[k.toUpperCase()]??'';const dt=g('SRC_DATE2')||g('SRC_DATE');
+        let d=String(dt);if(/^\d{8}$/.test(d))d=d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6);else if(/^\d{11,}$/.test(d))d=new Date(+d).toISOString().slice(0,10);
+        txt=`captured <b>${esc(d)}</b> · ${esc(g('NICE_DESC')||g('SRC_DESC'))} · ${esc(g('SAMP_RES'))} m · acc ${esc(g('SRC_ACC'))} m`;r.cap=d;}}catch(e){}
+    const el=document.querySelector(`#c${r.id} .m`);if(el)el.innerHTML=txt;
+  }
+  $('wbstat').textContent=`${rel.length} distinct Esri images at this point.`;
+  for(const s of ['left','right'])$(s).innerHTML=opt(Object.fromEntries(Object.entries(LAYERS).filter(([k])=>!k.startsWith('wb')||rel.some(r=>'wb'+r.id===k))),s==='left'?'wb'+rel[rel.length-1]?.id:'esri');
+  setCmp();
+}
+$('runwb').onclick=wbDistinct;
+const sc=d=>{const s=$('wbstrip');s.scrollBy({left:d*252,behavior:'smooth'});};
+$('prev').onclick=()=>sc(-1);$('next').onclick=()=>sc(1);
+$('wbstrip').addEventListener('keydown',e=>{if(e.key==='ArrowRight')sc(1);if(e.key==='ArrowLeft')sc(-1);});
+
+/* ---------- swipe compare ---------- */
+const map2=L.map('map2').setView([T.lat,T.lon],19);
+L.circleMarker([T.lat,T.lon],{radius:9,color:'#ff3b1f',weight:3,fill:false}).addTo(map2);
+let la=null,lb=null;
+for(const s of ['left','right'])$(s).innerHTML=opt(LAYERS,s==='left'?'wb'+WB[WB.length-1].id:'esri');
+function clip(){if(!lb||!lb.getContainer())return;const nw=map2.containerPointToLayerPoint([0,0]),se=map2.containerPointToLayerPoint(map2.getSize()),cx=map2.containerPointToLayerPoint([map2.getSize().x*$('swipe').value/100,0]).x;
+  lb.getContainer().style.clip=`rect(${nw.y}px,${se.x}px,${se.y}px,${cx}px)`;if(la&&la.getContainer())la.getContainer().style.clip=`rect(${nw.y}px,${cx}px,${se.y}px,${nw.x}px)`;}
+function setCmp(){if(la)map2.removeLayer(la);if(lb)map2.removeLayer(lb);la=LAYERS[$('left').value].mk().addTo(map2);lb=LAYERS[$('right').value].mk().addTo(map2);clip();}
+$('left').onchange=$('right').onchange=setCmp;$('swipe').oninput=clip;map2.on('move',clip);setCmp();
+
+
+/* ---------- DGT OGC API (CORS enabled per DGT's own pygeoapi config) ---------- */
+const OGC='https://ogcapi.dgterritorio.gov.pt/collections/';
+const bb=d=>[T.lon-d,T.lat-d,T.lon+d,T.lat+d].join(',');
+const inPoly=(pt,ring)=>{let c=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const [xi,yi]=ring[i],[xj,yj]=ring[j];if(((yi>pt[1])!==(yj>pt[1]))&&(pt[0]<(xj-xi)*(pt[1]-yi)/(yj-yi)+xi))c=!c;}return c;};
+const hit=f=>{const g=f.geometry;if(!g)return false;const P=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[];return P.some(p=>inPoly([T.lon,T.lat],p[0])&&!p.slice(1).some(h=>inPoly([T.lon,T.lat],h)));};
+const attrs=f=>Object.entries(f.properties||{}).filter(([k,v])=>v!==null&&v!==''&&!/^(geom|shape|objectid|fid|gid)$/i.test(k)).map(([k,v])=>`${esc(k)}: ${esc(v)}`).join(' · ');
+async function ogc(coll,d,lim){const r=await fetch(`${OGC}${coll}/items?f=json&limit=${lim||100}&bbox=${bb(d)}`);if(!r.ok)throw new Error(r.status);return r.json();}
+let cadLayer=null;
+$('runcad').onclick=async()=>{const out=$('cadout').tBodies[0];$('cadstat').textContent='Asking DGT…';
+  try{const j=await ogc('cadastro',0.0015,200);const fs=j.features||[];
+    if(cadLayer)map.removeLayer(cadLayer);
+    cadLayer=L.geoJSON(fs,{style:f=>hit(f)?{color:'#ff3b1f',weight:3,fillOpacity:.15}:{color:'#ffd84a',weight:1.5,fillOpacity:0}}).addTo(map);
+    const tg=fs.filter(hit);
+    out.innerHTML=tg.map(f=>{const ll=L.geoJSON(f).getLayers()[0].getLatLngs().flat(2);return `<tr><td><b>Parcel containing the target</b></td><td>${attrs(f)}<br><span class="note">area from geometry ≈ ${Math.round(areaM2(ll)).toLocaleString()} m²</span></td></tr>`;}).join('')+`<tr><td>Parcels within ~150 m</td><td>${fs.length}</td></tr>`;
+    $('cadstat').textContent=fs.length?(tg.length?'Parcel found: outlined in red on the map above.':'Parcels returned, but none contains the point. It may be road or unsurveyed.'):'DGT returned no parcels here. This collection may not include Mafra\'s 1944 survey; use the SNIC viewer.';
+  }catch(e){$('cadstat').textContent='DGT cadastre service not reachable from this viewer ('+esc(e.message)+'). Use the SNIC viewer link.';}};
+$('runogc').onclick=async()=>{const out=$('ogcout').tBodies[0];out.innerHTML='';$('ogcstat').textContent='Querying…';
+  for(const [c,lab] of [['freguesias','Freguesia (CAOP)'],['crus','PDM land-use regime (CRUS)'],['srup_ren_areal','REN'],['srup_ran','RAN'],['cos2023v1','Land cover COS 2023']]){
+    let row;try{const j=await ogc(c,0.0004,50);const h=(j.features||[]).filter(hit);row=h.length?h.map(attrs).join('<hr>'):'<span class="note">not at this point</span>';}catch(e){row='<span class="note">no answer ('+esc(e.message)+')</span>';}
+    out.insertAdjacentHTML('beforeend',`<tr><td>${esc(lab)}</td><td>${row}</td></tr>`);}
+  $('ogcstat').textContent='Done. "Not at this point" for REN or RAN is good news, but confirm against the official Planta de Condicionantes.';};
+$('runfoto').onclick=async()=>{const out=$('fotoout').tBodies[0];$('fotostat').textContent='Asking DGT Fototeca index…';
+  const d=0.03,u=`https://geo2.dgterritorio.gov.pt/geoserver/fototeca/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName=fototeca:fototeca&outputFormat=application/json&srsName=EPSG:4326&bbox=${T.lon-d},${T.lat-d},${T.lon+d},${T.lat+d},EPSG:4326`;
+  try{const j=await fetch(u).then(r=>r.json());let fs=j.features||[];
+    const dist=f=>{const g=f.geometry;if(!g)return 1e9;if(hit(f))return 0;let c=g.type==='Point'?g.coordinates:(g.type==='Polygon'?g.coordinates[0][0]:g.coordinates[0][0][0]);return map.distance([T.lat,T.lon],[c[1],c[0]]);};
+    fs=fs.map(f=>({f,d:dist(f)})).sort((a,b)=>a.d-b.d).slice(0,60);
+    const keys=fs.length?Object.keys(fs[0].f.properties||{}).filter(k=>!/geom|shape/i.test(k)).slice(0,8):[];
+    out.innerHTML=fs.length?`<tr><th>Distance</th>${keys.map(k=>`<th>${esc(k)}</th>`).join('')}</tr>`+fs.map(({f,d})=>`<tr><td>${d===0?'covers point':Math.round(d)+' m'}</td>${keys.map(k=>`<td>${esc(f.properties[k])}</td>`).join('')}</tr>`).join(''):'<tr><td>No frames indexed within ~3 km.</td></tr>';
+    $('fotostat').textContent=`${fs.length} nearest indexed frames. Quote flight, strip and frame when ordering from DGT.`;
+  }catch(e){$('fotostat').textContent='Fototeca index not reachable from this viewer. Ask DGT (letter 1).';}};
+
+/* ---------- PDM query ---------- */
+$('runpdm').onclick=async()=>{
+  const out=$('pdmout').tBodies[0];$('pdmstat').textContent='Listing services…';
+  try{
+    const f=await fetch(GEOMAFRA+'?f=json').then(r=>r.json());
+    const svcs=(f.services||[]).filter(s=>/MapServer/.test(s.type));
+    out.innerHTML='';let n=0;
+    for(const s of svcs){
+      const u=`https://geomafra.cm-mafra.pt/arcgisext/rest/services/${s.name}/MapServer/identify?geometry=${T.lon},${T.lat}&geometryType=esriGeometryPoint&sr=4326&layers=all&tolerance=1&mapExtent=${T.lon-0.0005},${T.lat-0.0005},${T.lon+0.0005},${T.lat+0.0005}&imageDisplay=400,400,96&returnGeometry=false&f=json`;
+      let rows='';try{const j=await fetch(u).then(r=>r.json());
+        for(const r of j.results||[]){const a=Object.entries(r.attributes||{}).filter(([k,v])=>v&&!/^(OBJECTID|FID|Shape|SHAPE|Shape_Length|Shape_Area|GlobalID)/i.test(k)).map(([k,v])=>`${esc(k)}: ${esc(v)}`).join(' · ');rows+=`<tr><td>${esc(s.name.split('/').pop())} › ${esc(r.layerName)}</td><td>${a||esc(r.value)}</td></tr>`;n++;}
+      }catch(e){rows=`<tr><td>${esc(s.name)}</td><td class="note">no answer</td></tr>`;}
+      out.insertAdjacentHTML('beforeend',rows||`<tr><td>${esc(s.name.split('/').pop())}</td><td class="note">nothing at this point</td></tr>`);
+    }
+    $('pdmstat').textContent=`${svcs.length} services queried, ${n} features at the target.`;
+  }catch(e){$('pdmstat').textContent='Your browser blocked the GeoMafra query. Use the direct links below, or the PDM overlay on the map.';}
+};
+
+/* ---------- NDVI chart ---------- */
+{const s=document.querySelector('#ndvi svg');
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight,m={l:40,r:12,t:14,b:28};const yr=[2017,2026];
+  const X=v=>m.l+(v-yr[0])/(yr[1]-yr[0]+0.9)*(W-m.l-m.r),Y=v=>m.t+(0.8-v)/(0.8-0.2)*(H-m.t-m.b);
+  const ser=(se,k)=>NDVI.filter(d=>d.season===se).map(d=>[d.year+(se==='summer'?0.55:0.25),d[k]]);
+  const path=(a)=>a.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join('');
+  let g='';for(const v of [0.3,0.4,0.5,0.6,0.7])g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">${v.toFixed(1)}</text>`;
+  const step=W<520?3:1;for(let y=yr[0];y<=yr[1];y+=step)g+=`<text x="${X(y+0.45)}" y="${H-8}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".7">${W<520?"'"+String(y).slice(2):y}</text>`;
+  const st=(a,c,d)=>`<path d="${path(a)}" fill="none" stroke="${c}" stroke-width="2.2" ${d?'stroke-dasharray="5 4"':''}/>`+a.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="3" fill="${c}"/>`).join('');
+  const lx=W<520?m.l+4:W-260;
+  g+=st(ser('summer','ring'),'#8a8f96',true)+st(ser('summer','target'),'#b4472a')+st(ser('spring','target'),'#55652a');
+  g+=`<g font-size="12" fill="currentColor"><text x="${lx}" y="${m.t+10}"><tspan fill="#b4472a">━</tspan> target, summer  <tspan fill="#8a8f96">┅</tspan> surroundings, summer</text><text x="${lx}" y="${m.t+26}"><tspan fill="#55652a">━</tspan> target, spring</text></g>`;
+  s.innerHTML=g;};
+ const ro=new ResizeObserver(draw);ro.observe(s);}
+
+/* ---------- tables from data ---------- */
+const FEAT=[
+['Circular stone basin with central stone mound','Diameter: about 1–2 m suggests a well that was filled for safety; 2–5 m an ornamental fountain or rockery with a spout; 6–12 m and flat-paved an eira (threshing floor). Mortar type: lime is older, cement after the 1940s.','Measure it against a person. Look for a pipe or spout in the mound, a drain hole, render on the inner face, and a capped well shaft.'],
+['Small abandoned building with pots and pans','Cookware means it was used, not just stored. A chimney or hearth suggests an outdoor kitchen. Brick type, roof tiles (Marseille-pattern tiles after c. 1900, Lusa tiles later) and window frames date it.','Chimney, hearth, sink, wiring (cloth cable is older, PVC later), any dates on calendars or packaging.'],
+['Metal columns','Galvanised steel tube is usually 1960s or later. Ring or eye fittings suggest wires for a vine trellis (latada); cleats suggest a roof.','Column spacing, bolt plates, wire remnants, vine stumps at the base.'],
+['Decorative archway with tiled roof','A Portuguese rustic-revival garden or estate entrance, common 1950s–1990s. A tile panel (azulejo) or name plate could give the family or the date.','Tiles, name plates, gate hinges, house-name lettering.'],
+['Rectangular concrete tank','Irrigation reservoir (tanque de rega). Concrete points to the 20th century. Inlet and outlet pipes show what fed it: a well, spring or mains.','Inlet direction, overflow, steps, how deep it is.'],
+['Palms and olives','Ornamental palms (Canary palm, Washingtonia) were planted widely from the 1960s to the 2000s. From about 2007 the red palm weevil killed many Canary palms, so dead crowns would fit that. Olives may be older than the garden.','Palm species and height (growth ≈ 0.3–0.5 m a year), trunk girth of the olives.'],
+['Stone retaining walls and terraces','Dry-stone suggests agricultural terracing that is older; mortared walls suggest a garden build.','Dry-stone or mortared; joints that line up with the fountain or the arch.']];
+$('feat').innerHTML=FEAT.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+const HYP=[
+[1,'Private family leisure garden / weekend plot (quinta de recreio)',70,'Ornamental fountain, arch, palms, pergola-like columns, cooking pots: features for gatherings, not production. Common in saloio country near Lisbon from the 1960s to the 1990s.','No document yet. A tank and olives also suit farming.','Imagery: garden paths and a clear, tended plot that later grows over. Video: a hearth or grill and a seating area.'],
+[2,'Farm support plot with a leisure layer (horta, olives, well or tank, tool and cooking hut)',60,'Concrete tank, olives, terraces; the place-name means wet ground, suiting wells. Overlaps with no. 1.','Ornamental features go beyond farm needs.','Pre-1995 photos: an earlier farm well or eira on the spot. Video: tank inlet, well shaft.'],
+[3,'Part of a larger residential property (garden of a nearby house)',40,'Residential area right across the lane; the arch reads as an entrance.','A lane separates them. The parcel may be independent.','Cadastre: do the parcel and the house share a secção/artigo? Imagery: a path or gate linking them.'],
+[4,'Former well or eira turned ornamental (the fountain as reuse)',35,'A stone ring with a central heap of stones is also how filled wells look. Saloio plots had wells and threshing floors.','The ring may be purpose-built.','Measure the diameter; probe for a shaft; 1947/1958 photos.'],
+[5,'Picnic / event / informal tasca venue',15,'Cooking gear, a gathering space.','No business, licence or listing found (E13). One small building.','Câmara licence files for "estabelecimento" at this address; local memory (Junta).'],
+[6,'Plant nursery (viveiro)',10,'Palms could be former stock.','No listing; nurseries show rows and pots in imagery.','Wayback or DGT: regular rows of plants or pots.'],
+[7,'Devotional garden',8,'The circular feature could be a grotto or shrine base.','No cross, niche or saint image reported; no chapel recorded.','Video: niche, cross, tiles with saints.'],
+[8,'Pottery-related property',5,'Sobreiro pottery tradition 700 m away.','No kiln reported; "pots and pans" sound like metal cookware; no olaria recorded in Paúl.','A domed brick kiln, ash, waste sherds, clay pits.']];
+$('hyps').innerHTML=HYP.map(h=>`<tr><td>${h[0]}</td><td><b>${esc(h[1])}</b></td><td><div class="bar" title="${h[2]}"><i style="width:${h[2]}%"></i></div><span class="note">${h[2]}/100</span></td><td>${esc(h[3])}</td><td>${esc(h[4])}</td><td>${esc(h[5])}</td></tr>`).join('');
+
+const Q=['Which secção and artigo is the parcel in the DGT cadastre, and is it a separate parcel from the house across the lane?','Is it described in the Registo Predial (and since when), or unregistered?','When do the structures first appear: before 1958, 1958–1995, or after 1995 (DGT orthos and Fototeca)?','What is the circular feature: a filled well, an eira, or a purpose-built fountain? (Measure its diameter.)','Did the metal columns carry a roof or a vine trellis (fittings, wire)?','Was the vegetation cut in late 2025 or 2026, as the Sentinel-2 drop suggests? By whom: owner, Câmara or fuel-management?','PDM class, RAN and REN at the point (GeoMafra query).','Was there ever a licensing file at the Câmara for this address?','What do older neighbours or the Junta remember?'];
+$('qs').innerHTML=Q.map(q=>`<li>${esc(q)}</li>`).join('');
+const A=['Send me the satellite screenshot and video: I will extract and annotate frames (Phase 3).','Open this file in a normal browser and press "Find distinct image dates" and "Query municipal PDM". Screenshot the results for the record.','DGT cadastre viewer: note secção and artigo (5 minutes, free).','Order the Informação Predial Simplificada online with freguesia de Mafra + artigo (≈ €1).','Measure the circular basin and the tank; photograph the column tops and the building\'s roof tiles and wiring.','Letter 3 to the Câmara (building files + PDM extract) and letter 1 to DGT (cadastre + Fototeca frames). Drafts below; nothing has been sent.','Ask the Junta de Freguesia de Mafra and long-time neighbours (letter 5).','Only then consider a Pedido de Informação Prévia, if you want to know what the plot could legally become.'];
+$('acts').innerHTML=A.map(q=>`<li>${esc(q)}</li>`).join('');
+$('letters').textContent=LETTERS;
+$('copyl').onclick=async e=>{try{await navigator.clipboard.writeText(LETTERS);e.target.textContent='Copied';}catch{e.target.textContent='Select the text above to copy';}};
+$('ev').innerHTML=EV.map(e=>`<tr><td>${esc(e.id)}</td><td>${esc(e.claim)}</td><td>${esc(e.confidence)}</td><td>${esc(e.support)}${e.contra?' <i>Against: '+esc(e.contra)+'</i>':''}</td><td>${esc(e.uncertainty)}</td><td>${e.url?`<a href="${esc(e.url)}">${esc(e.source)}</a>`:esc(e.source)}</td></tr>`).join('');
+const IN=[['DGT cadastre viewer (SNIC)','https://snic.dgterritorio.gov.pt/visualizadorCadastro'],['Portugal Visto do Céu (historical orthophotos)','https://geo2.dgterritorio.gov.pt/portugal-visto-ceu'],['DGT WebFototeca (aerial photos 1944–2002)','https://cgpr.dgterritorio.pt/Fototeca'],['GeoMafra (PDM, conditions)','https://geomafra.cm-mafra.pt/'],['SNIT overlap portal','https://snit-mais.dgterritorio.gov.pt/PortalSobreposicoes'],['Predial Online / Registo Predial','https://www.gov.pt/servicos/pedir-uma-certidao-de-registo-predial'],['SIPA heritage inventory','https://www.monumentos.gov.pt/'],['DigitArq (national archives)','https://digitarq.arquivos.pt/'],['Arquivo.pt (Portuguese web archive)','https://arquivo.pt/'],['e-leilões','https://www.e-leiloes.pt/'],['BUPi public map','https://bupi.gov.pt/']];
+$('inacc').innerHTML=IN.map(([t,u])=>`<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
