@@ -1,0 +1,397 @@
+{
+ "1A_ClassificacaoSolo": [
+  {
+   "at": "point",
+   "layer": "PROF LVT | Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo [Limite da sub-região homogénea]",
+   "attrs": {
+    "ID_srh": "517021",
+    "PROF": "PROF LVT",
+    "AVISO": "Escala 1:100.000",
+    "SRH": "Região Saloia",
+    "3FUNCOES": "pd-pt-sc/p",
+    "CONFRONTACAO": "Programas em vigor / PROF LVT / Sub-região homogénea - Região Saloia",
+    "SIMBOLOGIA": "PROF LVT - Limite da sub-região homogénea - Região Saloia",
+    "GRUPO_NOME": "Programas em vigor",
+    "LAYER": "PROF LVT - Limite da sub-região homogénea - Região Saloia"
+   }
+  },
+  {
+   "at": "point",
+   "layer": "Solo rústico",
+   "attrs": {
+    "CLASSIFICACAO": "Solo rústico",
+    "QUALIFICACAO": "Áreas de edificação dispersa",
+    "CONFRONTACAO": "Classificação e qualificação do solo / Solo rústico / Áreas de edificação dispersa",
+    "SIMBOLOGIA": "Solo rústico / Áreas de edificação dispersa",
+    "LAYER": "PO: 1A - CQS - Solo rústico / Áreas de edificação dispersa",
+    "AREA_ha": "14,391342",
+    "AREA_m2": "143913,420415",
+    "OBSERVACOES": "Nada a observar",
+    "DATA_EDICAO": "05/06/2023 10:52:09"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "PROF LVT | Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo [Limite da sub-região homogénea]",
+   "attrs": {
+    "ID_srh": "517021",
+    "PROF": "PROF LVT",
+    "AVISO": "Escala 1:100.000",
+    "SRH": "Região Saloia",
+    "3FUNCOES": "pd-pt-sc/p",
+    "CONFRONTACAO": "Programas em vigor / PROF LVT / Sub-região homogénea - Região Saloia",
+    "SIMBOLOGIA": "PROF LVT - Limite da sub-região homogénea - Região Saloia",
+    "GRUPO_NOME": "Programas em vigor",
+    "LAYER": "PROF LVT - Limite da sub-região homogénea - Região Saloia"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Solo rústico",
+   "attrs": {
+    "CLASSIFICACAO": "Solo rústico",
+    "QUALIFICACAO": "Áreas de edificação dispersa",
+    "CONFRONTACAO": "Classificação e qualificação do solo / Solo rústico / Áreas de edificação dispersa",
+    "SIMBOLOGIA": "Solo rústico / Áreas de edificação dispersa",
+    "LAYER": "PO: 1A - CQS - Solo rústico / Áreas de edificação dispersa",
+    "AREA_ha": "14,391342",
+    "AREA_m2": "143913,420415",
+    "OBSERVACOES": "Nada a observar",
+    "DATA_EDICAO": "05/06/2023 10:52:09"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Solo rústico",
+   "attrs": {
+    "CLASSIFICACAO": "Solo rústico",
+    "QUALIFICACAO": "Espaços agrícolas complementares",
+    "CONFRONTACAO": "Classificação e qualificação do solo / Solo rústico / Espaços agrícolas complementares",
+    "SIMBOLOGIA": "Solo rústico / Espaços agrícolas complementares",
+    "LAYER": "PO: 1A - CQS - Solo rústico / Espaços agrícolas complementares",
+    "AREA_ha": "14,210953",
+    "AREA_m2": "142109,529066",
+    "OBSERVACOES": "Nada a observar",
+    "DATA_EDICAO": "05/06/2023 10:52:09"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Solo rústico",
+   "attrs": {
+    "CLASSIFICACAO": "Solo rústico",
+    "QUALIFICACAO": "Espaços naturais e paisagísticos",
+    "CONFRONTACAO": "Classificação e qualificação do solo / Solo rústico / Espaços naturais e paisagísticos",
+    "SIMBOLOGIA": "Solo rústico / Espaços naturais e paisagísticos",
+    "LAYER": "PO: 1A - CQS - Solo rústico / Espaços naturais e paisagísticos",
+    "AREA_ha": "73,525978",
+    "AREA_m2": "735259,775607",
+    "OBSERVACOES": "Nada a observar",
+    "DATA_EDICAO": "05/06/2023 10:52:09"
+   }
+  }
+ ],
+ "1B_EstruturaEcologica": [
+  {
+   "at": "point",
+   "layer": "Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo [PROF LVT 2019]",
+   "attrs": {
+    "ID": "8",
+    "ID_srh": "517021",
+    "PROF": "Lisboa e Vale do Tejo",
+    "SRH": "Região Saloia",
+    "AVISO": "Escala 1:1000.000",
+    "TIPO": "Corredor ecológico",
+    "CONFRONTA": "Não há confrontação",
+    "SIMBOLOGIA": "PROF LVT 2019 / Corredor ecológico",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "23/02/2023 15:17:41",
+    "LAYER": "PROF LVT 2019 / Corredor ecológico"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Programa Regional de Ordenamento Florestal de Lisboa e Vale do Tejo [PROF LVT 2019]",
+   "attrs": {
+    "ID": "8",
+    "ID_srh": "517021",
+    "PROF": "Lisboa e Vale do Tejo",
+    "SRH": "Região Saloia",
+    "AVISO": "Escala 1:1000.000",
+    "TIPO": "Corredor ecológico",
+    "CONFRONTA": "Não há confrontação",
+    "SIMBOLOGIA": "PROF LVT 2019 / Corredor ecológico",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "23/02/2023 15:17:41",
+    "LAYER": "PROF LVT 2019 / Corredor ecológico"
+   }
+  }
+ ],
+ "1C_HabitatsEspecies": [],
+ "1D_Riscos": [
+  {
+   "at": "point",
+   "layer": "Risco de ameaça de cheia",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "point",
+   "layer": "Risco de instabilidade de vertentes",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "point",
+   "layer": "Risco de erosão do litoral",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "point",
+   "layer": "Perigosidade de incêndio rural",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "point",
+   "layer": "Risco sísmico",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Curva de nível",
+   "attrs": {
+    "CODIGO": "03010101",
+    "DESIGNACAO": "Curva de nível mestra",
+    "GM_TYPE": "Linha",
+    "ELEVACAO": "100"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Curva de nível",
+   "attrs": {
+    "CODIGO": "03010103",
+    "DESIGNACAO": "Curva de nível secundária",
+    "GM_TYPE": "Linha",
+    "ELEVACAO": "105"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Risco de ameaça de cheia",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Risco de instabilidade de vertentes",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Risco de erosão do litoral",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Perigosidade de incêndio rural",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Risco sísmico",
+   "attrs": {
+    "ZONA_RISCO": "Risco sísmico",
+    "VALOR": "Moderado",
+    "OBSERVACOES": "(PROTAML)",
+    "REGULAMENTO": "Artigos 73.º, 74.º e 75.º do Regulamento do PDM",
+    "CONFRONTACAO": "Zona de risco / Risco sísmico / Moderado",
+    "SIMBOLOGIA": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "LAYER": "Zona de risco / Risco sísmico - Moderado (PROTAML)",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "15/09/2023 14:49:21"
+   }
+  }
+ ],
+ "1E_ZonamentoAcustico": [],
+ "1F_PatrimonioMunicipal": [],
+ "1G_EspacosCanais": [
+  {
+   "at": "parcel",
+   "layer": "Rede de distribuição local",
+   "attrs": {
+    "CATEGORIA": "Rede rodoviária",
+    "REDE": "Rede de distribuição local",
+    "CLASSIFICACAO": "Arruamento",
+    "NOME": "Rua das Ladeiras",
+    "TIPO_VIA": "Rua",
+    "ESTADO": "Existente",
+    "OBSERVACOES": "Nada a observar",
+    "CONFRONTACAO": "Rede rodoviária / Rede de distribuição local / Arruamento",
+    "SIMBOLOGIA": "Rede rodoviária / Rede de distribuição local / Arruamento",
+    "LAYER": "Rede rodoviária / Rede de distribuição local / Arruamento"
+   }
+  }
+ ],
+ "1H_UOPG": [],
+ "1I_ProtecaoOrlaCosteira": [],
+ "2A1_Servidoes_RecursosNaturais": [],
+ "2A2_Servidoes_PatrimonioEquipInfra": [
+  {
+   "at": "point",
+   "layer": "Defesa nacional",
+   "attrs": {
+    "NOME": "Base aérea n.º 1 (Sintra)",
+    "ZONA_PROTECAO": "Servidão militar",
+    "OBSERVACOES": "Nada a observar",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "02/03/2023 11:57:26",
+    "CATEGORIA": "Equipamentos",
+    "SUBCATEGORIA": "Defesa nacional",
+    "CLASSIFICACAO": "Servidão militar-base aérea n.º 1 (Sintra)",
+    "CONFRONTACAO": "Equipamentos / Defesa nacional / Servidão militar-base aérea n.º 1 (Sintra)",
+    "SIMBOLOGIA": "Equipamentos / Defesa nacional - Servidão militar-base aérea n.º 1 (Sintra)",
+    "LAYER": "Equipamentos / Defesa nacional - Servidão militar-base aérea n.º 1 (Sintra)"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Defesa nacional",
+   "attrs": {
+    "NOME": "Base aérea n.º 1 (Sintra)",
+    "ZONA_PROTECAO": "Servidão militar",
+    "OBSERVACOES": "Nada a observar",
+    "EDITOR": "ROGERIO MADEIRA",
+    "DATA_EDICAO": "02/03/2023 11:57:26",
+    "CATEGORIA": "Equipamentos",
+    "SUBCATEGORIA": "Defesa nacional",
+    "CLASSIFICACAO": "Servidão militar-base aérea n.º 1 (Sintra)",
+    "CONFRONTACAO": "Equipamentos / Defesa nacional / Servidão militar-base aérea n.º 1 (Sintra)",
+    "SIMBOLOGIA": "Equipamentos / Defesa nacional - Servidão militar-base aérea n.º 1 (Sintra)",
+    "LAYER": "Equipamentos / Defesa nacional - Servidão militar-base aérea n.º 1 (Sintra)"
+   }
+  }
+ ],
+ "2A3_Servidoes_PerigosidadeIncendios": [
+  {
+   "at": "point",
+   "layer": "Perigosidade de incêndios rurais",
+   "attrs": {
+    "CLASSIFICACAO": "Perigosidade de incêndios rurais",
+    "OBSERVACOES": "Nada a observar",
+    "AREA_HA": "3517,444801",
+    "DATA_EDICAO": "01/03/2023 13:13:27",
+    "CONFRONTACAO": "Rede de defesa da floresta contra incêndios / Perigosidade de incêndios rurais - Muito baixa",
+    "SIMBOLOGIA": "Perigosidade de incêndios rurais - Muito baixa",
+    "CLASSE": "Muito baixa",
+    "LAYER": "Rede de defesa da floresta contra incêndios / Perigosidade de incêndios rurais - Muito baixa",
+    "CATEGORIA": "Rede de defesa da floresta contra incêndios"
+   }
+  },
+  {
+   "at": "parcel",
+   "layer": "Perigosidade de incêndios rurais",
+   "attrs": {
+    "CLASSIFICACAO": "Perigosidade de incêndios rurais",
+    "OBSERVACOES": "Nada a observar",
+    "AREA_HA": "3517,444801",
+    "DATA_EDICAO": "01/03/2023 13:13:27",
+    "CONFRONTACAO": "Rede de defesa da floresta contra incêndios / Perigosidade de incêndios rurais - Muito baixa",
+    "SIMBOLOGIA": "Perigosidade de incêndios rurais - Muito baixa",
+    "CLASSE": "Muito baixa",
+    "LAYER": "Rede de defesa da floresta contra incêndios / Perigosidade de incêndios rurais - Muito baixa",
+    "CATEGORIA": "Rede de defesa da floresta contra incêndios"
+   }
+  }
+ ],
+ "2B_REN": [],
+ "2C_RAN": [],
+ "PDM_DominioPublicoHidrico": []
+}

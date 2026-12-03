@@ -75,13 +75,13 @@ summary{cursor:pointer;font-weight:600}
 <section class="band" id="summary"><div class="wrap hero">
 <div>
 <div class="lab">Rua das Ladeiras · lugar de Paul · freguesia e concelho de Mafra · 38.9551944, −9.3802778</div>
-<h1>The parcel can be identified from the 1944 rural cadastre. What it was is still open.</h1>
-<p>Mafra's rustic land has been surveyed since 1944, so this plot has a <em>secção</em> and <em>artigo</em> number that the public land register will accept. Nothing in news, directories, listings or heritage inventories shows it was ever a business. The features you describe point most strongly to a private garden or weekend plot built round an older farm water supply. The decisive tests are the historical imagery below and your photos and video.</p>
+<h1>Cadastral prédio AAA 001 792 884: a 2,370 m² garden plot, built up c. 2004–2012 and neglected since about 2018.</h1>
+<p>The official cadastre puts the point in one 2,370 m² rustic prédio in the freguesia de Mafra. The PDM classes it mostly as <em>áreas de edificação dispersa</em>, with no REN or RAN. Aerial photos show the tile-roof hut by 2004–06 and the circular fountain from 2012, signs of use in 2015, and overgrowth after 2018. Nothing in news, directories, listings or heritage inventories shows it was ever a business. The owner's name is one manual cadastre search and a €1 land-register extract away. Neither has been done for you.</p>
 <div class="answers">
 <div class="ans"><span class="stamp s-i">Inference</span><b>1 · What was it?</b>Most likely a private garden or weekend plot with an outdoor cooking area, and possibly a former farm well or water supply turned ornamental. See <a href="#hyp">Hypotheses</a>.</div>
-<div class="ans"><span class="stamp s-u">Open</span><b>2 · When built, when left?</b>Not dated yet. Sentinel-2 shows woody regrowth on the plot from 2019 to 2025, then a sharp drop in summer 2026. The imagery strip (section 4) and DGT orthophotos will narrow both dates.</div>
-<div class="ans"><span class="stamp s-v">Verified route</span><b>3 · Who owns it?</b>Not public by name. Lawful route: DGT cadastre viewer (secção and artigo), then a €1 Informação Predial Simplificada, which shows the registered owner. See <a href="#owner">Ownership</a>.</div>
-<div class="ans"><span class="stamp s-u">Open</span><b>4 · Potential?</b>Depends on its PDM class and on RAN/REN. The planning lookup (section 10) queries the municipal maps from your browser. If it is agricultural land, new housing needs 2–4 ha, so for a small plot expect rehabilitation of what legally exists, not a new house.</div>
+<div class="ans"><span class="stamp s-i">Inference</span><b>2 · When built, when left?</b>Tile-roof hut visible by 2004–06 (maybe 1995). Circular fountain first seen in 2012, so built c. 2007–2012. Signs of use in 2015, gone by 2018. Vegetation closes in from 2018 to 2025. See section 4.</div>
+<div class="ans"><span class="stamp s-v">Verified route</span><b>3 · Who owns it?</b>Not public by name, and not guessed. The plot is cadastral prédio <b>NIC AAA 001 792 884</b> (2,370 m², freguesia de Mafra). One manual search of that NIC in the DGT viewer gives the secção and artigo. Then a €1 Informação Predial Simplificada shows the registered owner. See <a href="#owner">Ownership</a>.</div>
+<div class="ans"><span class="stamp s-v">Verified class</span><b>4 · Potential?</b>Solo rústico: 85 % <i>áreas de edificação dispersa</i> (the most permissive rustic class) and 15 % agricultural complementar. No REN or RAN. A military easement (Base Aérea 1) applies. Rehabilitation is straightforward. A new house depends on the regulation's minimum plot size (unverified) and on whether the hut is a legally existing building. A PIP settles that.</div>
 </div>
 </div>
 <div><div id="map" role="application" aria-label="Interactive property map"></div>
@@ -104,9 +104,9 @@ summary{cursor:pointer;font-weight:600}
 
 <section class="band" id="cadastre"><div class="wrap">
 <h2>3 · Potential cadastral boundaries</h2>
-<p>This environment could not reach DGT's cadastre service, so <strong>no official boundary is drawn here</strong>. Two ways to get one:</p>
+<p class="warn"><b>Verified (DGT cadastre, 3 Dec 2026):</b> the point lies in prédio <b>NIC AAA 001 792 884</b>, <b>2,370 m²</b>, freguesia de Mafra (110909). It is a single strip of about 44 × 103 m that takes in the lane and the garden wedge. The pin is 1.5 m from the eastern neighbour <b>AAA 001 805 649</b> (5,805 m²), so the circular basin could fall in either parcel within survey tolerance. The red outline in the imagery below is 792 884.</p>
 <ol>
-<li><b>Official:</b> open the <a href="https://snic.dgterritorio.gov.pt/visualizadorCadastro">DGT cadastre viewer</a>, zoom to the target, and note the <em>secção</em> and parcel number (artigo rústico, freguesia de Mafra) and the parcel shape. Enable the "Cadastro DGT" overlay above if it loads.</li>
+<li><b>Secção and artigo (one manual step):</b> in the <a href="https://snic.dgterritorio.gov.pt/visualizadorCadastro">DGT cadastre viewer</a>, open <em>Pesquisa → Cadastro Predial</em> and search the NIC <code>AAA001792884</code>. The parcel card shows Secção and Prédio (the artigo rústico). The viewer's search API refused automated access (403), and that was respected.</li>
 <li><b>Field trace:</b> press <em>Trace boundary</em>, then tap the corners of the walls you can see on the imagery. Area is computed on the ellipsoid; copy the GeoJSON into the report.</li>
 </ol>
 <div class="ctl"><button id="runcad" type="button">Fetch official parcels (DGT)</button><span id="cadstat" class="lab" aria-live="polite"></span></div>
@@ -122,6 +122,13 @@ summary{cursor:pointer;font-weight:600}
 <div class="ctl"><button id="runwb" type="button">Find distinct image dates</button><span id="wbstat" class="lab" aria-live="polite">Not run yet.</span></div>
 <div class="strip" id="wbstrip" tabindex="0" aria-label="Imagery cards"></div>
 <div class="ctl"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+<h3>Retrieved for this dossier: the garden wedge, 1995 → 2025</h3>
+<img class="static" alt="Thirteen aerial crops of the same 56 m square from 1995 to September 2025, cadastral parcel outlined in red" src="__SHEETWEDGE__">
+<p class="note">Same 56 m square in every frame. Rows 1–2: DGT orthophotos 1995, 2004–06, 2007, 2010, 2012, 2015, 2018, 2023. Rows 3–4: Esri captures 2015-03, 2022-07, 2023-04, 2025-01, 2025-09. <b>Observations:</b> the tile-roof hut (~4.7 × 8.5 m) is clear from 2004–06; the ~3 m ring with a dark centre first shows in 2012; white objects in 2015 are gone by 2018; the edges close in with vegetation from 2018 on. Dating the circle to 2007–2012 is medium-low confidence, because 0.5 m imagery can miss a 3 m object.</p>
+<details><summary>Wider 140 m views (DGT and Esri sheets)</summary>
+<img class="static" alt="DGT orthophotos 1995 to 2023, 140 m square" src="__SHEETDGT__">
+<img class="static" alt="Esri Wayback distinct captures 2015 to 2025, 140 m square" src="__SHEETWB__">
+</details>
 <h3>DGT national orthophotos (same square, same scale)</h3>
 <div class="strip" id="dgtstrip"></div>
 <p class="note" id="dgtnote"></p>
@@ -133,6 +140,7 @@ summary{cursor:pointer;font-weight:600}
 <h3>Before 1995</h3>
 <div class="ctl"><button id="runfoto" type="button">List DGT aerial photos covering this spot</button><span id="fotostat" class="lab" aria-live="polite"></span></div>
 <div class="scroll"><table class="stack" id="fotoout"><tbody></tbody></table></div>
+<p class="warn"><b>Retrieved:</b> DGT's photo index lists frames covering this spot from <b>31 Dec 1948</b> (rolo 48.15, fiada 129B, fotos 785/786; fiada 129, fotos 828/829; rolo 48.02, fiada 130, fotos 160/161), <b>6 May 1982</b> (82.26 / 5N / 8690) and <b>22 Mar 1989</b> (89.03 / 5 / 8163–8164). No 1958 frame appears within ~1 km. Letter 1 asks DGT for the scans; it has not been sent.</p>
 <p>DGT holds about 500,000 analogue aerial photos from 1944–2002, partly online via WebFototeca, including the 1947 RAF coverage and the 1958 US Air Force "voo americano". These are the best test of whether a farm well, threshing floor or building predates the garden. Request frames for M −108 108 / P −78 426 (draft letter in section 12).</p>
 </div></section>
 
@@ -170,8 +178,8 @@ summary{cursor:pointer;font-weight:600}
 <div>
 <h3>Lawful route, in order</h3>
 <ol>
-<li>Confirm the freguesia (CAOP): very likely Mafra.</li>
-<li>DGT cadastre viewer: secção + artigo rústico.</li>
+<li><s>Confirm the freguesia</s>: done, <b>Mafra</b>.</li>
+<li>DGT cadastre viewer: search NIC <code>AAA001792884</code> (and <code>AAA001805649</code>) for the secção and artigo rústico.</li>
 <li>Informação Predial Simplificada online (≈ €1) with freguesia + artigo. It shows whether the parcel is described and who holds it. Certidão Permanente ≈ €15 if needed.</li>
 <li>If not described: certidão de prédio não descrito (unregistered).</li>
 <li>Câmara: building files at this location (LADA, personal data redacted).</li>
@@ -195,6 +203,14 @@ summary{cursor:pointer;font-weight:600}
 
 <section class="band" id="planning"><div class="wrap">
 <h2>10 · Planning and development constraints</h2>
+<table class="stack"><thead><tr><th>Layer (GeoMafra PDM 2023, queried 3 Dec 2026)</th><th>Result for parcel 792 884</th></tr></thead><tbody>
+<tr><td>Classificação e qualificação do solo</td><td><b>Solo rústico</b>: 85.3 % (≈ 2,022 m²) Áreas de edificação dispersa, including the point; 14.7 % (≈ 348 m²) Espaços agrícolas complementares</td></tr>
+<tr><td>REN · RAN</td><td><b>None · None</b></td></tr>
+<tr><td>Carta de Património Municipal · Domínio hídrico</td><td>None · None</td></tr>
+<tr><td>Servidões</td><td><b>Servidão militar, Base Aérea n.º 1 (Sintra)</b></td></tr>
+<tr><td>Rural-fire hazard · seismic risk</td><td>Very low · moderate (PROTAML)</td></tr>
+<tr><td>Forestry programme</td><td>PROF LVT, Região Saloia</td></tr>
+</tbody></table>
 <div class="ctl"><button id="runpdm" type="button">Query municipal PDM at this point</button><span id="pdmstat" class="lab" aria-live="polite"></span></div>
 <div class="scroll"><table id="pdmout"><tbody><tr><td colspan="2" class="note">Press the button. The dashboard lists every GeoMafra PDM_2023 service and asks each what lies at the target (land class, RAN, REN, heritage). If your browser blocks it, use the direct links below.</td></tr></tbody></table></div>
 <div class="ctl"><button id="runogc" type="button">Query DGT national layers (freguesia, PDM regime, REN, RAN)</button><span id="ogcstat" class="lab" aria-live="polite"></span></div>
@@ -226,7 +242,7 @@ summary{cursor:pointer;font-weight:600}
 <div class="scroll"><table class="stack"><thead><tr><th>ID</th><th>Claim</th><th>Confidence</th><th>Support / against</th><th>Uncertainty</th><th>Source</th></tr></thead><tbody id="ev"></tbody></table></div>
 <h3>Inaccessible from the research environment (open them yourself)</h3>
 <ul id="inacc"></ul>
-<p class="note">Retrieved and analysed: OSM renders; 59 Sentinel-2 L2A scenes (Copernicus via AWS Open Data); the Esri Wayback release catalogue. Everything else came from web search. Prepared 3 Dec 2026.</p>
+<p class="note">Retrieved and analysed: OSM renders; 59 Sentinel-2 L2A scenes (Copernicus via AWS Open Data); the Esri Wayback catalogue and 19 releases at this tile; the DGT cadastre (OGC API and SNIC WFS); DGT orthophotos 1995–2023; the DGT Fototeca index; GeoMafra PDM 2023. The SNIC viewer search API (403) was not bypassed. Prepared 3 Dec 2026.</p>
 </div></section>
 
 <script>/*LEAFLET_JS*/</script>
@@ -424,17 +440,17 @@ $('feat').innerHTML=FEAT.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}<
 const HYP=[
 [1,'Private family leisure garden / weekend plot (quinta de recreio)',70,'Ornamental fountain, arch, palms, pergola-like columns, cooking pots: features for gatherings, not production. Common in saloio country near Lisbon from the 1960s to the 1990s.','No document yet. A tank and olives also suit farming.','Imagery: garden paths and a clear, tended plot that later grows over. Video: a hearth or grill and a seating area.'],
 [2,'Farm support plot with a leisure layer (horta, olives, well or tank, tool and cooking hut)',60,'Concrete tank, olives, terraces; the place-name means wet ground, suiting wells. Overlaps with no. 1.','Ornamental features go beyond farm needs.','Pre-1995 photos: an earlier farm well or eira on the spot. Video: tank inlet, well shaft.'],
-[3,'Part of a larger residential property (garden of a nearby house)',40,'Residential area right across the lane; the arch reads as an entrance.','A lane separates them. The parcel may be independent.','Cadastre: do the parcel and the house share a secção/artigo? Imagery: a path or gate linking them.'],
-[4,'Former well or eira turned ornamental (the fountain as reuse)',35,'A stone ring with a central heap of stones is also how filled wells look. Saloio plots had wells and threshing floors.','The ring may be purpose-built.','Measure the diameter; probe for a shaft; 1947/1958 photos.'],
+[3,'Part of a larger residential property (garden of a nearby house)',30,'Residential area right across the lane; the arch reads as an entrance. Common ownership with a neighbour is still possible.','The cadastre shows it as its own 2,370 m² prédio (AAA 001 792 884), not part of the house plot.','Registo Predial: same owner as a neighbouring prédio?'],
+[4,'Former well or eira turned ornamental (the fountain as reuse)',25,'A stone ring with a central heap of stones is also how filled wells look. Saloio plots had wells and threshing floors.','The ring first shows in the 2012 orthophoto, not 2004–06 or 2007. That favours new construction, though canopy may hide it.','Measure the diameter; probe for a shaft; 1948 DGT frames.'],
 [5,'Picnic / event / informal tasca venue',15,'Cooking gear, a gathering space.','No business, licence or listing found (E13). One small building.','Câmara licence files for "estabelecimento" at this address; local memory (Junta).'],
-[6,'Plant nursery (viveiro)',10,'Palms could be former stock.','No listing; nurseries show rows and pots in imagery.','Wayback or DGT: regular rows of plants or pots.'],
+[6,'Plant nursery (viveiro)',5,'Palms could be former stock.','No listing; no regular rows or pots in any orthophoto 2004–2025.','Largely ruled out by the imagery.'],
 [7,'Devotional garden',8,'The circular feature could be a grotto or shrine base.','No cross, niche or saint image reported; no chapel recorded.','Video: niche, cross, tiles with saints.'],
 [8,'Pottery-related property',5,'Sobreiro pottery tradition 700 m away.','No kiln reported; "pots and pans" sound like metal cookware; no olaria recorded in Paúl.','A domed brick kiln, ash, waste sherds, clay pits.']];
 $('hyps').innerHTML=HYP.map(h=>`<tr><td>${h[0]}</td><td><b>${esc(h[1])}</b></td><td><div class="bar" title="${h[2]}"><i style="width:${h[2]}%"></i></div><span class="note">${h[2]}/100</span></td><td>${esc(h[3])}</td><td>${esc(h[4])}</td><td>${esc(h[5])}</td></tr>`).join('');
 
-const Q=['Which secção and artigo is the parcel in the DGT cadastre, and is it a separate parcel from the house across the lane?','Is it described in the Registo Predial (and since when), or unregistered?','When do the structures first appear: before 1958, 1958–1995, or after 1995 (DGT orthos and Fototeca)?','What is the circular feature: a filled well, an eira, or a purpose-built fountain? (Measure its diameter.)','Did the metal columns carry a roof or a vine trellis (fittings, wire)?','Was the vegetation cut in late 2025 or 2026, as the Sentinel-2 drop suggests? By whom: owner, Câmara or fuel-management?','PDM class, RAN and REN at the point (GeoMafra query).','Was there ever a licensing file at the Câmara for this address?','What do older neighbours or the Junta remember?'];
+const Q=['Which secção and artigo correspond to NIC AAA001792884 (manual SNIC search)? Is the circular basin in 792 884 or in the neighbouring 805 649?','Is the prédio described in the Registo Predial (and since when), or unregistered?','Was the hut there before 1995? The 1948, 1982 and 1989 DGT frames would show it. Was the circle really built c. 2007–2012?','What is the circular feature: a filled well, an eira, or a purpose-built fountain? (Measure its diameter.)','Did the metal columns carry a roof or a vine trellis (fittings, wire)?','Was the vegetation cut in late 2025 or 2026, as the Sentinel-2 drop suggests? By whom?','What minimum plot does the PDM require for a new dwelling in áreas de edificação dispersa (arts. 38–42)? The parcel is 2,370 m².','Was there ever a licensing file at the Câmara for this address?','What do older neighbours or the Junta remember?'];
 $('qs').innerHTML=Q.map(q=>`<li>${esc(q)}</li>`).join('');
-const A=['Send me the satellite screenshot and video: I will extract and annotate frames (Phase 3).','Open this file in a normal browser and press "Find distinct image dates" and "Query municipal PDM". Screenshot the results for the record.','DGT cadastre viewer: note secção and artigo (5 minutes, free).','Order the Informação Predial Simplificada online with freguesia de Mafra + artigo (≈ €1).','Measure the circular basin and the tank; photograph the column tops and the building\'s roof tiles and wiring.','Letter 3 to the Câmara (building files + PDM extract) and letter 1 to DGT (cadastre + Fototeca frames). Drafts below; nothing has been sent.','Ask the Junta de Freguesia de Mafra and long-time neighbours (letter 5).','Only then consider a Pedido de Informação Prévia, if you want to know what the plot could legally become.'];
+const A=['Send me the satellite screenshot and video: I will extract and annotate frames (Phase 3).','DGT cadastre viewer: search NIC AAA001792884 (and AAA001805649); note the secção and prédio (5 minutes, free).','Order the Informação Predial Simplificada online with freguesia de Mafra + artigo (≈ €1). This is your purchase; nothing has been bought.','Measure the circular basin and the tank; photograph the column tops and the building\'s roof tiles and wiring.','Letter 1 to DGT (secção/artigo + the listed 1948/1982/1989 frames) and letter 3 to the Câmara (building files, certified PDM extract, minimum plot). Drafts below; nothing has been sent.','Ask the Junta de Freguesia de Mafra and long-time neighbours (letter 5).','Only then consider a Pedido de Informação Prévia, if you want to know what the plot could legally become.'];
 $('acts').innerHTML=A.map(q=>`<li>${esc(q)}</li>`).join('');
 $('letters').textContent=LETTERS;
 $('copyl').onclick=async e=>{try{await navigator.clipboard.writeText(LETTERS);e.target.textContent='Copied';}catch{e.target.textContent='Select the text above to copy';}};

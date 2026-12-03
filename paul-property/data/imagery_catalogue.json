@@ -1,0 +1,282 @@
+[
+ {
+  "source": "DGT",
+  "year": "1995",
+  "layer": "Ortos1995-FalsaCor",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos1995?service=WMS&request=GetMap&version=1.3.0&layers=Ortos1995-FalsaCor&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_1995.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2004-06",
+  "layer": "Ortos2004-2006-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2004-2006?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2004-2006-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2004-06.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2007",
+  "layer": "Ortos2007-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2007?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2007-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2007.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2010",
+  "layer": "Ortos2010-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2010?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2010-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2010.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2012",
+  "layer": "Ortos2012-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2012?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2012-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2012.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2015",
+  "layer": "Ortos2015-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2015?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2015-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2015.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2018",
+  "layer": "Ortos2018-RGB",
+  "url": "https://cartografia.dgterritorio.gov.pt/wms/ortos2018?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2018-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2018.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2023",
+  "layer": "ortoSat2023-CorVerdadeira",
+  "url": "https://ortos.dgterritorio.gov.pt/wms/ortosat2023?service=WMS&request=GetMap&version=1.3.0&layers=ortoSat2023-CorVerdadeira&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "file": "imagery/dgt/dgt_2023.jpg",
+  "blank": false
+ },
+ {
+  "source": "DGT",
+  "year": "2025",
+  "layer": "Ortos2025-RGB",
+  "url": "https://ortos.dgterritorio.gov.pt/wms/ortos2025?service=WMS&request=GetMap&version=1.3.0&layers=Ortos2025-RGB&styles=&crs=EPSG%3A3763&bbox=-108177.72%2C-78495.57%2C-108037.72%2C-78355.57&width=700&height=700&format=image%2Fjpeg",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2026-04-30",
+  "release_id": 49059,
+  "file": "imagery/wayback/wb_2025-09-16_49059.jpg",
+  "capture": "2025-09-16",
+  "provider": "Vantor",
+  "sensor": "WV02",
+  "res_m": 0.3,
+  "acc_m": 8.47
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2025-06-26",
+  "release_id": 48925,
+  "file": "imagery/wayback/wb_2025-01-31_48925.jpg",
+  "capture": "2025-01-31",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.3,
+  "acc_m": 8.47
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2024-11-18",
+  "release_id": 49849,
+  "file": "imagery/wayback/wb_2024-08-25_49849.jpg",
+  "capture": "2024-08-25",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.3,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2024-08-15",
+  "release_id": 32553,
+  "file": "imagery/wayback/wb_2023-04-18_32553.jpg",
+  "capture": "2023-04-18",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.3,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2024-03-07",
+  "release_id": 60013,
+  "file": "imagery/wayback/wb_2023-04-18_60013.jpg",
+  "capture": "2023-04-18",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.3,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2023-06-13",
+  "release_id": 25982,
+  "file": "imagery/wayback/wb_2022-07-01_25982.jpg",
+  "capture": "2022-07-01",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.3,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2023-05-03",
+  "release_id": 46399,
+  "file": "imagery/wayback/wb_2022-07-01_46399.jpg",
+  "capture": "2022-07-01",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.5,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2023-03-15",
+  "release_id": 44873,
+  "file": "imagery/wayback/wb_2022-07-01_44873.jpg",
+  "capture": "2022-07-01",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.5,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2022-12-14",
+  "release_id": 45134,
+  "file": "imagery/wayback/wb_2018-03-01_45134.jpg",
+  "capture": "2018-03-01",
+  "provider": "IFAP/ICNF funded by FFP",
+  "sensor": "Portugal Orthos",
+  "res_m": 0.3,
+  "acc_m": 1.25
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2022-06-08",
+  "release_id": 44710,
+  "file": "imagery/wayback/wb_2018-03-01_44710.jpg",
+  "capture": "2018-03-01",
+  "provider": "IFAP/ICNF funded by FFP",
+  "sensor": "Portugal Orthos",
+  "res_m": 0.3,
+  "acc_m": 1.25
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2021-09-01",
+  "release_id": 47568,
+  "file": "imagery/wayback/wb_2018-03-01_47568.jpg",
+  "capture": "2018-03-01",
+  "provider": "IFAP/ICNF funded by FFP",
+  "sensor": "Portugal Orthos",
+  "res_m": 0.3,
+  "acc_m": 1.25
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2021-06-09",
+  "release_id": 48376,
+  "file": "imagery/wayback/wb_2021-02-15_48376.jpg",
+  "capture": "2021-02-15",
+  "provider": "Maxar",
+  "sensor": "WV03",
+  "res_m": 0.5,
+  "acc_m": 5
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2020-10-14",
+  "release_id": 119,
+  "file": "imagery/wayback/wb_2018-03-01_119.jpg",
+  "capture": "2018-03-01",
+  "provider": "IFAP/ICNF funded by FFP",
+  "sensor": "Portugal Orthos",
+  "res_m": 0.3,
+  "acc_m": 1.25
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2019-10-09",
+  "release_id": 11351,
+  "file": "imagery/wayback/wb_2018-03-01_11351.jpg",
+  "capture": "2018-03-01",
+  "provider": "IFAP/ICNF",
+  "sensor": "Portugal Orthos",
+  "res_m": 0.3,
+  "acc_m": 99999
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2019-06-26",
+  "release_id": 645,
+  "file": "imagery/wayback/wb_2016-06-07_645.jpg",
+  "capture": "2016-06-07",
+  "provider": "DigitalGlobe",
+  "sensor": "WV02",
+  "res_m": 0.5,
+  "acc_m": 10.2
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2018-06-06",
+  "release_id": 8249,
+  "file": "imagery/wayback/wb_2016-06-07_8249.jpg",
+  "capture": "2016-06-07",
+  "provider": "DigitalGlobe",
+  "sensor": "WV02",
+  "res_m": 0.5,
+  "acc_m": 10.2
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2018-01-08",
+  "release_id": 13161,
+  "file": "imagery/wayback/wb_2015-03-09_13161.jpg",
+  "capture": "2015-03-09",
+  "provider": "DigitalGlobe",
+  "sensor": "WV02",
+  "res_m": 0.5,
+  "acc_m": 10.2
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2017-03-15",
+  "release_id": 29387,
+  "file": "imagery/wayback/wb_2015-03-09_29387.jpg",
+  "capture": "2015-03-09",
+  "provider": "DigitalGlobe",
+  "sensor": "WV02",
+  "res_m": 0.5,
+  "acc_m": 10.2
+ },
+ {
+  "source": "Esri Wayback",
+  "release": "2016-10-25",
+  "release_id": 4222,
+  "file": "imagery/wayback/wb_2015-03-09_4222.jpg",
+  "capture": "2015-03-09",
+  "provider": "DigitalGlobe",
+  "sensor": "WV02",
+  "res_m": 0.5,
+  "acc_m": 10.2
+ }
+]

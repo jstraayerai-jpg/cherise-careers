@@ -1,0 +1,29 @@
+DGT 1995 ok 
+DGT 2004-06 ok 
+DGT 2007 ok 
+DGT 2010 ok 
+DGT 2012 ok 
+DGT 2015 ok 
+DGT 2018 ok 
+DGT 2023 ok 
+DGT 2025 FAIL HTTP Error 404: Not Found
+wayback distinct releases: 19
+WB 2026-04-30 {'capture': '2025-09-16', 'provider': 'Vantor', 'sensor': 'WV02', 'res_m': 0.3, 'acc_m': 8.47}
+WB 2025-06-26 {'capture': '2025-01-31', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.3, 'acc_m': 8.47}
+WB 2024-11-18 {'capture': '2024-08-25', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.3, 'acc_m': 5}
+WB 2024-08-15 {'capture': '2023-04-18', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.3, 'acc_m': 5}
+WB 2024-03-07 {'capture': '2023-04-18', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.3, 'acc_m': 5}
+WB 2023-06-13 {'capture': '2022-07-01', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.3, 'acc_m': 5}
+WB 2023-05-03 {'capture': '2022-07-01', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.5, 'acc_m': 5}
+WB 2023-03-15 {'capture': '2022-07-01', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.5, 'acc_m': 5}
+WB 2022-12-14 {'capture': '2018-03-01', 'provider': 'IFAP/ICNF funded by FFP', 'sensor': 'Portugal Orthos', 'res_m': 0.3, 'acc_m': 1.25}
+WB 2022-06-08 {'capture': '2018-03-01', 'provider': 'IFAP/ICNF funded by FFP', 'sensor': 'Portugal Orthos', 'res_m': 0.3, 'acc_m': 1.25}
+WB 2021-09-01 {'capture': '2018-03-01', 'provider': 'IFAP/ICNF funded by FFP', 'sensor': 'Portugal Orthos', 'res_m': 0.3, 'acc_m': 1.25}
+WB 2021-06-09 {'capture': '2021-02-15', 'provider': 'Maxar', 'sensor': 'WV03', 'res_m': 0.5, 'acc_m': 5}
+WB 2020-10-14 {'capture': '2018-03-01', 'provider': 'IFAP/ICNF funded by FFP', 'sensor': 'Portugal Orthos', 'res_m': 0.3, 'acc_m': 1.25}
+WB 2019-10-09 {'capture': '2018-03-01', 'provider': 'IFAP/ICNF', 'sensor': 'Portugal Orthos', 'res_m': 0.3, 'acc_m': 99999}
+WB 2019-06-26 {'capture': '2016-06-07', 'provider': 'DigitalGlobe', 'sensor': 'WV02', 'res_m': 0.5, 'acc_m': 10.2}
+WB 2018-06-06 {'capture': '2016-06-07', 'provider': 'DigitalGlobe', 'sensor': 'WV02', 'res_m': 0.5, 'acc_m': 10.2}
+WB 2018-01-08 {'capture': '2015-03-09', 'provider': 'DigitalGlobe', 'sensor': 'WV02', 'res_m': 0.5, 'acc_m': 10.2}
+WB 2017-03-15 {'capture': '2015-03-09', 'provider': 'DigitalGlobe', 'sensor': 'WV02', 'res_m': 0.5, 'acc_m': 10.2}
+WB 2016-10-25 {'capture': '2015-03-09', 'provider': 'DigitalGlobe', 'sensor': 'WV02', 'res_m': 0.5, 'acc_m': 10.2}

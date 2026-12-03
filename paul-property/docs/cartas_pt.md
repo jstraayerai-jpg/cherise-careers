@@ -16,12 +16,16 @@ Referência comum do prédio:
 
 Exmos. Senhores,
 
-[Nome], residente em [morada], vem por este meio solicitar informação sobre a identificação cadastral (secção e número de prédio/artigo rústico) da parcela do Cadastro Geométrico da Propriedade Rústica situada nas coordenadas 38.9551944 N, 9.3802778 W (ETRS89/PT-TM06: M −108 108, P −78 426), junto à Rua das Ladeiras, lugar de Paul, freguesia e concelho de Mafra.
+[Nome], residente em [morada], vem por este meio solicitar informação sobre a identificação cadastral (secção e número de prédio/artigo rústico) da parcela do Cadastro Geométrico da Propriedade Rústica situada nas coordenadas 38.9551944 N, 9.3802778 W (ETRS89/PT-TM06: M −108 108, P −78 426), junto à Rua das Ladeiras, lugar de Paul, freguesia e concelho de Mafra. No SNIC esta parcela corresponde ao NIC **AAA001792884** (2 370 m²); a parcela confinante a nascente é o NIC **AAA001805649**.
 
 Caso seja possível, solicito ainda:
-1. Indicação da área cadastral da parcela e das parcelas confinantes;
+1. Indicação da secção e do número de prédio (artigo rústico) correspondentes aos NIC AAA001792884 e AAA001805649;
 2. Orçamento para emissão de certidão (cópia certificada) da planta cadastral da secção respetiva;
-3. Informação sobre a existência, no Arquivo Histórico de Fotografia Aérea (Fototeca), de fotogramas que cubram este local (em particular voos anteriores a 1995, p. ex. 1947, 1958, década de 1960/70), e respetivo modo de aquisição e preço.
+3. Modo de aquisição e preço de digitalizações dos seguintes fotogramas do Arquivo de Fotografia Aérea, que segundo o índice da Fototeca cobrem este local (folha 30C):
+   - voo de 31/12/1948: rolo 48.15, fiada 129B, fotos 785 e 786; rolo 48.15, fiada 129, fotos 828 e 829; rolo 48.02, fiada 130, fotos 160 e 161;
+   - voo de 06/05/1982: rolo 82.26, fiada 5N, foto 8690;
+   - voo de 22/03/1989: rolo 89.03, fiada 5, fotos 8163 e 8164;
+   e indicação de eventuais fotogramas de 1958 ou das décadas de 1960/70 que cubram o local.
 
 Não solicito dados pessoais de titulares. A finalidade é a identificação do prédio para posterior consulta do registo predial, que é público.
 
@@ -58,7 +62,7 @@ Exmo. Senhor Presidente,
 [Nome], [NIF opcional], residente em [morada], ao abrigo dos artigos 5.º e seguintes da Lei n.º 26/2016, de 22 de agosto (LADA), vem requerer:
 
 1. Informação sobre a existência de processos de obras particulares, licenciamento, comunicação prévia, autorização de utilização ou legalização respeitantes ao prédio situado na Rua das Ladeiras, lugar de Paul, freguesia de Mafra (coordenadas 38.9551944, -9.3802778), e a consulta dos mesmos, com expurgo de dados pessoais nos termos legais;
-2. Planta de localização com extratos da Planta de Ordenamento (classificação e qualificação do solo) e da Planta de Condicionantes (RAN, REN, servidões e património) do PDM de Mafra em vigor (Aviso n.º 5280/2023) para o mesmo local;
+2. Planta de localização com extratos da Planta de Ordenamento (classificação e qualificação do solo) e da Planta de Condicionantes (RAN, REN, servidões e património) do PDM de Mafra em vigor (Aviso n.º 5280/2023) para o mesmo local (prédio cadastral NIC AAA001792884), bem como a área mínima de parcela exigida para nova edificação em «Áreas de edificação dispersa»;
 3. Indicação de eventual inclusão do local na Carta de Património Municipal.
 
 Solicito que me seja indicado o custo de eventuais reproduções antes da sua emissão.

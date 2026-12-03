@@ -50,6 +50,9 @@ rep = {
     "__OSM17__": img_uri(P("imagery", "osm", "osm_z17.png"), 900),
     "__OSM19__": img_uri(P("imagery", "osm", "osm_z19.png"), 900),
     "__S2STRIP__": img_uri(P("imagery", "sentinel2", "strip.png")),
+    "__SHEETWEDGE__": img_uri(P("imagery", "sheet_wedge_timeline.jpg"), 1400, 80),
+    "__SHEETDGT__": img_uri(P("imagery", "sheet_dgt.jpg"), 1400, 78),
+    "__SHEETWB__": img_uri(P("imagery", "sheet_wayback.jpg"), 1400, 78),
 }
 for k, v in rep.items():
     assert t.count(k) == 1, k

@@ -10,7 +10,8 @@ Labels used: **[V]** verified fact · **[O]** observation from data retrieved he
 
 ## 0. How this research was done, and its limits
 
-- The research container's network policy blocked almost every Portuguese government host (DGT, SNIC, GeoMafra, BUPi, SIPA, DigitArq, Arquivo.pt), Esri imagery and OSM's APIs. A request to allow 20 named hosts was rejected by the environments service. Web *search* worked; web *page fetching* did not.
+- **Update (3 Dec 2026, after network unlock):** 16 hosts (DGT, SNIC, GeoMafra, Esri Wayback, Nominatim/Overpass, Diário da República) were allowed for this and future sessions. The official cadastre, the PDM 2023 layers, DGT orthophotos 1995→2023, 19 Esri Wayback releases and the DGT Fototeca index were then **queried directly**; results are in §1, §2.4, §6, §7. Still unavailable: the SNIC viewer's internal search API (HTTP 403 – an access control, deliberately not bypassed), BUPi, SIPA, DigitArq, Arquivo.pt and the PDM regulation PDF (download kept failing).
+- Before the unlock, the container's network policy blocked almost every Portuguese government host. Web *search* worked; web *page fetching* did not.
 - **Retrieved and analysed directly:** OpenStreetMap renders; 59 cloud-free Copernicus Sentinel-2 L2A scenes, 2017–2026 (AWS Open Data); the Esri World Imagery Wayback catalogue (199 releases).
 - **Built for your browser, which is not behind that proxy:** the dashboard loads DGT orthophotos (1995→2025), all Esri Wayback releases, the DGT cadastre, freguesia (CAOP), land-use regime (CRUS), REN/RAN, the Fototeca photo index and GeoMafra PDM services live, at the target. I could not run those calls myself, so their **results are not in this report**. Run them and the open items below can be closed.
 - **Your satellite screenshot and video never reached this session.** Phase 3 is therefore a checklist, not an analysis (§3).
@@ -24,11 +25,14 @@ Labels used: **[V]** verified fact · **[O]** observation from data retrieved he
 |---|---|---|
 | Location | East edge of Rua das Ladeiras (an unpaved lane), ~10 m south of its junction with Caminho das Soldadas. OSM's "Paúl" place label sits on the point. | [O] OSM |
 | Surroundings | Residential area across the lane (W/SW); two windmills ~350 m N near Caminho do Paúl / Rua do Vale Formoso; Ribeiro do Brejo ~250 m SE; Ribeira da Vidigueira and the A21 motorway further S/SW; Sobreiro village ~700 m W. | [O] OSM |
-| Freguesia | Mafra (not Ericeira), by postcode 2640-565. | [V] medium-high; confirm with CAOP (dashboard button) |
+| Freguesia | **Mafra** (DTMNFR 110909), confirmed by the cadastre's administrative unit and DGT freguesias layer. | [V] high |
 | Name trap | A second Rua das Ladeiras exists at Charneca, Venda do Pinheiro (2665-506). | [V] |
 | Cadastral regime | **Mafra has had the Cadastro Geométrico da Propriedade Rústica since 1 Jan 1944**, the first concelho converted. Rustic parcels are identified by **secção + parcel number (= artigo rústico)**. BUPi's georeferencing (RGG) does not apply here. | [V] high (AT Ofício-circulado 40125/2024; Lei 65/2019) |
-| Parcel number, boundaries, area | **[U]** Not obtainable from this environment. Dashboard §3 "Fetch official parcels (DGT)" draws the parcel containing the point and computes its area; otherwise use the SNIC viewer. A boundary tracer is included for a field estimate. | [U] |
-| Independent or part of a neighbour's? | **[U]** Test: does the cadastral parcel follow the stone retaining walls, and does it share a secção/artigo with the house across the lane? | [U] |
+| Cadastral parcel | **NIC AAA 001 792 884** (INSPIRE id PT.DGT.CP.AAA001792884), **2,370 m²**, single polygon ≈ 44 × 103 m, record version 21 Nov 2023. Source: DGT OGC API `cadastro` + SNIC INSPIRE WFS (`data/dgt/cadastro_bbox.geojson`). | [V] high |
+| Edge caveat | The coordinate lies **1.5 m** inside the boundary with **AAA 001 805 649** (5,805 m²) to the east; the circular feature sits ~1–2 m from that line, within normal cadastral tolerance. Treat both parcels as candidates for the circle; the tile-roof hut and most of the garden wedge are in 792 884. | [O] / [I] medium |
+| Shape | The polygon takes in the Rua das Ladeiras lane strip and the garden wedge east of it — i.e. the garden is **not** a separate cadastral parcel; it is part of a 2,370 m² rustic prédio. | [O] |
+| Secção / artigo | **[U]** The NIC is the new national key; the old *secção + prédio* (= artigo rústico) is shown in the SNIC viewer's parcel card. Automated lookup returned **403**; you need one manual search (§6 step 2). | [U] |
+| Independent or part of a neighbour's? | Independent cadastral prédio; whether it shares an owner with a neighbour is only answerable from the Registo Predial. | [V]/[U] |
 
 ---
 
@@ -49,7 +53,21 @@ Labels used: **[V]** verified fact · **[O]** observation from data retrieved he
 | 2014→2026 | Esri World Imagery Wayback, 199 releases | ~0.3–0.6 m | Dashboard finds the *distinct* captures at this tile (Esri's own tilemap method) and reads capture date, provider, resolution and accuracy |
 | 2017→2026 | Copernicus Sentinel-2 L2A | 10 m | **Retrieved here** (`data/sentinel2_ndvi.csv`, `imagery/sentinel2/`) |
 
-### 2.2 What the retrieved Sentinel-2 data shows [O]
+### 2.2 What the orthophotos and Wayback captures show [O] (added after unlock)
+
+Same 140 m and 56 m footprints for every year, parcel drawn in red (`imagery/sheet_dgt.jpg`, `imagery/sheet_wayback.jpg`, `imagery/sheet_wedge_timeline.jpg`; script `scripts/fetch_imagery.py`). Distinct Wayback captures at this tile: 2015-03-09, 2016-06-07, 2018-03-01 (IFAP/ICNF), 2021-02-15, 2022-07-01, 2023-04-18, 2024-08-25, 2025-01-31, 2025-09-16 (Maxar/Vantor, 0.3–0.5 m).
+
+| Feature | First seen | Notes | Label / confidence |
+|---|---|---|---|
+| Tile-roof hut ≈ 4.7 × 8.5 m | 2004–06 (possibly in the 1 m false-colour 1995 image) | Roof intact in every image through 2025-09 | [O] medium-high |
+| Circular feature ≈ 3 m with dark centre (the stone mound) | **2012** | Not distinguishable in 2004–06 or 2007 at 0.5 m → **built c. 2007–2012** | [I] medium-low (0.5 m imagery can miss a 3 m ring under canopy) |
+| White objects along the west edge and near the ring | 2015 | Gone by 2018 → active use/occupation around 2015 | [O] medium |
+| Vegetation closing in at the edges | 2018 → 2025 | Consistent with the Sentinel-2 NDVI rise | [O] |
+| SW neighbour construction | 2017–18 | Context only | [O] |
+
+The DGT historical air-photo index lists frames that cover the point — **31 Dec 1948** (rolo 48.15, fiada 129B, fotos 785/786; fiada 129, fotos 828/829; rolo 48.02, fiada 130, fotos 160/161; folha 30C), **6 May 1982** (rolo 82.26, fiada 5N, foto 8690) and **22 Mar 1989** (rolo 89.03, fiada 5, fotos 8163/8164). No 1958 frame appears within ~1 km in that index. These scans would show whether the hut and the circle predate 1995 (DGT order — letter 1, not sent). `data/dgt/fototeca_nearby.json`.
+
+### 2.3 What the retrieved Sentinel-2 data shows [O]
 
 Method: for each spring (Mar–May) and summer (Jun–Aug), up to three scenes with ≤ 40 % cloud and a clear scene-classification mask at the target; NDVI on the 3×3-pixel (~30 m) window centred on the target, against a 60–200 m ring. Script: `scripts/sentinel2_series.py`.
 
@@ -71,7 +89,7 @@ Method: for each spring (Mar–May) and summer (Jun–Aug), up to three scenes w
 - [O] A large patch ~80–120 m SW turned bright between Aug 2017 and Aug 2018 and stayed so, most likely the neighbouring development OSM maps as residential. It does not involve the target.
 - Limitation: 10 m pixels cannot show the fountain, building or columns.
 
-### 2.3 Questions the imagery must answer (run the dashboard)
+### 2.4 Questions the imagery must answer (run the dashboard)
 First appearance of the building and circular feature; whether the columns carried a roof (a solid roof is visible from above, a trellis is not); old paths and garden beds; links to neighbouring buildings; when the canopy closed. **[U] until run.**
 
 ---
@@ -98,10 +116,10 @@ First appearance of the building and circular feature; whether the columns carri
 |---|---|---|---|---|---|
 | 1 | Private family leisure garden / weekend plot (quinta de recreio) with an outdoor cooking area | 70 | Ornamental fountain, arch, palms, pergola columns, cookware; a common saloio-belt pattern | Undocumented; tank and olives also suit farming | Imagery shows tended paths and beds, then overgrowth; video shows hearth and seating |
 | 2 | Farm support plot with a leisure layer | 60 | Tank, olives, terraces; "paul" = wet ground, good for wells | Ornament exceeds farm need | Pre-1995 photos show a farm well or eira; tank inlet |
-| 3 | Garden of a larger neighbouring property | 40 | Residential area across the lane; arch as an entrance | A lane separates them | Cadastre: same or different parcel |
-| 4 | Former well or eira turned ornamental | 35 | A stone ring with a central heap of stones is what a filled well looks like | May be purpose-built | Diameter; 1947/1958 photos |
+| 3 | Garden of a larger neighbouring property | 30 | Residential area across the lane; arch as an entrance | Cadastre: its own 2,370 m² prédio (AAA 001 792 884) | Registo Predial: shared owner? |
+| 4 | Former well or eira turned ornamental | 25 | A stone ring with a central heap of stones is what a filled well looks like | Ring first visible 2012, not 2004–06/2007 (E23) | Diameter; probe for a shaft; 1948 frames |
 | 5 | Picnic / event venue / informal tasca | 15 | Cooking gear, gathering space | No licence, listing or press trace (E13); one small building | Câmara licence files; local memory |
-| 6 | Plant nursery | 10 | Palms could be old stock | No trace; rows absent (to verify) | Rows or pots in imagery |
+| 6 | Plant nursery | 5 | Palms could be old stock | No rows or pots in any orthophoto 2004–2025 | Largely ruled out |
 | 7 | Devotional garden | 8 | Circular feature could be a grotto | No niche or cross reported | Video |
 | 8 | Pottery-related property | 5 | Sobreiro pottery centre 700 m away | No kiln reported; "pots and pans" = cookware; no olaria recorded in Paúl | Kiln, ash, waste sherds |
 
@@ -126,8 +144,8 @@ First appearance of the building and circular feature; whether the columns carri
 | Registo Predial (Conservatória) | Descrição, **registered owner**, charges, seizures | **Yes**, to anyone, by artigo or descrição number |
 
 **Steps:**
-1. Confirm the freguesia (dashboard CAOP query).
-2. Get secção + artigo from the DGT viewer (dashboard §3) or by asking DGT (letter 1).
+1. ~~Confirm the freguesia~~ — done: **Mafra**.
+2. Get secção + artigo: open https://snic.dgterritorio.gov.pt/visualizadorCadastro → *Pesquisa* → *Cadastro Predial* → search the NIC **AAA001792884** (and, for the circle, **AAA001805649**). The parcel card shows Freguesia, **Secção** and **Prédio** (the artigo rústico). If the card does not show them, ask DGT (letter 1, which now quotes the NICs).
 3. Order the **Informação Predial Simplificada** online (≈ €1, Portaria 272/2023) with "freguesia de Mafra, artigo rústico N, secção X". A **Certidão Permanente** (≈ €15, valid 6 months) if you need a certified copy. Any Conservatória can serve this; Mafra's is at the Palácio da Justiça (confirm the address on irn.justica.gov.pt).
 4. If the parcel is not described: certidão de prédio não descrito.
 5. Câmara (Lei 26/2016): building or licence files at the location, personal data redacted (letter 3).
@@ -135,14 +153,17 @@ First appearance of the building and circular feature; whether the columns carri
 7. If the plot is a fire risk, a fuel-management complaint (DL 82/2021) gets the owner notified by the authorities. You won't learn the name, but it triggers action.
 8. Do not ask Finanças for the owner. A solicitador or lawyer can seek a court order if a purchase or dispute arises.
 
-**Missing information:** only the secção/artigo. Everything after that is a public, paid lookup.
+**Missing information:** only the secção/artigo, one manual search away. Everything after that is a public, paid lookup that you order — I have not bought or requested anything.
 
 ---
 
 ## 7. Phase 6: Planning and potential
 
 - [V] PDM: revision Aviso 6614/2015, amended by Aviso 5280/2023 (Regulamento republished); 2nd revision started (Aviso 3108/2024). REN of Mafra: Portaria 292/2015.
-- [U] **This point's class is unknown.** Dashboard §10 queries GeoMafra `PDM_2023/*` and DGT CRUS, REN, RAN and COS2023 at the point.
+- [V] **PDM 2023 class (GeoMafra `PDM_2023/1A_ClassificacaoSolo`, queried 3 Dec 2026):** *Solo rústico*, of which **85.3 % (≈ 2,022 m²) Áreas de edificação dispersa** — the point itself — and **14.7 % (≈ 348 m²) Espaços agrícolas complementares** along one edge. `data/dgt/pdm_class_split.json`.
+- [V] **REN: none. RAN: none. Municipal heritage (Carta de Património): none. Domínio público hídrico: none.**
+- [V] **Servidão militar – Base Aérea n.º 1 (Sintra)** covers the parcel: building height/works may need a Força Aérea opinion.
+- [V] Rural-fire hazard **very low**; seismic risk moderate (PROTAML). PROF LVT sub-region *Região Saloia*. Rua das Ladeiras is mapped as local distribution network.
 - [V/medium] Indicative rules from the 2023 Regulamento, via secondary sources (verify in the text):
   - espaço agrícola de produção: new dwelling only on ≥ 40,000 m², ≤ 300 m²;
   - complementar: ≥ 20,000 m²;
@@ -151,41 +172,41 @@ First appearance of the building and circular feature; whether the columns carri
 - [V] RAN: non-farm uses only by exception (DL 73/2009 art. 22) with a binding DRAP LVT opinion. REN: only Anexo II uses (DL 166/2008), by comunicação prévia to CCDR-LVT.
 - [V/medium] Existing structures: pre-RGEU buildings (before 7 Aug 1951) can get a municipal exemption certificate; otherwise licence or legalização (RJUE art. 102.º-A). DL 10/2024 (Simplex) and DL 108/2026 (in force 1 Oct 2026) changed procedures: check with the Câmara.
 - [I] Heritage: the Real Edifício de Mafra UNESCO buffer is ~5 km away, almost certainly not applicable (confirm on the Planta de Condicionantes).
-- **Potential [I]:** physically, the fountain, tank, arch and hut are repairable at low cost. Legally, on a small rustic plot expect garden or agricultural use plus rehabilitation of what *legally* exists. A new dwelling is unlikely unless it is in edificação dispersa or an aglomerado rural. A *Pedido de Informação Prévia* (Mafra form AT-04) gives a binding answer.
+- **Potential [I]:** physically, the fountain, tank, arch and hut are repairable at low cost. Legally, the parcel **is** mostly in *áreas de edificação dispersa*, the most permissive rustic category, and is free of REN/RAN — so the usual blockers are absent. But the minimum plot for a new dwelling in that category is **unverified** (secondary sources cite 2,000 m² in a proposal and higher figures elsewhere; the parcel is 2,370 m², of which ~2,022 m² is in that class). Whether a house is possible turns on the exact art. 38–42 text and on whether the hut is a *legally existing* building. A *Pedido de Informação Prévia* (Mafra form AT-04) gives a binding answer. Physical feasibility ≠ permission.
 
 ---
 
 ## 8. Answers to the four questions
 
 1. **What was it?** [I] Most probably a private leisure garden or weekend plot, quite possibly reusing a farm water point (well or tank). There is no evidence it was ever a business.
-2. **When built and abandoned?** [U/I] Construction is undated: the 1958 photos and the 1995–2012 DGT orthophotos will bracket it. Abandonment: Sentinel-2 suggests woody overgrowth increasing 2019–2025 and clearing in 2025/26. Earlier decline will show in the Wayback/DGT series.
-3. **Who owns it?** [U] Not public by name. Route: DGT cadastre (secção/artigo), then a €1 Informação Predial Simplificada.
-4. **Potential?** [U/I] Depends on PDM class and RAN/REN (one click in the dashboard). Most likely rehabilitation and garden/agricultural use, not new housing.
+2. **When built and abandoned?** [I] Hut by 2004–06 (perhaps 1995); circular fountain/mound c. 2007–2012; signs of use in 2015, gone by 2018; vegetation closing in 2018→2025 (Sentinel-2 agrees). So: an early-2010s garden, used into the mid-2010s, neglected since c. 2017–18. The 1948/1982/1989 air photos would date the hut more tightly.
+3. **Who owns it?** [U] Not public by name, and not guessed. It is cadastral prédio **NIC AAA 001 792 884** (2,370 m², freguesia de Mafra); one manual SNIC search gives secção/artigo, then a €1 Informação Predial Simplificada shows the registered owner.
+4. **Potential?** [V/I] Solo rústico, 85 % áreas de edificação dispersa, no REN/RAN, military easement (BA1). Rehabilitation and garden/agricultural use are straightforward; a dwelling is *possibly* admissible but depends on the regulation's minimum plot and the hut's legal status — confirm by PIP.
 
 ---
 
 ## 9. Outstanding questions
-1. Secção/artigo and parcel area; separate from the house across the lane?
+1. Secção/artigo (area now known: 2,370 m²); is the circle in 792 884 or 805 649?
 2. Registered in the Registo Predial, and since when?
-3. First appearance of the structures: before 1958, 1958–95, or after 1995?
+3. Hut: before 1995? (1948/1982/1989 frames would tell.) Circle: confirm c. 2007–2012.
 4. Circular feature: well, eira or fountain (diameter)?
 5. Did the columns carry a roof or a vine trellis?
 6. Who cleared vegetation in 2025/26, if anyone?
-7. PDM class, REN, RAN at the point.
+7. ~~PDM class, REN, RAN~~ — answered (§7); remaining: exact art. 38–42 minimum plot.
 8. Any Câmara licensing file?
 9. Neighbours' and the Junta's memory.
 
 ## 10. Recommended next actions (nothing has been sent)
 1. Send the screenshot and video for Phase 3.
-2. Open the dashboard in a normal browser and run its five buttons. Screenshot the results.
-3. Note secção/artigo; order the €1 Informação Predial Simplificada.
+2. Search NIC AAA001792884 (and AAA001805649) in the SNIC viewer; note secção/prédio.
+3. Order the €1 Informação Predial Simplificada (your decision; I won't purchase).
 4. Measure the basin and the tank; photograph column tops, roof tiles and wiring.
 5. Send letters 1 (DGT: cadastre and Fototeca frames) and 3 (Câmara: files and PDM extract), in `docs/cartas_pt.md`.
 6. Talk to the Junta and long-time neighbours (letter 5).
 7. Only then, a Pedido de Informação Prévia if you are weighing a use.
 
 ## 11. Evidence log
-See `data/evidence_log.json` (18 entries: claim, source, URL, date, confidence, support, contradiction, uncertainty), also rendered in dashboard §13.
+See `data/evidence_log.json` (24 entries: claim, source, URL, date, confidence, support, contradiction, uncertainty), also rendered in dashboard §13.
 
 ## 12. Files
 ```
