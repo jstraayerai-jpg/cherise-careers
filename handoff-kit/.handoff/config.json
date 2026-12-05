@@ -1,0 +1,27 @@
+{
+  "name": "Handoff kit",
+  "slug": "handoff-kit",
+  "purpose": "Global /handoff skill: AI-to-AI strategic context transfer from Claude Code (builder) to ChatGPT (strategist and evaluator)",
+  "audience": "The owner and ChatGPT as independent evaluator; installed across all of the owner's Claude Code projects",
+  "previewUrl": "",
+  "auto": "auto",
+  "thresholds": {
+    "files": 4,
+    "lines": 150
+  },
+  "ignore": [],
+  "verify": [
+    {
+      "name": "self-test (end-to-end, throwaway repo)",
+      "command": "node test/selftest.mjs",
+      "timeoutSec": 300
+    }
+  ],
+  "capture": {
+    "states": [],
+    "reuse": []
+  },
+  "context": {
+    "commit": true
+  }
+}

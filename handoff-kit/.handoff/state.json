@@ -1,0 +1,20 @@
+{
+  "lastHandoff": {
+    "id": "2026-12-05_1416-deep",
+    "at": "2026-12-05T14:18:26.501Z",
+    "level": "deep",
+    "head": "03d8a02d87e1433a4da06dfe7e880838630b0c9b",
+    "snapshot": null,
+    "branch": "claude/ai-handoff-infrastructure-1qy3hm",
+    "summary": "v1 of the global handoff kit: skill, scripts, hooks, installer; tested on My Kitchen; 20/20 self-test"
+  },
+  "history": [
+    {
+      "id": "2026-12-05_1416-deep",
+      "at": "2026-12-05T14:18:26.501Z",
+      "level": "deep",
+      "head": "03d8a02d87e1433a4da06dfe7e880838630b0c9b",
+      "summary": "v1 of the global handoff kit: skill, scripts, hooks, installer; tested on My Kitchen; 20/20 self-test"
+    }
+  ]
+}
