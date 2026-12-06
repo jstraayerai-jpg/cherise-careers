@@ -119,8 +119,8 @@ redaction, packaging) without model calls. Your job is judgement and writing.
 
 `H icloud "<file.zip>" --project "<Project>" --milestone "<Milestone>"` copies a ZIP that
 already exists (anywhere, including an external drive) into the same iCloud folder under the
-same naming, after the same checks; the original is only read. `--find "<words in its file
-name>"` locates it with Spotlight when you do not have the path; `--date YYYY-MM-DD` if the
+same naming, after the same checks; the original is only read. `--find "<words in its folder or
+file name>"` locates it with Spotlight when you do not have the path; `--date YYYY-MM-DD` if the
 file's own date is wrong. `H icloud` with no file re-sends this project's latest handoff.
 If the check refuses a ZIP, report what it found; do not repack it to get it through
 unless the user asks for a cleaned copy.

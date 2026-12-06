@@ -268,10 +268,11 @@ export function publishPackage({ root, pkgDir, cfg = loadConfig(root), identity 
   }
 }
 
-// Find an existing ZIP by words in its name: Spotlight on a Mac, or a bounded walk of --in <dir>.
+// Find an existing ZIP by words in its path (folder or file name): Spotlight on a Mac, or a
+// bounded walk of --in <dir>.
 function findZips(words, inDir, drive, settings) {
   const want = words.toLowerCase().split(/\s+/).filter(Boolean);
-  const hit = (p) => /\.zip$/i.test(p) && want.every((w) => path.basename(p).toLowerCase().includes(w));
+  const hit = (p) => /\.zip$/i.test(p) && want.every((w) => p.toLowerCase().includes(w));
   let found = [];
   if (inDir) {
     const walk = (dir, depth) => {
@@ -285,7 +286,7 @@ function findZips(words, inDir, drive, settings) {
     };
     walk(path.resolve(expandHome(inDir)), 0);
   } else if (isMac) {
-    const r = spawnSync('mdfind', ['-name', want[0] || '.zip'], { encoding: 'utf8', maxBuffer: 32 * MB });
+    const r = spawnSync('mdfind', ['kMDItemFSName == "*.zip"c'], { encoding: 'utf8', maxBuffer: 64 * MB });
     found = (r.stdout || '').split('\n').filter((p) => p && hit(p) && !p.includes('/.Trash/'));
   } else throw new Error('--find needs --in <folder> on this machine (Spotlight search is macOS only).');
   const mine = drive ? path.join(drive, settings.folder) + path.sep : null;
@@ -314,7 +315,7 @@ export function icloudCommand(project, args) {
   let src = args._[1] || stray ? path.resolve(expandHome(args._[1] || stray)) : null;
   if (!src && typeof args.find === 'string') {
     const hits = findZips(args.find, typeof args.in === 'string' ? args.in : null, drive, settings);
-    if (!hits.length) throw new Error(`No ZIP with "${args.find}" in its name was found${args.in ? ` under ${args.in}` : ' by Spotlight (an external drive may be unplugged or not indexed; pass the file path instead)'}.`);
+    if (!hits.length) throw new Error(`No ZIP with "${args.find}" in its path was found${args.in ? ` under ${args.in}` : ' by Spotlight (an external drive may be unplugged or not indexed; pass the file path instead)'}.`);
     if (hits.length > 1) throw new Error(`Several ZIPs match "${args.find}". Pass one as the file:\n${hits.map((h) => `  ${h}`).join('\n')}`);
     src = hits[0];
     console.log(`Found: ${src}`);
