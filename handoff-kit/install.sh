@@ -14,7 +14,7 @@ CLAUDE_DIR="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 SKILL_DST="$CLAUDE_DIR/skills/handoff"
 RUNTIME="$CLAUDE_DIR/handoff-runtime"
 BIN_DIR="$HOME/.local/bin"
-MODE="auto"; HOOKS=1; UNINSTALL=0; BROWSER=1
+MODE=""; HOOKS=1; UNINSTALL=0; BROWSER=1
 while [ $# -gt 0 ]; do
   case "$1" in
     --mode) MODE="$2"; shift ;;
@@ -55,6 +55,11 @@ if [ -d "$SKILL_DST" ] && [ ! -f "$SKILL_DST/.handoff-kit" ]; then
   mv "$SKILL_DST" "$SKILL_DST.bak-$(date +%Y%m%d%H%M%S)"
   say "an existing skill named 'handoff' was moved aside (.bak-*)"
 fi
+if [ -d "$SKILL_DST" ] && ! diff -rq -x .handoff-kit "$KIT/skill/handoff" "$SKILL_DST" >/dev/null 2>&1; then
+  rm -rf "$CLAUDE_DIR/handoff-backups/previous"; mkdir -p "$CLAUDE_DIR/handoff-backups"
+  cp -R "$SKILL_DST" "$CLAUDE_DIR/handoff-backups/previous"
+  say "the previous version of the skill is kept in $CLAUDE_DIR/handoff-backups/previous"
+fi
 rm -rf "$SKILL_DST"
 mkdir -p "$SKILL_DST"
 cp -R "$KIT/skill/handoff/." "$SKILL_DST/"
@@ -62,7 +67,8 @@ date -u +%Y-%m-%dT%H:%M:%SZ > "$SKILL_DST/.handoff-kit"
 say "skill: $SKILL_DST"
 
 # 2. Global instructions, hooks and settings (JSON/Markdown edits done by Node, with backups)
-ARGS=(install-global --claude-dir "$CLAUDE_DIR" --node "$NODE" --mode "$MODE")
+ARGS=(install-global --claude-dir "$CLAUDE_DIR" --node "$NODE")
+[ -n "$MODE" ] && ARGS+=(--mode "$MODE")   # an update keeps the mode already chosen
 [ "$HOOKS" = 0 ] && ARGS+=(--no-hooks)
 "$NODE" "$SKILL_DST/scripts/handoff.mjs" "${ARGS[@]}" | sed 's/^/  /'
 
@@ -99,15 +105,17 @@ if [ "$BROWSER" = 1 ]; then
   fi
 fi
 
-# 5. Output folder
-OUT="$("$NODE" -e "
-const o=require('os'),p=require('path'),f=require('fs');
-const g=(()=>{try{return JSON.parse(f.readFileSync(p.join('$CLAUDE_DIR','handoff.json'),'utf8'))}catch{return{}}})();
-const ic=p.join(o.homedir(),'Library','Mobile Documents','com~apple~CloudDocs');
-console.log(g.outputDir||(f.existsSync(ic)?p.join(ic,'Handoffs'):p.join(o.homedir(),'Handoffs')));")"
-mkdir -p "$OUT"
-say "handoff packages: $OUT"
+# 5. Where things go: packages with each project, one ZIP per handoff in iCloud Drive
+say "handoff packages: in each project, under .handoff/out/"
+ICLOUD="$HOME/Library/Mobile Documents/com~apple~CloudDocs"
+if [ "$(uname)" = "Darwin" ] && [ -d "$ICLOUD" ]; then
+  mkdir -p "$ICLOUD/AI Handoffs"
+  say "iPhone copies: $ICLOUD/AI Handoffs (Files → iCloud Drive → AI Handoffs)"
+  if [ -d "$ICLOUD/Handoffs" ]; then say "note: packages from the earlier version are still in iCloud Drive/Handoffs (left as they are)"; fi
+else
+  say "iPhone copies: off — no iCloud Drive folder found on this computer"
+fi
 
 echo
 echo "Done. In any Claude Code project, type /handoff (or just finish meaningful work)."
-echo "Hooks mode: $([ "$HOOKS" = 1 ] && echo "$MODE" || echo off). Change with: ./install.sh --mode remind|auto, or --no-hooks."
+echo "Hooks mode: $([ "$HOOKS" = 1 ] && echo "${MODE:-unchanged (auto on a first install)}" || echo off). Change with: ./install.sh --mode remind|auto, or --no-hooks."

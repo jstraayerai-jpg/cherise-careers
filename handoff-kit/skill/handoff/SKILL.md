@@ -16,7 +16,7 @@ redaction, packaging) without model calls. Your job is judgement and writing.
 
 ## Arguments
 
-`/handoff [quick|standard|deep|visual] [--full] [--no-shots] [focus text]`
+`/handoff [quick|standard|deep|visual] [--full] [--no-shots] [--no-icloud] [focus text]`
 - A level overrides the automatic choice. `--full` ignores the previous handoff and writes a
   comprehensive standalone review. `--no-shots` skips capture. Focus text says what ChatGPT
   should concentrate on.
@@ -81,21 +81,49 @@ redaction, packaging) without model calls. Your job is judgement and writing.
    public, nothing private.
 
 8. **Finalize:** if this work is being committed, commit it first, so the handoff records
-   the commit that contains it. Then `H finalize --level <level> --summary "<one line>"`. It redacts secrets
-   (pattern scan and `.env` values), checks sections, links and word count, writes
-   `CHATGPT-MESSAGE.md` if you have not written a tailored one, updates
+   the commit that contains it. Then
+   `H finalize --level <level> --summary "<one line>" --milestone "<2–6 words naming it>"`.
+   It redacts secrets (pattern scan and `.env` values), checks sections, links and word
+   count, writes `CHATGPT-MESSAGE.md` if you have not written a tailored one, updates
    `.handoff/state.json`, writes `LATEST.md`, and on a Mac copies the message plus
    HANDOFF.md to the clipboard. Address every WARNING it prints: fix and re-run finalize.
+
+   **iCloud copy (Mac, automatic).** The package stays where it is, with the project. After
+   the redaction, finalize zips its shareable part (documents and screenshots, never
+   `_evidence/`) into `iCloud Drive/AI Handoffs/<Project>/<Project>_<Milestone>_<date>.zip`
+   for the user's iPhone, checks the copy (size and SHA-256) and asks macOS whether it has
+   uploaded. The milestone is the name the user would recognise ("Step 3 Spatial
+   Reconciliation"), not a sentence.
+   - `iCloud copy: HELD` means emails or phone numbers are in HANDOFF.md. Remove what does
+     not belong and re-run finalize. Pass `--privacy-reviewed` only after you have read each
+     one and it belongs there (a public contact address, a version number mistaken for a phone).
+   - `iCloud copy: NOT made` lists what failed the check (secret files, repository folders,
+     raw media, oversized files). Take those out of the package; never work around the check.
+   - Repeat the `iCloud sync:` line as printed. "NOT confirmed" means the file is in the
+     folder on the Mac and the upload is unproven: say exactly that, never "synced" or "on
+     your phone". `H icloud --check` asks again later.
 
 9. **Deliver.** Reply in at most 8 lines: the level and why; the package path; the
    ready-to-paste message in a code block; how to send it:
    - Mac: "Copied to your clipboard; images are in the folder (`handoff copy --image` puts
-     the contact sheet on the clipboard)."
+     the contact sheet on the clipboard)." Add one line with the iCloud ZIP's location
+     (Files → iCloud Drive → AI Handoffs → <Project>, and its file name) and the sync status
+     as finalize printed it.
    - Cloud session: call SendUserFile with HANDOFF.md, VISUAL-OVERVIEW.jpg and
      CHATGPT-MESSAGE.md (add up to 4 key screenshots for visual handoffs). Nothing is
      uploaded anywhere else.
    Then commit `.handoff/config.json`, `CONTEXT.md` and `state.json` (a small follow-up
    commit), if the project's work is being committed. Never commit `.handoff/out/`.
+
+## An existing handoff ZIP ("put the X handoff on my phone")
+
+`H icloud "<file.zip>" --project "<Project>" --milestone "<Milestone>"` copies a ZIP that
+already exists (anywhere, including an external drive) into the same iCloud folder under the
+same naming, after the same checks; the original is only read. `--find "<words in its file
+name>"` locates it with Spotlight when you do not have the path; `--date YYYY-MM-DD` if the
+file's own date is wrong. `H icloud` with no file re-sends this project's latest handoff.
+If the check refuses a ZIP, report what it found; do not repack it to get it through
+unless the user asks for a cleaned copy.
 
 ## When a Stop hook asks ([handoff] message)
 
@@ -106,6 +134,10 @@ user, reply with exactly one line, `Handoff deferred: <reason>`, and stop.
 ## Never
 
 - Include credentials, tokens, `.env` values, customer data or unrelated personal data.
-- Upload, publish or share a package anywhere without the user's explicit approval.
+- Upload, publish or share a package anywhere without the user's explicit approval. The one
+  standing approval is the ZIP in the user's own iCloud Drive `AI Handoffs` folder.
+- Put raw private media, large source assets, repositories or anything the check refused
+  into iCloud Drive, by hand or by loosening the limits.
+- Say an iCloud copy has synced unless finalize or `icloud --check` printed "confirmed".
 - Run a deep audit for a trivial change, or produce a handoff after routine questions.
 - Claim something works that you did not observe; mark it [Unverified] instead.

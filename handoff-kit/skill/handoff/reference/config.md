@@ -7,8 +7,11 @@
   state.json         committed — last handoff (commit, level, summary) + last 20 entries
   .gitignore         ignores out/, current.json, *.local.json
   state.local.json   this machine only — where the last package folder is
-  out/               cloud sessions only — packages (never committed)
+  out/               the packages (never committed)
 ```
+
+Packages live with the project, so a project on an external drive keeps them there. On a
+Mac, finalize also puts one ZIP per handoff in `iCloud Drive/AI Handoffs/<Project>/`.
 
 Set `"context": {"commit": false}` to keep CONTEXT.md and state.json out of git (for example
 in a public repository holding private work). Continuity then lasts only on that machine.
@@ -27,7 +30,9 @@ in a public repository holding private work). Continuity then lasts only on that
   "ignore": ["src/generated/**"],        // added to the built-in ignore list (lockfiles, dist, …)
   "verify": [ { "name": "unit tests", "command": "npm test --silent", "timeoutSec": 300 } ],
   "clipboard": true,                     // finalize copies to the clipboard on a Mac
-  "output": { "dir": null },             // override the output folder
+  "output": { "dir": null },             // override the package folder (default: .handoff/out)
+  "icloud": { "folder": "AI Handoffs",   // false turns the iCloud ZIP off for this project
+              "maxFileMB": 20, "maxTotalMB": 100, "waitSec": 20 },  // size limits; seconds to wait for the upload check
   "capture": {
     "serve": { "command": "npm run dev -- --port 5199 --strictPort --host 127.0.0.1",
                "url": "http://127.0.0.1:5199/", "cwd": ".", "readyTimeoutSec": 90 },
@@ -105,3 +110,14 @@ the contact sheet.
 `sheet` compares each capture with the same state in the previous package on this machine.
 Changed states show both images side by side; identical ones are marked "unchanged since
 last handoff". Keep state ids stable across handoffs for this to work.
+
+## iCloud ZIP
+
+`~/.claude/handoff.json` takes the same `"icloud"` key for every project (`false` turns it off
+everywhere) and `"outputDir"` to keep all packages in one folder instead of with each project.
+What the check refuses, with no override: `.env` and key or credential files; `.git`,
+`node_modules` and similar folders; video, audio, camera-raw, design and 3D source files,
+nested archives and databases; any file over `maxFileMB`; more than `maxTotalMB` in total or
+400 files; more than 40 source files; documents containing something shaped like an API key
+or token. `--privacy-reviewed` waives only the two soft checks (emails or phone numbers in
+HANDOFF.md, and `name: value` pairs that merely look like a password).

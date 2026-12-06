@@ -12,7 +12,10 @@ Commands (run inside the project, or pass --project <dir>):
   collect   [--level L] [--full] [--verify]     start a package: git/file evidence, optional checks
   capture   [--states a,b] [--viewports desktop,mobile] [--url U] [--reuse] [--add file::caption ...]
   sheet     [--no-compare]                     build VISUAL-OVERVIEW.jpg (before/after when available)
-  finalize  [--level L] [--summary "..."] [--no-clipboard] [--reveal]   redact, check, message, state
+  finalize  [--level L] [--summary "..."] [--milestone "..."] [--no-clipboard] [--reveal]   redact, check, message, state,
+            then a verified ZIP in iCloud Drive/AI Handoffs/<Project>/ on a Mac ([--no-icloud] [--privacy-reviewed])
+  icloud    [file.zip | --find "words"] [--project N] [--milestone M] [--date YYYY-MM-DD]   copy the latest handoff, or an
+            existing handoff ZIP, to iCloud Drive after the same checks; --check [file] re-checks the sync status
   copy      [--image] [--message-only] [--pkg DIR]   copy the latest handoff to the clipboard
   where                                        print the output folder for this project
   install-global [--mode auto|remind|off] [--no-hooks] [--no-instructions] [--out DIR] [--remove]
@@ -63,11 +66,16 @@ async function main() {
     case 'sheet': return (await import('./lib/sheet.mjs')).sheet(project, args);
     case 'finalize': return (await import('./lib/finalize.mjs')).finalize(project, args);
     case 'copy': return (await import('./lib/finalize.mjs')).copy(project, args);
+    case 'icloud': return (await import('./lib/icloud.mjs')).icloudCommand(project, args);
     case 'install-global': return (await import('./lib/install.mjs')).installGlobal(args);
     case 'where': {
       const core = await import('./lib/core.mjs');
       const id = core.projectIdentity(project.root);
-      return console.log(path.join(core.outputRoot(project.root), id.slug));
+      const ic = await import('./lib/icloud.mjs');
+      const drive = ic.icloudDrive();
+      const s = ic.icloudSettings(core.loadConfig(project.root));
+      console.log(path.join(core.outputRoot(project.root), id.slug));
+      return console.log(`iCloud ZIPs: ${drive && s ? path.join(drive, s.folder, ic.folderName(id.name)) : 'none (no iCloud Drive on this machine, or turned off)'}`);
     }
     default:
       console.error(`Unknown command "${cmd}".\n\n${HELP}`);

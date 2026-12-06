@@ -19,10 +19,11 @@ code at every handoff. No secrets, credentials or personal data.
 - 2026-12-05 Hook default `auto` (asks Claude once per change set): Claude's call, owner to confirm vs `remind`.
 - Self-contained skill folder (scripts inside) so the same folder works installed locally and synced from claude.ai: Claude's call.
 - Model writes, Node script collects (git evidence, Playwright capture, browser-rendered contact sheet, redaction, state): Claude's call.
-- Packages: iCloud Drive/Handoffs on Mac; `.handoff/out` + send-in-app in cloud; `.handoff/{config,CONTEXT,state}` committed: Claude's call.
+- Packages: with the project in `.handoff/out` everywhere (changed 2026-12-06; was iCloud Drive/Handoffs on Mac). On a Mac, finalize adds a checked ZIP in iCloud Drive/AI Handoffs/<Project>/ for the iPhone [User-approved: standing]; upload confirmation via macOS is [Unverified] until run on a real Mac. Cloud: send-in-app; `.handoff/{config,CONTEXT,state}` committed: Claude's call.
 
 ## Current state (2026-12-05)
-- v1 complete; `test/selftest.mjs` 20/20 pass; tested on the My Kitchen app (deep + incremental quick handoff).
+- 2026-12-06: iCloud ZIP step added (`lib/icloud.mjs`, `handoff icloud`); `test/selftest.mjs` 32/32 pass in a cloud container.
+- v1 complete; tested on the My Kitchen app (deep + incremental quick handoff).
 - Not yet run on a Mac or in a live hook-driven session; claude.ai upload not yet done.
 
 ## Open questions

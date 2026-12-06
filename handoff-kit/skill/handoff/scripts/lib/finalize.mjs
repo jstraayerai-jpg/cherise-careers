@@ -1,5 +1,5 @@
 // `finalize`: privacy scan and redaction, structure checks, ChatGPT message, appendix,
-// state update, LATEST copy and clipboard. `copy`: clipboard helper.
+// state update, LATEST copy, iCloud ZIP and clipboard. `copy`: clipboard helper.
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -8,6 +8,7 @@ import {
   globalConfig, outputRoot, projectIdentity, readJSON, saveState, snapshotWorktree, writeJSON,
 } from './core.mjs';
 import { loadManifest } from './capture.mjs';
+import { publishPackage } from './icloud.mjs';
 
 const PATTERNS = [
   ['private key', /-----BEGIN [A-Z ]*PRIVATE KEY-----[\s\S]*?-----END [A-Z ]*PRIVATE KEY-----/g],
@@ -39,8 +40,10 @@ function envValues(dirs) {
   return [...values];
 }
 
+// `found` lists everything redacted; `soft` is the subset matched only by the name=value heuristic.
 export function scrub(text, secrets) {
   const found = [];
+  const soft = [];
   let out = text;
   for (const v of secrets) {
     if (out.includes(v)) { found.push('value from a .env file'); out = out.split(v).join('[REDACTED]'); }
@@ -51,9 +54,10 @@ export function scrub(text, secrets) {
   out = out.replace(ASSIGNED, (m, k, sep, v) => {
     if (/^\[REDACTED\]$|^(process\.env|import\.meta\.env|\$\{|<|your[-_])/i.test(v)) return m;
     found.push(`${k} value`);
+    soft.push(`${k} value`);
     return `${k}${sep}[REDACTED]`;
   });
-  return { text: out, found };
+  return { text: out, found, soft };
 }
 
 const SECTIONS = {
@@ -116,7 +120,9 @@ export function finalize(project, args) {
   const { root, gitRoot } = project;
   const cfg = loadConfig(root);
   const identity = projectIdentity(root, cfg);
-  let pkgDir = currentPackage(root, args.pkg);
+  // Re-running finalize after fixing a warning: the pointer is gone, so use the last package.
+  const last = readJSON(path.join(root, '.handoff', 'state.local.json'))?.lastPackage;
+  let pkgDir = !args.pkg && !exists(currentPointerPath(root)) && last && exists(last) ? last : currentPackage(root, args.pkg);
   const ev = readJSON(path.join(pkgDir, '_evidence', 'evidence.json'), {}) || {};
   const warnings = [];
   const notes = [];
@@ -162,9 +168,10 @@ export function finalize(project, args) {
   }
   const handoff = fs.readFileSync(handoffPath, 'utf8');
   const emails = [...new Set(handoff.match(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g) || [])].filter((e) => !/noreply|example\.|anthropic\.com$/.test(e));
-  if (emails.length) warnings.push(`Email addresses present (check they belong in a handoff): ${emails.length}`);
+  let personal = false; // unresolved personal-data warnings hold the iCloud copy
+  if (emails.length) { personal = true; warnings.push(`Email addresses present (check they belong in a handoff): ${emails.length}`); }
   const phones = handoff.match(/(?<![\w.])\+?\d[\d ().-]{8,}\d(?![\w.])/g) || [];
-  if (phones.filter((p) => !/^\d{4}-\d{2}-\d{2}/.test(p)).length) warnings.push('Phone-number-like strings present (check).');
+  if (phones.filter((p) => !/^\d{4}-\d{2}-\d{2}/.test(p)).length) { personal = true; warnings.push('Phone-number-like strings present (check).'); }
 
   // Structure checks
   const headings = handoff.split('\n').filter((l) => /^#{1,3}\s/.test(l)).join('\n');
@@ -191,7 +198,9 @@ export function finalize(project, args) {
   // Re-finalizing the same package replaces its entry instead of adding a second one.
   state.history = [...(state.history || []).filter((h) => h.id !== id), { id, at: now, level, head, summary }].slice(-20);
   saveState(root, state);
-  writeJSON(path.join(root, '.handoff', 'state.local.json'), { lastPackage: pkgDir, at: now });
+  const milestone = typeof args.milestone === 'string' ? args.milestone : summary.split(/\s+/).slice(0, 6).join(' ') || LEVELS[level].label;
+  const localPath = path.join(root, '.handoff', 'state.local.json');
+  writeJSON(localPath, { ...(readJSON(localPath, {}) || {}), lastPackage: pkgDir, milestone, at: now });
   try { fs.unlinkSync(currentPointerPath(root)); } catch { /* ignore */ }
 
   // LATEST copy next to the dated folders
@@ -203,6 +212,14 @@ export function finalize(project, args) {
   let clip = null;
   if (!isRemote() && clipPref !== false) clip = copyToClipboard(`${fs.readFileSync(msgPath, 'utf8')}\n---\n\n${fs.readFileSync(handoffPath, 'utf8')}`);
   if (!isRemote() && isMac && args.reveal) spawnSync('open', ['-R', handoffPath]);
+
+  // iCloud Drive: a ZIP of the reviewed package, for the iPhone. The package itself stays here.
+  let icloud = null;
+  if (!isRemote() && args.icloud !== false) {
+    icloud = personal && !args['privacy-reviewed']
+      ? { lines: ['iCloud copy: HELD — personal-data warnings above. Remove what does not belong and re-run finalize, or re-run with --privacy-reviewed once you have checked that it does.'] }
+      : publishPackage({ root, pkgDir, cfg, identity, milestone, reviewed: Boolean(args['privacy-reviewed']) });
+  }
 
   const files = fs.readdirSync(pkgDir).filter((f) => !f.startsWith('_') && !f.startsWith('.'));
   const out = [
@@ -216,8 +233,9 @@ export function finalize(project, args) {
   for (const n of notes) out.push(`Note: ${n}`);
   for (const w of warnings) out.push(`WARNING: ${w}`);
   if (redactions) out.push(`Privacy: ${redactions} redaction(s) applied.`);
+  if (icloud) out.push(...icloud.lines);
   console.log(out.join('\n'));
-  return { pkgDir, warnings };
+  return { pkgDir, warnings, icloud };
 }
 
 export function copy(project, args) {

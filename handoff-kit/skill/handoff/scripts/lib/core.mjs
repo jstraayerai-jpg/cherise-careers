@@ -169,12 +169,11 @@ export function projectIdentity(root, cfg = loadConfig(root)) {
 export function outputRoot(root, cfg = loadConfig(root)) {
   if (process.env.HANDOFF_OUT) return path.resolve(expandHome(process.env.HANDOFF_OUT));
   if (cfg.output?.dir) return path.resolve(root, expandHome(cfg.output.dir));
-  if (isRemote()) return path.join(handoffDir(root), 'out');
-  const g = globalConfig();
+  const g = isRemote() ? {} : globalConfig();
   if (g.outputDir) return path.resolve(expandHome(g.outputDir));
-  const icloud = path.join(HOME, 'Library', 'Mobile Documents', 'com~apple~CloudDocs');
-  if (isMac && exists(icloud)) return path.join(icloud, 'Handoffs');
-  return path.join(HOME, 'Handoffs');
+  // With the project (so a project on an external drive keeps its packages there, off the
+  // internal disk). Only the ZIP made at finalize goes to iCloud Drive: see icloud.mjs.
+  return path.join(handoffDir(root), 'out');
 }
 
 // The package being assembled: pointer kept in .handoff/current.json (git-ignored).
