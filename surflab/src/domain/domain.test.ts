@@ -244,3 +244,25 @@ describe('surf-analyzer import', () => {
     expect(importAnalyzerJson({ foo: 1 }, { fileName: 'x.json', skills: [], now: NOW }).ok).toBe(false)
   })
 })
+
+describe('pack check', () => {
+  it('passes the fictional sample and catches fake quotes, upgraded evidence and private details', async () => {
+    const { checkPack } = await import('./packCheck')
+    const skills = new Set(seed().skills.map((s) => s.id))
+    const ok = makeBackup({ sources: sampleSources, items: sampleItems, objectives: sampleObjectives }, { kind: 'pack', now: NOW })
+    expect(checkPack(ok, skills).errors).toEqual([])
+    const bad = makeBackup(
+      {
+        sources: [{ ...sampleSources[0], authorRole: 'self', originalText: sampleSources[0].originalText + '\nCall me on +351 912 345 678 or see https://example.com/v' }],
+        items: [{ ...sampleItems[0], text: 'Stay low always.', verbatim: true }],
+        objectives: [],
+      },
+      { kind: 'pack', now: NOW },
+    )
+    const errs = checkPack(bad, skills).errors.join('\n')
+    expect(errs).toMatch(/not found word for word/)
+    expect(errs).toMatch(/coach evidence from a self source/)
+    expect(errs).toMatch(/contains a link/)
+    expect(errs).toMatch(/phone number/)
+  })
+})

@@ -66,6 +66,8 @@ test('briefing gives one objective, then the session records how it went', async
   await page.getByRole('button', { name: 'Save session' }).click()
   await expect(page).toHaveURL(/\/sessions\/ses/)
   await page.getByRole('radio', { name: 'Partly' }).click()
+  // The UI only shows the choice once IndexedDB has committed it; reloading before that would test nothing.
+  await expect(page.getByRole('radio', { name: 'Partly' })).toHaveAttribute('aria-checked', 'true')
   await page.reload()
   await expect(page.getByRole('radio', { name: 'Partly' })).toHaveAttribute('aria-checked', 'true')
   await page.goto('/progress/objective/obj_sample_bt')
@@ -85,6 +87,8 @@ test('coaching is ingested with provenance and found again by search and the coa
   await expect(review).toBeVisible()
   await expect(review.getByText('Offline rules')).toBeVisible()
   await review.getByRole('button', { name: /Save \d+ items/ }).click()
+  // Wait for the committed state (the sheet closes after the write), not the badge inside the sheet.
+  await expect(review).toBeHidden()
   await expect(page.getByText('Coach · quote').first()).toBeVisible()
 
   await page.goto('/knowledge')
@@ -172,6 +176,8 @@ test('skill states are set by hand with a reason, and kept in history', async ({
   await sheet.getByRole('radio', { name: /^Executing/ }).click()
   await sheet.getByLabel('Reason').fill('Landed three in a row at the pool')
   await sheet.getByRole('button', { name: 'Save' }).click()
+  await expect(sheet).toBeHidden()
+  await expect(page.getByText('Landed three in a row at the pool')).toBeVisible()
   await page.reload()
   await expect(page.getByText('Landed three in a row at the pool')).toBeVisible()
   await page.goto('/progress/history')

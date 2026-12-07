@@ -38,6 +38,7 @@ The key stays on the server (`server/ai/*`, served by the Vite dev/preview middl
 npm test             # unit: domain rules, store persistence, sync, AI contract and validation
 npm run test:e2e     # Playwright on an iPhone-sized viewport
 npm run typecheck
+PACK=private/your-pack.json npx vitest run scripts   # check a private pack: provenance rules and a privacy scan
 ```
 
 ## Layout

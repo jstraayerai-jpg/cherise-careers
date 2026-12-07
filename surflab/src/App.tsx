@@ -12,6 +12,8 @@ import { SettingsScreen } from './screens/Settings'
 import { TodayScreen } from './screens/Today'
 import { cx } from './ui/kit'
 
+const INSTANCE = Math.random().toString(36).slice(2)
+
 const TABS = [
   { to: '/', label: 'Today', icon: Sun, end: true },
   { to: '/log', label: 'Log', icon: NotebookPen },
@@ -52,7 +54,9 @@ function Layout() {
         <Outlet />
       </main>
       <TabBar />
-      <ScrollRestoration />
+      {/* A fresh page load has the shared key "default": give it a unique key so it opens at the top
+          instead of at the last page's scroll position. In-app back/forward still restores. */}
+      <ScrollRestoration getKey={(loc) => (loc.key === 'default' ? `${loc.pathname}#${INSTANCE}` : loc.key)} />
     </>
   )
 }

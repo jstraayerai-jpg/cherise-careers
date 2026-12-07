@@ -263,7 +263,7 @@ export function SettingsScreen() {
               ['Sync between phone and computer', syncConfigured ? 'Configured' : 'Needs Supabase', syncConfigured ? 'good' : 'warn'],
               ['Visual Intelligence Pipeline', 'Not connected', 'warn'],
             ].map(([what, state, tone]) => (
-              <li key={what} className="flex items-center justify-between gap-3 px-5 py-3">
+              <li key={what} className="flex flex-col items-start gap-1.5 px-5 py-3">
                 <span>{what}</span>
                 <Badge tone={tone as 'good' | 'warn'}>{state}</Badge>
               </li>

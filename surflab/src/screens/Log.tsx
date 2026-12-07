@@ -318,7 +318,8 @@ export function SessionDetail() {
                   {st.skillMentions.map((m) => (
                     <span key={m.skillId} className="inline-flex items-center gap-1 rounded-full border border-line bg-white py-1 pr-1 pl-3 text-[14px]">
                       <Link to={`/progress/skill/${m.skillId}`}>{skillName(m.skillId)}</Link>
-                      <span className={m.signal === 'positive' ? 'text-good' : m.signal === 'negative' ? 'text-danger' : 'text-ink-3'}>{m.signal === 'positive' ? '↑' : m.signal === 'negative' ? '↓' : '·'}</span>
+                      {m.signal === 'positive' && <span className="text-good" title="Went well" aria-label="went well">↑</span>}
+                      {m.signal === 'negative' && <span className="text-danger" title="Struggled" aria-label="struggled">↓</span>}
                       <IconButton label={`Remove ${skillName(m.skillId)}`} className="h-7 w-7" onClick={() => void setStructured({ skillMentions: st.skillMentions.filter((x) => x.skillId !== m.skillId) })}>
                         <X size={14} />
                       </IconButton>

@@ -429,7 +429,8 @@ export function SourceDetail() {
   const saveDrafts = async () => {
     const now = nowISO()
     const keep = (drafts ?? []).filter((x) => x.keep).map(({ keep: _k, ...x }) => ({ ...x, id: newId('itm'), createdAt: now, updatedAt: now }))
-    if (keep.length) await write(() => store.put('items', keep), `${keep.length} item${keep.length === 1 ? '' : 's'} added. Review them below.`)
+    // On a failed write keep the sheet open, so the reviewed drafts are not lost.
+    if (keep.length && !(await write(() => store.put('items', keep), `${keep.length} item${keep.length === 1 ? '' : 's'} added. Review them below.`))) return
     setDrafts(null)
   }
 

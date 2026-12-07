@@ -168,7 +168,7 @@ export function EvidenceBadge({ kind, verbatim, attributedTo }: { kind: Evidence
   if (kind === 'coach') label = verbatim ? 'Coach · quote' : 'Coach · paraphrase'
   if (kind === 'self_report' && attributedTo) label = `My recollection of ${attributedTo.split(' ')[0]}`
   if (kind === 'ai') label = 'AI · unverified'
-  return <span className={cx('inline-flex items-center rounded-full px-2.5 py-0.5 text-[12px] font-semibold tracking-wide', EVIDENCE_STYLE[kind])}>{label}</span>
+  return <span className={cx('inline-flex items-center rounded-full px-2.5 py-0.5 text-[12px] font-semibold tracking-wide whitespace-nowrap', EVIDENCE_STYLE[kind])}>{label}</span>
 }
 
 export function Badge({ tone = 'neutral', children }: { tone?: 'neutral' | 'sea' | 'warn' | 'good' | 'danger' | 'violet'; children: ReactNode }) {
@@ -180,7 +180,7 @@ export function Badge({ tone = 'neutral', children }: { tone?: 'neutral' | 'sea'
     danger: 'bg-danger-50 text-danger',
     violet: 'bg-violet-50 text-violet',
   }[tone]
-  return <span className={cx('inline-flex items-center rounded-full px-2.5 py-0.5 text-[12px] font-semibold tracking-wide', t)}>{children}</span>
+  return <span className={cx('inline-flex shrink-0 items-center rounded-full px-2.5 py-0.5 text-[12px] font-semibold tracking-wide whitespace-nowrap', t)}>{children}</span>
 }
 
 export function Field({ label, hint, children, htmlFor }: { label: string; hint?: ReactNode; children: ReactNode; htmlFor?: string }) {

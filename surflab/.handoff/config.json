@@ -1,0 +1,251 @@
+{
+  "name": "SurfLab",
+  "slug": "surflab",
+  "purpose": "Private surf coaching notebook and training companion",
+  "audience": "One advanced recreational surfer (private, single user)",
+  "previewUrl": "local only: npm run dev",
+  "auto": "auto",
+  "thresholds": {
+    "files": 4,
+    "lines": 150
+  },
+  "ignore": [
+    "tests/e2e/fixtures/**"
+  ],
+  "verify": [
+    {
+      "name": "typecheck",
+      "command": "npm run typecheck --silent",
+      "timeoutSec": 300
+    },
+    {
+      "name": "unit tests",
+      "command": "npm test --silent",
+      "timeoutSec": 300
+    },
+    {
+      "name": "build",
+      "command": "npm run build --silent",
+      "timeoutSec": 300
+    }
+  ],
+  "capture": {
+    "serve": {
+      "command": "npx vite --port 5199 --strictPort --host 127.0.0.1",
+      "url": "http://127.0.0.1:5199/",
+      "readyTimeoutSec": 90
+    },
+    "baseUrl": "http://127.0.0.1:5199/",
+    "viewports": {
+      "mobile": {
+        "device": "iPhone 15",
+        "deviceScaleFactor": 2
+      }
+    },
+    "defaults": {
+      "viewports": [
+        "mobile"
+      ],
+      "waitMs": 500,
+      "reducedMotion": true,
+      "fullPage": false
+    },
+    "reuse": [],
+    "states": [
+      {
+        "id": "first-run",
+        "title": "First run: empty on purpose",
+        "path": "/",
+        "fresh": true,
+        "actions": [
+          {
+            "clearStorage": true
+          },
+          {
+            "eval": "location.reload()"
+          },
+          {
+            "wait": 600
+          }
+        ],
+        "caption": "No invented content: the app says it only knows what it is given, and the briefing area explains what is missing."
+      },
+      {
+        "id": "today-briefing",
+        "title": "Before I surf: today's briefing",
+        "path": "/",
+        "actions": [
+          {
+            "click": "text=Try with fictional sample"
+          },
+          {
+            "wait": 600
+          }
+        ],
+        "caption": "One objective, at most three cues with their origin (Coach / Mine), looks / feels / how to judge, and why this one (downstream impact). Fictional sample data."
+      },
+      {
+        "id": "briefing-gaps",
+        "title": "Briefing: sources and gaps",
+        "path": "/",
+        "actions": [
+          {
+            "click": "text=Go surf with this"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Carry-over, sources and gaps"
+          },
+          {
+            "scrollTo": "text=What\u2019s missing"
+          },
+          {
+            "wait": 300
+          }
+        ],
+        "caption": "After 'Go surf with this' the objective is in focus for today. Carry-over from the last session, what is missing (a coach video not in SurfLab), and links to every record the briefing rests on."
+      },
+      {
+        "id": "log-entry",
+        "title": "Log session: one large field for dictation",
+        "path": "/log",
+        "actions": [
+          {
+            "fill": [
+              "#entry",
+              "Pool, rights, the advanced turns session. Worked on staying low in the bottom turn. First three waves I stood up tall as soon as I had speed. Then I bent more at the waist and the turn felt longer and more drawn out. Cutbacks still rushed, leading arm dropped. Why do I lose it on the bigger ones? Maybe my front foot is too far forward. Next time: one movement, no double pump."
+            ]
+          },
+          {
+            "wait": 300
+          }
+        ],
+        "caption": "Free text in any order (Wispr Flow dictation). Focus objective preselected from the briefing. Draft is kept on the device until saved."
+      },
+      {
+        "id": "session-structured",
+        "title": "Session: original kept, interpretation reviewable",
+        "path": "/log",
+        "actions": [
+          {
+            "fill": [
+              "#entry",
+              "Pool, rights, the advanced turns session. Worked on staying low in the bottom turn. First three waves I stood up tall as soon as I had speed. Then I bent more at the waist and the turn felt longer and more drawn out. Cutbacks still rushed, leading arm dropped. Why do I lose it on the bigger ones? Maybe my front foot is too far forward. Next time: one movement, no double pump."
+            ]
+          },
+          {
+            "click": "text=Save session"
+          },
+          {
+            "waitFor": "text=Interpretation"
+          },
+          {
+            "scrollTo": "text=Interpretation"
+          },
+          {
+            "wait": 400
+          }
+        ],
+        "caption": "Original entry stored unchanged; structure below is labelled (Offline rules or AI), editable line by line, and marked 'Check it' until reviewed."
+      },
+      {
+        "id": "session-outcome",
+        "title": "Session: objective outcome",
+        "path": "/sessions",
+        "actions": [
+          {
+            "click": "a[href^='/sessions/ses']"
+          },
+          {
+            "click": "text=Partly"
+          },
+          {
+            "scrollTo": "text=Objectives"
+          },
+          {
+            "wait": 300
+          }
+        ],
+        "caption": "The focus objective from the briefing, with the outcome set by the surfer (here: Partly). Outcomes are pre-filled only when the entry says so, quoting it."
+      },
+      {
+        "id": "knowledge",
+        "title": "Knowledge: sources by provenance",
+        "path": "/knowledge",
+        "caption": "Sources grouped by who they come from; known-but-missing material is flagged at the top."
+      },
+      {
+        "id": "knowledge-search",
+        "title": "Search: 'roundhouse' finds cutback coaching",
+        "path": "/knowledge?q=roundhouse",
+        "caption": "BM25 search with surf synonyms; each hit shows its evidence kind and source."
+      },
+      {
+        "id": "source-detail",
+        "title": "A coach source and its items",
+        "path": "/knowledge/source/src_sample_coach",
+        "caption": "Original text, then items marked as coach quote vs paraphrase, review state, skill tags. Select text to save a quote."
+      },
+      {
+        "id": "coach-answer",
+        "title": "Coach: known vs inferred vs missing",
+        "path": "/coach",
+        "actions": [
+          {
+            "fill": [
+              "[aria-label='Ask your coach']",
+              "What has Alex told me about my bottom turn?"
+            ]
+          },
+          {
+            "click": "button[aria-label='Ask']"
+          },
+          {
+            "waitFor": "[aria-label='Coach answer']"
+          },
+          {
+            "wait": 400
+          }
+        ],
+        "caption": "Offline coach answer: statements from records with citation chips, inference kept separate, gaps named. With AI configured, citations are checked against real records."
+      },
+      {
+        "id": "progress",
+        "title": "Progress: suggestions, objectives, skill map",
+        "path": "/progress",
+        "caption": "States (Understood \u2192 Automatic) as words with a quiet five-step track. No scores. Suggestions appear here for the surfer to accept or dismiss."
+      },
+      {
+        "id": "skill-detail",
+        "title": "Skill detail: correctable state with history",
+        "path": "/progress/skill/bt-fh",
+        "caption": "Change state with a one-line reason; prerequisites, downstream skills, related coaching and sessions."
+      },
+      {
+        "id": "footage",
+        "title": "Footage: foundation and VIP seam",
+        "path": "/footage",
+        "caption": "Clips stay on the device; moments are tagged by time, skill and objective with a still. Visual Intelligence Pipeline shown as not connected."
+      },
+      {
+        "id": "settings-status",
+        "title": "Settings: what is live vs needs configuration",
+        "path": "/settings",
+        "actions": [
+          {
+            "scrollTo": "text=What works right now"
+          },
+          {
+            "wait": 300
+          }
+        ],
+        "caption": "Honest feature status: AI needs a server key, sync needs Supabase, VIP not connected."
+      }
+    ]
+  },
+  "context": {
+    "commit": true
+  }
+}
