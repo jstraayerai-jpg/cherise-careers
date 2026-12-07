@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: 'Newsreader Variable', ui-serif, Georgia, serif;
+
+  --color-paper: #faf8f4;
+  --color-sand: #f2eee6;
+  --color-line: #e3ded3;
+  --color-ink: #0f2330;
+  --color-ink-2: #3d4e59;
+  --color-ink-3: #5f6e78;
+  --color-sea: #1d5b73;
+  --color-sea-deep: #123f52;
+  --color-sea-50: #e8f1f4;
+  --color-sea-100: #d3e4ea;
+  --color-warn: #8a5300;
+  --color-warn-50: #fbf0dc;
+  --color-danger: #a3342b;
+  --color-danger-50: #f8e6e3;
+  --color-good: #2f6b45;
+  --color-good-50: #e6f2ea;
+  --color-violet: #6b4c8a;
+  --color-violet-50: #f1ebf6;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    background: var(--color-paper);
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 17px;
+    line-height: 1.5;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+  ::selection {
+    background: var(--color-sea-100);
+  }
+  button,
+  [role='button'] {
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sea);
+    outline-offset: 2px;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+.font-serif {
+  font-optical-sizing: auto;
+}
