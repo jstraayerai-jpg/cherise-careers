@@ -1,0 +1,20 @@
+{
+  "lastHandoff": {
+    "id": "2026-12-07_1938-standard",
+    "at": "2026-12-07T20:00:05.997Z",
+    "level": "standard",
+    "head": "68d5948300bafbdd41e0ce4c952807105ae885b2",
+    "snapshot": null,
+    "branch": "claude/surflab-mvp-cuv8ld",
+    "summary": "SurfLab MVP built and tested; private baseline pack of all written coaching; gaps named"
+  },
+  "history": [
+    {
+      "id": "2026-12-07_1938-standard",
+      "at": "2026-12-07T20:00:05.997Z",
+      "level": "standard",
+      "head": "68d5948300bafbdd41e0ce4c952807105ae885b2",
+      "summary": "SurfLab MVP built and tested; private baseline pack of all written coaching; gaps named"
+    }
+  ]
+}
